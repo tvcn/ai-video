@@ -1,6 +1,6 @@
 # AI video site v6
 
-Static build: 29 Chinese pages + 14 English pages. Six captioned official-page screenshots and two free commercial-use real reference clips on the tool hub; no decorative images.
+Static build: 29 Chinese pages + 22 English pages. Six captioned official-page screenshots and two free commercial-use real reference clips on the tool hub; task pages may include registered explanatory diagrams, never decorative images.
 
 - Build: `python generator/ai6/build_site.py --out generator/ai6/site`
 - QA: `python generator/ai6/qa_site.py --site generator/ai6/site`
