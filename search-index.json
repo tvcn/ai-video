@@ -1,0 +1,1131 @@
+{
+  "generatedAt": "2026-12-17",
+  "total": 75,
+  "items": [
+    {
+      "title": "关于与编辑标准",
+      "summary": "TVCN AI 视频工作库怎么写、怎么复核、AI 使用边界和更正规则。",
+      "basePath": "/about/",
+      "url": "https://ai.tvcn.org/about/",
+      "lang": "zh",
+      "section": "about",
+      "sectionName": "关于",
+      "slug": "about",
+      "tags": [
+        "about",
+        "intermediate",
+        "about"
+      ]
+    },
+    {
+      "title": "全部页面",
+      "summary": "按任务线分组的全部 AI 视频页面。",
+      "basePath": "/articles/",
+      "url": "https://ai.tvcn.org/articles/",
+      "lang": "zh",
+      "section": "articles",
+      "sectionName": "文章索引",
+      "slug": "articles",
+      "tags": [
+        "articles",
+        "intermediate",
+        "articles"
+      ]
+    },
+    {
+      "title": "品牌/氛围片：空镜、B-roll、统一色调",
+      "summary": "没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验\"统一\"：色调、运镜、质感、节奏，缺一个就像素材拼盘。",
+      "basePath": "/brand/",
+      "url": "https://ai.tvcn.org/brand/",
+      "lang": "zh",
+      "section": "brand",
+      "sectionName": "品牌与商业片",
+      "slug": "brand",
+      "tags": [
+        "brand",
+        "advanced",
+        "brand"
+      ]
+    },
+    {
+      "title": "导出/平台规格/QC：能上传，才算完成",
+      "summary": "成片在剪辑软件里好看没用，要能上传、手机外放清楚、字幕不挡脸、码率不被平台压糊。导出前跑 12 项 QC，不要直接传原始文件。",
+      "basePath": "/deliver/export/",
+      "url": "https://ai.tvcn.org/deliver/export/",
+      "lang": "zh",
+      "section": "deliver",
+      "sectionName": "交付与导出",
+      "slug": "deliver-export",
+      "tags": [
+        "deliver",
+        "beginner",
+        "deliver-export"
+      ]
+    },
+    {
+      "title": "配音、口型、音效：先对白，后音乐",
+      "summary": "观众能忍受画面糊，不能忍受声音不对。先做对白轨，再做口型，再加环境声/动作音，最后才加音乐。顺序反了，全部重做。",
+      "basePath": "/drama/audio/",
+      "url": "https://ai.tvcn.org/drama/audio/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-audio",
+      "tags": [
+        "drama",
+        "advanced",
+        "drama-audio"
+      ]
+    },
+    {
+      "title": "角色圣经：6–10 张参考，锁住同一张脸",
+      "summary": "生成一百张脸不难，难的是第 100 张还像同一个人。角色卡不是一句\"短发冷脸\"，是正面、3/4 侧、侧面、全身、两种表情、两套服装，加上固定描述和授权记录。",
+      "basePath": "/drama/character/",
+      "url": "https://ai.tvcn.org/drama/character/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-character",
+      "tags": [
+        "drama",
+        "beginner",
+        "drama-character"
+      ]
+    },
+    {
+      "title": "角色与场景连续性核对表：不让第 7 镜换一张脸",
+      "summary": "短剧生成到中段最容易出现衣服变款、发型跳变、光线方向反了。用一张 6 栏连续性表逐镜核对，先把参考图、光向和道具位置写死。",
+      "basePath": "/drama/continuity-check/",
+      "url": "https://ai.tvcn.org/drama/continuity-check/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-continuity-check",
+      "tags": [
+        "drama",
+        "advanced",
+        "drama-continuity-check"
+      ]
+    },
+    {
+      "title": "剪辑：16 条素材，剪成 90 秒",
+      "summary": "剪辑不是把 16 条按顺序拼起来。先粗剪定节奏，再精剪反应/空镜，最后字幕、混音、导出。能硬切就硬切，别用花哨转场掩盖坏镜头。",
+      "basePath": "/drama/edit/",
+      "url": "https://ai.tvcn.org/drama/edit/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-edit",
+      "tags": [
+        "drama",
+        "beginner",
+        "drama-edit"
+      ]
+    },
+    {
+      "title": "短剧总览：90 秒一集，16 个镜头",
+      "summary": "短剧不是\"把长视频剪短\"，是每 15 秒给一个新信息、每集留一个未解问题。首版毕业作品：90 秒、16 镜头、2 个角色、1080p 9:16。",
+      "basePath": "/drama/",
+      "url": "https://ai.tvcn.org/drama/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama",
+      "tags": [
+        "drama",
+        "beginner",
+        "drama"
+      ]
+    },
+    {
+      "title": "剧本：一句 logline，五段 90 秒",
+      "summary": "剧本不是文学，是拍摄指令。完成标准不是\"写完了\"，而是 5 个节拍、16 个镜头、90 秒和每条台词都能交给分镜，不需要再猜剧情。",
+      "basePath": "/drama/script/",
+      "url": "https://ai.tvcn.org/drama/script/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-script",
+      "tags": [
+        "drama",
+        "beginner",
+        "drama-script"
+      ]
+    },
+    {
+      "title": "镜头生成：按镜头选模型，三遍法选条",
+      "summary": "不要用一个模型硬扛 16 个镜头。对话、动作、空镜、产品、4K 各有更适合的模型；先用 480p 草稿，再 720p 选中，最后 1080p 终版。",
+      "basePath": "/drama/shots/",
+      "url": "https://ai.tvcn.org/drama/shots/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-shots",
+      "tags": [
+        "drama",
+        "advanced",
+        "drama-shots"
+      ]
+    },
+    {
+      "title": "分镜：16 镜头 Shot List，别边生成边想",
+      "summary": "分镜不是画得漂亮，是把已验收剧本变成唯一执行表：16 行、15 字段、90 秒；每行都能判断谁出镜、怎么拍、参考什么、失败后怎么改。",
+      "basePath": "/drama/storyboard/",
+      "url": "https://ai.tvcn.org/drama/storyboard/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-storyboard",
+      "tags": [
+        "drama",
+        "beginner",
+        "drama-storyboard"
+      ]
+    },
+    {
+      "title": "竖屏短剧前 3 秒钩子：先给冲突，再交代人",
+      "summary": "竖屏观众可能在第 2 秒划走。不要先放片名和空镜，用一个可见冲突、一个反常动作或一句有代价的台词开场，再在 4–8 秒内补人物关系。",
+      "basePath": "/drama/vertical-hook/",
+      "url": "https://ai.tvcn.org/drama/vertical-hook/",
+      "lang": "zh",
+      "section": "drama",
+      "sectionName": "短剧",
+      "slug": "drama-vertical-hook",
+      "tags": [
+        "drama",
+        "beginner",
+        "drama-vertical-hook"
+      ]
+    },
+    {
+      "title": "About and editorial standards",
+      "summary": "How the TVCN AI Video Field Guide writes, reviews, limits AI and corrects errors.",
+      "basePath": "/en/about/",
+      "url": "https://ai.tvcn.org/en/about/",
+      "lang": "en",
+      "section": "about",
+      "sectionName": "About",
+      "slug": "about",
+      "tags": [
+        "about",
+        "intermediate",
+        "about"
+      ]
+    },
+    {
+      "title": "All pages",
+      "summary": "Every AI video page, grouped by task line.",
+      "basePath": "/en/articles/",
+      "url": "https://ai.tvcn.org/en/articles/",
+      "lang": "en",
+      "section": "articles",
+      "sectionName": "Article Index",
+      "slug": "articles",
+      "tags": [
+        "articles",
+        "intermediate",
+        "articles"
+      ]
+    },
+    {
+      "title": "Export, platform specs and 12-point QC",
+      "summary": "A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.",
+      "basePath": "/en/deliver/export/",
+      "url": "https://ai.tvcn.org/en/deliver/export/",
+      "lang": "en",
+      "section": "deliver",
+      "sectionName": "Delivery",
+      "slug": "deliver-export",
+      "tags": [
+        "deliver",
+        "intermediate",
+        "deliver-export"
+      ]
+    },
+    {
+      "title": "Build dialogue, lip sync and a four-track mix in the right order",
+      "summary": "An audience may forgive soft pictures longer than wrong sound. Lock dialogue, repair lip sync, add ambience and effects, then introduce music. Reversing that order makes every line change expensive.",
+      "basePath": "/en/drama/audio/",
+      "url": "https://ai.tvcn.org/en/drama/audio/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-audio",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-audio"
+      ]
+    },
+    {
+      "title": "Build a character reference pack that survives sixteen shots",
+      "summary": "Generating many faces is easy. Making the last face resemble the first is the job. Replace a vague description with visible anchors, a master reference and a repeatable consistency test.",
+      "basePath": "/en/drama/character/",
+      "url": "https://ai.tvcn.org/en/drama/character/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-character",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-character"
+      ]
+    },
+    {
+      "title": "Character and Scene Continuity Check: No New Face in Shot 7",
+      "summary": "Mid-drama generations often flip clothing, hair or light direction. Use a six-column continuity table to check every shot after locking references, light side and prop positions.",
+      "basePath": "/en/drama/continuity-check/",
+      "url": "https://ai.tvcn.org/en/drama/continuity-check/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-continuity-check",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-continuity-check"
+      ]
+    },
+    {
+      "title": "Cut sixteen clips into a 90-second episode that survives delivery",
+      "summary": "Editing is not dragging sixteen clips into order. Lock information and rhythm in the rough cut, refine reactions and pauses, then finish subtitles, mix, colour and export. Hard cuts should not need decoration.",
+      "basePath": "/en/drama/edit/",
+      "url": "https://ai.tvcn.org/en/drama/edit/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-edit",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-edit"
+      ]
+    },
+    {
+      "title": "Make a 90-second AI drama with one person",
+      "summary": "A 90s drama is 16 shots, 2 characters, 6–10 references, one location, one conflict. Do not start with a 10-minute film. Start with one 15s proof scene.",
+      "basePath": "/en/drama/",
+      "url": "https://ai.tvcn.org/en/drama/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama"
+      ]
+    },
+    {
+      "title": "Write a 90-second script that can actually be shot",
+      "summary": "A script is not finished when the prose is polished. It is finished when one logline, five beats, sixteen shots and every spoken line fit a 90-second timeline without improvisation.",
+      "basePath": "/en/drama/script/",
+      "url": "https://ai.tvcn.org/en/drama/script/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-script",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-script"
+      ]
+    },
+    {
+      "title": "Generate sixteen usable shots with three passes and a retry cap",
+      "summary": "Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.",
+      "basePath": "/en/drama/shots/",
+      "url": "https://ai.tvcn.org/en/drama/shots/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-shots",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-shots"
+      ]
+    },
+    {
+      "title": "Build a 16-row storyboard that generation and edit can share",
+      "summary": "A storyboard is not a beautiful drawing. It is the execution contract between an approved script and sixteen trackable shots: fifteen fields, one timeline and no guessing at the moment of generation.",
+      "basePath": "/en/drama/storyboard/",
+      "url": "https://ai.tvcn.org/en/drama/storyboard/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-storyboard",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-storyboard"
+      ]
+    },
+    {
+      "title": "Vertical Drama Hook: Conflict First, Context Second",
+      "summary": "Vertical viewers may swipe at second two. Do not open with a title card or scenery: start on a visible conflict, an odd action or a line with a cost, then supply relationships by seconds four to eight.",
+      "basePath": "/en/drama/vertical-hook/",
+      "url": "https://ai.tvcn.org/en/drama/vertical-hook/",
+      "lang": "en",
+      "section": "drama",
+      "sectionName": "Drama",
+      "slug": "drama-vertical-hook",
+      "tags": [
+        "drama",
+        "intermediate",
+        "drama-vertical-hook"
+      ]
+    },
+    {
+      "title": "Compression and Recompression Softness: Diagnose Before Export",
+      "summary": "Soft exports can come from low bitrate, long keyframe intervals, over-sharpening or platform recompression. Use a five-item table to locate the cause before re-exporting, relighting or changing motion.",
+      "basePath": "/en/fix/compression/",
+      "url": "https://ai.tvcn.org/en/fix/compression/",
+      "lang": "en",
+      "section": "fix",
+      "sectionName": "Fix & Delivery",
+      "slug": "fix-compression",
+      "tags": [
+        "fix",
+        "intermediate",
+        "fix-compression"
+      ]
+    },
+    {
+      "title": "AI video fix desk: hands, faces, flicker, text and sync",
+      "summary": "Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.",
+      "basePath": "/en/fix/",
+      "url": "https://ai.tvcn.org/en/fix/",
+      "lang": "en",
+      "section": "fix",
+      "sectionName": "Fix & Delivery",
+      "slug": "fix",
+      "tags": [
+        "fix",
+        "intermediate",
+        "fix"
+      ]
+    },
+    {
+      "title": "Watermark, Copyright and Asset Provenance Troubleshooting",
+      "summary": "When an unknown watermark appears, a licence expires or a client asks for provenance, do not erase the mark first. Trace source, licence, generation record and replacement in four steps and keep an audit trail.",
+      "basePath": "/en/fix/watermark-license/",
+      "url": "https://ai.tvcn.org/en/fix/watermark-license/",
+      "lang": "en",
+      "section": "fix",
+      "sectionName": "Fix & Delivery",
+      "slug": "fix-watermark-license",
+      "tags": [
+        "fix",
+        "intermediate",
+        "fix-watermark-license"
+      ]
+    },
+    {
+      "title": "AI Voice and Voice Cloning Limits: What Is Usable",
+      "summary": "AI voice saves a recording booth, but delivery, proper-noun pronunciation and cloning consent each need separate checks. Separate TTS, stock voices and human cloning before picking a tool.",
+      "basePath": "/en/knowledge/ai-voice/",
+      "url": "https://ai.tvcn.org/en/knowledge/ai-voice/",
+      "lang": "en",
+      "section": "knowledge",
+      "sectionName": "Knowledge",
+      "slug": "knowledge-ai-voice",
+      "tags": [
+        "knowledge",
+        "intermediate",
+        "knowledge-ai-voice"
+      ]
+    },
+    {
+      "title": "AI Subtitles and Translation Delivery: Five Checks After Auto-Generation",
+      "summary": "Auto captions save most of the transcription time, yet numbers, names, line breaks and reading speed still need review. Deliver SRT and VTT through five steps: transcript, cueing, translation, styling, export.",
+      "basePath": "/en/knowledge/subtitles/",
+      "url": "https://ai.tvcn.org/en/knowledge/subtitles/",
+      "lang": "en",
+      "section": "knowledge",
+      "sectionName": "Knowledge",
+      "slug": "knowledge-subtitles",
+      "tags": [
+        "knowledge",
+        "intermediate",
+        "knowledge-subtitles"
+      ]
+    },
+    {
+      "title": "AI lab: three demo recipes + a 10-second tool picker",
+      "summary": "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task.",
+      "basePath": "/en/lab/",
+      "url": "https://ai.tvcn.org/en/lab/",
+      "lang": "en",
+      "section": "lab",
+      "sectionName": "Lab",
+      "slug": "lab",
+      "tags": [
+        "lab",
+        "intermediate",
+        "lab"
+      ]
+    },
+    {
+      "title": "MiniMax H3: native audio, 9 references, and the 2K cloud line",
+      "summary": "H3 is the dialogue/product workhorse: native audio, up to 9 images + 3 videos + 3 audio references, 5–15s, 768p local / 2K cloud. It is not a 30s model and not a budget 4K model.",
+      "basePath": "/en/models/h3/",
+      "url": "https://ai.tvcn.org/en/models/h3/",
+      "lang": "en",
+      "section": "models",
+      "sectionName": "Models",
+      "slug": "models-h3",
+      "tags": [
+        "models",
+        "intermediate",
+        "models-h3"
+      ]
+    },
+    {
+      "title": "13 video models and 6 image models: pick by shot, not by leaderboard",
+      "summary": "A model is a lens, not a religion. H3 for dialogue and product, Seedance for 30s and references, Kling for action, Wan/LTX for local and 4K, Veo/Runway for cinematic shots. Test on your own three shots.",
+      "basePath": "/en/models/",
+      "url": "https://ai.tvcn.org/en/models/",
+      "lang": "en",
+      "section": "models",
+      "sectionName": "Models",
+      "slug": "models",
+      "tags": [
+        "models",
+        "intermediate",
+        "models"
+      ]
+    },
+    {
+      "title": "Seedance 2.5 vs Kling 4.0: 30 seconds, action, and character consistency",
+      "summary": "Seedance wins on 4–30s, many references and editable shots. Kling wins on action, bodies, 4K mode and lip sync. The right question is not 'which is stronger' but 'which shot is this'.",
+      "basePath": "/en/models/seedance-kling/",
+      "url": "https://ai.tvcn.org/en/models/seedance-kling/",
+      "lang": "en",
+      "section": "models",
+      "sectionName": "Models",
+      "slug": "models-seedance-kling",
+      "tags": [
+        "models",
+        "intermediate",
+        "models-seedance-kling"
+      ]
+    },
+    {
+      "title": "Your first 15-second vertical video",
+      "summary": "15 seconds is not a shortened ad. It is one hook, one demo, one payoff. Generate 3 shots, keep 1, add a human voice and phone-readable captions.",
+      "basePath": "/en/short/15s/",
+      "url": "https://ai.tvcn.org/en/short/15s/",
+      "lang": "en",
+      "section": "short",
+      "sectionName": "Short Video",
+      "slug": "short-15s",
+      "tags": [
+        "short",
+        "intermediate",
+        "short-15s"
+      ]
+    },
+    {
+      "title": "Beauty Product Short: Texture, Hands and Compliant Claims",
+      "summary": "A beauty film is not about a pretty model; it is about showing texture, dose and visible change. Use three texture shots and two hand actions in 15 seconds while avoiding absolute efficacy claims.",
+      "basePath": "/en/short/beauty-product/",
+      "url": "https://ai.tvcn.org/en/short/beauty-product/",
+      "lang": "en",
+      "section": "short",
+      "sectionName": "Short Video",
+      "slug": "short-beauty-product",
+      "tags": [
+        "short",
+        "intermediate",
+        "short-beauty-product"
+      ]
+    },
+    {
+      "title": "Restaurant Dish Short: Steam, Colour and Menu Consistency",
+      "summary": "Food videos often look far better than the plate and create a let-down at the table. Use 20 seconds and four shots to make name, portion, key action and true colour clear.",
+      "basePath": "/en/short/food-menu/",
+      "url": "https://ai.tvcn.org/en/short/food-menu/",
+      "lang": "en",
+      "section": "short",
+      "sectionName": "Short Video",
+      "slug": "short-food-menu",
+      "tags": [
+        "short",
+        "intermediate",
+        "short-food-menu"
+      ]
+    },
+    {
+      "title": "Short-form AI video: 15s, product and talking-head recipes",
+      "summary": "Three short formats, three different jobs. Pick one, run three shots, and do not turn a 15-second clip into a ten-shot trailer. Each recipe below is a starting structure, not a model demo.",
+      "basePath": "/en/short/",
+      "url": "https://ai.tvcn.org/en/short/",
+      "lang": "en",
+      "section": "short",
+      "sectionName": "Short Video",
+      "slug": "short",
+      "tags": [
+        "short",
+        "intermediate",
+        "short"
+      ]
+    },
+    {
+      "title": "Product ad: preserve the bottle, label and material",
+      "summary": "Release criterion: viewers must still recognize the same product. Build a verifiable product reference first; if generated package lettering fails, composite approved artwork onto a clean plate instead of hiding corrupt text with subtitles.",
+      "basePath": "/en/short/product/",
+      "url": "https://ai.tvcn.org/en/short/product/",
+      "lang": "en",
+      "section": "short",
+      "sectionName": "Short Video",
+      "slug": "short-product",
+      "tags": [
+        "short",
+        "intermediate",
+        "short-product"
+      ]
+    },
+    {
+      "title": "Talking head: clear rights first, script before avatar",
+      "summary": "Release criterion: permission, script length, voice, lip sync, captions and platform disclosure must all pass. A convincing likeness cannot substitute for any one of them.",
+      "basePath": "/en/short/talking-head/",
+      "url": "https://ai.tvcn.org/en/short/talking-head/",
+      "lang": "en",
+      "section": "short",
+      "sectionName": "Short Video",
+      "slug": "short-talking-head",
+      "tags": [
+        "short",
+        "intermediate",
+        "short-talking-head"
+      ]
+    },
+    {
+      "title": "Hardware and budget: cloud, local or hybrid",
+      "summary": "Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.",
+      "basePath": "/en/start/budget/",
+      "url": "https://ai.tvcn.org/en/start/budget/",
+      "lang": "en",
+      "section": "start",
+      "sectionName": "Start & Route",
+      "slug": "start-budget",
+      "tags": [
+        "start",
+        "intermediate",
+        "start-budget"
+      ]
+    },
+    {
+      "title": "Client Brief Breakdown: One Page Decides the Deliverable",
+      "summary": "When a client says “make something cool”, do not open a generator yet. Turn one sentence into five boxes: deliverable, platform, duration, prohibitions and approver. Fill the gaps before discussing models or budget.",
+      "basePath": "/en/start/client-brief/",
+      "url": "https://ai.tvcn.org/en/start/client-brief/",
+      "lang": "en",
+      "section": "start",
+      "sectionName": "Start & Route",
+      "slug": "start-client-brief",
+      "tags": [
+        "start",
+        "intermediate",
+        "start-client-brief"
+      ]
+    },
+    {
+      "title": "Commercial Use and Rights Check for AI Video",
+      "summary": "A tool can generate a clip, but that does not prove commercial clearance. Tick six items before publishing: account plan, model terms, reference assets, music and voice, likeness and platform rules.",
+      "basePath": "/en/start/rights-clearance/",
+      "url": "https://ai.tvcn.org/en/start/rights-clearance/",
+      "lang": "en",
+      "section": "start",
+      "sectionName": "Start & Route",
+      "slug": "start-rights-clearance",
+      "tags": [
+        "start",
+        "intermediate",
+        "start-rights-clearance"
+      ]
+    },
+    {
+      "title": "Pick your first AI video route in 10 minutes",
+      "summary": "Four questions decide your route: what you want to make, who appears, how long, and whether you will pay. Do not start with a model; start with a deliverable.",
+      "basePath": "/en/start/route/",
+      "url": "https://ai.tvcn.org/en/start/route/",
+      "lang": "en",
+      "section": "start",
+      "sectionName": "Start & Route",
+      "slug": "start-route",
+      "tags": [
+        "start",
+        "intermediate",
+        "start-route"
+      ]
+    },
+    {
+      "title": "ComfyUI for video: install order, first 5s, and when to stop",
+      "summary": "ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.",
+      "basePath": "/en/tools/comfyui/",
+      "url": "https://ai.tvcn.org/en/tools/comfyui/",
+      "lang": "en",
+      "section": "tools",
+      "sectionName": "Tools",
+      "slug": "tools-comfyui",
+      "tags": [
+        "tools",
+        "intermediate",
+        "tools-comfyui"
+      ]
+    },
+    {
+      "title": "21 AI video tools: what each one is actually for",
+      "summary": "Tools are not a personality. Use the smallest set that gets your deliverable out: one generator, one editor, one audio tool. Add ComfyUI only when you need local control.",
+      "basePath": "/en/tools/",
+      "url": "https://ai.tvcn.org/en/tools/",
+      "lang": "en",
+      "section": "tools",
+      "sectionName": "Tools",
+      "slug": "tools",
+      "tags": [
+        "tools",
+        "intermediate",
+        "tools"
+      ]
+    },
+    {
+      "title": "Small-Team Review and Version Naming: One 30-Minute Revision Loop",
+      "summary": "The worst review note is “it feels off”. Give each round three fixed questions, timecoded comments and one version number so notes land on specific shots instead of reopening the whole direction.",
+      "basePath": "/en/workflow/team-review/",
+      "url": "https://ai.tvcn.org/en/workflow/team-review/",
+      "lang": "en",
+      "section": "workflow",
+      "sectionName": "Workflow",
+      "slug": "workflow-team-review",
+      "tags": [
+        "workflow",
+        "intermediate",
+        "workflow-team-review"
+      ]
+    },
+    {
+      "title": "教程/解说：录屏 + AI 插入 + 旁白",
+      "summary": "教程片的主角是信息，不是画面。录屏保证准确，AI 只做插入镜头和比喻画面，旁白和字幕保证可懂。",
+      "basePath": "/explainer/",
+      "url": "https://ai.tvcn.org/explainer/",
+      "lang": "zh",
+      "section": "explainer",
+      "sectionName": "解说与教程",
+      "slug": "explainer",
+      "tags": [
+        "explainer",
+        "beginner",
+        "explainer"
+      ]
+    },
+    {
+      "title": "压缩与平台二次压糊：先找原因再导出",
+      "summary": "导出后发糊，可能是码率太低、关键帧间隔太长、锐化过度或平台二次压缩。用一张 5 项排查表定位，再决定是重导、补光还是改运动。",
+      "basePath": "/fix/compression/",
+      "url": "https://ai.tvcn.org/fix/compression/",
+      "lang": "zh",
+      "section": "fix",
+      "sectionName": "排障交付",
+      "slug": "fix-compression",
+      "tags": [
+        "fix",
+        "beginner",
+        "fix-compression"
+      ]
+    },
+    {
+      "title": "修复：手、脸、闪烁、文字、音画不同步",
+      "summary": "不要一看到崩就重装/重生成整片。先按症状定位：是提示词、参考图、镜头设计、模型，还是后期能修。80% 的问题，改一个变量就能解决。",
+      "basePath": "/fix/",
+      "url": "https://ai.tvcn.org/fix/",
+      "lang": "zh",
+      "section": "fix",
+      "sectionName": "排障交付",
+      "slug": "fix",
+      "tags": [
+        "fix",
+        "beginner",
+        "fix"
+      ]
+    },
+    {
+      "title": "水印、版权与素材溯源排障：先把来源找回来",
+      "summary": "成片出现陌生水印、素材授权过期或客户要求证明来源时，不要先擦水印。按来源链、许可链、生成记录和替换方案四步排查，留下可审计记录。",
+      "basePath": "/fix/watermark-license/",
+      "url": "https://ai.tvcn.org/fix/watermark-license/",
+      "lang": "zh",
+      "section": "fix",
+      "sectionName": "排障交付",
+      "slug": "fix-watermark-license",
+      "tags": [
+        "fix",
+        "beginner",
+        "fix-watermark-license"
+      ]
+    },
+    {
+      "title": "AI 配音与声音克隆边界：什么能商用，什么别碰",
+      "summary": "AI 配音可以省掉录音棚，但口播情绪、专有名词读音和克隆授权都要单独核对。先分清 TTS、预设音色和真人克隆三类，再选工具。",
+      "basePath": "/knowledge/ai-voice/",
+      "url": "https://ai.tvcn.org/knowledge/ai-voice/",
+      "lang": "zh",
+      "section": "knowledge",
+      "sectionName": "知识与技巧",
+      "slug": "knowledge-ai-voice",
+      "tags": [
+        "knowledge",
+        "beginner",
+        "knowledge-ai-voice"
+      ]
+    },
+    {
+      "title": "AI 字幕与翻译交付：自动生成后还要校 5 项",
+      "summary": "自动字幕能省八成听写时间，但数字、专名、断句和阅读速度仍要人工校。按“听写—断句—译文—样式—导出”五步交付 SRT 与 VTT。",
+      "basePath": "/knowledge/subtitles/",
+      "url": "https://ai.tvcn.org/knowledge/subtitles/",
+      "lang": "zh",
+      "section": "knowledge",
+      "sectionName": "知识与技巧",
+      "slug": "knowledge-subtitles",
+      "tags": [
+        "knowledge",
+        "beginner",
+        "knowledge-subtitles"
+      ]
+    },
+    {
+      "title": "AI 实验室：3 条 Demo 配方 + 10 秒选工具",
+      "summary": "Demo 不是一支假成片，而是一张能照着跑的镜头表。这里把短剧、产品、口播拆成时间轴，再用四个问题给出工具组合。没有真实素材，就不放装饰图。",
+      "basePath": "/lab/",
+      "url": "https://ai.tvcn.org/lab/",
+      "lang": "zh",
+      "section": "lab",
+      "sectionName": "实验室",
+      "slug": "lab",
+      "tags": [
+        "lab",
+        "beginner",
+        "lab"
+      ]
+    },
+    {
+      "title": "MiniMax H3：5–15 秒、原生音频、云 2K / 本地 768p",
+      "summary": "H3 是少数开放权重、能本地跑、还带原生音频的视频模型。但它不是\"全能\"：单段 5–15 秒，本地只 768p，2K 在云，许可有地区/商用限制。",
+      "basePath": "/models/h3/",
+      "url": "https://ai.tvcn.org/models/h3/",
+      "lang": "zh",
+      "section": "models",
+      "sectionName": "模型",
+      "slug": "models-h3",
+      "tags": [
+        "models",
+        "advanced",
+        "models-h3"
+      ]
+    },
+    {
+      "title": "模型矩阵：按镜头选，不按排行榜选",
+      "summary": "没有\"最强模型\"，只有\"在这个镜头、这个条件、这个预算下最适合\"。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。",
+      "basePath": "/models/",
+      "url": "https://ai.tvcn.org/models/",
+      "lang": "zh",
+      "section": "models",
+      "sectionName": "模型",
+      "slug": "models",
+      "tags": [
+        "models",
+        "beginner",
+        "models"
+      ]
+    },
+    {
+      "title": "Seedance 2.5 / Kling 4.0：30 秒、动作、角色怎么选",
+      "summary": "Seedance 强在 4–30 秒、多参考、可编辑；Kling 强在动作、人物、4K 模式和口型。不要问\"谁更强\"，问\"这个镜头谁更稳\"。",
+      "basePath": "/models/seedance-kling/",
+      "url": "https://ai.tvcn.org/models/seedance-kling/",
+      "lang": "zh",
+      "section": "models",
+      "sectionName": "模型",
+      "slug": "models-seedance-kling",
+      "tags": [
+        "models",
+        "advanced",
+        "models-seedance-kling"
+      ]
+    },
+    {
+      "title": "Wan / LTX / Hunyuan：本地、长镜头、4K 怎么选",
+      "summary": "本地视频不是\"一个模型解决所有\"。Wan 2.2 5B 适合入门，14B 适合社媒，Wan 3.0 云补 30 秒，LTX-2.5 做 4K/长镜头，Hunyuan 1.5 做本地电影感。",
+      "basePath": "/models/wan-ltx/",
+      "url": "https://ai.tvcn.org/models/wan-ltx/",
+      "lang": "zh",
+      "section": "models",
+      "sectionName": "模型",
+      "slug": "models-wan-ltx",
+      "tags": [
+        "models",
+        "advanced",
+        "models-wan-ltx"
+      ]
+    },
+    {
+      "title": "MV/概念片：节拍、风格、转场",
+      "summary": "MV 不是\"给视频配一首歌\"，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。",
+      "basePath": "/music-video/",
+      "url": "https://ai.tvcn.org/music-video/",
+      "lang": "zh",
+      "section": "music-video",
+      "sectionName": "音乐与实验片",
+      "slug": "music-video",
+      "tags": [
+        "music-video",
+        "advanced",
+        "music-video"
+      ]
+    },
+    {
+      "title": "第一条 15 秒：3 个镜头，3 秒钩子",
+      "summary": "今天的毕业作品不是\"学会所有模型\"，是发出一条 9:16、15 秒、3 个镜头、有钩子、有字幕的片。2 小时内做完，不追求完美。",
+      "basePath": "/short/15s/",
+      "url": "https://ai.tvcn.org/short/15s/",
+      "lang": "zh",
+      "section": "short",
+      "sectionName": "短视频",
+      "slug": "short-15s",
+      "tags": [
+        "short",
+        "beginner",
+        "short-15s"
+      ]
+    },
+    {
+      "title": "美妆产品短片：质地、手部与合规用词",
+      "summary": "美妆片的核心不是漂亮模特，而是让观众看清质地、用量和上脸变化。用 3 个质地镜头加 2 个手部动作完成 15 秒，同时避开绝对化功效词。",
+      "basePath": "/short/beauty-product/",
+      "url": "https://ai.tvcn.org/short/beauty-product/",
+      "lang": "zh",
+      "section": "short",
+      "sectionName": "短视频",
+      "slug": "short-beauty-product",
+      "tags": [
+        "short",
+        "beginner",
+        "short-beauty-product"
+      ]
+    },
+    {
+      "title": "餐饮菜品短片：蒸汽、色泽与菜单一致性",
+      "summary": "菜品视频最容易拍得比实物好看太多，导致顾客到店落差。用 20 秒讲清菜品名、分量、关键动作和真实色泽，4 个镜头足够。",
+      "basePath": "/short/food-menu/",
+      "url": "https://ai.tvcn.org/short/food-menu/",
+      "lang": "zh",
+      "section": "short",
+      "sectionName": "短视频",
+      "slug": "short-food-menu",
+      "tags": [
+        "short",
+        "beginner",
+        "short-food-menu"
+      ]
+    },
+    {
+      "title": "短视频总览：15 秒、产品、口播",
+      "summary": "不是所有短视频都要 90 秒。15 秒卖一个钩子，15 秒卖一个产品，30–60 秒卖一个观点。先选子目标，再选工具。",
+      "basePath": "/short/",
+      "url": "https://ai.tvcn.org/short/",
+      "lang": "zh",
+      "section": "short",
+      "sectionName": "短视频",
+      "slug": "short",
+      "tags": [
+        "short",
+        "beginner",
+        "short"
+      ]
+    },
+    {
+      "title": "产品广告：瓶型、标签、材质都不许变形",
+      "summary": "任务结论：产品片的放行标准不是\"高级感\"，而是观众仍能认出同一件产品。先建立产品真值，再生成；包装字不准时回到干净底片贴字，不能用字幕盖住乱码。",
+      "basePath": "/short/product/",
+      "url": "https://ai.tvcn.org/short/product/",
+      "lang": "zh",
+      "section": "short",
+      "sectionName": "短视频",
+      "slug": "short-product",
+      "tags": [
+        "short",
+        "advanced",
+        "short-product"
+      ]
+    },
+    {
+      "title": "口播数字人：先授权，再像；先写稿，再做脸",
+      "summary": "任务结论：口播片不是\"换一张会动的脸\"。授权、稿长、声音、口型、字幕和平台声明六项全部通过，才算完成；形象相似不能替代任何一项。",
+      "basePath": "/short/talking-head/",
+      "url": "https://ai.tvcn.org/short/talking-head/",
+      "lang": "zh",
+      "section": "short",
+      "sectionName": "短视频",
+      "slug": "short-talking-head",
+      "tags": [
+        "short",
+        "beginner",
+        "short-talking-head"
+      ]
+    },
+    {
+      "title": "硬件与预算：云、本地、混合，哪条更划算",
+      "summary": "不要用\"显卡价格\"做预算。用\"成片秒数 × 单价 × 重试 + 订阅 + 人工\"算总账。这一页给你三套配置和一条回本公式。",
+      "basePath": "/start/budget/",
+      "url": "https://ai.tvcn.org/start/budget/",
+      "lang": "zh",
+      "section": "start",
+      "sectionName": "开始与路线",
+      "slug": "start-budget",
+      "tags": [
+        "start",
+        "beginner",
+        "start-budget"
+      ]
+    },
+    {
+      "title": "客户 Brief 拆解：一页纸决定交付物",
+      "summary": "客户说“先做个酷的”时，先别打开生成工具。把一句需求拆成交付物、平台、时长、禁用项和验收人五个格子，填不满就先问清楚，再谈模型和预算。",
+      "basePath": "/start/client-brief/",
+      "url": "https://ai.tvcn.org/start/client-brief/",
+      "lang": "zh",
+      "section": "start",
+      "sectionName": "开始与路线",
+      "slug": "start-client-brief",
+      "tags": [
+        "start",
+        "beginner",
+        "start-client-brief"
+      ]
+    },
+    {
+      "title": "AI 视频商用与授权核对：发布前先过 6 项",
+      "summary": "工具能生成，不等于能商用。发布前把账号套餐、模型条款、参考素材、音乐配音、人物肖像和平台规则 6 项逐一打勾，任何一项写“不确定”都先停。",
+      "basePath": "/start/rights-clearance/",
+      "url": "https://ai.tvcn.org/start/rights-clearance/",
+      "lang": "zh",
+      "section": "start",
+      "sectionName": "开始与路线",
+      "slug": "start-rights-clearance",
+      "tags": [
+        "start",
+        "beginner",
+        "start-rights-clearance"
+      ]
+    },
+    {
+      "title": "路线与条件：先判断你该走云还是本地",
+      "summary": "不要先问\"哪个模型最强\"。先回答四个问题：想做什么、手里有什么、能花多少、多久要交。答案决定你该走云、本地，还是混合。",
+      "basePath": "/start/route/",
+      "url": "https://ai.tvcn.org/start/route/",
+      "lang": "zh",
+      "section": "start",
+      "sectionName": "开始与路线",
+      "slug": "start-route",
+      "tags": [
+        "start",
+        "beginner",
+        "start-route"
+      ]
+    },
+    {
+      "title": "AI 自动剪辑：能省粗活，不能替导演",
+      "summary": "自动剪辑能做转写、粗剪、字幕、拆条、踩点；不能判断哪条表演最好、不能建立叙事、不能替你做混音。正确用法是\"AI 粗剪 → 人选条 → 人精剪\"。",
+      "basePath": "/tools/auto-edit/",
+      "url": "https://ai.tvcn.org/tools/auto-edit/",
+      "lang": "zh",
+      "section": "tools",
+      "sectionName": "工具",
+      "slug": "tools-auto-edit",
+      "tags": [
+        "tools",
+        "beginner",
+        "tools-auto-edit"
+      ]
+    },
+    {
+      "title": "ComfyUI 安装 + 第一条 5 秒：从 0 到能跑的本地工作流",
+      "summary": "不要一上来就装 20 个节点、下 5 个模型。只装一个前端、一个 Manager、一套 Wan 2.2 5B，先跑 480p 5 秒，再谈 720p。",
+      "basePath": "/tools/comfyui/",
+      "url": "https://ai.tvcn.org/tools/comfyui/",
+      "lang": "zh",
+      "section": "tools",
+      "sectionName": "工具",
+      "slug": "tools-comfyui",
+      "tags": [
+        "tools",
+        "advanced",
+        "tools-comfyui"
+      ]
+    },
+    {
+      "title": "工具全景：每一步用什么软件",
+      "summary": "工具不是按\"最强\"排，是按\"这一步要什么\"选。先看任务，再看工具；先跑通，再订阅；先一个前端，再全家桶。",
+      "basePath": "/tools/",
+      "url": "https://ai.tvcn.org/tools/",
+      "lang": "zh",
+      "section": "tools",
+      "sectionName": "工具",
+      "slug": "tools",
+      "tags": [
+        "tools",
+        "beginner",
+        "tools"
+      ]
+    },
+    {
+      "title": "旅拍/空间：场景板、光线、空间不跳",
+      "summary": "旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。",
+      "basePath": "/travel/",
+      "url": "https://ai.tvcn.org/travel/",
+      "lang": "zh",
+      "section": "travel",
+      "sectionName": "旅拍与空间",
+      "slug": "travel",
+      "tags": [
+        "travel",
+        "advanced",
+        "travel"
+      ]
+    },
+    {
+      "title": "项目/素材/版本/备份：10 分钟找到任何东西",
+      "summary": "短剧不是一条片，是一堆素材、参考、版本、授权。没有命名和备份，第三天你就会打开 20 个\"最终版\"。",
+      "basePath": "/workflow/",
+      "url": "https://ai.tvcn.org/workflow/",
+      "lang": "zh",
+      "section": "workflow",
+      "sectionName": "工作流",
+      "slug": "workflow",
+      "tags": [
+        "workflow",
+        "beginner",
+        "workflow"
+      ]
+    },
+    {
+      "title": "小团队审片与版本命名：30 分钟改完一轮",
+      "summary": "审片最怕“我觉得差点意思”。给每轮审片设 3 个固定问题、时间码批注和唯一版本号，让修改意见能落到具体镜头，而不是重新讨论一遍方向。",
+      "basePath": "/workflow/team-review/",
+      "url": "https://ai.tvcn.org/workflow/team-review/",
+      "lang": "zh",
+      "section": "workflow",
+      "sectionName": "工作流",
+      "slug": "workflow-team-review",
+      "tags": [
+        "workflow",
+        "beginner",
+        "workflow-team-review"
+      ]
+    }
+  ]
+}

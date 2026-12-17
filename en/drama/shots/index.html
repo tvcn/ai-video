@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>Generate sixteen usable shots with three passes and a retry cap · TVCN AI Video</title>
+<meta name="description" content="Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/drama/shots/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Generate sixteen usable shots with three passes and a retry cap · TVCN AI Video">
+<meta property="og:description" content="Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.">
+<meta property="og:url" content="https://ai.tvcn.org/en/drama/shots/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Generate sixteen usable shots with three passes and a retry cap","description":"Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.","inLanguage":"en","url":"https://ai.tvcn.org/en/drama/shots/","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/drama/shots/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-ai ">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../../" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../drama/shots/" hreflang="zh-CN" aria-label="中文版">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../">← AI Video</a>
+  <span class="v5-tag">进阶</span>
+  <span class="v5-small v5-muted">Drama · ~37 min read</span>
+</div>
+<header class="article-hero">
+  <p class="eyebrow">Drama / Task page</p>
+  <h1>Generate sixteen usable shots with three passes and a retry cap</h1>
+  <p class="article-deck">Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>Sixteen-row shot record with select/final files, A/B/C take history, failure classes, continuity review and actual or estimated cost.</b></div><div class="v5-ai-task-item"><span>Time</span><b>1–2 days</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥150–400 planning allowance per episode</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Expecting one prompt to produce an entire episode. This workflow operates at shot level and requires human selection.</b></div></div>
+  <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Task conclusion: prove it cuts before raising resolution</a></li><li><a href="#s2">Task map: three gates into the edit</a></li><li><a href="#s3">Choose a route by shot type</a></li><li><a href="#s4">Three passes: spend in proportion to certainty</a></li><li><a href="#s5">A/B/C records: keep usable, rejected and failed</a></li><li><a href="#s6">Decision table: retest, redesign or change route</a></li><li><a href="#s7">Complete worked example: S04 through three passes</a></li><li><a href="#s8">Boundaries: redesign instead of forcing generation</a></li><li><a href="#s9">Continuity review before handoff</a></li><li><a href="#s10">Prerequisites</a></li><li><a href="#s11">Steps</a></li><li><a href="#s12">Copy-ready prompts / settings</a></li><li><a href="#s13">Checks</a></li><li><a href="#s14">Troubleshooting</a></li><li><a href="#s15">Time and cost</a></li><li><a href="#s16">Page basis</a></li><li><a href="#s17">Downloads</a></li><li><a href="#s18">Next</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="s1">Task conclusion: prove it cuts before raising resolution</h2>
+<p>At least twelve of sixteen shots must be usable. Usable means the action and composition work, identity/costume/light remain continuous, the clip has usable heads and tails, and it can join its neighbours. A beautiful still is not enough.</p>
+<p>Run 480p to remove structural errors, 720p to select performance and continuity, and 1080p only for finals. Change one variable per retest and retain failed files with parameters. Another random take is not diagnosis.</p>
+<h2 id="s2">Task map: three gates into the edit</h2>
+<p>The Shot List determines route and timing; the character pack determines refs. Draft, select and final gates remove footage that cannot cut. The diagram is a workflow illustration, not generation test data.</p>
+<p><img src="../../../assets/diagrams/shots.en.svg" alt="Flow from Shot List and character references through one 480p draft, two 720p selects and two to three 1080p finals to audio and editing with retained batch records." loading="lazy" decoding="async"></p>
+<p>— Shot List + character refs → 480p draft → 720p select → 1080p final → audio/edit. Each pass records takes, parameters, files, failure class and cost; failure returns to a one-variable draft test. The diagram is original editorial guidance, not measured output. Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
+<h2 id="s3">Choose a route by shot type</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Shot type</th><th>Starting candidate</th><th>Backup candidate</th><th>Avoid</th></tr></thead><tbody><tr><td>Dialogue and emotion close-up</td><td>H3- or Seedance-class route with checked audio/reference support</td><td>Kling-class route</td><td>A route without suitable audio when speech is essential</td></tr><tr><td>Action, dance or fight</td><td>Kling-class motion route</td><td>Seedance-class route</td><td>A weak-motion local 5B route for demanding action</td></tr><tr><td>Atmosphere or establishing shot</td><td>Veo- or Runway-class cinematic route</td><td>LTX-class route</td><td>Assuming every dialogue model gives the desired lighting</td></tr><tr><td>Product, hands or label</td><td>H3- or Seedance-class reference route</td><td>Kling-class route</td><td>Asking a still-image model to output video</td></tr><tr><td>Long single take</td><td>A route whose actual account supports the required length</td><td>Split into shorter matched shots</td><td>Assuming a listed maximum is available to this account</td></tr><tr><td>Local low-cost iteration</td><td>Wan 2.2 5B or compatible quantized route</td><td>Local H3/LTX route if hardware supports it</td><td>High-resolution cloud retries before the shot design works</td></tr></tbody></table></div>
+<h2 id="s4">Three passes: spend in proportion to certainty</h2>
+<p>Pass one: one 480p draft per shot to test composition, action and identity. Pass two: two 720p takes for each selected draft to judge performance and continuity. Pass three: two to three 1080p takes only for final candidates. Optional 4K needs a separate delivery reason and budget.</p>
+<p>Local H3 may be limited to 768p while higher resolutions use cloud. Verify the actual channel's export options and bill; a model's advertised maximum does not prove account access or final quality.</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Pass</th><th>Resolution</th><th>Takes per shot</th><th>Only judge</th><th>Planning cost share</th></tr></thead><tbody><tr><td>Draft</td><td>480p</td><td>1</td><td>Composition, action, identity</td><td>10%</td></tr><tr><td>Select</td><td>720p</td><td>2</td><td>Performance, continuity, cut fit</td><td>30%</td></tr><tr><td>Final</td><td>1080p</td><td>2–3</td><td>Stability, texture, delivery</td><td>60%</td></tr><tr><td>Optional 4K</td><td>Verified account output</td><td>2</td><td>Large-screen requirement and cost</td><td>Separate approval</td></tr></tbody></table></div>
+<h2 id="s5">A/B/C records: keep usable, rejected and failed</h2>
+<p>Log model/version, resolution, duration, refs, parameters, generation time, file and cost basis after each take. Classify failure as face, hand, flicker, physics, text, motion, continuity or account specification; bad feeling is not a reviewable category.</p>
+<p>Select by cut fit, not beauty alone: screen position, light direction, action landing and final frame must join the next shot. A is usable, B is rejected and C is failed in this teaching notation; all three remain archived. If several takes exist, use unique take IDs rather than relying on letters alone.</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Shot / take</th><th>Stage and input</th><th>Output file</th><th>Decision and reason</th><th>Next action</th></tr></thead><tbody><tr><td>S01_A</td><td>480p; C02_side; locked-off</td><td>S01_T01_A_draft.mp4</td><td>Draft passes planned checks: composition and visible prop action</td><td>Proceed to a 720p select</td></tr><tr><td>S01_B</td><td>480p; same design, second test</td><td>S01_T01_B_draft.mp4</td><td>Rejected: radio detail drifts</td><td>Retain sample; no final</td></tr><tr><td>S02_C</td><td>720p; C01_front + C01_box</td><td>S02_T02_C_select.mp4</td><td>Failed: hand intersects box</td><td>Simplify action and rerun a draft</td></tr><tr><td>S04_A</td><td>720p; C01_front; 6s</td><td>S04_T01_A_select.mp4</td><td>Selected: action landing supports S05</td><td>Proceed to 1080p final</td></tr><tr><td>S04_B</td><td>1080p; same select parameters</td><td>S04_T02_B_final.mp4</td><td>Final candidate: QC pending</td><td>Compare with A before choosing</td></tr></tbody></table></div>
+<h2 id="s6">Decision table: retest, redesign or change route</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Draft observation</th><th>First change</th><th>Retest</th><th>If it still fails</th></tr></thead><tbody><tr><td>Face does not match C01/C02</td><td>Restore the accepted master and weight</td><td>One 480p draft</td><td>Use a tested route or change to a frontal shot</td></tr><tr><td>Extra fingers or hand/prop intersection</td><td>Remove intricate hand action</td><td>Lower motion; keep composition</td><td>Use a reaction or prop insert</td></tr><tr><td>Flicker or texture boil</td><td>Shorten to 3–5s</td><td>Lock camera and light</td><td>Change route; 4K does not repair temporal errors</td></tr><tr><td>Lip sync cannot be corrected</td><td>Shorten to one sentence per shot</td><td>Record dialogue before picture</td><td>Move to post voice and lip sync</td></tr><tr><td>Text or logo is garbled</td><td>Remove it or plan post typography</td><td>Confirm no real brand appears</td><td>Shoot a clean label</td></tr><tr><td>Action lands but face drifts</td><td>Reduce motion and add a front ref</td><td>One-variable draft retest</td><td>Use a reaction shot; do not batch finals</td></tr><tr><td>Two 720p selects do not cut</td><td>Compare eyeline and light with neighbours</td><td>Rerun one select</td><td>Change the cut point in storyboarding</td></tr><tr><td>Account lacks the target format</td><td>Lower the tier or change channel</td><td>Verify actual export settings</td><td>Record the delivery limitation</td></tr></tbody></table></div>
+<h2 id="s7">Complete worked example: S04 through three passes</h2>
+<p>Input: S04 is a 6s living-room over-shoulder at 9:16. C01 sets down the box and says, &quot;It broke years ago. Why keep fixing it?&quot; Refs are <code>C01_front_v03;C02_front_v02;SET01_wide</code>; soft window light comes from camera left. The action ends on the father so S05 can continue.</p>
+<p>Draft: record the actual route/version, run 480p/6s once and check only box contact, C01 identity/collar and final eyeline. If the hand intersects the box, replace carry and place with set down; keep every other parameter fixed and rerun once.</p>
+<p>Select: after the draft passes, run two 720p/6s takes with the same refs. Retain A and reject B for a specific reason such as excessive expression. Write the selected take back to the storyboard state.</p>
+<p>Final: run two 1080p/6s takes from the accepted select, compare landing and continuity with S03/S05, and choose one final. Log both real filenames, route/version, settings, date, actual invoice amount or clearly marked estimate, and QC result.</p>
+<p>Boundary: this example only opens the audio/edit gate for S04. The batch still needs at least 12/16 usable shots, identity continuity in at least eight character shots and a cost record for every select/final. No price or pass result is invented here.</p>
+<h2 id="s8">Boundaries: redesign instead of forcing generation</h2>
+<ul><li>Multi-person transfers, close body contact, continuous occlusion and fast head turns should be split or replaced with reactions.</li><li>Readable text, labels and UI need live action or post composition; the model may provide a clean background only.</li><li>Advertised 4K or duration is not actual account access. Verify the exported file and invoice.</li><li>A 480p approval is not final QC, and a 4K rerun cannot repair identity or physics.</li><li>Native video audio is reference material until dialogue, rights and loudness pass the audio page.</li></ul>
+<h2 id="s9">Continuity review before handoff</h2>
+<ul><li>Character: face, hairstyle, earring and costume collar remain stable in at least eight character shots.</li><li>Light: direction, colour temperature and intensity do not jump between neighbours.</li><li>Props: envelope, radio and box keep the same state and screen direction.</li><li>Set: door, window and furniture do not become a different room.</li><li>Motion: a character moving screen right does not suddenly travel screen left without a motivated cut.</li></ul>
+<h2 id="s10">Prerequisites</h2>
+<ul><li>The storyboard has frozen IDs, durations, subjects, dialogue and framing; both character packs have passed 3×3 identity review.</li><li>Primary and backup routes are checked for actual resolution, duration, reference input, audio, commercial terms and concurrency; advertised 4K is not an account entitlement.</li><li>A cloud account or suitable local environment is available, with at least 20GB free storage; SSD is preferred for video.</li><li>Files follow <code>S01_T01_A_draft</code> , with 01_brief, 02_shots, 03_select and 04_records folders; failures are retained.</li><li>Budget gates are set: one 480p draft per shot, two 720p selects, two to three 1080p finals, and at most two single-variable retest rounds.</li></ul>
+<h2 id="s11">Steps</h2>
+<ol><li>Group sixteen shots into dialogue, action, atmosphere, product and insert types.</li><li>Assign one primary and one backup candidate per group in the storyboard.</li><li>Run one 480p draft per shot and name it by shot and take.</li><li>Reject structural failures; retain the files and failure class.</li><li>Run two 720p takes for each passing draft.</li><li>Review identity, costume, light, prop and motion continuity.</li><li>Run two to three 1080p finals only for selected shots.</li><li>Copy select/final to 03_select; retain rejects in 02_shots.</li><li>Log route, settings, seconds, unit price and actual or estimated cost per take.</li><li>Export a shot manifest keyed to S01–S16 for editing.</li></ol>
+<h2 id="s12">Copy-ready prompts / settings</h2>
+<p><strong>Dialogue close-up skeleton</strong></p>
+<pre class="v5-code"><code class="language-text">Subject: ____ (approved character card and master reference).
+Costume and accessories: fixed to the card.
+Action: one action, such as look toward the door.
+Frame: close-up, eye level, locked-off.
+Light: soft window light from camera left; natural skin.
+Style: restrained realistic drama; no glossy advertising finish.
+Duration: 6 seconds, 9:16.
+References: approved front and side images plus the location plate.
+Negative: identity change, extra hands, generated text, brand logos, sudden zoom.</code></pre>
+<p><strong>Atmosphere skeleton</strong></p>
+<pre class="v5-code"><code class="language-text">Location and time: ____.
+No people. One physical event, such as a curtain moving in the wind.
+Frame: wide, level horizon, slow push-in.
+Light: one stated source and colour temperature.
+Style: realistic, restrained saturation.
+Duration: 5 seconds, 9:16.
+Negative: people, text, camera roll, excessive sharpening, background cuts.</code></pre>
+<h2 id="s13">Checks</h2>
+<ul><li>Sixteen select/final rows are accounted for and at least twelve shots pass cut review; failed rows have dispositions.</li><li>Every take records route/version, resolution, duration, refs, parameters, date, file and actual or estimated cost.</li><li>Draft, select and final stages are not skipped; finals derive from accepted 720p selects.</li><li>Identity remains stable in at least eight character shots and refs trace to approved packs.</li><li>Neighbouring shots match light, prop state, movement direction and cut point.</li><li>Every clip has usable heads and tails with no black frame, sudden zoom, obvious repeated frame or unrepairable text.</li><li>The batch log maps one-to-one to 03_select; rejected files remain in 02_shots.</li><li>Actual account output, model version and commercial terms are recorded without presenting advertised specs as tests.</li></ul>
+<h2 id="s14">Troubleshooting</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Cause</th><th>First fix</th><th>Then</th></tr></thead><tbody><tr><td>Face breaks or changes</td><td>Wrong ref version or excessive profile</td><td>Restore the approved master</td><td>Reduce motion or use a frontal close-up</td></tr><tr><td>Hand intersects the box</td><td>Intricate action in one shot</td><td>Change carry-and-place to set down</td><td>Use a prop or reaction insert</td></tr><tr><td>Flicker and jitter</td><td>Long shot, high motion or low resolution</td><td>Split to 3–5s and reduce motion</td><td>Change route and rerun a draft</td></tr><tr><td>Text is garbled</td><td>Sign, phone or document in frame</td><td>Redesign without readable text</td><td>Add exact type in post or shoot a blank label</td></tr><tr><td>Objects intersect</td><td>Multi-person interaction or passing</td><td>Split into two shots</td><td>Use a reaction shot</td></tr><tr><td>Costume changes</td><td>Refs and character card disagree</td><td>Fix colour, material and neckline</td><td>Add costume ref and roll back the batch</td></tr><tr><td>720p takes do not join neighbours</td><td>Eyeline or action landing mismatch</td><td>Compare adjacent shots and alter the cut</td><td>Regenerate the junction shot</td></tr><tr><td>Invoice and log disagree</td><td>Estimates treated as actuals or retries omitted</td><td>Reconcile line by line with the bill</td><td>Freeze budget and complete failure records</td></tr></tbody></table></div>
+<h2 id="s15">Time and cost</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Basis</th><th>Note</th></tr></thead><tbody><tr><td>Sixteen 480p drafts</td><td>¥20–60</td><td>One draft per shot; planning allowance</td></tr><tr><td>Thirty-two 720p selects</td><td>¥80–200</td><td>Two per shot including rejects</td></tr><tr><td>Thirty-two 1080p finals</td><td>¥100–250</td><td>Two per shot including retries</td></tr><tr><td>Episode generation total</td><td>¥200–450</td><td>Before voice and editing; reconcile with actual bills</td></tr></tbody></table></div>
+<h2 id="s16">Page basis</h2>
+<ul><li>Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.</li><li>License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.</li><li>Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.</li><li>Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.</li></ul>
+<h2 id="s17">Downloads</h2>
+<ul><li><a href="../../../assets/templates/en/shots-record.md">English shot batch record</a> Sixteen-shot overview, take log, decisions, continuity, cost and retry limits</li><li><a href="../../../assets/templates/en/model-test-card.md">English route test card</a> Compare candidate routes on the same shot and record actual limits and cost</li></ul>
+<h2 id="s18">Next</h2>
+<p>After selection, go to <a href="../../../drama/audio/">/drama/audio/</a>. Record dialogue first, then lip sync; do not begin with music.</p>
+<p><strong>相关阅读</strong></p>
+<ul><li><a href="../../../drama/character/">Character →</a></li><li><a href="../../../drama/audio/">Audio →</a></li><li><a href="../../../drama/edit/">Edit →</a></li><li><a href="../../../models/">Models →</a></li></ul>
+<p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
+<ul><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5 specification</a></li><li><a href="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/" target="_blank" rel="noopener">Kling API reference</a></li><li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3" target="_blank" rel="noopener">ComfyUI H3 tutorial</a></li></ul>
+</article>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/drama/en/shots.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../">AI Video home →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/">Home</a></li><li><a href="https://watch.tvcn.org/">Watch</a></li><li><a href="https://learn.tvcn.org/">Learn</a></li><li><a href="https://ai.tvcn.org/">AI Video</a></li><li><a href="https://his.tvcn.org/">History</a></li><li><a href="https://res.tvcn.org/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/image-credits/">Image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page"><b aria-hidden="true">🤖</b><span>AI Video</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>More</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="More">
+    <div class="v5-more-head"><strong>More places</strong><button class="v5-more-close" type="button" aria-label="Close">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>History</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>Resources</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>Search</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>About</a>
+    </div>
+  </div>
+</div>
+<script src="../../../assets/v5.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>AI video fix desk: hands, faces, flicker, text and sync · TVCN AI Video</title>
+<meta name="description" content="Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/fix/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI video fix desk: hands, faces, flicker, text and sync · TVCN AI Video">
+<meta property="og:description" content="Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.">
+<meta property="og:url" content="https://ai.tvcn.org/en/fix/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI video fix desk: hands, faces, flicker, text and sync","description":"Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.","inLanguage":"en","url":"https://ai.tvcn.org/en/fix/","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/fix/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-ai ">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../fix/" hreflang="zh-CN" aria-label="中文版">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../">← AI Video</a>
+  <span class="v5-tag">进阶</span>
+  <span class="v5-small v5-muted">Fix &amp; Delivery · ~12 min read</span>
+</div>
+<header class="article-hero">
+  <p class="eyebrow">Fix &amp; deliver / Symptom desk</p>
+  <h1>AI video fix desk: hands, faces, flicker, text and sync</h1>
+  <p class="article-deck">Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>A symptom card: symptom, cause, first fix, retest result.</b></div><div class="v5-ai-task-item"><span>Time</span><b>10–30 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0–20</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You want a magic prompt that fixes every shot. No prompt does.</b></div></div>
+  <div class="article-meta"><span>Fix &amp; Delivery</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Symptom table: first fix, second fix</a></li><li><a href="#s2">Fix order: symptom → variable → retest</a></li><li><a href="#s3">When to stop</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Downloads</a></li><li><a href="#s12">Next</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="s1">Symptom table: first fix, second fix</h2>
+<p>Start with the visible symptom. Do not change the model, the prompt and the seed at the same time; then you learn nothing.</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Likely cause</th><th>First fix</th><th>If it survives</th></tr></thead><tbody><tr><td>Extra or fused hands</td><td>Hand action too complex</td><td>One hand, one action, hide the other</td><td>Change shot size or model</td></tr><tr><td>Face drift</td><td>Too many references / angle change</td><td>Front close-up, 2–3 refs</td><td>Lock the character / recast</td></tr><tr><td>Flicker or texture boil</td><td>Temporal model or too much detail</td><td>Shorter clip, simpler background</td><td>Try another model</td></tr><tr><td>Garbled text</td><td>Model-rendered text</td><td>Remove text from prompt</td><td>Shoot the label / add type</td></tr><tr><td>Lip sync off</td><td>Side face, covered mouth, long line</td><td>Front close-up, 5s line</td><td>Human or H3 native audio</td></tr><tr><td>Background jumps</td><td>Cut or camera move</td><td>Locked-off, one background</td><td>Split into two shots</td></tr><tr><td>Audio drifts</td><td>Separate audio pipeline</td><td>Generate audio with picture</td><td>Align in edit</td></tr><tr><td>Too slow / expensive</td><td>Too many retries</td><td>720p, 5s, three takes</td><td>Change stack</td></tr></tbody></table></div>
+<h2 id="s2">Fix order: symptom → variable → retest</h2>
+<p>Write the symptom in six words or fewer. Name the one variable you will change. Run three takes with everything else fixed. If all three fail, change the next variable. Do not judge a model on one bad take.</p>
+<h2 id="s3">When to stop</h2>
+<p>Stop when the shot is usable at 50–70%, or when three takes on the same variable fail. ‘Usable’ means the audience will not notice at normal speed. Do not chase a perfect frame that the story does not need.</p>
+<h2 id="s4">Prerequisites</h2>
+<ul><li>The original prompt, seed, model and settings.</li><li>The failed clip, not just a screenshot.</li><li>A retry cap: three takes per variable.</li><li>Read <a href="../../en/lab/">/en/lab/</a> for the first-test log.</li></ul>
+<h2 id="s5">Steps</h2>
+<ol><li>Reproduce the failure at 5s/720p.</li><li>Name the symptom in six words.</li><li>Change one variable only.</li><li>Run three takes and log the result.</li><li>If all three fail, change the next variable.</li><li>If two variables fail, change the shot or model.</li></ol>
+<h2 id="s6">Copy-ready prompts / settings</h2>
+<p><strong>Fix-test control prompt</strong></p>
+<pre class="v5-code"><code class="language-text">Subject: ____ (one character or product).
+Shot: locked-off medium close, one action, one background.
+Output: 5s, 9:16, 720p; three takes.
+Keep constant: seed if supported, light direction, lens, duration.
+Change one: hand action / reference count / background / model.
+Negative: extra hands, face swap, text, camera shake, background jump.</code></pre>
+<h2 id="s7">Checks</h2>
+<ul><li>Symptom is named in six words or fewer.</li><li>Only one variable changed.</li><li>Three takes were run before changing the model.</li><li>The retest is logged with face, hands, text, audio, time, cost.</li><li>A stop rule was written before retrying.</li></ul>
+<h2 id="s8">Troubleshooting</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Cause</th><th>First fix</th><th>Then</th></tr></thead><tbody><tr><td>Changing everything</td><td>No isolation</td><td>One variable per test</td><td>Log the variable</td></tr><tr><td>One bad take = bad model</td><td>Small sample</td><td>Run three takes</td><td>Compare at speed</td></tr><tr><td>Fixing in post</td><td>Model failure</td><td>Regenerate or reshoot</td><td>Accept a simpler shot</td></tr><tr><td>Endless retries</td><td>No stop rule</td><td>Cap at three per variable</td><td>Change shot</td></tr></tbody></table></div>
+<h2 id="s9">Time and cost</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Basis</th><th>Note</th></tr></thead><tbody><tr><td>One fix test</td><td>¥0–20</td><td>Three 5s takes</td></tr><tr><td>One model switch</td><td>¥0–50</td><td>Re-test the same shot</td></tr><tr><td>Reshoot a label</td><td>¥0</td><td>Phone + window light</td></tr></tbody></table></div>
+<h2 id="s10">Page basis</h2>
+<ul><li>Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.</li><li>License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.</li><li>Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.</li><li>Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.</li></ul>
+<h2 id="s11">Downloads</h2>
+<ul><li><a href="../../assets/templates/en/qc-checklist.md">QC checklist</a> Technical and visual checks</li><li><a href="../../assets/templates/en/model-test-card.md">Model test card</a> Log one variable at a time</li></ul>
+<h2 id="s12">Next</h2>
+<p>Go to <a href="../../en/tools/">/en/tools/</a> for tool boundaries, <a href="../../en/models/">/en/models/</a> for model choice, or <a href="../../en/lab/">/en/lab/</a> for the first-test log.</p>
+<p><strong>相关阅读</strong></p>
+<ul><li><a href="../../en/tools/">Tools →</a></li><li><a href="../../en/models/">Models →</a></li><li><a href="../../en/deliver/export/">Export &amp; QC →</a></li><li><a href="../../en/lab/">Demo lab →</a></li></ul>
+<p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
+<ul><li><a href="https://docs.comfy.org/" target="_blank" rel="noopener">ComfyUI docs</a></li><li><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">MiniMax H3</a></li><li><a href="https://kling.ai/quickstart/kling-4-model-user-guide" target="_blank" rel="noopener">Kling 4.0 guide</a></li></ul>
+</article>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/fix/en/index.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../">AI Video home →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/">Home</a></li><li><a href="https://watch.tvcn.org/">Watch</a></li><li><a href="https://learn.tvcn.org/">Learn</a></li><li><a href="https://ai.tvcn.org/">AI Video</a></li><li><a href="https://his.tvcn.org/">History</a></li><li><a href="https://res.tvcn.org/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/image-credits/">Image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page"><b aria-hidden="true">🤖</b><span>AI Video</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>More</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="More">
+    <div class="v5-more-head"><strong>More places</strong><button class="v5-more-close" type="button" aria-label="Close">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>History</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>Resources</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>Search</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>About</a>
+    </div>
+  </div>
+</div>
+<script src="../../assets/v5.js" defer></script>
+
+</body>
+</html>

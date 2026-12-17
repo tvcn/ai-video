@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>AI 配音与声音克隆边界：什么能商用，什么别碰 · TVCN AI 做视频</title>
+<meta name="description" content="AI 配音可以省掉录音棚，但口播情绪、专有名词读音和克隆授权都要单独核对。先分清 TTS、预设音色和真人克隆三类，再选工具。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/knowledge/ai-voice/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 配音与声音克隆边界：什么能商用，什么别碰 · TVCN AI 做视频">
+<meta property="og:description" content="AI 配音可以省掉录音棚，但口播情绪、专有名词读音和克隆授权都要单独核对。先分清 TTS、预设音色和真人克隆三类，再选工具。">
+<meta property="og:url" content="https://ai.tvcn.org/knowledge/ai-voice/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI 配音与声音克隆边界：什么能商用，什么别碰","description":"AI 配音可以省掉录音棚，但口播情绪、专有名词读音和克隆授权都要单独核对。先分清 TTS、预设音色和真人克隆三类，再选工具。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/knowledge/ai-voice/","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/knowledge/ai-voice/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-ai ">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/knowledge/ai-voice/" hreflang="en" aria-label="English version">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../">← AI 做视频</a>
+  <span class="v5-tag">入门友好</span>
+  <span class="v5-small v5-muted">知识与技巧 · 约 6 分钟</span>
+</div>
+<header class="article-hero">
+  <p class="eyebrow">工具与模型 / 工具边界</p>
+  <h1>AI 配音与声音克隆边界：什么能商用，什么别碰</h1>
+  <p class="article-deck">AI 配音可以省掉录音棚，但口播情绪、专有名词读音和克隆授权都要单独核对。先分清 TTS、预设音色和真人克隆三类，再选工具。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>90 秒配音 WAV + 读音校对表 + 授权记录。</b></div><div class="v5-ai-task-item"><span>时间</span><b>40–70 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0–100</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>需要明星声线、方言表演或实时互动客服的项目，应走真人配音或专门对话方案。</b></div></div>
+  <div class="article-meta"><span>知识与技巧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">三类声音方案怎么选</a></li><li><a href="#s2">听起来假通常不是模型问题</a></li><li><a href="#s3">交付前必须听的 4 处</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="s1">三类声音方案怎么选</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>方案</th><th>适合</th><th>要核对</th><th>不要用于</th></tr></thead><tbody><tr><td>预设 TTS</td><td>说明片、教程、快节奏口播</td><td>商用条款与字数额度</td><td>要求个人声线的品牌片</td></tr><tr><td>授权音色库</td><td>广告、产品片</td><td>声音来源与授权范围</td><td>模仿真实名人</td></tr><tr><td>真人声音克隆</td><td>固定栏目配音</td><td>本人书面同意与使用期限</td><td>未经同意的公开人物声音</td></tr></tbody></table></div>
+<h2 id="s2">听起来假通常不是模型问题</h2>
+<ul><li>句子太长、标点不清，模型没有停顿依据；把长句拆到 15–20 字。</li><li>数字、缩写、品牌名直接读错；先写读音替换表再生成。</li><li>语速全片一个速度；关键句前留 0.3 秒停顿，听感立刻自然。</li></ul>
+<h2 id="s3">交付前必须听的 4 处</h2>
+<p>开场第一句、数字与单位、品牌名、结尾行动号召。任何一处读错都重生成该段，不要靠剪辑硬拼造成语气断裂。</p>
+<h2 id="s4">先决条件</h2>
+<ul><li>90 秒定稿口播文稿</li><li>专有名词读音表</li><li>工具账号与套餐条款</li><li>目标响度 −14 或 −16 LUFS</li></ul>
+<h2 id="s5">这一步用什么工具</h2>
+<ul><li><strong>ElevenLabs</strong>（云） — 配音、克隆、多语言 价格: 字符/订阅；限制: 克隆授权；情绪有限；按字符 <a href="../../tools/#tool-tool.elevenlabs">工具卡</a> used_in P09, P14</li><li><strong>豆包语音/讯飞</strong>（云） — 中文TTS、配音 价格: 字符/订阅；限制: 音色/情绪按产品；商用条款 <a href="../../tools/#tool-tool.doubao-tts">工具卡</a> used_in P09, P14</li><li><strong>HeyGen</strong>（云） — 数字人、口型同步 价格: 订阅；限制: 长台词崩；侧脸/遮挡难；授权标注 <a href="../../tools/#tool-tool.heygen">工具卡</a> used_in P14</li></ul>
+<h2 id="s6">这一步用什么模型</h2>
+<ul><li><strong>MiniMax H3</strong>（云+本地768p） — 产品、口播、音画同出、多参考 长度: 5-15s；分辨率: 768p/2K,24fps；音频: 32kHz立体声；参考: 9图+3视频+3音频 <a href="../../models/#model.h3">模型卡</a> ¥0.50/秒768p；¥0.80/秒2K</li><li><strong>Seedance 2.5</strong>（云） — 30s单段、多参考、短剧、可编辑 长度: 4-30s；分辨率: 480/720/1080；4K部分渠道；音频: 有；参考: 30图+10视频+10音频 <a href="../../models/#model.seedance25">模型卡</a> 约$0.20-0.30/秒720p</li></ul>
+<h2 id="s7">操作步骤</h2>
+<ol><li>把 90 秒文稿拆成 5–7 句，每句控制在 15–20 字。</li><li>制作读音替换表：把易错词改写成模型能读对的字。</li><li>选定预设音色，先试读前 2 句并核对语速。</li><li>逐段生成，标出每段时长，检查停顿是否自然。</li><li>把各段拼成完整 WAV，将响度调到目标平台值并检查峰值。</li><li>截图保存套餐商用条款与音色来源，连同读音表一起归档。</li></ol>
+<h2 id="s8">可复制提示词 / 参数</h2>
+<p><strong>口播停顿控制</strong></p>
+<pre class="v5-code"><code class="language-text">请用自然中文口播，语速偏中慢，句间停顿 0.3 秒；数字逐位读；品牌名“____”读作“____”；不要在句中断气；情绪保持平静可信。</code></pre>
+<h2 id="s9">验收清单</h2>
+<ul><li>90 秒口播没有明显机械换气或断句错误。</li><li>专有名词、数字与品牌名读音全部正确。</li><li>响度达到目标，真峰值不超过 −1 dBTP。</li><li>所用音色有可商用授权记录。</li><li>没有克隆未经同意的真人声音。</li></ul>
+<h2 id="s10">卡住了怎么查</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>症状</th><th>原因</th><th>先改</th><th>再改</th></tr></thead><tbody><tr><td>读错品牌名</td><td>直接按字面送进模型</td><td>写读音替换表</td><td>单独重生成该句</td></tr><tr><td>语气像机器人</td><td>句子太长太快</td><td>拆到 15–20 字</td><td>关键句前加 0.3 秒停顿</td></tr><tr><td>段落拼接突兀</td><td>每段音色或语速不同</td><td>固定同一音色参数</td><td>整段重生成而非硬切</td></tr><tr><td>平台提示侵权</td><td>克隆了声线无授权</td><td>停用并换预设音色</td><td>补书面授权再使用</td></tr></tbody></table></div>
+<h2 id="s11">时间与成本</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>项目</th><th>口径</th><th>说明</th></tr></thead><tbody><tr><td>预设音色</td><td>¥0–80/月</td><td>按套餐额度</td></tr><tr><td>真人克隆授权</td><td>另签协议</td><td>仅限本人同意</td></tr><tr><td>校对与响度</td><td>20 分钟</td><td>剪辑软件</td></tr><tr><td>合计</td><td>¥0–100</td><td>不含配音员</td></tr></tbody></table></div>
+<h2 id="s12">本页口径</h2>
+<ul><li>版本与日期：工具/模型参数按 2026-11-26 官方公开页与页面卡片核对；价格、额度、排队与地区可用性会变，执行前再看官方页。</li><li>许可：工具/模型的许可与商用条款以官方页为准；页面里的“免费/开源/按官方”只是检索标签，不是授权结论。</li><li>复现口径：步骤、提示词、参数与验收清单可复现；平台队列、模型版本与账号额度不可复现，结果按失败表复测。</li><li>素材标识：实拍样片标注“非 AI 生成”；官方截图标注“官方公开页”；没有标注的图片是示意，不是本页实测输出。</li></ul>
+<h2 id="s13">下一步</h2>
+<p>配音完成后，去 /drama/audio/ 做口型与环境声，或去 /deliver/export/ 核对导出规格。</p>
+<p><strong>相关阅读</strong></p>
+<ul><li><a href="../../drama/audio/">配音与口型 →</a></li><li><a href="../../short/talking-head/">口播 →</a></li><li><a href="../../deliver/export/">导出与 QC →</a></li></ul>
+<p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
+<ul><li><a href="https://elevenlabs.io/" target="_blank" rel="noopener">ElevenLabs</a></li><li><a href="https://www.heygen.com/" target="_blank" rel="noopener">HeyGen</a></li></ul>
+</article>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/knowledge/zh/ai-voice.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../">回 AI 做视频首页 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page"><b aria-hidden="true">🤖</b><span>AI 做视频</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>更多</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="更多入口">
+    <div class="v5-more-head"><strong>更多好去处</strong><button class="v5-more-close" type="button" aria-label="关闭">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>影像史</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>素材库</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>全站搜索</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>关于本站</a>
+    </div>
+  </div>
+</div>
+<script src="../../assets/v5.js" defer></script>
+
+</body>
+</html>

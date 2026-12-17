@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15142A" media="(prefers-color-scheme: dark)">
+<title>Hardware and budget: cloud, local or hybrid · TVCN AI Video</title>
+<meta name="description" content="Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/start/budget/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hardware and budget: cloud, local or hybrid · TVCN AI Video">
+<meta property="og:description" content="Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.">
+<meta property="og:url" content="https://ai.tvcn.org/en/start/budget/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hardware and budget: cloud, local or hybrid","description":"Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.","inLanguage":"en","url":"https://ai.tvcn.org/en/start/budget/","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/start/budget/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-ai ">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../../" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../start/budget/" hreflang="zh-CN" aria-label="中文版">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../">← AI Video</a>
+  <span class="v5-tag">进阶</span>
+  <span class="v5-small v5-muted">Start &amp; Route · ~21 min read</span>
+</div>
+<header class="article-hero">
+  <p class="eyebrow">Start here / Decision page</p>
+  <h1>Hardware and budget: cloud, local or hybrid</h1>
+  <p class="article-deck">Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>A budget sheet: cloud spend, hardware, electricity, subscriptions, time, payback period.</b></div><div class="v5-ai-task-item"><span>Time</span><b>30–60 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0 (calculation only)</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You want a GPU to make video free. Hardware swaps per-second billing for electricity and time, not zero cost.</b></div></div>
+  <div class="article-meta"><span>Start &amp; Route</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Usable-second cost, not generation price</a></li><li><a href="#s2">Budget calculator: change the retry factor</a></li><li><a href="#s3">Three configurations: what runs, what does not</a></li><li><a href="#s4">Payback formula and two examples</a></li><li><a href="#s5">Buying order: account first, GPU second</a></li><li><a href="#s6">Public price audit, not an account bill</a></li><li><a href="#s7">Prerequisites</a></li><li><a href="#s8">Steps</a></li><li><a href="#s9">Copy-ready prompts / settings</a></li><li><a href="#s10">Checks</a></li><li><a href="#s11">Troubleshooting</a></li><li><a href="#s12">Time and cost</a></li><li><a href="#s13">Page basis</a></li><li><a href="#s14">Downloads</a></li><li><a href="#s15">Next</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="s1">Usable-second cost, not generation price</h2>
+<p>A platform price of ¥0.5/second is not your finished cost. You generate three takes to pick one, retry, add voice, edit, and spend time selecting. The number that matters is total spend divided by seconds that actually reach the cut.</p>
+<p>Example: a 90s drama at ¥0.80/second, 2.5 retries: 90 × 0.80 × 2.5 = ¥180. Add voice ¥30, music/SFX ¥20, edit 3h × ¥50 = ¥150; total about ¥380 per episode.</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Cost line</th><th>How to calculate</th><th>Easy to miss</th></tr></thead><tbody><tr><td>Generation</td><td>Finished seconds × price × retry factor</td><td>Failed takes, queue time</td></tr><tr><td>Voice</td><td>Characters / 1k price, or subscription</td><td>Clone consent, re-records</td></tr><tr><td>Music / SFX</td><td>Subscription or track license</td><td>Commercial rights, platform claims</td></tr><tr><td>Edit</td><td>Hours × rate</td><td>Selects, captions, revisions</td></tr><tr><td>Hardware</td><td>GPU + RAM + SSD + PSU, amortized 24 months</td><td>Electricity, depreciation</td></tr><tr><td>Subscriptions</td><td>Fixed monthly, charged even if unused</td><td>Annual lock-in, auto-renew</td></tr></tbody></table></div>
+<h2 id="s2">Budget calculator: change the retry factor</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>输入项</th><th>默认值</th></tr></thead><tbody><tr><td>Finished seconds / video</td><td>90</td></tr><tr><td>Price per second (CNY)</td><td>0.80</td></tr><tr><td>Retry factor</td><td>2.5</td></tr><tr><td>Voice cost / video</td><td>30</td></tr><tr><td>Music &amp; SFX / video</td><td>20</td></tr><tr><td>Edit hours / video</td><td>3</td></tr><tr><td>Edit rate / hour</td><td>50</td></tr><tr><td>Videos / month</td><td>4</td></tr></tbody></table></div>
+<p>Generation</p>
+<p>¥180</p>
+<p>Total per video</p>
+<p>¥380</p>
+<p>Usable cost / second</p>
+<p>¥4.22</p>
+<p>Monthly total</p>
+<p>¥1,520</p>
+<p>12-month total</p>
+<p>¥18,240</p>
+<p>A public-price model, not an account bill. Change the price and retry factor; failed takes and taxes can move the real number.</p>
+<h2 id="s3">Three configurations: what runs, what does not</h2>
+<p>These are 2026-11 local thresholds. The same GPU changes with model, quantization and resolution; write the test config. Without 16GB VRAM, do not expect stable local 1080p.</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Config</th><th>Runs</th><th>Barely runs</th><th>Do not expect</th></tr></thead><tbody><tr><td>8GB VRAM</td><td>SDXL images, Wan 2.2 5B 480/720p short clips</td><td>Hunyuan 1.5 low-res/quantized</td><td>14B, LTX 22B, local H3 2K</td></tr><tr><td>16GB VRAM</td><td>Wan 2.2 5B stable, SDXL/FLUX FP8, Hunyuan 1.5</td><td>Wan 14B quantized, LTX quantized</td><td>4K, 30s batch</td></tr><tr><td>24GB VRAM</td><td>Wan 14B, Hunyuan 1.5, local H3 768p, LTX quantized</td><td>LTX 4K short clips, batch</td><td>Local H3 2K, complex direction</td></tr><tr><td>32GB+</td><td>Parallel models, LTX 4K, longer batches</td><td>Local 2K upscale</td><td>‘Replacing cloud’ blindly</td></tr></tbody></table></div>
+<h2 id="s4">Payback formula and two examples</h2>
+<p>Local payback (months) = (GPU + RAM + SSD + PSU + electricity) / monthly cloud spend. The denominator is what you would actually spend, not what you imagine.</p>
+<p>A: 40 × 15s clips/month at ¥3 = ¥120/month. An ¥8,000 16GB card takes 66 months, before electricity. B: 200 × 5s drafts + 20 finals at ¥500/month; local drafts cut cloud to ¥200, payback about 40 months. Local rarely pays back for occasional work.</p>
+<blockquote class="v5-quote"><p>Price learning time at ¥50/hour. First local setup is often 8–12 hours, or ¥400–600 before you render a frame.</p></blockquote>
+<h2 id="s5">Buying order: account first, GPU second</h2>
+<p>Run one 15s clip on a free tier or the lowest subscription before buying a card. You may discover you do not enjoy video, or that an editor’s AI tools are enough. The GPU-first buyer often ends up with a second router on the desk.</p>
+<p>If you do go local: VRAM first, 16GB is the entry line, 24GB is comfortable; 32GB RAM minimum, 64GB for video; keep 200GB free for models and cache.</p>
+<h2 id="s6">Public price audit, not an account bill</h2>
+<p>This page uses public list prices and published limits. It is not a logged-in account statement: free-tier quotas, regional taxes, queue priority and failed generations can change the real bill. Record the read date and recheck before purchase.</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Public reference</th><th>What to verify yourself</th></tr></thead><tbody><tr><td>H3 / MiniMax</td><td>Per-second pricing and token/credit rules on the official pricing page</td><td>Login quota, failed-take charge, 2K availability</td></tr><tr><td>Seedance</td><td>Per-second / credit pricing on the official product page</td><td>Queue, native audio, 30s access</td></tr><tr><td>Kling</td><td>Plan and credit pricing on the official pricing page</td><td>4K access, retry policy, regional tax</td></tr><tr><td>Runway</td><td>Plan credits and seat rules</td><td>Credit burn per second, watermark</td></tr><tr><td>HeyGen / Hedra</td><td>Plan minutes and avatar limits</td><td>Commercial use, extra minutes</td></tr><tr><td>Local</td><td>GPU price + electricity + your hourly rate</td><td>Actual tokens/second, fan noise, failure rate</td></tr></tbody></table></div>
+<h2 id="s7">Prerequisites</h2>
+<ul><li>Your route card from <a href="../../../en/start/route/">/en/start/route/</a> .</li><li>Planned videos per month, seconds per video, and retry count.</li><li>Local candidate: GPU, VRAM, RAM, SSD, PSU.</li><li>Cloud candidate: current public prices with a read date.</li></ul>
+<h2 id="s8">Steps</h2>
+<ol><li>Fill monthly videos, seconds and retries to get monthly generated seconds.</li><li>Use public per-second prices and a 2.5 retry factor.</li><li>Add voice, music, edit and subscriptions.</li><li>Write the local configuration and amortize hardware over 24 months.</li><li>Estimate electricity from full-system watts × hours × rate.</li><li>Run the payback formula; if over 24 months, delay the GPU.</li><li>Add learning time to the first-year cost.</li><li>Stress test: 4 retries and a 30% price increase.</li><li>Save the sheet; recheck in three months, do not edit the old sheet.</li></ol>
+<h2 id="s9">Copy-ready prompts / settings</h2>
+<p><strong>Budget formulas (copy to a sheet)</strong></p>
+<pre class="v5-code"><code class="language-text">Cost per finished clip = finished seconds × price per second × retry factor + voice + music/SFX + edit hours × rate
+Local payback (months) = (GPU + RAM + SSD + PSU + first-year electricity) / monthly cloud spend
+Usable-second cost = total spend / seconds that reach the cut</code></pre>
+<h2 id="s10">Checks</h2>
+<ul><li>The budget includes a retry factor, not one successful take.</li><li>Local config names VRAM, RAM, SSD and PSU, not only the GPU.</li><li>Cloud spend includes subscriptions/credits, not only per-second.</li><li>Electricity and learning time are included.</li><li>Payback over 24 months is marked ‘delay the GPU’.</li><li>Price read date is written on the sheet.</li></ul>
+<h2 id="s11">Troubleshooting</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Cause</th><th>First fix</th><th>Then</th></tr></thead><tbody><tr><td>Local 14B will not run</td><td>VRAM/RAM shortage or too high resolution</td><td>Use 5B or quantized</td><td>Drop to 480p; if it still fails, cloud</td></tr><tr><td>Cloud bill overruns</td><td>Retries and multiple subscriptions</td><td>Disable auto-renew; buy project credits</td><td>Draft locally</td></tr><tr><td>GPU sits idle</td><td>Bought before a goal</td><td>Sell after 30 days unused</td><td>Validate with cloud first</td></tr><tr><td>Electricity higher than expected</td><td>Full-system watts + long queues</td><td>Log cost per hour</td><td>Batch runs, no idle</td></tr><tr><td>Models fill the SSD</td><td>Multiple weights and cache</td><td>Keep only the current workflow</td><td>External SSD / clear cache</td></tr></tbody></table></div>
+<h2 id="s12">Time and cost</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Basis</th><th>Note</th></tr></thead><tbody><tr><td>Cloud start (20 × 15s/month)</td><td>¥60–200/month</td><td>With retries, before labor</td></tr><tr><td>16GB local entry</td><td>¥6,000–10,000 hardware</td><td>Electricity ¥0.5–2/hour</td></tr><tr><td>24GB local step-up</td><td>¥12,000–20,000 hardware</td><td>Electricity ¥1–4/hour</td></tr><tr><td>Hybrid</td><td>Hardware + ¥200–500/month cloud</td><td>Local drafts, cloud finals</td></tr></tbody></table></div>
+<h2 id="s13">Page basis</h2>
+<ul><li>Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.</li><li>License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.</li><li>Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.</li><li>Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.</li></ul>
+<h2 id="s14">Downloads</h2>
+<ul><li><a href="../../../assets/templates/en/budget-calculator.csv">Budget calculator</a> Seconds, price, retries, voice, labor</li></ul>
+<h2 id="s15">Next</h2>
+<p>Take the budget to <a href="../../../en/tools/">/en/tools/</a> or <a href="../../../en/tools/comfyui/">/en/tools/comfyui/</a>; if it says delay, stay on cloud.</p>
+<p><strong>相关阅读</strong></p>
+<ul><li><a href="../../../en/start/route/">Starter route →</a></li><li><a href="../../../en/tools/comfyui/">ComfyUI →</a></li><li><a href="../../../en/tools/">Tools →</a></li><li><a href="../../../en/models/">Models →</a></li></ul>
+<p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
+<ul><li><a href="https://docs.comfy.org/zh/installation/system_requirements" target="_blank" rel="noopener">ComfyUI requirements</a></li><li><a href="https://platform.minimaxi.com/docs/guides/pricing-paygo" target="_blank" rel="noopener">MiniMax pricing</a></li><li><a href="https://runway.com/pricing" target="_blank" rel="noopener">Runway pricing</a></li></ul>
+</article>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/start/en/budget.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../">AI Video home →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/">Home</a></li><li><a href="https://watch.tvcn.org/">Watch</a></li><li><a href="https://learn.tvcn.org/">Learn</a></li><li><a href="https://ai.tvcn.org/">AI Video</a></li><li><a href="https://his.tvcn.org/">History</a></li><li><a href="https://res.tvcn.org/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/image-credits/">Image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page"><b aria-hidden="true">🤖</b><span>AI Video</span></a><button class="v5-tab" type="button" data-v5-more aria-controls="v5-more-sheet" aria-expanded="false"><b aria-hidden="true">⋯</b><span>More</span></button></nav>
+<div id="v5-more-sheet" class="v5-more-sheet" hidden>
+  <div class="v5-more-panel" role="dialog" aria-modal="true" aria-label="More">
+    <div class="v5-more-head"><strong>More places</strong><button class="v5-more-close" type="button" aria-label="Close">×</button></div>
+    <div class="v5-more-grid">
+      <a class="v5-more-item" href="https://his.tvcn.org/"><b aria-hidden="true">🏛️</b>History</a>
+      <a class="v5-more-item" href="https://res.tvcn.org/"><b aria-hidden="true">🧩</b>Resources</a>
+      <a class="v5-more-item" href="https://tvcn.org/search/"><b aria-hidden="true">🔍</b>Search</a>
+      <a class="v5-more-item" href="https://tvcn.org/about/"><b aria-hidden="true">📖</b>About</a>
+    </div>
+  </div>
+</div>
+<script src="../../../assets/v5.js" defer></script>
+
+</body>
+</html>
