@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一张路线卡：目标、工具栈、预算、预计时间、替代路线。</b></div><div class="v5-ai-task-item"><span>时间</span><b>10–20 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想做电影级逐帧控制、完整虚拟制片或企业级 API 开发的人；这不是本站首版范围。</b></div></div>
   <div class="article-meta"><span>开始与路线</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先定交付，再定路线</a></li><li><a href="#s2">四问诊断：每个答案对应什么</a></li><li><a href="#s3">云、本地、混合的真实边界</a></li><li><a href="#s4">新手最容易做错的四件事</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">这一步用什么模型</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-008.jpg" alt="布光与摄影棚：真实记录照片（非 AI 生成）。" width="1100" height="550" loading="lazy" decoding="async">
+  <figcaption>布光与摄影棚：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Studio_small_09_%E2%80%93_Panorama_(Sergej_Majboroda_via_Poly_Haven).jpg" target="_blank" rel="noopener">Sergej Majboroda</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-008">图片台账</a><br><span class="media-credit">《Studio small 09 – Panorama (Sergej Majboroda via Poly Haven).jpg》，作者：Sergej Majboroda，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先定交付，再定路线</a></li><li><a href="#s2">四问诊断：每个答案对应什么</a></li><li><a href="#s3">云、本地、混合的真实边界</a></li><li><a href="#s4">新手最容易做错的四件事</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">这一步用什么模型</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li><li><a href="#s15">常见失败与误读</a></li><li><a href="#s16">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">先定交付，再定路线</h2>
 <p>路线不是&quot;云 vs 本地&quot;的立场题，而是由交付反推：你要交 9:16 的 90 秒短剧，还是 16:9 的 30 秒产品片？要不要对白？要不要 4K？要不要一周做 20 条？这四个答案，比&quot;显卡多少&quot;更能决定工具。</p>
@@ -92,6 +99,10 @@
 <p>带着路线卡去 <a href="../../start/budget/">/start/budget/</a> 算钱；算完再回 <a href="../../drama/">/drama/</a> 或 <a href="../../short/15s/">/short/15s/</a>，不要先装软件。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../start/budget/">硬件与预算 →</a></li><li><a href="../../short/15s/">第一条 15 秒 →</a></li><li><a href="../../drama/">短剧总览 →</a></li><li><a href="../../tools/">工具全景 →</a></li></ul>
+<h2 id="s15">常见失败与误读</h2>
+<p>常见失败是 Brief 没写清交付比例和截止日、素材授权缺口在发布前才暴露；误读是把口头同意当成可商用授权。避免先做后补流程，开工前核对清单。</p>
+<h2 id="s16">具体算例</h2>
+<p>例如接一条 15 秒品牌短片：Brief 写清 1 个核心卖点、3 个必拍镜头、2 个交付比例和 1 个截止日期；授权表核对 6 项（素材、字体、音乐、肖像、场地、商标）后再发布。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://docs.comfy.org/zh/installation/system_requirements" target="_blank" rel="noopener">ComfyUI 系统要求</a></li><li><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">MiniMax H3 开源</a></li></ul>
 </article>
@@ -119,7 +130,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>1080×1920 MP4, SRT, cover frame, EDL, editable project, export preset, QC record and rights notes.</b></div><div class="v5-ai-task-item"><span>Time</span><b>3–5 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0–50 planning allowance</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner; basic Jianying or DaVinci helpful</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Expecting automatic editing to replace story judgment. Automation can save mechanical work, not direct the episode.</b></div></div>
   <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-090.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="736" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:020210704_Wojenne_dziewczxyny_(War_Girls)_%2C_scenic_design_in_Bielsko-Bia%C5%82a.jpg" target="_blank" rel="noopener">Silar</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-090">photo ledger</a><br><span class="media-credit">&quot;020210704 Wojenne dziewczxyny (War Girls) , scenic design in Bielsko-Biała.jpg&quot; by Silar, via Wikimedia Commons, CC BY SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Task conclusion: it must cut, sound right and export</a></li><li><a href="#s2">Task map: one cut links every delivery file</a></li><li><a href="#s3">Rough cut: information before effects</a></li><li><a href="#s4">Fine cut: reactions, inserts and silence</a></li><li><a href="#s5">Complete 90-second timeline: The Radio Light</a></li><li><a href="#s6">Complete handoff example: timeline, EDL, SRT and preset</a></li><li><a href="#s7">Decision table: return the problem to the right stage</a></li><li><a href="#s8">Boundaries: the edit cannot repair every upstream failure</a></li><li><a href="#s9">Subtitles: readable English within a vertical safe area</a></li><li><a href="#s10">Pre-export QC: twelve checks</a></li><li><a href="#s11">Prerequisites</a></li><li><a href="#s12">Steps</a></li><li><a href="#s13">Copy-ready prompts / settings</a></li><li><a href="#s14">Checks</a></li><li><a href="#s15">Troubleshooting</a></li><li><a href="#s16">Time and cost</a></li><li><a href="#s17">Page basis</a></li><li><a href="#s18">Downloads</a></li><li><a href="#s19">Next</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Task conclusion: it must cut, sound right and export</h2>
@@ -62,7 +69,7 @@
 <p>Rough-cut information and rhythm first, refine reaction and silence second, then finish subtitles, mix, unified colour and export. Keep editable stems in the master; save platform derivatives separately and keep SRT/EDL tied to the same cut version.</p>
 <h2 id="s2">Task map: one cut links every delivery file</h2>
 <p>Final picture and four stems enter one timeline. Rough cut locks programme timing; fine cut, subtitles and mix share that version. QC releases MP4, SRT, EDL, project, preset and records. This is a delivery workflow, not a measured export.</p>
-<p><img src="../../../assets/diagrams/edit.en.svg" alt="Flow from sixteen final clips and four audio stems through rough cut, fine cut, subtitles, mix and quality control to MP4, SRT, EDL, project, preset and QC package." loading="lazy" decoding="async"></p>
+<p><img src="../../../assets/diagrams/edit.en.svg" alt="Flow from sixteen final clips and four audio stems through rough cut, fine cut, subtitles, mix and quality control to MP4, SRT, EDL, project, preset and QC package." loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 16 finals + DX/AMB/FX/MX → rough cut → fine cut → subtitles/mix → QC → MP4/SRT/EDL/project/preset. Failures return to picture, audio, subtitle or export work. Timecodes and settings are teaching examples, not platform approval or measured results. Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">Rough cut: information before effects</h2>
 <p>Place select/final in Shot List order without transitions, grades or captions. Every three to five seconds ask what new information arrived; if none, cut. The hook can be five seconds, setup averages five, conflict uses six-second units and the final question has room to land.</p>
@@ -176,7 +183,8 @@ Reviewer/date: ____</code></pre>
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

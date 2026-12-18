@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>15 秒 9:16 产品片 + 产品参考包 + 包装字母版 + 参考图/成片标签对比条 + 合规检查。</b></div><div class="v5-ai-task-item"><span>时间</span><b>2–5 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥20–150</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>没有产品授权/自有产品的人；不要生成真实品牌瓶子做商用。</b></div></div>
   <div class="article-meta"><span>短视频</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-012.jpg" alt="布光与摄影棚：真实记录照片（非 AI 生成）。" width="1100" height="825" loading="lazy" decoding="async">
+  <figcaption>布光与摄影棚：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Dreharbeiten_Wilsberg_Hengstparade.jpg" target="_blank" rel="noopener">WIKImaniac</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY SA 3.0</a> · <a href="https://tvcn.org/photos/#photo-012">图片台账</a><br><span class="media-credit">《Dreharbeiten Wilsberg Hengstparade.jpg》，作者：WIKImaniac，来源：Wikimedia Commons，许可：CC BY SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：先过产品身份，再谈高级感</a></li><li><a href="#s2">生产链路：参考图怎样变成可验收成片</a></li><li><a href="#s3">前置条件放行表</a></li><li><a href="#s4">参考图与成片标签：给每次核对固定坐标</a></li><li><a href="#s5">三镜头分镜：15 秒只承担一个卖点</a></li><li><a href="#s6">材质与布光：让材质有证据，不靠形容词</a></li><li><a href="#s7">完整代入例：虚构 500 mL 磨砂铝瓶</a></li><li><a href="#s8">贴字流程：包装母版与卖点字幕分开做</a></li><li><a href="#s9">决策表：先修哪一层</a></li><li><a href="#s10">边界与停止条件</a></li><li><a href="#s11">先决条件</a></li><li><a href="#s12">这一步用什么工具</a></li><li><a href="#s13">这一步用什么模型</a></li><li><a href="#s14">操作步骤</a></li><li><a href="#s15">可复制提示词 / 参数</a></li><li><a href="#s16">验收清单</a></li><li><a href="#s17">卡住了怎么查</a></li><li><a href="#s18">时间与成本</a></li><li><a href="#s19">本页口径</a></li><li><a href="#s20">本页下载物</a></li><li><a href="#s21">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：先过产品身份，再谈高级感</h2>
@@ -64,7 +71,7 @@
 <h2 id="s2">生产链路：参考图怎样变成可验收成片</h2>
 <p>实线是正常制作链路；虚线是失败回退。只有&quot;产品身份通过&quot;后才能贴包装字，最后还要把参考图与实际选用的成片帧放在同一画面比较。</p>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>节点</th><th>必须留下</th><th>交给下一节点</th></tr></thead><tbody><tr><td>参考与真值</td><td>REF-P1/P2/P3/P4、真值表</td><td>构图、瓶型与字区约束</td></tr><tr><td>候选镜头</td><td>每镜头 A/B/C 和选用理由</td><td>干净底片或实拍替换</td></tr><tr><td>包装字</td><td>授权母版、版本号、跟踪/角点记录</td><td>随产品面运动的标签</td></tr><tr><td>验收帧</td><td>实际成片 01.5s/06.0s/12.0s 截图</td><td>参考对比条与放行结论</td></tr></tbody></table></div>
-<p><img src="../../assets/diagrams/product.zh.svg" alt="产品广告制作链路：产品参考与真值表进入关键帧和三镜头候选，身份检查通过后贴包装字、核对卖点并导出；身份失败则回到参考或改实拍。" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/product.zh.svg" alt="产品广告制作链路：产品参考与真值表进入关键帧和三镜头候选，身份检查通过后贴包装字、核对卖点并导出；身份失败则回到参考或改实拍。" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 产品广告核心关系图（流程示意，非实测输出）：身份检查是贴字与发布前的硬门槛。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">前置条件放行表</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>条件</th><th>ready 的标准</th><th>缺了怎么办</th></tr></thead><tbody><tr><td>产品参考</td><td>正/侧/标签来自同一包装版本，无美颜滤镜</td><td>补拍，先不生成</td></tr><tr><td>产品真值</td><td>容量、材质、logo、标签位置有原始来源</td><td>向品牌/权利人确认</td></tr><tr><td>卖点</td><td>只有一句，能用标签或资料证明</td><td>删掉无法证明的表述</td></tr><tr><td>使用授权</td><td>肖像、场景、音乐、品牌素材分别可追踪</td><td>替换素材或停止商用</td></tr><tr><td>后期能力</td><td>能做遮罩、跟踪或四角透视，且能逐帧检查</td><td>改用锁机实拍；不要硬贴</td></tr><tr><td>预算与时间盒</td><td>已留出重试和重拍余量</td><td>减少镜头，不牺牲身份检查</td></tr></tbody></table></div>
@@ -164,7 +171,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

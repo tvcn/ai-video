@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一张选型表：镜头类型→主选/备选/不要；条件→云/本地；质量档→可交/不可交。</b></div><div class="v5-ai-task-item"><span>时间</span><b>30–45 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础可，进阶更有用</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想要&quot;总排行榜/唯一答案&quot;的人；本站不给。</b></div></div>
   <div class="article-meta"><span>模型</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先分清：视频模型 vs 图像模型</a></li><li><a href="#s2">按镜头选：主选/备选/不要</a></li><li><a href="#s3">按条件选：云/本地/混合</a></li><li><a href="#s4">质量档：不是评分，是用途边界</a></li><li><a href="#s5">测试协议：同题 3 条，记录失败类型</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">19 张模型卡</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../assets/media/photos/photo-076.jpg" alt="摄影机与镜头设备：真实记录照片（非 AI 生成）。" width="1100" height="733" loading="lazy" decoding="async">
+  <figcaption>摄影机与镜头设备：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Yashica_FX-3_Blue.jpg" target="_blank" rel="noopener">Luis Alfredo Romero</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/photos/#photo-076">图片台账</a><br><span class="media-credit">《Yashica FX-3 Blue.jpg》，作者：Luis Alfredo Romero，来源：Wikimedia Commons，许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先分清：视频模型 vs 图像模型</a></li><li><a href="#s2">按镜头选：主选/备选/不要</a></li><li><a href="#s3">按条件选：云/本地/混合</a></li><li><a href="#s4">质量档：不是评分，是用途边界</a></li><li><a href="#s5">测试协议：同题 3 条，记录失败类型</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">19 张模型卡</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li><li><a href="#s15">常见失败与误读</a></li><li><a href="#s16">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">先分清：视频模型 vs 图像模型</h2>
 <p>SDXL、SD3.5、FLUX、Seedream、Nano Banana 是图像模型，负责角色卡、关键帧、产品图、风格帧；它们不直接生成视频。视频生成靠 H3、Seedance、Kling、Veo、Runway、LTX、Wan、Hunyuan、Vidu。</p>
@@ -89,6 +96,10 @@
 <p>选完模型去对应深页：H3、Seedance/Kling、Wan/LTX；或去 <a href="../tools/comfyui/">/tools/comfyui/</a> 跑本地。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../models/h3/">H3 深页 →</a></li><li><a href="../models/seedance-kling/">Seedance/Kling →</a></li><li><a href="../models/wan-ltx/">Wan/LTX →</a></li><li><a href="../tools/comfyui/">ComfyUI →</a></li></ul>
+<h2 id="s15">常见失败与误读</h2>
+<p>常见误读是把官方演示的最长时长和最高分辨率当成稳定产出；失败多发生在复杂手部动作、快速镜头和长台词。先跑短镜头和本地测试，避免用一条样片下结论。</p>
+<h2 id="s16">具体算例</h2>
+<p>例如同题测试一条 5 秒片段：固定 1 张角色参考图和 1 段音频，分别生成 2 次，记录一次成功率和单条成本；若 2 次里只有 1 条可用，就把重试成本按 2 倍计入预算，再决定是否延长到 10 秒。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">MiniMax H3</a></li><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5</a></li><li><a href="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/" target="_blank" rel="noopener">Kling API</a></li><li><a href="https://ltx.io/model/ltx-2" target="_blank" rel="noopener">LTX-2</a></li></ul>
 </article>
@@ -116,7 +127,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

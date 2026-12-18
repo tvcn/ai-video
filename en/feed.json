@@ -1,0 +1,296 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "TVCN AI Video",
+  "home_page_url": "https://ai.tvcn.org/en/",
+  "feed_url": "https://ai.tvcn.org/en/feed.json",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://ai.tvcn.org/en/about/",
+      "url": "https://ai.tvcn.org/en/about/",
+      "title": "About and editorial standards",
+      "summary": "How the TVCN AI Video Field Guide writes, reviews, limits AI and corrects errors.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/articles/",
+      "url": "https://ai.tvcn.org/en/articles/",
+      "title": "All pages",
+      "summary": "Every AI video page, grouped by task line.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/deliver/export/",
+      "url": "https://ai.tvcn.org/en/deliver/export/",
+      "title": "Export, platform specs and 12-point QC",
+      "summary": "A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/audio/",
+      "url": "https://ai.tvcn.org/en/drama/audio/",
+      "title": "Build dialogue, lip sync and a four-track mix in the right order",
+      "summary": "An audience may forgive soft pictures longer than wrong sound. Lock dialogue, repair lip sync, add ambience and effects, then introduce music. Reversing that order makes every line change expensive.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/character/",
+      "url": "https://ai.tvcn.org/en/drama/character/",
+      "title": "Build a character reference pack that survives sixteen shots",
+      "summary": "Generating many faces is easy. Making the last face resemble the first is the job. Replace a vague description with visible anchors, a master reference and a repeatable consistency test.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/continuity-check/",
+      "url": "https://ai.tvcn.org/en/drama/continuity-check/",
+      "title": "Character and Scene Continuity Check: No New Face in Shot 7",
+      "summary": "Mid-drama generations often flip clothing, hair or light direction. Use a six-column continuity table to check every shot after locking references, light side and prop positions.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/edit/",
+      "url": "https://ai.tvcn.org/en/drama/edit/",
+      "title": "Cut sixteen clips into a 90-second episode that survives delivery",
+      "summary": "Editing is not dragging sixteen clips into order. Lock information and rhythm in the rough cut, refine reactions and pauses, then finish subtitles, mix, colour and export. Hard cuts should not need decoration.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/",
+      "url": "https://ai.tvcn.org/en/drama/",
+      "title": "Make a 90-second AI drama with one person",
+      "summary": "A 90s drama is 16 shots, 2 characters, 6–10 references, one location, one conflict. Do not start with a 10-minute film. Start with one 15s proof scene.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/script/",
+      "url": "https://ai.tvcn.org/en/drama/script/",
+      "title": "Write a 90-second script that can actually be shot",
+      "summary": "A script is not finished when the prose is polished. It is finished when one logline, five beats, sixteen shots and every spoken line fit a 90-second timeline without improvisation.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/shots/",
+      "url": "https://ai.tvcn.org/en/drama/shots/",
+      "title": "Generate sixteen usable shots with three passes and a retry cap",
+      "summary": "Do not force one model through every shot. Prove composition and identity at 480p, choose performance at 720p, then spend on 1080p only for shots that already cut together.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/storyboard/",
+      "url": "https://ai.tvcn.org/en/drama/storyboard/",
+      "title": "Build a 16-row storyboard that generation and edit can share",
+      "summary": "A storyboard is not a beautiful drawing. It is the execution contract between an approved script and sixteen trackable shots: fifteen fields, one timeline and no guessing at the moment of generation.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/drama/vertical-hook/",
+      "url": "https://ai.tvcn.org/en/drama/vertical-hook/",
+      "title": "Vertical Drama Hook: Conflict First, Context Second",
+      "summary": "Vertical viewers may swipe at second two. Do not open with a title card or scenery: start on a visible conflict, an odd action or a line with a cost, then supply relationships by seconds four to eight.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/fix/compression/",
+      "url": "https://ai.tvcn.org/en/fix/compression/",
+      "title": "Compression and Recompression Softness: Diagnose Before Export",
+      "summary": "Soft exports can come from low bitrate, long keyframe intervals, over-sharpening or platform recompression. Use a five-item table to locate the cause before re-exporting, relighting or changing motion.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/fix/",
+      "url": "https://ai.tvcn.org/en/fix/",
+      "title": "AI video fix desk: hands, faces, flicker, text and sync",
+      "summary": "Fix the symptom, not the whole pipeline. Reproduce the failure, isolate one variable, change one thing, and run three takes. If the same failure survives three takes, change the model or the shot.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/fix/watermark-license/",
+      "url": "https://ai.tvcn.org/en/fix/watermark-license/",
+      "title": "Watermark, Copyright and Asset Provenance Troubleshooting",
+      "summary": "When an unknown watermark appears, a licence expires or a client asks for provenance, do not erase the mark first. Trace source, licence, generation record and replacement in four steps and keep an audit trail.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/knowledge/ai-voice/",
+      "url": "https://ai.tvcn.org/en/knowledge/ai-voice/",
+      "title": "AI Voice and Voice Cloning Limits: What Is Usable",
+      "summary": "AI voice saves a recording booth, but delivery, proper-noun pronunciation and cloning consent each need separate checks. Separate TTS, stock voices and human cloning before picking a tool.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/knowledge/subtitles/",
+      "url": "https://ai.tvcn.org/en/knowledge/subtitles/",
+      "title": "AI Subtitles and Translation Delivery: Five Checks After Auto-Generation",
+      "summary": "Auto captions save most of the transcription time, yet numbers, names, line breaks and reading speed still need review. Deliver SRT and VTT through five steps: transcript, cueing, translation, styling, export.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/lab/",
+      "url": "https://ai.tvcn.org/en/lab/",
+      "title": "AI lab: three demo recipes + a 10-second tool picker",
+      "summary": "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/models/h3/",
+      "url": "https://ai.tvcn.org/en/models/h3/",
+      "title": "MiniMax H3: native audio, 9 references, and the 2K cloud line",
+      "summary": "H3 is the dialogue/product workhorse: native audio, up to 9 images + 3 videos + 3 audio references, 5–15s, 768p local / 2K cloud. It is not a 30s model and not a budget 4K model.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/models/",
+      "url": "https://ai.tvcn.org/en/models/",
+      "title": "13 video models and 6 image models: pick by shot, not by leaderboard",
+      "summary": "A model is a lens, not a religion. H3 for dialogue and product, Seedance for 30s and references, Kling for action, Wan/LTX for local and 4K, Veo/Runway for cinematic shots. Test on your own three shots.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/models/seedance-kling/",
+      "url": "https://ai.tvcn.org/en/models/seedance-kling/",
+      "title": "Seedance 2.5 vs Kling 4.0: 30 seconds, action, and character consistency",
+      "summary": "Seedance wins on 4–30s, many references and editable shots. Kling wins on action, bodies, 4K mode and lip sync. The right question is not 'which is stronger' but 'which shot is this'.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/short/15s/",
+      "url": "https://ai.tvcn.org/en/short/15s/",
+      "title": "Your first 15-second vertical video",
+      "summary": "15 seconds is not a shortened ad. It is one hook, one demo, one payoff. Generate 3 shots, keep 1, add a human voice and phone-readable captions.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/short/beauty-product/",
+      "url": "https://ai.tvcn.org/en/short/beauty-product/",
+      "title": "Beauty Product Short: Texture, Hands and Compliant Claims",
+      "summary": "A beauty film is not about a pretty model; it is about showing texture, dose and visible change. Use three texture shots and two hand actions in 15 seconds while avoiding absolute efficacy claims.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/short/food-menu/",
+      "url": "https://ai.tvcn.org/en/short/food-menu/",
+      "title": "Restaurant Dish Short: Steam, Colour and Menu Consistency",
+      "summary": "Food videos often look far better than the plate and create a let-down at the table. Use 20 seconds and four shots to make name, portion, key action and true colour clear.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/short/",
+      "url": "https://ai.tvcn.org/en/short/",
+      "title": "Short-form AI video: 15s, product and talking-head recipes",
+      "summary": "Three short formats, three different jobs. Pick one, run three shots, and do not turn a 15-second clip into a ten-shot trailer. Each recipe below is a starting structure, not a model demo.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/short/product/",
+      "url": "https://ai.tvcn.org/en/short/product/",
+      "title": "Product ad: preserve the bottle, label and material",
+      "summary": "Release criterion: viewers must still recognize the same product. Build a verifiable product reference first; if generated package lettering fails, composite approved artwork onto a clean plate instead of hiding corrupt text with subtitles.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/short/talking-head/",
+      "url": "https://ai.tvcn.org/en/short/talking-head/",
+      "title": "Talking head: clear rights first, script before avatar",
+      "summary": "Release criterion: permission, script length, voice, lip sync, captions and platform disclosure must all pass. A convincing likeness cannot substitute for any one of them.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/start/budget/",
+      "url": "https://ai.tvcn.org/en/start/budget/",
+      "title": "Hardware and budget: cloud, local or hybrid",
+      "summary": "Do not budget by GPU price. Budget by usable finished seconds: generation × retries + voice + music + edit + subscriptions + electricity. This page gives three configurations and a payback formula.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/start/client-brief/",
+      "url": "https://ai.tvcn.org/en/start/client-brief/",
+      "title": "Client Brief Breakdown: One Page Decides the Deliverable",
+      "summary": "When a client says “make something cool”, do not open a generator yet. Turn one sentence into five boxes: deliverable, platform, duration, prohibitions and approver. Fill the gaps before discussing models or budget.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/start/rights-clearance/",
+      "url": "https://ai.tvcn.org/en/start/rights-clearance/",
+      "title": "Commercial Use and Rights Check for AI Video",
+      "summary": "A tool can generate a clip, but that does not prove commercial clearance. Tick six items before publishing: account plan, model terms, reference assets, music and voice, likeness and platform rules.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/start/route/",
+      "url": "https://ai.tvcn.org/en/start/route/",
+      "title": "Pick your first AI video route in 10 minutes",
+      "summary": "Four questions decide your route: what you want to make, who appears, how long, and whether you will pay. Do not start with a model; start with a deliverable.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/tools/comfyui/",
+      "url": "https://ai.tvcn.org/en/tools/comfyui/",
+      "title": "ComfyUI for video: install order, first 5s, and when to stop",
+      "summary": "ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/tools/",
+      "url": "https://ai.tvcn.org/en/tools/",
+      "title": "21 AI video tools: what each one is actually for",
+      "summary": "Tools are not a personality. Use the smallest set that gets your deliverable out: one generator, one editor, one audio tool. Add ComfyUI only when you need local control.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/workflow/team-review/",
+      "url": "https://ai.tvcn.org/en/workflow/team-review/",
+      "title": "Small-Team Review and Version Naming: One 30-Minute Revision Loop",
+      "summary": "The worst review note is “it feels off”. Give each round three fixed questions, timecoded comments and one version number so notes land on specific shots instead of reopening the whole direction.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/brand/",
+      "url": "https://ai.tvcn.org/en/brand/",
+      "title": "Brand / mood film: empty shots, B-roll and one unified grade",
+      "summary": "No dialogue, no people — just 5–8 empty shots and one music track. It looks like the easiest format, yet it depends entirely on unity: colour, camera movement, texture and rhythm. Miss one and it becomes a stock-footage collage.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/explainer/",
+      "url": "https://ai.tvcn.org/en/explainer/",
+      "title": "Tutorial / explainer: screen capture + AI inserts + voice-over",
+      "summary": "An explainer is led by information, not by beauty shots. Screen capture keeps it accurate; AI only provides inserts and metaphors; voice-over and captions keep it clear.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/music-video/",
+      "url": "https://ai.tvcn.org/en/music-video/",
+      "title": "Music video / concept piece: beats, style and transitions",
+      "summary": "A music video is not 'a song slapped onto footage' — the picture follows the beat. Build a beat map first, then 4–8 shots; every cut needs a musical reason.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/travel/",
+      "url": "https://ai.tvcn.org/en/travel/",
+      "title": "Travel / space: location board, light and spatial continuity",
+      "summary": "What gives away an AI travel film is rarely the face — it is the space: a door flips sides, the view outside changes, furniture jumps. Draw the floor plan before you chase beauty.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/models/wan-ltx/",
+      "url": "https://ai.tvcn.org/en/models/wan-ltx/",
+      "title": "Wan, LTX or Hunyuan: choosing local, long-take and 4K models",
+      "summary": "Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/tools/auto-edit/",
+      "url": "https://ai.tvcn.org/en/tools/auto-edit/",
+      "title": "AI auto-editing: it removes grunt work, not the director",
+      "summary": "Auto-editors handle transcription, rough cuts, captions, clip splitting and beat sync. They cannot tell which performance is best, build a narrative or mix your sound. The right loop is AI rough cut → human selects → human fine cut.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/workflow/",
+      "url": "https://ai.tvcn.org/en/workflow/",
+      "title": "Project, assets, versions and backup: find anything in 10 minutes",
+      "summary": "A short drama is not one file; it is a pile of shots, references, versions and licences. Without naming rules and backups, by day three you will be opening twenty files called 'final'.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    }
+  ]
+}

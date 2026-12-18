@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>MP4 + SRT + cover + delivery note + QC sheet.</b></div><div class="v5-ai-task-item"><span>Time</span><b>1–2 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You need a broadcast master; this is social/web delivery.</b></div></div>
   <div class="article-meta"><span>Delivery</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Platform specs (read 2026-11-24)</a></li><li><a href="#s2">Encoding and audio</a></li><li><a href="#s3">12 QC checks</a></li><li><a href="#s4">Naming and delivery pack</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-074.jpg" alt="Colour grading &amp; monitoring: documentary photograph (not AI-generated)." width="1100" height="825" loading="lazy" decoding="async">
+  <figcaption>Colour grading &amp; monitoring: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Nucoda_with_Precision_Panel_and_Dolby_Reference_Monitor.jpg" target="_blank" rel="noopener">folkestoneflyer</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-074">photo ledger</a><br><span class="media-credit">&quot;Nucoda with Precision Panel and Dolby Reference Monitor.jpg&quot; by folkestoneflyer, via Wikimedia Commons, CC BY SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Platform specs (read 2026-11-24)</a></li><li><a href="#s2">Encoding and audio</a></li><li><a href="#s3">12 QC checks</a></li><li><a href="#s4">Naming and delivery pack</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li><li><a href="#s14">Common failures and misconceptions</a></li><li><a href="#s15">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Platform specs (read 2026-11-24)</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Platform</th><th>Ratio</th><th>Length</th><th>Resolution / bitrate</th></tr></thead><tbody><tr><td>Douyin</td><td>9:16</td><td>15s–3min</td><td>1080×1920, 8–12Mbps</td></tr><tr><td>Xiaohongshu</td><td>9:16 / 1:1</td><td>15s–5min</td><td>1080×1920, 6–10Mbps</td></tr><tr><td>Bilibili</td><td>16:9</td><td>No limit</td><td>1920×1080, 8–16Mbps</td></tr><tr><td>YouTube</td><td>16:9 / 9:16</td><td>No limit</td><td>1920×1080 / 1080×1920</td></tr><tr><td>TikTok</td><td>9:16</td><td>15s–10min</td><td>1080×1920</td></tr><tr><td>Reels</td><td>9:16</td><td>15–90s</td><td>1080×1920</td></tr></tbody></table></div>
@@ -87,6 +94,10 @@
 <p>Archive the project in <a href="../../../workflow/">/workflow/</a>, or go back to <a href="../../../en/drama/">/en/drama/</a> for the next episode.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../../en/drama/">Drama →</a></li><li><a href="../../../en/deliver/export/">Export →</a></li><li><a href="../../../en/tools/">Tools →</a></li></ul>
+<h2 id="s14">Common failures and misconceptions</h2>
+<p>Common failures are subtitles cropped by a ratio change, audio peaks over limit and inconsistent filenames; the misconception is that exporting one MP4 finishes delivery. Avoid testing only one platform and check every version before upload.</p>
+<h2 id="s15">Worked example</h2>
+<p>For example, deliver a 30-second 1080p film: keep 1 master and export 3 platform versions (16:9, 9:16, 1:1); run 6 QC checks on each (picture, audio, subtitles, borders, bitrate, filename) and confirm all 3 play before upload.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">YouTube upload specs</a></li><li><a href="https://support.tiktok.com/en/using-tiktok/creating-videos/video-upload-specifications" target="_blank" rel="noopener">TikTok upload specs</a></li><li><a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve</a></li></ul>
 </article>
@@ -114,7 +125,8 @@
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>16 行连续性核对表 + 3 张角色定妆参考图。</b></div><div class="v5-ai-task-item"><span>时间</span><b>45–70 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0–80（重生成测试）</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>单镜头产品特写或纯空镜短片，没有跨镜头人物连续性需求。</b></div></div>
   <div class="article-meta"><span>短剧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">6 栏连续性表</a></li><li><a href="#s2">先锁参考，再批量生成</a></li><li><a href="#s3">越轴与视线怎么查</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-003.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="1100" height="889" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:1960_Ray_Culley_in_front_of_35mm_Mitchell_camera_1.png" target="_blank" rel="noopener">75Portlewes</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/photos/#photo-003">图片台账</a><br><span class="media-credit">《1960 Ray Culley in front of 35mm Mitchell camera 1.png》，作者：75Portlewes，来源：Wikimedia Commons，许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">6 栏连续性表</a></li><li><a href="#s2">先锁参考，再批量生成</a></li><li><a href="#s3">越轴与视线怎么查</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li><li><a href="#s14">常见失败与误读</a></li><li><a href="#s15">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">6 栏连续性表</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>栏位</th><th>写什么</th><th>判定</th></tr></thead><tbody><tr><td>角色外观</td><td>发型、服装、妆造、配饰</td><td>与参考图一致</td></tr><tr><td>光向</td><td>主光从画面左/右/后/前</td><td>相邻镜头不跳反</td></tr><tr><td>道具</td><td>杯子/手机/信件在左手还是右手</td><td>同场景不换手</td></tr><tr><td>屏幕方向</td><td>人物朝画左还是画右</td><td>对话眼神不越轴</td></tr><tr><td>场景陈设</td><td>门、窗、桌角位置</td><td>背景不飘移</td></tr><tr><td>时间与天气</td><td>白天/夜晚、雨/晴、干净/湿发</td><td>与场次一致</td></tr></tbody></table></div>
@@ -86,6 +93,10 @@
 <p>连续性通过后，去 /drama/audio/ 做配音与口型，再去 /drama/edit/ 粗剪。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../drama/character/">角色一致性 →</a></li><li><a href="../../drama/shots/">镜头生成 →</a></li><li><a href="../../drama/storyboard/">分镜 →</a></li></ul>
+<h2 id="s14">常见失败与误读</h2>
+<p>最常见的失败是人物特征和场景方向在第 2 个镜头就漂移，误读则是把单个好看的生成镜头当成整段可用。发现连续性问题时先回到参考图和分镜表，不要靠反复抽卡掩盖。</p>
+<h2 id="s15">具体算例</h2>
+<p>例如做一条 15 秒竖屏短剧开场：第 1–3 秒给冲突动作，第 4 秒切到反应镜头，第 8 秒抛出反转，最后 4 秒留钩子；生成 2 套候选，只精修其中 1 套，记录每套的抽卡次数与耗时。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://klingai.kuaishou.com/" target="_blank" rel="noopener">Kling official</a></li><li><a href="https://dev.runwayml.com/" target="_blank" rel="noopener">Runway official</a></li></ul>
 </article>
@@ -113,7 +124,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

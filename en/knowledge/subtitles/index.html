@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>SRT, VTT and one translated terminology sheet.</b></div><div class="v5-ai-task-item"><span>Time</span><b>30–50 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>0–60 CNY</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Live captions or overlapping multi-speaker meeting notes need dedicated live tools and realtime review.</b></div></div>
   <div class="article-meta"><span>Knowledge</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Five-step proofing order</a></li><li><a href="#s2">Translate meaning, not characters</a></li><li><a href="#s3">Style and safe area</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-002.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="1469" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Asghar_Ali_Ghanchi-bts-onset.jpg" target="_blank" rel="noopener">Benjamin.lucas.10000</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-002">photo ledger</a><br><span class="media-credit">&quot;Asghar Ali Ghanchi-bts-onset.jpg&quot; by Benjamin.lucas.10000, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Five-step proofing order</a></li><li><a href="#s2">Translate meaning, not characters</a></li><li><a href="#s3">Style and safe area</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Next</a></li><li><a href="#s12">Common failures and misconceptions</a></li><li><a href="#s13">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Five-step proofing order</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Step</th><th>Check</th><th>Pass rule</th></tr></thead><tbody><tr><td>1 Transcript</td><td>Numbers, names, negations</td><td>No errors against audio</td></tr><tr><td>2 Cueing</td><td>Max 16 characters per line, at least 1.2s dwell</td><td>One line read in one glance</td></tr><tr><td>3 Translation</td><td>Terminology, tone, no omissions</td><td>Checked against term sheet</td></tr><tr><td>4 Styling</td><td>Size, outline, safe area, contrast</td><td>Never covers subject on vertical</td></tr><tr><td>5 Export</td><td>SRT and VTT timecodes match</td><td>Reimport both in a player</td></tr></tbody></table></div>
@@ -82,6 +89,10 @@
 <p>After captions, run full export QC at /en/deliver/export/ or improve voice at /en/knowledge/ai-voice/.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../../en/deliver/export/">Export &amp; QC →</a></li><li><a href="../../../en/knowledge/ai-voice/">AI voice limits →</a></li><li><a href="../../../en/drama/edit/">Editing →</a></li></ul>
+<h2 id="s12">Common failures and misconceptions</h2>
+<p>Common failures are misheard names, dropped numbers and shifted subtitle timing; the misconception is that natural voice means accurate content. Do not skip human review or treat automatic output as final.</p>
+<h2 id="s13">Worked example</h2>
+<p>For example, take a 60-second voiceover of about 150 words: after automatic subtitles, check 5 items (names, numbers, homophones, line breaks, timing) and budget 2 minutes of review per 1 minute of audio before exporting 1 subtitled version.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://www.descript.com/" target="_blank" rel="noopener">Descript</a></li><li><a href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></li></ul>
 </article>
@@ -109,7 +120,8 @@
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

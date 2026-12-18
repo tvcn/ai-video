@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>20 秒竖版菜品短片 + 3 张菜品图 + 1 条发布文案。</b></div><div class="v5-ai-task-item"><span>时间</span><b>2–3 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0–120</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>需要展示分子料理复杂流程或多人用餐场景的餐厅品牌片，应走更长品牌片结构。</b></div></div>
   <div class="article-meta"><span>短视频</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">20 秒四镜结构</a></li><li><a href="#s2">让食物看起来真实</a></li><li><a href="#s3">与菜单对齐</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-009.jpg" alt="布光与摄影棚：真实记录照片（非 AI 生成）。" width="960" height="1440" loading="lazy" decoding="async">
+  <figcaption>布光与摄影棚：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Moscow%2C_film_crew_in_Kadashi_-_09.jpg" target="_blank" rel="noopener">Retired electrician</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-009">图片台账</a><br><span class="media-credit">《Moscow, film crew in Kadashi - 09.jpg》，作者：Retired electrician，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">20 秒四镜结构</a></li><li><a href="#s2">让食物看起来真实</a></li><li><a href="#s3">与菜单对齐</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li><li><a href="#s14">常见失败与误读</a></li><li><a href="#s15">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">20 秒四镜结构</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>时间</th><th>镜头</th><th>动作</th><th>要点</th></tr></thead><tbody><tr><td>0–4 秒</td><td>出锅上桌全景</td><td>热气升起、餐具入画</td><td>背景整洁，不拍杂乱后厨</td></tr><tr><td>4–9 秒</td><td>关键动作特写</td><td>浇汁/拌面/切开</td><td>一次动作，不切碎</td></tr><tr><td>9–15 秒</td><td>夹起或切面近景</td><td>展示分量与内部质地</td><td>光线从侧后打亮蒸汽</td></tr><tr><td>15–20 秒</td><td>菜品定格 + 菜名价格</td><td>菜单一致信息</td><td>文字不超过两行</td></tr></tbody></table></div>
@@ -89,6 +96,10 @@
 <p>菜品片稳定后，去 /short/product/ 迁移到商品结构，或去 /workflow/ 管理门店素材库。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../short/product/">产品视频 →</a></li><li><a href="../../workflow/">项目管理 →</a></li><li><a href="../../deliver/export/">导出与 QC →</a></li></ul>
+<h2 id="s14">常见失败与误读</h2>
+<p>常见失败是产品文字变形、手部动作穿插和品牌色漂移；另一个误读是把生成速度当成交付速度，忽略了质检和重导。每条成片都要核对 3 项再交付。</p>
+<h2 id="s15">具体算例</h2>
+<p>例如做一条 15 秒产品短片：拆成 3 个 5 秒镜头（全貌、使用动作、品牌收尾），每镜生成 2 条备选，最后只保留 1 条；导出前检查 3 处：产品文字、手部动作、品牌色。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></li><li><a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve</a></li></ul>
 </article>
@@ -116,7 +127,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>1 页 Brief + 1 份镜头数与预算估算表。</b></div><div class="v5-ai-task-item"><span>时间</span><b>30–45 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0（人工）</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>已经签完合同且有完整分镜的复拍项目，直接去对应交付页；这里只处理需求不清。</b></div></div>
   <div class="article-meta"><span>开始与路线</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">五个空格填不满，就不要报价</a></li><li><a href="#s2">把时长换算成镜头数</a></li><li><a href="#s3">预算估算的四个乘数</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-006.jpg" alt="布光与摄影棚：真实记录照片（非 AI 生成）。" width="1100" height="733" loading="lazy" decoding="async">
+  <figcaption>布光与摄影棚：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Moscow%2C_film_crew_in_Kadashi_-_07.jpg" target="_blank" rel="noopener">Retired electrician</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-006">图片台账</a><br><span class="media-credit">《Moscow, film crew in Kadashi - 07.jpg》，作者：Retired electrician，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">五个空格填不满，就不要报价</a></li><li><a href="#s2">把时长换算成镜头数</a></li><li><a href="#s3">预算估算的四个乘数</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li><li><a href="#s14">常见失败与误读</a></li><li><a href="#s15">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">五个空格填不满，就不要报价</h2>
 <p>Brief 不是把客户原话复制一遍，而是把“想要的感觉”翻译成可验收的数字。至少写清：交付物（几条、横竖屏）、平台（决定安全区和时长）、时长（每条几秒）、禁用项（不能出现的品牌、人物、字体或功效词）、验收人（谁说通过）。</p>
@@ -93,6 +100,10 @@
 <p>Brief 确认后，去 /start/route/ 选路线，或直接去 /short/15s/ 做第一条 15 秒。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../start/route/">10 分钟选路线 →</a></li><li><a href="../../short/15s/">第一条 15 秒 →</a></li><li><a href="../../deliver/export/">导出与 QC →</a></li></ul>
+<h2 id="s14">常见失败与误读</h2>
+<p>常见失败是 Brief 没写清交付比例和截止日、素材授权缺口在发布前才暴露；误读是把口头同意当成可商用授权。避免先做后补流程，开工前核对清单。</p>
+<h2 id="s15">具体算例</h2>
+<p>例如接一条 15 秒品牌短片：Brief 写清 1 个核心卖点、3 个必拍镜头、2 个交付比例和 1 个截止日期；授权表核对 6 项（素材、字体、音乐、肖像、场地、商标）后再发布。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://dev.runwayml.com/" target="_blank" rel="noopener">Runway official</a></li><li><a href="https://fal.ai/veo-3.1" target="_blank" rel="noopener">Veo on fal</a></li></ul>
 </article>
@@ -120,7 +131,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

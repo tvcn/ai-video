@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,12 +58,16 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>分镜任务记录表 v1：15 字段定义 + 16 行完整代入例 + 模型/参考路由 + 风险与状态记录。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0（规划阶段）</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>还没有通过验收的剧本、想边生成边改剧情、或无法提供角色/场景参考的人；先回剧本或角色页。</b></div></div>
   <div class="article-meta"><span>短剧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-085.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="960" height="640" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:ARRI_(26629292689).jpg" target="_blank" rel="noopener">Billie Grace Ward from New York, USA</a> · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a> · <a href="https://tvcn.org/photos/#photo-085">图片台账</a><br><span class="media-credit">《ARRI (26629292689).jpg》，作者：Billie Grace Ward from New York, USA，来源：Wikimedia Commons，许可：CC BY 2.0（https://creativecommons.org/licenses/by/2.0）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：15 字段是生成与剪辑之间的合同</a></li><li><a href="#s2">开工门：剧本、参考、画幅缺一不可</a></li><li><a href="#s3">15 个字段：定义、填法和硬约束</a></li><li><a href="#s4">决策表：按镜头问题选路线，不按模型榜单选</a></li><li><a href="#s5">完整代入例：16 行 × 15 字段，规划态可直接填</a></li><li><a href="#s6">时间轴与镜头预算：先算完再生成</a></li><li><a href="#s7">状态机：每个 take 都保留，失败也记</a></li><li><a href="#s8">边界：分镜能约束什么，不能保证什么</a></li><li><a href="#s9">交付命名与修改规则</a></li><li><a href="#s10">先决条件</a></li><li><a href="#s11">这一步用什么工具</a></li><li><a href="#s12">操作步骤</a></li><li><a href="#s13">可复制提示词 / 参数</a></li><li><a href="#s14">验收清单</a></li><li><a href="#s15">卡住了怎么查</a></li><li><a href="#s16">时间与成本</a></li><li><a href="#s17">本页口径</a></li><li><a href="#s18">本页下载物</a></li><li><a href="#s19">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：15 字段是生成与剪辑之间的合同</h2>
 <p>一行一个镜头，字段固定为 15 个：<code>shot_id, scene, start, duration, shot_size, subject, action, dialogue, camera, light, model, refs, status, take, notes</code>。本页不设 end 和 aspect 列：end 由 start+duration 计算，aspect 由项目级 9:16 约束。</p>
 <p>完成态不是填满表格，而是 16 行全部能执行：模型候选有依据、参考编号能对应文件、风险有替代、状态真实更新。以下《收音机的灯》为虚构教学例；模型名只是候选路由，不表示实测通过率或客户结果。</p>
-<p><img src="../../assets/diagrams/storyboard.zh.svg" alt="分镜任务关系图：十五个字段分为内容、拍法、路由和追踪四组，驱动十六行镜头生成与选条，只有通过验收的 select 或 final 状态进入剪辑。" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/storyboard.zh.svg" alt="分镜任务关系图：十五个字段分为内容、拍法、路由和追踪四组，驱动十六行镜头生成与选条，只有通过验收的 select 或 final 状态进入剪辑。" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 任务关系：剧本提供事实和时间轴；15 字段把每个镜头的内容、拍法、模型参考和追踪信息绑定；生成后逐行更新状态与 take，失败按 notes 改设计；只有 select/final 且验收通过的行才进入剪辑。下方 2/2/6/3/3 是镜头分配，不是素材抽中率。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s2">开工门：剧本、参考、画幅缺一不可</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>门禁</th><th>通过证据</th><th>未通过的处理</th><th>责任边界</th></tr></thead><tbody><tr><td>剧本冻结</td><td>P05 记录版本、16 行与事实表齐全</td><td>回 P05 修订，不在生成时补剧情</td><td>分镜只改拍法，不改故事事实</td></tr><tr><td>角色参考</td><td>C01/C02 的参考文件与编号一一对应</td><td>先做角色卡；无参考时降低镜头承诺</td><td>文字描述不能替代锁脸参考</td></tr><tr><td>场景/道具参考</td><td>SET01、P01、P02 有可用文件</td><td>先补参考或改纯后期/实拍方案</td><td>编号存在不等于文件存在</td></tr><tr><td>模型可用性</td><td>账号能选模型并接受 planned refs</td><td>换账号内候选或本地路线</td><td>候选不是可用性保证</td></tr><tr><td>竖屏构图</td><td>主体、视线和字幕安全区已检查</td><td>改景别或机位，不只做横向裁切</td><td>不承诺自动重构图</td></tr><tr><td>状态规则</td><td>团队认可五种状态与选条入口</td><td>先统一命名和文件版本</td><td>不把所有生成条都导入剪辑</td></tr></tbody></table></div>
@@ -158,7 +165,8 @@ CSV：____
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>Sixteen-row shot record with select/final files, A/B/C take history, failure classes, continuity review and actual or estimated cost.</b></div><div class="v5-ai-task-item"><span>Time</span><b>1–2 days</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥150–400 planning allowance per episode</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Expecting one prompt to produce an entire episode. This workflow operates at shot level and requires human selection.</b></div></div>
   <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-001.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="778" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:%22%D0%91%D0%B5%D0%B7%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D1%8C%22_%D0%B7%D0%B9%D0%BE%D0%BC%D0%BA%D0%B8_3.jpg" target="_blank" rel="noopener">Arkadiy 1978</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-001">photo ledger</a><br><span class="media-credit">&quot;&quot;Безвихідь&quot; зйомки 3.jpg&quot; by Arkadiy 1978, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Task conclusion: prove it cuts before raising resolution</a></li><li><a href="#s2">Task map: three gates into the edit</a></li><li><a href="#s3">Choose a route by shot type</a></li><li><a href="#s4">Three passes: spend in proportion to certainty</a></li><li><a href="#s5">A/B/C records: keep usable, rejected and failed</a></li><li><a href="#s6">Decision table: retest, redesign or change route</a></li><li><a href="#s7">Complete worked example: S04 through three passes</a></li><li><a href="#s8">Boundaries: redesign instead of forcing generation</a></li><li><a href="#s9">Continuity review before handoff</a></li><li><a href="#s10">Prerequisites</a></li><li><a href="#s11">Steps</a></li><li><a href="#s12">Copy-ready prompts / settings</a></li><li><a href="#s13">Checks</a></li><li><a href="#s14">Troubleshooting</a></li><li><a href="#s15">Time and cost</a></li><li><a href="#s16">Page basis</a></li><li><a href="#s17">Downloads</a></li><li><a href="#s18">Next</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Task conclusion: prove it cuts before raising resolution</h2>
@@ -62,7 +69,7 @@
 <p>Run 480p to remove structural errors, 720p to select performance and continuity, and 1080p only for finals. Change one variable per retest and retain failed files with parameters. Another random take is not diagnosis.</p>
 <h2 id="s2">Task map: three gates into the edit</h2>
 <p>The Shot List determines route and timing; the character pack determines refs. Draft, select and final gates remove footage that cannot cut. The diagram is a workflow illustration, not generation test data.</p>
-<p><img src="../../../assets/diagrams/shots.en.svg" alt="Flow from Shot List and character references through one 480p draft, two 720p selects and two to three 1080p finals to audio and editing with retained batch records." loading="lazy" decoding="async"></p>
+<p><img src="../../../assets/diagrams/shots.en.svg" alt="Flow from Shot List and character references through one 480p draft, two 720p selects and two to three 1080p finals to audio and editing with retained batch records." loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— Shot List + character refs → 480p draft → 720p select → 1080p final → audio/edit. Each pass records takes, parameters, files, failure class and cost; failure returns to a one-variable draft test. The diagram is original editorial guidance, not measured output. Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">Choose a route by shot type</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Shot type</th><th>Starting candidate</th><th>Backup candidate</th><th>Avoid</th></tr></thead><tbody><tr><td>Dialogue and emotion close-up</td><td>H3- or Seedance-class route with checked audio/reference support</td><td>Kling-class route</td><td>A route without suitable audio when speech is essential</td></tr><tr><td>Action, dance or fight</td><td>Kling-class motion route</td><td>Seedance-class route</td><td>A weak-motion local 5B route for demanding action</td></tr><tr><td>Atmosphere or establishing shot</td><td>Veo- or Runway-class cinematic route</td><td>LTX-class route</td><td>Assuming every dialogue model gives the desired lighting</td></tr><tr><td>Product, hands or label</td><td>H3- or Seedance-class reference route</td><td>Kling-class route</td><td>Asking a still-image model to output video</td></tr><tr><td>Long single take</td><td>A route whose actual account supports the required length</td><td>Split into shorter matched shots</td><td>Assuming a listed maximum is available to this account</td></tr><tr><td>Local low-cost iteration</td><td>Wan 2.2 5B or compatible quantized route</td><td>Local H3/LTX route if hardware supports it</td><td>High-resolution cloud retries before the shot design works</td></tr></tbody></table></div>
@@ -150,7 +157,8 @@ Negative: people, text, camera roll, excessive sharpening, background cuts.</cod
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

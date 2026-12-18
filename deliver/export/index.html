@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>成片 MP4 + SRT + 封面帧 + 交付清单 + QC 表。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>需要广播级/影院级母版的人；首版只做社媒/网络交付。</b></div></div>
   <div class="article-meta"><span>交付与导出</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">平台规格表（读取 2026-11-24）</a></li><li><a href="#s2">编码与音频</a></li><li><a href="#s3">12 项 QC</a></li><li><a href="#s4">文件名与交付包</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-074.jpg" alt="调色与监看：真实记录照片（非 AI 生成）。" width="1100" height="825" loading="lazy" decoding="async">
+  <figcaption>调色与监看：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Nucoda_with_Precision_Panel_and_Dolby_Reference_Monitor.jpg" target="_blank" rel="noopener">folkestoneflyer</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/photos/#photo-074">图片台账</a><br><span class="media-credit">《Nucoda with Precision Panel and Dolby Reference Monitor.jpg》，作者：folkestoneflyer，来源：Wikimedia Commons，许可：CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">平台规格表（读取 2026-11-24）</a></li><li><a href="#s2">编码与音频</a></li><li><a href="#s3">12 项 QC</a></li><li><a href="#s4">文件名与交付包</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li><li><a href="#s15">常见失败与误读</a></li><li><a href="#s16">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">平台规格表（读取 2026-11-24）</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>平台</th><th>比例</th><th>时长</th><th>分辨率/码率</th><th>注意</th></tr></thead><tbody><tr><td>抖音</td><td>9:16</td><td>15s–3min</td><td>1080×1920，8–12Mbps</td><td>字幕安全区，AI 标注</td></tr><tr><td>小红书</td><td>9:16/1:1</td><td>15s–5min</td><td>1080×1920，6–10Mbps</td><td>封面 3:4/1:1</td></tr><tr><td>B站</td><td>16:9</td><td>不限</td><td>1920×1080，8–16Mbps</td><td>横屏，字幕</td></tr><tr><td>YouTube</td><td>16:9/9:16</td><td>不限</td><td>1920×1080/1080×1920</td><td>标题/缩略图</td></tr><tr><td>TikTok</td><td>9:16</td><td>15s–10min</td><td>1080×1920</td><td>地区/音乐版权</td></tr><tr><td>Reels</td><td>9:16</td><td>15–90s</td><td>1080×1920</td><td>安全区</td></tr></tbody></table></div>
@@ -89,6 +96,10 @@
 <p>交付后去 <a href="../../workflow/">/workflow/</a> 归档项目，或回任务线做下一集。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../drama/edit/">剪辑 →</a></li><li><a href="../../fix/">修复 →</a></li><li><a href="../../workflow/">项目/版本 →</a></li><li><a href="../../tools/auto-edit/">自动剪辑 →</a></li></ul>
+<h2 id="s15">常见失败与误读</h2>
+<p>常见失败是比例裁切掉字幕、声音峰值超标和文件名混乱；误读是把导出一个 MP4 当成完成交付。避免只测一个平台，核对每个版本后再上传。</p>
+<h2 id="s16">具体算例</h2>
+<p>例如交付一条 30 秒 1080p 成片：保留 1 份母版，再导出 16:9、9:16、1:1 三个平台版本；每个版本过 6 项 QC（画面、声音、字幕、黑边、码率、文件名），确认 3 个版本都能播放再上传。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://www.doubao.com/" target="_blank" rel="noopener">剪映（豆包权威数据库，读取 2026-11-24）</a></li></ul>
 </article>
@@ -116,7 +127,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

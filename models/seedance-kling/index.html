@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>3 镜头 × 2 模型 × 3 条 = 18 条样片 + 对比表 + 成本表。</b></div><div class="v5-ai-task-item"><span>时间</span><b>3–5 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥80–250</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>只想看演示片就下单的人；至少跑 18 条再决定。</b></div></div>
   <div class="article-meta"><span>模型</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">能力对照：先看边界</a></li><li><a href="#s2">同题测试：3 镜头 × 2 模型 × 3 条</a></li><li><a href="#s3">30 秒不是万能：后段更容易崩</a></li><li><a href="#s4">短剧怎么混：不要一个模型硬扛</a></li><li><a href="#s5">价格与渠道：按&quot;可用秒成本&quot;算</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">这一步用什么工具</a></li><li><a href="#s8">这一步用什么模型</a></li><li><a href="#s9">操作步骤</a></li><li><a href="#s10">可复制提示词 / 参数</a></li><li><a href="#s11">验收清单</a></li><li><a href="#s12">卡住了怎么查</a></li><li><a href="#s13">时间与成本</a></li><li><a href="#s14">本页口径</a></li><li><a href="#s15">本页下载物</a></li><li><a href="#s16">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-077.jpg" alt="摄影机与镜头设备：真实记录照片（非 AI 生成）。" width="1100" height="741" loading="lazy" decoding="async">
+  <figcaption>摄影机与镜头设备：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Rob_Rombout_filming_Amsterdam_via_Amsterdam%2C_Spitsbergen_(2).jpg" target="_blank" rel="noopener">Member of the film crew; rights held by Rob Rombout</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/photos/#photo-077">图片台账</a><br><span class="media-credit">《Rob Rombout filming Amsterdam via Amsterdam, Spitsbergen (2).jpg》，作者：Member of the film crew; rights held by Rob Rombout，来源：Wikimedia Commons，许可：CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">能力对照：先看边界</a></li><li><a href="#s2">同题测试：3 镜头 × 2 模型 × 3 条</a></li><li><a href="#s3">30 秒不是万能：后段更容易崩</a></li><li><a href="#s4">短剧怎么混：不要一个模型硬扛</a></li><li><a href="#s5">价格与渠道：按&quot;可用秒成本&quot;算</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">这一步用什么工具</a></li><li><a href="#s8">这一步用什么模型</a></li><li><a href="#s9">操作步骤</a></li><li><a href="#s10">可复制提示词 / 参数</a></li><li><a href="#s11">验收清单</a></li><li><a href="#s12">卡住了怎么查</a></li><li><a href="#s13">时间与成本</a></li><li><a href="#s14">本页口径</a></li><li><a href="#s15">本页下载物</a></li><li><a href="#s16">下一步</a></li><li><a href="#s17">常见失败与误读</a></li><li><a href="#s18">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">能力对照：先看边界</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>项目</th><th>Seedance 2.5</th><th>Kling 4.0</th></tr></thead><tbody><tr><td>单段长度</td><td>4–30 秒</td><td>3–30 秒；4K 模式 3–15 秒</td></tr><tr><td>分辨率</td><td>480/720/1080；4K 部分渠道</td><td>720/1080；4K 模式</td></tr><tr><td>原生音频</td><td>有</td><td>有</td></tr><tr><td>参考</td><td>30 图 + 10 视频 + 10 音频</td><td>10 图 + 5 视频 + 7 主体</td></tr><tr><td>强项</td><td>30 秒、多参考、可编辑</td><td>动作、人物、口型、4K 模式</td></tr><tr><td>弱项</td><td>高分辨率贵、渠道不统一</td><td>积分贵、地区、4K 分版本</td></tr></tbody></table></div>
@@ -98,6 +105,10 @@ S03 产品：产品 P01，微距，标签朝镜头，缓慢推近，5 秒，9:16
 <p>对照完去 <a href="../../models/wan-ltx/">/models/wan-ltx/</a> 看本地/4K，或去 <a href="../../drama/shots/">/drama/shots/</a> 按镜头混用。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../models/">模型矩阵 →</a></li><li><a href="../../models/h3/">H3 →</a></li><li><a href="../../models/wan-ltx/">Wan/LTX →</a></li><li><a href="../../drama/shots/">短剧镜头 →</a></li></ul>
+<h2 id="s17">常见失败与误读</h2>
+<p>常见误读是把官方演示的最长时长和最高分辨率当成稳定产出；失败多发生在复杂手部动作、快速镜头和长台词。先跑短镜头和本地测试，避免用一条样片下结论。</p>
+<h2 id="s18">具体算例</h2>
+<p>例如同题测试一条 5 秒片段：固定 1 张角色参考图和 1 段音频，分别生成 2 次，记录一次成功率和单条成本；若 2 次里只有 1 条可用，就把重试成本按 2 倍计入预算，再决定是否延长到 10 秒。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5 规格</a></li><li><a href="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/" target="_blank" rel="noopener">Kling API</a></li><li><a href="https://intl.cloud.tencent.com/zh/document/product/1300/78937" target="_blank" rel="noopener">Kling 价格</a></li></ul>
 </article>
@@ -125,7 +136,8 @@ S03 产品：产品 P01，微距，标签朝镜头，缓慢推近，5 秒，9:16
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

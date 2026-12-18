@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>A symptom card: symptom, cause, first fix, retest result.</b></div><div class="v5-ai-task-item"><span>Time</span><b>10–30 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0–20</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You want a magic prompt that fixes every shot. No prompt does.</b></div></div>
   <div class="article-meta"><span>Fix &amp; Delivery</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Symptom table: first fix, second fix</a></li><li><a href="#s2">Fix order: symptom → variable → retest</a></li><li><a href="#s3">When to stop</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Downloads</a></li><li><a href="#s12">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-002.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="1469" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Asghar_Ali_Ghanchi-bts-onset.jpg" target="_blank" rel="noopener">Benjamin.lucas.10000</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-002">photo ledger</a><br><span class="media-credit">&quot;Asghar Ali Ghanchi-bts-onset.jpg&quot; by Benjamin.lucas.10000, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Symptom table: first fix, second fix</a></li><li><a href="#s2">Fix order: symptom → variable → retest</a></li><li><a href="#s3">When to stop</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Downloads</a></li><li><a href="#s12">Next</a></li><li><a href="#s13">Common failures and misconceptions</a></li><li><a href="#s14">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Symptom table: first fix, second fix</h2>
 <p>Start with the visible symptom. Do not change the model, the prompt and the seed at the same time; then you learn nothing.</p>
@@ -90,6 +97,10 @@ Negative: extra hands, face swap, text, camera shake, background jump.</code></p
 <p>Go to <a href="../../en/tools/">/en/tools/</a> for tool boundaries, <a href="../../en/models/">/en/models/</a> for model choice, or <a href="../../en/lab/">/en/lab/</a> for the first-test log.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../en/tools/">Tools →</a></li><li><a href="../../en/models/">Models →</a></li><li><a href="../../en/deliver/export/">Export &amp; QC →</a></li><li><a href="../../en/lab/">Demo lab →</a></li></ul>
+<h2 id="s13">Common failures and misconceptions</h2>
+<p>A common misconception is compressing or sharpening harder when the picture looks soft; failures usually start in the source, frame rate or bitrate setting. Locate whether the problem is the master, the export or platform re-compression before fixing it.</p>
+<h2 id="s14">Worked example</h2>
+<p>For example, a 10-second 1080p 30fps vertical export shows compression blocks: grab 1 frame at 1s, 5s and 10s to locate them, re-export 1 version at 8–12 Mbps, and if the blocks remain go back to the master instead of compressing 3 more times.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://docs.comfy.org/" target="_blank" rel="noopener">ComfyUI docs</a></li><li><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">MiniMax H3</a></li><li><a href="https://kling.ai/quickstart/kling-4-model-user-guide" target="_blank" rel="noopener">Kling 4.0 guide</a></li></ul>
 </article>
@@ -117,7 +128,8 @@ Negative: extra hands, face swap, text, camera shake, background jump.</code></p
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

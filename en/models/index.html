@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>A one-page model matrix with primary / backup / never for dialogue, action, product.</b></div><div class="v5-ai-task-item"><span>Time</span><b>30 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You want one model to do everything. No model does.</b></div></div>
   <div class="article-meta"><span>Models</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">By shot type</a></li><li><a href="#s2">All 19 models</a></li><li><a href="#s3">What changed by 2026-11</a></li><li><a href="#s4">The three-shot test</a></li><li><a href="#s5">Exit rules</a></li><li><a href="#s6">Prerequisites</a></li><li><a href="#s7">Steps</a></li><li><a href="#s8">Copy-ready prompts / settings</a></li><li><a href="#s9">Checks</a></li><li><a href="#s10">Troubleshooting</a></li><li><a href="#s11">Time and cost</a></li><li><a href="#s12">Page basis</a></li><li><a href="#s13">Downloads</a></li><li><a href="#s14">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-076.jpg" alt="Cameras &amp; optics: documentary photograph (not AI-generated)." width="1100" height="733" loading="lazy" decoding="async">
+  <figcaption>Cameras &amp; optics: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Yashica_FX-3_Blue.jpg" target="_blank" rel="noopener">Luis Alfredo Romero</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-076">photo ledger</a><br><span class="media-credit">&quot;Yashica FX-3 Blue.jpg&quot; by Luis Alfredo Romero, via Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">By shot type</a></li><li><a href="#s2">All 19 models</a></li><li><a href="#s3">What changed by 2026-11</a></li><li><a href="#s4">The three-shot test</a></li><li><a href="#s5">Exit rules</a></li><li><a href="#s6">Prerequisites</a></li><li><a href="#s7">Steps</a></li><li><a href="#s8">Copy-ready prompts / settings</a></li><li><a href="#s9">Checks</a></li><li><a href="#s10">Troubleshooting</a></li><li><a href="#s11">Time and cost</a></li><li><a href="#s12">Page basis</a></li><li><a href="#s13">Downloads</a></li><li><a href="#s14">Next</a></li><li><a href="#s15">Common failures and misconceptions</a></li><li><a href="#s16">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">By shot type</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Shot</th><th>Primary</th><th>Backup</th><th>Why</th></tr></thead><tbody><tr><td>Dialogue / lip</td><td>H3</td><td>Kling 4.0</td><td>Native audio, 9 refs; Kling for action</td></tr><tr><td>Action / dance</td><td>Kling 4.0</td><td>Seedance 2.5</td><td>Motion and body; Seedance for length</td></tr><tr><td>Product / label</td><td>H3 / Seedance</td><td>Veo 3.1</td><td>Refs and detail; Veo for light</td></tr><tr><td>30s single take</td><td>Seedance 2.5</td><td>Wan 3.0</td><td>Length; Wan cloud 30s</td></tr><tr><td>Cinematic / VFX</td><td>Veo 3.1 / Runway</td><td>Luma Ray3.2</td><td>Light, camera, mood</td></tr><tr><td>Local / private</td><td>Wan 2.2 14B</td><td>Hunyuan 1.5</td><td>16–24GB; no per-second cost</td></tr><tr><td>4K / long take</td><td>LTX-2.5</td><td>Kling 4.0 4K</td><td>20s 1080 / 10s 4K</td></tr></tbody></table></div>
@@ -95,6 +102,10 @@ Date: 2026-11-24</code></pre>
 <p>Read <a href="../../en/models/h3/">/en/models/h3/</a> for dialogue, or <a href="../../en/models/seedance-kling/">/en/models/seedance-kling/</a> for length and action.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../en/models/h3/">H3 →</a></li><li><a href="../../en/models/seedance-kling/">Seedance / Kling →</a></li><li><a href="../../en/tools/comfyui/">ComfyUI →</a></li></ul>
+<h2 id="s15">Common failures and misconceptions</h2>
+<p>A common misconception is reading the longest duration and highest resolution as reliable output; failures cluster around fast hands, whip pans and long dialogue. Test short shots locally and avoid judging from one demo clip.</p>
+<h2 id="s16">Worked example</h2>
+<p>For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://platform.minimaxi.com/docs/guides/video-generation" target="_blank" rel="noopener">H3</a></li><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance</a></li><li><a href="https://app.klingai.com/" target="_blank" rel="noopener">Kling</a></li></ul>
 </article>
@@ -122,7 +133,8 @@ Date: 2026-11-24</code></pre>
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

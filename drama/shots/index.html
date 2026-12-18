@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>90 秒素材包：16 条 select/final + A/B/C 记录 + 成本表。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 天</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥150–400/集</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想一条提示生成整集的人；AI 视频目前是镜头级，不是整集级。</b></div></div>
   <div class="article-meta"><span>短剧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-084.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="960" height="1707" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:2019_Cannes_film_Festival_at_Cannes%2C_France.jpg" target="_blank" rel="noopener">Soma Kanthan</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/photos/#photo-084">图片台账</a><br><span class="media-credit">《2019 Cannes film Festival at Cannes, France.jpg》，作者：Soma Kanthan，来源：Wikimedia Commons，许可：CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：先证明可剪，再提高分辨率</a></li><li><a href="#s2">任务关系图：镜头批次如何进入剪辑</a></li><li><a href="#s3">按镜头类型选模型</a></li><li><a href="#s4">三遍法：480p → 720p → 1080p</a></li><li><a href="#s5">A/B/C 记录：只留能剪的</a></li><li><a href="#s6">批次记录：一条一行，三条都留</a></li><li><a href="#s7">决策表：按失败类型决定重跑或改镜头</a></li><li><a href="#s8">完整代入例：S04 三遍生成（填表示例）</a></li><li><a href="#s9">边界：哪些镜头不要硬生成</a></li><li><a href="#s10">连续性检查：角色/服装/光/道具</a></li><li><a href="#s11">先决条件</a></li><li><a href="#s12">这一步用什么工具</a></li><li><a href="#s13">这一步用什么模型</a></li><li><a href="#s14">操作步骤</a></li><li><a href="#s15">可复制提示词 / 参数</a></li><li><a href="#s16">验收清单</a></li><li><a href="#s17">卡住了怎么查</a></li><li><a href="#s18">时间与成本</a></li><li><a href="#s19">本页口径</a></li><li><a href="#s20">本页下载物</a></li><li><a href="#s21">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：先证明可剪，再提高分辨率</h2>
@@ -62,7 +69,7 @@
 <p>先用 480p 排除构图和动作错误，再对 select 跑 720p，最后只给 final 跑 1080p。每轮只改变一个变量，失败样本与参数必须留下；不能用&quot;再抽一次&quot;代替定位。</p>
 <h2 id="s2">任务关系图：镜头批次如何进入剪辑</h2>
 <p>Shot List 决定镜头类型和模型，角色包决定 refs；草稿、选中、终版三次闸门分别筛掉不可剪素材，只有 final 与批次记录一起交给 P09/P10。下图是流程示意，不是生成实测。</p>
-<p><img src="../../assets/diagrams/shots.zh.svg" alt="镜头清单与角色参考进入四百八十像素草稿、七百二十像素选中和一千零八十像素终版，最终连同批次记录交给声音和剪辑的流程图" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/shots.zh.svg" alt="镜头清单与角色参考进入四百八十像素草稿、七百二十像素选中和一千零八十像素终版，最终连同批次记录交给声音和剪辑的流程图" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— Shot List + 角色 refs→480p 草稿→720p 选中→1080p final→对白/口型与剪辑；失败回退单变量复测。TVCN 原创示意图，非实测输出。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">按镜头类型选模型</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>镜头类型</th><th>首选</th><th>备选</th><th>不要用</th></tr></thead><tbody><tr><td>对话/情绪近景</td><td>Seedance 2.5 / H3</td><td>Kling 4.0</td><td>Runway（无音频）</td></tr><tr><td>动作/打斗/舞蹈</td><td>Kling 4.0</td><td>Seedance 2.5</td><td>Wan 5B（运动弱）</td></tr><tr><td>空镜/建立/电影感</td><td>Veo 3.1 / Runway Gen-4.5</td><td>LTX-2.5</td><td>H3（偏商用包装）</td></tr><tr><td>产品/手部/标签</td><td>H3 / Seedance</td><td>Kling</td><td>SDXL 直接生成视频</td></tr><tr><td>30s 单段</td><td>Seedance / Wan 3.0 / Kling</td><td>LTX（20s）</td><td>Veo（8s）</td></tr><tr><td>本地零成本</td><td>Wan 2.2 5B / Hunyuan 1.5</td><td>H3 768p / LTX 量化</td><td>云端高配烧钱</td></tr></tbody></table></div>
@@ -155,7 +162,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

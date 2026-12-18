@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>Dialogue track, lip-sync picture, ambience/effects/music stems, final mix and a measurement and rights log.</b></div><div class="v5-ai-task-item"><span>Time</span><b>2–4 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥30–150 planning allowance</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Cloning a voice without consent or imitating a celebrity. This workflow does not support either.</b></div></div>
   <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-087.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="825" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:%22Nicholas_of_Myra%22_film_set_1.jpg" target="_blank" rel="noopener">Shinerunner</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY SA 3.0</a> · <a href="https://tvcn.org/en/photos/#photo-087">photo ledger</a><br><span class="media-credit">&quot;&quot;Nicholas of Myra&quot; film set 1.jpg&quot; by Shinerunner, via Wikimedia Commons, CC BY SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Task conclusion: dialogue is the first lock</a></li><li><a href="#s2">Task map: one dialogue sheet, four sound layers</a></li><li><a href="#s3">Native audio or post-production voice?</a></li><li><a href="#s4">Choose a lip-sync route, then respect its limits</a></li><li><a href="#s5">Four layers: dialogue, ambience, effects, music</a></li><li><a href="#s6">Complete track layout for the shared 90-second example</a></li><li><a href="#s7">Loudness boundaries: target, measurement and response</a></li><li><a href="#s8">Decision table: which layer fails first?</a></li><li><a href="#s9">Complete worked example: S02 from line to stems</a></li><li><a href="#s10">Boundaries: sound cannot rescue bad picture design</a></li><li><a href="#s11">Rights and disclosure</a></li><li><a href="#s12">Prerequisites</a></li><li><a href="#s13">Steps</a></li><li><a href="#s14">Copy-ready prompts / settings</a></li><li><a href="#s15">Checks</a></li><li><a href="#s16">Troubleshooting</a></li><li><a href="#s17">Time and cost</a></li><li><a href="#s18">Page basis</a></li><li><a href="#s19">Downloads</a></li><li><a href="#s20">Next</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Task conclusion: dialogue is the first lock</h2>
@@ -62,7 +69,7 @@
 <p>This project starts from -14 LUFS integrated and true peak no higher than -1 dBTP. These are targets, not measurements. Measure the actual complete export and record the tool, version and file; intelligibility outranks hitting a number by flattening the voice.</p>
 <h2 id="s2">Task map: one dialogue sheet, four sound layers</h2>
 <p>The dialogue sheet fixes role, text, emotion and time. Its WAV drives the dialogue track and lip sync; ambience, effects and music follow. Only the completed mix is measured for delivery. The diagram is a workflow, not an audio test.</p>
-<p><img src="../../../assets/diagrams/audio.en.svg" alt="Flow from a dialogue sheet to a dialogue WAV and lip sync, then ambience, effects and music, followed by complete-file loudness measurement, listening checks and stem export." loading="lazy" decoding="async"></p>
+<p><img src="../../../assets/diagrams/audio.en.svg" alt="Flow from a dialogue sheet to a dialogue WAV and lip sync, then ambience, effects and music, followed by complete-file loudness measurement, listening checks and stem export." loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— Dialogue CSV → DX → lip sync; AMB/FX/MX follow → complete-file loudness and phone/headphone QC → master and four stems. Native reference audio stays muted to avoid doubled speech. Loudness values are project targets, not measured results. Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">Native audio or post-production voice?</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Method</th><th>Best for</th><th>Advantage</th><th>Risk</th></tr></thead><tbody><tr><td>Native model audio</td><td>Short lines, ambience, presenters</td><td>Picture and sound are generated together</td><td>Wording may be wrong; edits can require regeneration</td></tr><tr><td>TTS plus lip sync</td><td>Long dialogue, multilingual work, revisions</td><td>Text can be changed independently</td><td>Mouth shape and emotion may feel stiff</td></tr><tr><td>Human recording plus lip sync</td><td>Emotion-led or commercial work</td><td>Most controllable performance</td><td>Needs performer, consent, time and recording space</td></tr><tr><td>No dialogue, sound design only</td><td>Atmosphere and visual brands</td><td>Avoids speech mismatch</td><td>Lower information density; picture must carry the story</td></tr></tbody></table></div>
@@ -154,7 +161,8 @@ Actions: keep / realign and rerender / change picture. Do not call a visual revi
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,12 +58,16 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>剧本记录表 v1：logline + 人物/场景约束 + 5 段节拍 + 16 行镜头草案 + 决策/故障记录。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0（已有文本工具）</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>连续剧宇宙、多线群像、依赖复杂动作或大量后期的故事；首版只做一集一个问题、两个角色、一个场景。</b></div></div>
   <div class="article-meta"><span>短剧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-083.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="960" height="734" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:10vor10-Dreh-bei-Heureka.jpg" target="_blank" rel="noopener">Micha</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY SA 3.0</a> · <a href="https://tvcn.org/photos/#photo-083">图片台账</a><br><span class="media-credit">《10vor10-Dreh-bei-Heureka.jpg》，作者：Micha，来源：Wikimedia Commons，许可：CC BY SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：先交剧本，不先开生成器</a></li><li><a href="#s2">开工门：先判断这个故事能不能在 90 秒内拍</a></li><li><a href="#s3">决策表：写不动时按症状改，不靠硬想</a></li><li><a href="#s4">logline 公式与可拍约束</a></li><li><a href="#s5">完整代入例：把同一个故事填到底</a></li><li><a href="#s6">90 秒五段节拍：每段只改变一次局面</a></li><li><a href="#s7">完整 16 行镜头草案：总时长正好 90 秒</a></li><li><a href="#s8">台词计时表：字数不是唯一标准</a></li><li><a href="#s9">边界：哪些能写，哪些必须先改设计</a></li><li><a href="#s10">交付与版本：让分镜拿到唯一答案</a></li><li><a href="#s11">先决条件</a></li><li><a href="#s12">这一步用什么工具</a></li><li><a href="#s13">操作步骤</a></li><li><a href="#s14">可复制提示词 / 参数</a></li><li><a href="#s15">验收清单</a></li><li><a href="#s16">卡住了怎么查</a></li><li><a href="#s17">时间与成本</a></li><li><a href="#s18">本页口径</a></li><li><a href="#s19">本页下载物</a></li><li><a href="#s20">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：先交剧本，不先开生成器</h2>
 <p>本页的完成态是一份可复用的 <code>script-record</code>：四要素 logline、5 个节拍、16 个连续编号镜头、逐句台词和 90 秒总时长。只要还有&quot;待定&quot;&quot;随便拍&quot;或需要生成时即兴补剧情，就还没完成。</p>
 <p>下面统一使用虚构教学例《收音机的灯》。人物、对白、资产编号和时间均为写作示例，不是客户资料、模型实测或一次生成成功的承诺。先照表代入，再替换成自己的故事。</p>
-<p><img src="../../assets/diagrams/script.zh.svg" alt="剧本任务关系图：四要素 logline 输入五个时间段，五段节拍拆成十六个镜头，再经台词计时与验收后交给分镜。" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/script.zh.svg" alt="剧本任务关系图：四要素 logline 输入五个时间段，五段节拍拆成十六个镜头，再经台词计时与验收后交给分镜。" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 任务关系：logline 决定欲望、阻力和代价；五段节拍决定信息出现顺序；16 行镜头草案把信息变成动作与台词；计时和验收通过后，才把同一份记录交给分镜。图中时长是本任务的分配口径，不是生成效果数据。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s2">开工门：先判断这个故事能不能在 90 秒内拍</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>检查项</th><th>通过证据</th><th>不通过怎么改</th></tr></thead><tbody><tr><td>主角欲望</td><td>能用&quot;想要 + 具体对象&quot;说出</td><td>把&quot;获得幸福&quot;改成&quot;搬家前问出一句话&quot;</td></tr><tr><td>阻力</td><td>另一个人或环境会实际阻挡</td><td>把&quot;心情不好&quot;改成&quot;拒绝回答并按住收音机&quot;</td></tr><tr><td>失败代价</td><td>本集内能看见的失去</td><td>把&quot;毁掉一生&quot;改成&quot;带着误会离开&quot;</td></tr><tr><td>角色与场景</td><td>2 个角色、1 个主场景、1 个核心道具</td><td>删支线；用画外音或插入镜头替代新场景</td></tr><tr><td>结尾问题</td><td>只留一个观众想知道的问题</td><td>删第二反转；答案留到下一集</td></tr><tr><td>计时条件</td><td>能按正常语速朗读并记录停顿</td><td>先删解释性台词，不先压缩动作时间</td></tr></tbody></table></div>
@@ -155,7 +162,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

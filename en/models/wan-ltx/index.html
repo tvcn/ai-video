@@ -5,25 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
-<title>Wan / LTX / Hunyuan: choosing a local model for long shots and 4K · TVCN AI Video</title>
-<meta name="description" content="There is no single local video model that solves everything. Match the model to the shot: fast drafts, social clips, long takes, 4K or a cinematic look.">
+<title>Wan, LTX or Hunyuan: choosing local, long-take and 4K models · TVCN AI Video</title>
+<meta name="description" content="Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="canonical" href="https://ai.tvcn.org/en/models/wan-ltx/">
 <meta property="og:site_name" content="TVCN">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Wan / LTX / Hunyuan: choosing a local model for long shots and 4K · TVCN AI Video">
-<meta property="og:description" content="There is no single local video model that solves everything. Match the model to the shot: fast drafts, social clips, long takes, 4K or a cinematic look.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wan, LTX or Hunyuan: choosing local, long-take and 4K models · TVCN AI Video">
+<meta property="og:description" content="Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.">
 <meta property="og:url" content="https://ai.tvcn.org/en/models/wan-ltx/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wan, LTX or Hunyuan: choosing local, long-take and 4K models","description":"Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.","inLanguage":"en","url":"https://ai.tvcn.org/en/models/wan-ltx/","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/models/wan-ltx/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css">
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -36,22 +39,92 @@
     <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
     <div class="v5-actions">
       <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
-      <a class="v5-pill-btn lang-btn" href="https://ai.tvcn.org/models/wan-ltx/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <a class="v5-pill-btn lang-btn" href="../../../models/wan-ltx/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
     </div>
   </div>
 </header>
 <main id="main" tabindex="-1">
-<div class="v5-wrap v5-prose">
-<p class="v5-eyebrow">AI VIDEO · ENGLISH OVERVIEW</p>
-<h1>🧠 Wan / LTX / Hunyuan: choosing a local model for long shots and 4K</h1>
-<p class="v5-hero-deck">There is no single local video model that solves everything. Match the model to the shot: fast drafts, social clips, long takes, 4K or a cinematic look.</p>
-<div class="v5-note" style="margin-top:16px"><strong>Note:</strong> this topic has a full in-depth guide in Chinese. This English overview gives the key takeaways, links to the related English guides, and points to the complete Chinese page.</div>
-<ul><li><strong>Wan 2.2 5B</strong> — a friendly entry point for local experiments and short drafts on consumer hardware.</li><li><strong>Wan 2.2 14B</strong> — stronger quality for social-media clips when you have the VRAM and time.</li><li><strong>Wan 3.0 (cloud)</strong> — use cloud generation when you need 30-second continuity without local hardware limits.</li><li><strong>LTX-2.5</strong> — a practical choice for 4K output and longer shots with tighter temporal consistency.</li><li><strong>Hunyuan 1.5</strong> — aimed at a more cinematic local look; budget time for iteration and upscaling.</li><li>Decide by deliverable first: shot length → resolution → hardware → model, not the other way around.</li></ul>
-<div class="v5-row" style="margin-top:16px">
-  <a class="v5-btn v5-btn-primary" href="../../../models/wan-ltx/">中文完整指南：Wan / LTX / Hunyuan：本地、长镜头、4K 怎么选 →</a>
-  <a class="v5-btn" href="https://ai.tvcn.org/en/models/">All AI models →</a><a class="v5-btn" href="https://ai.tvcn.org/en/fix/">Fixes &amp; delivery →</a><a class="v5-btn" href="https://ai.tvcn.org/en/tools/auto-edit/">AI auto-editing →</a>
-  <a class="v5-btn v5-btn-ghost" href="../../">← AI Video English home</a>
+<div class="v5-wrap v5-prose v5-ai-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../">← AI Video</a>
+  <span class="v5-tag">专业进阶</span>
+  <span class="v5-small v5-muted">Models · ~10 min read</span>
+</div>
+<header class="article-hero">
+  <p class="eyebrow">Tools &amp; models / Model deep dive</p>
+  <h1>Wan, LTX or Hunyuan: choosing local, long-take and 4K models</h1>
+  <p class="article-deck">Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>One local 5s sample + VRAM, runtime and parameter log + a selection verdict.</b></div><div class="v5-ai-task-item"><span>Time</span><b>4–8 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>electricity</b></div><div class="v5-ai-task-item"><span>Level</span><b>Advanced</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Anyone without a 16GB GPU; start on cloud instead of forcing 14B to run.</b></div></div>
+  <div class="article-meta"><span>Models</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
+</header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-076.jpg" alt="Cameras &amp; optics: documentary photograph (not AI-generated)." width="1100" height="733" loading="lazy" decoding="async">
+  <figcaption>Cameras &amp; optics: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Yashica_FX-3_Blue.jpg" target="_blank" rel="noopener">Luis Alfredo Romero</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-076">photo ledger</a><br><span class="media-credit">&quot;Yashica FX-3 Blue.jpg&quot; by Luis Alfredo Romero, via Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Three local tiers: 5B, 14B and LTX 22B</a></li><li><a href="#s2">Settings for Wan 2.2 5B</a></li><li><a href="#s3">Settings for Wan 2.2 14B</a></li><li><a href="#s4">LTX-2.5: the price of 4K and 20 seconds</a></li><li><a href="#s5">Hunyuan 1.5: local cinematic look, no audio</a></li><li><a href="#s6">Local is not free: log real speed</a></li><li><a href="#s7">Prerequisites</a></li><li><a href="#s8">Tools for this step</a></li><li><a href="#s9">Models for this step</a></li><li><a href="#s10">Steps</a></li><li><a href="#s11">Copy-ready prompt and parameters</a></li><li><a href="#s12">Acceptance checklist</a></li><li><a href="#s13">Fix table</a></li><li><a href="#s14">Time and cost</a></li><li><a href="#s15">Page scope</a></li><li><a href="#s16">Downloads</a></li><li><a href="#s17">Next</a></li><li><a href="#s18">Common failures and misconceptions</a></li><li><a href="#s19">Worked example</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="s1">Three local tiers: 5B, 14B and LTX 22B</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Model</th><th>VRAM</th><th>Length / resolution</th><th>Good for</th><th>Avoid</th></tr></thead><tbody><tr><td>Wan 2.2 5B</td><td>8GB with offload, 16GB comfortable</td><td>from 5s, 480/720</td><td>Learning, batch experiments</td><td>Final commercial picture</td></tr><tr><td>Wan 2.2 14B</td><td>16–24GB</td><td>from 5s, 480/720, 1080 upscale</td><td>Local social video, private work</td><td>4K</td></tr><tr><td>Hunyuan 1.5</td><td>from 14GB, 24GB comfortable</td><td>5–10s, 480/720, 1080 upscale</td><td>Local cinematic look, 8.3B</td><td>Dialogue, 4K</td></tr><tr><td>LTX-2.5</td><td>24GB+ quantised</td><td>20s at 1080, 10s at 4K</td><td>4K, long takes, experiments</td><td>First model for beginners</td></tr><tr><td>Wan 3.0 (cloud)</td><td>none</td><td>up to 30s, 1080p</td><td>30s and long takes</td><td>Batch work that needs a stable API</td></tr></tbody></table></div>
+<h2 id="s2">Settings for Wan 2.2 5B</h2>
+<p>Start at 480p, 5s, batch 1, with the official template's default sampling steps — do not fiddle yet. Move to 720p once it runs. The value of 5B is being fast enough to iterate, not commercial-grade picture quality.</p>
+<p>On an 8GB card, enable offload or low-VRAM mode. If you hit OOM, drop to 480p or shorten the clip.</p>
+<h2 id="s3">Settings for Wan 2.2 14B</h2>
+<p>With 16GB use FP8 or quantised weights; 24GB is more comfortable. 14B handles motion and structure better than 5B but runs slower. Draft at 480p, pick the take, then rerender at 720p. Never batch 1080p straight out of 14B.</p>
+<h2 id="s4">LTX-2.5: the price of 4K and 20 seconds</h2>
+<p>LTX-2.5 22B reaches 20s at 1080p and 10s at 4K, with audio, but it is heavy on hardware and quantisation costs quality. It is not a first model; it is the upgrade for people who already run 5B or 14B and now need 4K or long takes.</p>
+<p>Verify with 5s at 1080p first, then 10s at 4K; log peak VRAM, runtime and compression artefacts.</p>
+<h2 id="s5">Hunyuan 1.5: local cinematic look, no audio</h2>
+<p>8.3B, from 14GB, 5–10s, 480/720, 1080 via upscaling; no native audio. Good for empty shots, mood and private local work; not for dialogue or talking heads.</p>
+<h2 id="s6">Local is not free: log real speed</h2>
+<p>The same model can differ several-fold across GPUs. A page must state its test configuration instead of saying &quot;fast&quot;. Record GPU, VRAM, system RAM, resolution, duration, steps, runtime and peak VRAM.</p>
+<h2 id="s7">Prerequisites</h2>
+<ul><li>ComfyUI already rendering a 5-second clip (P21).</li><li>A 16GB or 24GB GPU; 32–64GB system RAM.</li><li>At least 100GB of SSD space; model files are large.</li><li>Patience for local speed: the same model can differ several-fold between a 4060, 4090 and 5090.</li></ul>
+<h2 id="s8">Tools for this step</h2>
+<ul><li><strong>ComfyUI</strong> (local) — local image and video workflows, batch, private. Price: free and open source; limits: needs a GPU, models and nodes, painful first week. <a href="../../../en/tools/#tool-tool.comfyui">Tool card</a></li></ul>
+<h2 id="s9">Models for this step</h2>
+<ul><li><strong>Wan 2.2 5B</strong> (local ComfyUI) — zero-cost entry, batch experiments. From 5s; 480/720; no audio; image-to-video and text-to-video. <a href="../../../en/models/#model.wan22-5b">Model card</a> free</li><li><strong>Wan 2.2 14B</strong> (local ComfyUI) — strong local quality, private. From 5s; 480/720 with 1080 upscale; no audio; image-to-video and text-to-video, strong control. <a href="../../../en/models/#model.wan22-14b">Model card</a> free</li><li><strong>Wan 3.0</strong> (cloud) — 30s, long takes, multimodal. Up to 30s; 1080p; audio yes; multimodal references. <a href="../../../en/models/#model.wan30">Model card</a> see official or channel page</li><li><strong>LTX-2.5</strong> (cloud + local) — 4K, long takes, multi-shot, local. Length 20s at 1080p or 10s at 4K; 720/1080/1440/4K at 24–50fps; audio yes; multi-keyframes, multi-input, LoRA. <a href="../../../en/models/#model.ltx25">Model card</a> API $0.04–0.16/s</li><li><strong>HunyuanVideo 1.5</strong> (local ComfyUI) — local cinematic look, lightweight 8.3B. 5–10s; 480/720 with 1080 upscale; no audio; text-to-video and image-to-video. <a href="../../../en/models/#model.hunyuan15">Model card</a> free</li></ul>
+<h2 id="s10">Steps</h2>
+<ol><li>Confirm ComfyUI already renders Wan 2.2 5B for 5 seconds.</li><li>Run the same prompt at 480p for 5s; log runtime and VRAM.</li><li>Move to 720p for 5s; compare quality and time.</li><li>With 16GB+, download quantised 14B and run the same prompt at 480p and 720p.</li><li>With 24GB+, try Hunyuan 1.5 for 5s.</li><li>With 24GB+, try LTX-2.5 at 5s 1080p and 10s 4K (quantised).</li><li>Log model, parameters, runtime, VRAM and failures for every take.</li><li>Decide the three tiers: daily driver, final-quality option, experiment.</li><li>Write the verdict into the model card with a date.</li></ol>
+<h2 id="s11">Copy-ready prompt and parameters</h2>
+<p><strong>Same-prompt local benchmark</strong></p>
+<pre class="v5-code"><code class="language-text">A quiet interior, wooden table by the window, a cup of hot water with slow rising steam.
+Camera: locked medium shot, slight handheld sway.
+Light: soft window light from the right, realistic texture.
+Duration: 5 seconds, 16:9, 24fps.
+Negative: no people, no text, no rolling horizon, no overexposure, no plastic look.</code></pre>
+<p><strong>Local parameter log</strong></p>
+<pre class="v5-code"><code class="language-text">GPU: ____ / VRAM: ____ / RAM: ____
+Model: Wan 5B / 14B / Hunyuan 1.5 / LTX-2.5
+Resolution: 480/720/1080/4K; duration: 5/10/20s
+Quantisation: FP16/FP8/int8; steps: ____; seed: ____
+Runtime: ____ seconds; peak VRAM: ____ GB
+Result: usable / rejected / failure type: ____</code></pre>
+<h2 id="s12">Acceptance checklist</h2>
+<ul><li>A 16GB user knows they can run 5B and quantised 14B, not batch 4K.</li><li>A 24GB user knows they can run H3 at 768p and quantised LTX, not H3 at 2K.</li><li>Every sample has its test configuration, runtime and VRAM.</li><li>5B is not oversold as commercial quality.</li><li>Local is not counted as zero cost.</li><li>You know Hunyuan 1.5 has no native audio.</li></ul>
+<h2 id="s13">Fix table</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Cause</th><th>First fix</th><th>Second fix</th></tr></thead><tbody><tr><td>OOM</td><td>Resolution or model too large</td><td>Drop to 480p, 5B or quantised</td><td>Close other GPU apps</td></tr><tr><td>Generation too slow</td><td>14B, high steps, CPU offload</td><td>Lower steps and resolution</td><td>Switch to 5B</td></tr><tr><td>Flicker</td><td>Long take or high motion</td><td>Split into 3–5 seconds</td><td>Reduce motion</td></tr><tr><td>1080p looks soft</td><td>Local upscale</td><td>Use Topaz or an upscaler</td><td>Cloud 1080p</td></tr><tr><td>LTX will not run</td><td>22B exceeds VRAM</td><td>Quantise and lower resolution</td><td>Return to 14B or cloud</td></tr></tbody></table></div>
+<h2 id="s14">Time and cost</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Range</th><th>Note</th></tr></thead><tbody><tr><td>Wan 5B</td><td>$0 + electricity</td><td>8GB with offload</td></tr><tr><td>Wan 14B</td><td>$0 + electricity</td><td>16–24GB</td></tr><tr><td>Hunyuan 1.5</td><td>$0 + electricity</td><td>from 14GB</td></tr><tr><td>LTX-2.5</td><td>$0 + electricity</td><td>24GB+ quantised</td></tr></tbody></table></div>
+<h2 id="s15">Page scope</h2>
+<ul><li>Versions and dates: tool and model parameters were checked against official public pages and cards on 2026-11-26; prices, quotas, queues and regional availability change, so check the official page before you run.</li><li>Licensing: commercial terms for tools and models follow the official pages; labels such as &quot;free / open / official&quot; are search tags, not a licence conclusion.</li><li>Reproducibility: steps, prompts, parameters and checklists can be reproduced; platform queues, model versions and account quotas cannot, so retest against the fix table.</li><li>Media labels: live-action samples are marked &quot;not AI-generated&quot;; official screenshots are marked &quot;official public page&quot;; unlabelled images are illustrative, not outputs from this page.</li></ul>
+<h2 id="s16">Downloads</h2>
+<ul><li><a href="../../../assets/templates/en/comfyui-setup.md">ComfyUI setup log.md</a> — local test configuration</li><li><a href="../../../assets/templates/en/model-test-card.md">Model test card.md</a> — same-prompt record</li></ul>
+<h2 id="s17">Next</h2>
+<p>Once local runs smoothly, go to <a href="../../../en/drama/shots/">/en/drama/shots/</a> for short drama, or <a href="../../../en/tools/auto-edit/">/en/tools/auto-edit/</a> for rough cutting.</p>
+<p><strong>Related reading</strong></p>
+<ul><li><a href="../../../en/tools/comfyui/">ComfyUI →</a></li><li><a href="../../../en/models/h3/">H3 →</a></li><li><a href="../../../en/models/">Model matrix →</a></li><li><a href="../../../en/start/budget/">Budget →</a></li></ul>
+<h2 id="s18">Common failures and misconceptions</h2>
+<p>A common misconception is reading the longest duration and highest resolution as reliable output; failures cluster around fast hands, whip pans and long dialogue. Test short shots locally and avoid judging from one demo clip.</p>
+<h2 id="s19">Worked example</h2>
+<p>For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.</p>
+<p><strong>Sources</strong> (prices and availability follow official pages.)</p>
+<ul><li><a href="https://docs.comfy.org/zh/tutorials/video/wan/wan2_2" target="_blank" rel="noopener">ComfyUI Wan 2.2</a></li><li><a href="https://ltx.io/model/ltx-2" target="_blank" rel="noopener">LTX-2</a></li><li><a href="https://hunyuan.tencent.com/video/en?tabIndex=0" target="_blank" rel="noopener">HunyuanVideo 1.5</a></li></ul>
+</article>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/models/en/wan-ltx.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../">AI Video home →</a>
 </div>
 </div>
 </main>
@@ -72,7 +145,8 @@
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

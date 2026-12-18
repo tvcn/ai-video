@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>18 clips + a comparison table + cost per usable second.</b></div><div class="v5-ai-task-item"><span>Time</span><b>3–5 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥80–250</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You only watched a demo and want to commit to an annual plan.</b></div></div>
   <div class="article-meta"><span>Models</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Capability table</a></li><li><a href="#s2">Three-shot test</a></li><li><a href="#s3">30s is not magic</a></li><li><a href="#s4">Mix models per drama</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-077.jpg" alt="Cameras &amp; optics: documentary photograph (not AI-generated)." width="1100" height="741" loading="lazy" decoding="async">
+  <figcaption>Cameras &amp; optics: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Rob_Rombout_filming_Amsterdam_via_Amsterdam%2C_Spitsbergen_(2).jpg" target="_blank" rel="noopener">Member of the film crew; rights held by Rob Rombout</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-077">photo ledger</a><br><span class="media-credit">&quot;Rob Rombout filming Amsterdam via Amsterdam, Spitsbergen (2).jpg&quot; by Member of the film crew; rights held by Rob Rombout, via Wikimedia Commons, CC BY SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Capability table</a></li><li><a href="#s2">Three-shot test</a></li><li><a href="#s3">30s is not magic</a></li><li><a href="#s4">Mix models per drama</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li><li><a href="#s14">Common failures and misconceptions</a></li><li><a href="#s15">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Capability table</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Seedance 2.5</th><th>Kling 4.0</th></tr></thead><tbody><tr><td>Length</td><td>4–30s</td><td>3–30s; 4K mode 3–15s</td></tr><tr><td>Resolution</td><td>480/720/1080; some 4K</td><td>720/1080; 4K mode</td></tr><tr><td>Native audio</td><td>Yes</td><td>Yes</td></tr><tr><td>References</td><td>30 images + 10 videos + 10 audio</td><td>10 images + 5 videos + 7 subjects</td></tr><tr><td>Strength</td><td>30s, many refs, editable</td><td>Action, body, lip, 4K mode</td></tr><tr><td>Weakness</td><td>4K cost, channel variance</td><td>Credits, region, 4K mode</td></tr></tbody></table></div>
@@ -89,6 +96,10 @@ Realistic, low saturation, no text/logo. 3 attempts each.</code></pre>
 <p>Read the model matrix at <a href="../../../en/models/">/en/models/</a> for local/4K, or <a href="../../../en/drama/">/en/drama/</a> to apply per shot.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../../en/models/">Model matrix →</a></li><li><a href="../../../en/models/h3/">H3 →</a></li><li><a href="../../../en/drama/">Drama →</a></li></ul>
+<h2 id="s14">Common failures and misconceptions</h2>
+<p>A common misconception is reading the longest duration and highest resolution as reliable output; failures cluster around fast hands, whip pans and long dialogue. Test short shots locally and avoid judging from one demo clip.</p>
+<h2 id="s15">Worked example</h2>
+<p>For example, test one 5-second clip with the same 1 character reference image and 1 audio track: generate 2 times, record success rate and cost per usable clip; if only 1 of 2 works, budget 2x retries before extending to 10 seconds.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance</a></li><li><a href="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/" target="_blank" rel="noopener">Kling API</a></li></ul>
 </article>
@@ -116,7 +127,8 @@ Realistic, low saturation, no text/logo. 3 attempts each.</code></pre>
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

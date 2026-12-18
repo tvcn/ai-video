@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>6 项授权检查单 + 1 份素材来源与许可清单。</b></div><div class="v5-ai-task-item"><span>时间</span><b>20–40 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0–200/月（套餐核对）</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>涉及真实新闻事件、医疗功效或金融承诺的内容，需要法务单独审核，不能只靠本页。</b></div></div>
   <div class="article-meta"><span>开始与路线</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">6 项检查按发布顺序排</a></li><li><a href="#s2">三个最容易漏的边界</a></li><li><a href="#s3">不确定时怎么处理</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-007.jpg" alt="布光与摄影棚：真实记录照片（非 AI 生成）。" width="1100" height="733" loading="lazy" decoding="async">
+  <figcaption>布光与摄影棚：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Moscow%2C_film_crew_in_Kadashi_-_08.jpg" target="_blank" rel="noopener">Retired electrician</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-007">图片台账</a><br><span class="media-credit">《Moscow, film crew in Kadashi - 08.jpg》，作者：Retired electrician，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">6 项检查按发布顺序排</a></li><li><a href="#s2">三个最容易漏的边界</a></li><li><a href="#s3">不确定时怎么处理</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li><li><a href="#s14">常见失败与误读</a></li><li><a href="#s15">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">6 项检查按发布顺序排</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>检查项</th><th>看什么</th><th>常见坑</th><th>留什么证据</th></tr></thead><tbody><tr><td>账号套餐</td><td>是否含商用授权或水印去除</td><td>免费档仅限个人使用</td><td>套餐页与账单截图</td></tr><tr><td>模型条款</td><td>生成内容权属与限制</td><td>模型禁止某些人物/品牌</td><td>模型官方条款链接</td></tr><tr><td>参考素材</td><td>图片/视频/字体/音乐许可</td><td>网上搜图不等于可商用</td><td>原始链接与许可名称</td></tr><tr><td>声音与配音</td><td>TTS 商用条款或真人授权</td><td>克隆未经同意的声音</td><td>授权书或订阅条款</td></tr><tr><td>肖像与品牌</td><td>可识别人、商标、校徽、门牌</td><td>路人正脸或品牌特写</td><td>打码或移除记录</td></tr><tr><td>平台规则</td><td>AI 标注、医疗/金融/广告词限制</td><td>未标 AI 生成被限流</td><td>发布页勾选截图</td></tr></tbody></table></div>
@@ -86,6 +93,10 @@
 <p>确认授权后，去 /deliver/export/ 做导出规格检查，或去 /fix/ 处理画面问题。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../deliver/export/">导出与 QC →</a></li><li><a href="../../fix/">修复症状库 →</a></li><li><a href="../../start/budget/">硬件与预算 →</a></li></ul>
+<h2 id="s14">常见失败与误读</h2>
+<p>常见失败是 Brief 没写清交付比例和截止日、素材授权缺口在发布前才暴露；误读是把口头同意当成可商用授权。避免先做后补流程，开工前核对清单。</p>
+<h2 id="s15">具体算例</h2>
+<p>例如接一条 15 秒品牌短片：Brief 写清 1 个核心卖点、3 个必拍镜头、2 个交付比例和 1 个截止日期；授权表核对 6 项（素材、字体、音乐、肖像、场地、商标）后再发布。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://dev.runwayml.com/" target="_blank" rel="noopener">Runway official</a></li><li><a href="https://elevenlabs.io/" target="_blank" rel="noopener">ElevenLabs</a></li></ul>
 </article>
@@ -113,7 +124,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

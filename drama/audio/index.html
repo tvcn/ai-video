@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>对白轨 + 口型镜头 + 环境声/音效 + -14 LUFS 混音。</b></div><div class="v5-ai-task-item"><span>时间</span><b>2–4 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥30–150</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想用未授权声音克隆/明星配音的人；不做。</b></div></div>
   <div class="article-meta"><span>短剧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-001.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="1100" height="778" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:%22%D0%91%D0%B5%D0%B7%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D1%8C%22_%D0%B7%D0%B9%D0%BE%D0%BC%D0%BA%D0%B8_3.jpg" target="_blank" rel="noopener">Arkadiy 1978</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-001">图片台账</a><br><span class="media-credit">《&quot;Безвихідь&quot; зйомки 3.jpg》，作者：Arkadiy 1978，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：对白先锁定，其他声音才可混合</a></li><li><a href="#s2">任务关系图：台词如何穿过四条声音轨</a></li><li><a href="#s3">原生音频 vs 后期配音</a></li><li><a href="#s4">口型工具怎么选</a></li><li><a href="#s5">声音四层：对白、环境、动作、音乐</a></li><li><a href="#s6">分轨时间线：先对白，后三层声音</a></li><li><a href="#s7">响度边界：目标、测量与处置</a></li><li><a href="#s8">决策表：声音问题先处理哪一层</a></li><li><a href="#s9">完整代入例：S02 对白到分轨（填表示例）</a></li><li><a href="#s10">边界：声音处理不能替代镜头设计</a></li><li><a href="#s11">授权与标注</a></li><li><a href="#s12">先决条件</a></li><li><a href="#s13">这一步用什么工具</a></li><li><a href="#s14">操作步骤</a></li><li><a href="#s15">可复制提示词 / 参数</a></li><li><a href="#s16">验收清单</a></li><li><a href="#s17">卡住了怎么查</a></li><li><a href="#s18">时间与成本</a></li><li><a href="#s19">本页口径</a></li><li><a href="#s20">本页下载物</a></li><li><a href="#s21">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：对白先锁定，其他声音才可混合</h2>
@@ -62,7 +69,7 @@
 <p>交付目标由项目规格定义：本页采用社媒常见起点 -14 LUFS integrated、true peak 不高于 -1 dBTP；必须用实际导出文件测量并记录，不能把目标值写成实测值。对白清晰优先于整片响度。</p>
 <h2 id="s2">任务关系图：台词如何穿过四条声音轨</h2>
 <p>台词 CSV 先锁定角色、文本、情绪与时间；配音 WAV 进入对白轨并驱动口型，环境/动作/音乐轨随后叠加。响度只测最终混音，导出分轨保留修改能力。下图是工作流示意，不是音频实测。</p>
-<p><img src="../../assets/diagrams/audio.zh.svg" alt="台词表进入配音对白轨并驱动口型，环境动作音乐轨依次叠加，经响度和手机外放验收后导出成片与分轨的流程图" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/audio.zh.svg" alt="台词表进入配音对白轨并驱动口型，环境动作音乐轨依次叠加，经响度和手机外放验收后导出成片与分轨的流程图" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 台词 CSV→配音/对白轨→口型；环境/动作/音乐随后叠加→响度与手机外放 QC→成片及分轨。TVCN 原创示意图，非实测输出。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">原生音频 vs 后期配音</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>方式</th><th>适合</th><th>优点</th><th>风险</th></tr></thead><tbody><tr><td>模型原生音频（H3/Seedance/Kling/Veo/LTX）</td><td>短句、环境声、口播</td><td>音画同出，省一步</td><td>台词可能不准，改词要重生成</td></tr><tr><td>TTS + 口型</td><td>长对白、多语言、改词</td><td>可改词，成本低</td><td>口型/情绪可能僵</td></tr><tr><td>真人录音 + 口型</td><td>商业片、情绪重</td><td>最自然</td><td>需要演员/授权/时间</td></tr><tr><td>无对白 + 音效</td><td>氛围/品牌</td><td>最稳</td><td>信息量低，靠画面</td></tr></tbody></table></div>
@@ -155,7 +162,8 @@ S06 | 男主 | &amp;quot;知道又怎样。&amp;quot; | 冷淡 | 正常 | 2.5s
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

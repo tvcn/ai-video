@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>Three hook scripts plus one eight-shot opening storyboard.</b></div><div class="v5-ai-task-item"><span>Time</span><b>40–60 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>30–120 CNY for generation tests</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Brand mood films or slow documentary shorts do not need conflict in the first three seconds; do not force this recipe.</b></div></div>
   <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Three hook types that work</a></li><li><a href="#s2">Shot budget for the first eight seconds</a></li><li><a href="#s3">Do not open with these</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-003.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="889" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:1960_Ray_Culley_in_front_of_35mm_Mitchell_camera_1.png" target="_blank" rel="noopener">75Portlewes</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-003">photo ledger</a><br><span class="media-credit">&quot;1960 Ray Culley in front of 35mm Mitchell camera 1.png&quot; by 75Portlewes, via Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Three hook types that work</a></li><li><a href="#s2">Shot budget for the first eight seconds</a></li><li><a href="#s3">Do not open with these</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Next</a></li><li><a href="#s12">Common failures and misconceptions</a></li><li><a href="#s13">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Three hook types that work</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Hook</th><th>Picture</th><th>Risk</th><th>Fit</th></tr></thead><tbody><tr><td>Visible conflict</td><td>Shove, dropped object or blocked door on screen</td><td>Dangerous action may be restricted</td><td>Family or workplace conflict</td></tr><tr><td>Odd action</td><td>Hero does something out of place, e.g. washing dishes in a gown</td><td>Premise may confuse</td><td>Comedy and reversals</td></tr><tr><td>Costly line</td><td>First line names money, deadline or loss</td><td>Line too long to finish</td><td>Suspense and emotion</td></tr></tbody></table></div>
@@ -82,6 +89,10 @@
 <p>Once the hook works, finish the 16-shot board at /en/drama/storyboard/ or lock characters at /en/drama/character/.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../../en/drama/storyboard/">Storyboard →</a></li><li><a href="../../../en/drama/character/">Character consistency →</a></li><li><a href="../../../en/drama/shots/">Shot generation →</a></li></ul>
+<h2 id="s12">Common failures and misconceptions</h2>
+<p>The common failure is character and screen-direction drift by shot 2; the misconception is treating one good generated shot as a usable scene. Return to the reference images and shot plan rather than hiding continuity errors with more rerolls.</p>
+<h2 id="s13">Worked example</h2>
+<p>For example, build a 15-second vertical drama opening as 4 beats: conflict action at 0–3s, reaction shot at 4s, reversal at 8s, and a 4-second hook at the end; generate 2 candidate versions, polish only 1, and log the attempts and time per version.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://klingai.kuaishou.com/" target="_blank" rel="noopener">Kling official</a></li><li><a href="https://www.minimax.io/" target="_blank" rel="noopener">MiniMax</a></li></ul>
 </article>
@@ -109,7 +120,8 @@
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

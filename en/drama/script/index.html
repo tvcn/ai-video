@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,12 +58,16 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>script-record v1: logline, fixed facts, cast and prop limits, five beats, sixteen shot rows, decisions and fault log.</b></div><div class="v5-ai-task-item"><span>Time</span><b>1–2 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0 with an existing text tool</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>A series universe, ensemble drama, complex stunt work or a story that needs extensive post-production. The first episode should answer one problem with two characters in one main location.</b></div></div>
   <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-092.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="960" height="1450" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:2000-09-20_dharma_movies_patiala.jpg" target="_blank" rel="noopener">Kamaljit karra</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-092">photo ledger</a><br><span class="media-credit">&quot;2000-09-20 dharma movies patiala.jpg&quot; by Kamaljit karra, via Wikimedia Commons, CC BY SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Task conclusion: approve the script before opening a generator</a></li><li><a href="#s2">Start gate: can this story be filmed in 90 seconds?</a></li><li><a href="#s3">Decision table: revise the symptom, not your enthusiasm</a></li><li><a href="#s4">The logline formula and playable constraints</a></li><li><a href="#s5">Complete worked example: The Radio Light</a></li><li><a href="#s6">Five beats: each section changes the situation once</a></li><li><a href="#s7">Complete sixteen-row draft: exactly 90 seconds</a></li><li><a href="#s8">Dialogue timing: words are an estimate, not proof</a></li><li><a href="#s9">Boundaries: write it, redesign it or move it to post</a></li><li><a href="#s10">Delivery rules: one source of truth for storyboarding</a></li><li><a href="#s11">Prerequisites</a></li><li><a href="#s12">Steps</a></li><li><a href="#s13">Copy-ready prompts / settings</a></li><li><a href="#s14">Checks</a></li><li><a href="#s15">Troubleshooting</a></li><li><a href="#s16">Time and cost</a></li><li><a href="#s17">Page basis</a></li><li><a href="#s18">Downloads</a></li><li><a href="#s19">Next</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Task conclusion: approve the script before opening a generator</h2>
 <p>The deliverable is a reusable <code>script-record</code>: a four-part logline, no more than five fixed facts, five timed beats, sixteen continuously numbered shots, exact dialogue and a total duration of 90 seconds. If a row still says author decision required, improvise or decide later, the script is not ready.</p>
 <p>The worked example below is the fictional teaching story &quot;The Radio Light.&quot; Its characters, dialogue, IDs and timings illustrate a method; they are not client material, model test results or a promise that one generation will succeed.</p>
-<p><img src="../../../assets/diagrams/script.en.svg" alt="Flowchart from a four-part logline through five timed beats and sixteen shot rows to dialogue timing, acceptance and storyboard handoff." loading="lazy" decoding="async"></p>
+<p><img src="../../../assets/diagrams/script.en.svg" alt="Flowchart from a four-part logline through five timed beats and sixteen shot rows to dialogue timing, acceptance and storyboard handoff." loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— The logline controls cause and consequence; beats control the order of information; shot rows turn information into visible action and dialogue. Timing and acceptance must pass before the same record goes to storyboarding. Times are task allocations, not generation measurements. Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s2">Start gate: can this story be filmed in 90 seconds?</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Check</th><th>Passing evidence</th><th>Revise when it fails</th></tr></thead><tbody><tr><td>Protagonist's want</td><td>A specific verb and object: ask one question before moving day</td><td>Replace an abstract goal such as find happiness with a visible request</td></tr><tr><td>Opposition</td><td>Another person or the environment actually blocks the want</td><td>Replace feeling upset with refusing to answer and hiding the letter</td></tr><tr><td>Cost of failure</td><td>A loss the audience can see in this episode</td><td>Replace lifelong ruin with leaving with the same misunderstanding</td></tr><tr><td>Cast and place</td><td>Two characters, one main room, one core prop</td><td>Cut side plots; use off-screen sound or inserts instead of new locations</td></tr><tr><td>Final question</td><td>Exactly one question remains</td><td>Remove the second twist; answer it in the next episode</td></tr><tr><td>Timing test</td><td>A normal read-aloud leaves room for action and silence</td><td>Cut explanatory lines before compressing every action</td></tr></tbody></table></div>
@@ -153,7 +160,8 @@ Preserve the relationship-changing purpose of each line. Delete what the picture
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

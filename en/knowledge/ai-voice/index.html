@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>A 90-second WAV voice-over, a pronunciation sheet and a rights record.</b></div><div class="v5-ai-task-item"><span>Time</span><b>40–70 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>0–100 CNY</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Celebrity impressions, dialect acting or live agent voice need human talent or dedicated dialogue stacks.</b></div></div>
   <div class="article-meta"><span>Knowledge</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Choosing among three voice options</a></li><li><a href="#s2">Robot sound is usually a script problem</a></li><li><a href="#s3">Four places to listen before delivery</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-001.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="778" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:%22%D0%91%D0%B5%D0%B7%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D1%8C%22_%D0%B7%D0%B9%D0%BE%D0%BC%D0%BA%D0%B8_3.jpg" target="_blank" rel="noopener">Arkadiy 1978</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-001">photo ledger</a><br><span class="media-credit">&quot;&quot;Безвихідь&quot; зйомки 3.jpg&quot; by Arkadiy 1978, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Choosing among three voice options</a></li><li><a href="#s2">Robot sound is usually a script problem</a></li><li><a href="#s3">Four places to listen before delivery</a></li><li><a href="#s4">Prerequisites</a></li><li><a href="#s5">Steps</a></li><li><a href="#s6">Copy-ready prompts / settings</a></li><li><a href="#s7">Checks</a></li><li><a href="#s8">Troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Page basis</a></li><li><a href="#s11">Next</a></li><li><a href="#s12">Common failures and misconceptions</a></li><li><a href="#s13">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Choosing among three voice options</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Option</th><th>Good for</th><th>Check</th><th>Never use for</th></tr></thead><tbody><tr><td>Stock TTS</td><td>Explainers, tutorials, fast voice-over</td><td>Commercial terms and quota</td><td>Brand films needing a personal voice</td></tr><tr><td>Licensed voice library</td><td>Ads and product films</td><td>Voice origin and licence scope</td><td>Imitating real celebrities</td></tr><tr><td>Human voice clone</td><td>Fixed-show narration</td><td>Written consent and term</td><td>Public figures without consent</td></tr></tbody></table></div>
@@ -82,6 +89,10 @@
 <p>After voice-over, add lip sync and ambience at /en/drama/audio/ or check exports at /en/deliver/export/.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../../en/drama/audio/">Voice and lip sync →</a></li><li><a href="../../../en/short/talking-head/">Talking head →</a></li><li><a href="../../../en/deliver/export/">Export &amp; QC →</a></li></ul>
+<h2 id="s12">Common failures and misconceptions</h2>
+<p>Common failures are misheard names, dropped numbers and shifted subtitle timing; the misconception is that natural voice means accurate content. Do not skip human review or treat automatic output as final.</p>
+<h2 id="s13">Worked example</h2>
+<p>For example, take a 60-second voiceover of about 150 words: after automatic subtitles, check 5 items (names, numbers, homophones, line breaks, timing) and budget 2 minutes of review per 1 minute of audio before exporting 1 subtitled version.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://elevenlabs.io/" target="_blank" rel="noopener">ElevenLabs</a></li><li><a href="https://www.heygen.com/" target="_blank" rel="noopener">HeyGen</a></li></ul>
 </article>
@@ -109,7 +120,8 @@
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

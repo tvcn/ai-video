@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-17",
-  "total": 75,
+  "total": 82,
   "items": [
     {
       "title": "关于与编辑标准",
@@ -1125,6 +1125,111 @@
         "workflow",
         "beginner",
         "workflow-team-review"
+      ]
+    },
+    {
+      "title": "Brand / mood film: empty shots, B-roll and one unified grade",
+      "summary": "No dialogue, no people — just 5–8 empty shots and one music track. It looks like the easiest format, yet it depends entirely on unity: colour, camera movement, texture and rhythm. Miss one and it becomes a stock-footage collage.",
+      "basePath": "/en/brand/",
+      "url": "https://ai.tvcn.org/en/brand/",
+      "lang": "en",
+      "section": "brand",
+      "sectionName": "Brand & Commercial",
+      "slug": "brand",
+      "tags": [
+        "brand",
+        "advanced",
+        "brand"
+      ]
+    },
+    {
+      "title": "Tutorial / explainer: screen capture + AI inserts + voice-over",
+      "summary": "An explainer is led by information, not by beauty shots. Screen capture keeps it accurate; AI only provides inserts and metaphors; voice-over and captions keep it clear.",
+      "basePath": "/en/explainer/",
+      "url": "https://ai.tvcn.org/en/explainer/",
+      "lang": "en",
+      "section": "explainer",
+      "sectionName": "Explainer & Tutorial",
+      "slug": "explainer",
+      "tags": [
+        "explainer",
+        "beginner",
+        "explainer"
+      ]
+    },
+    {
+      "title": "Music video / concept piece: beats, style and transitions",
+      "summary": "A music video is not 'a song slapped onto footage' — the picture follows the beat. Build a beat map first, then 4–8 shots; every cut needs a musical reason.",
+      "basePath": "/en/music-video/",
+      "url": "https://ai.tvcn.org/en/music-video/",
+      "lang": "en",
+      "section": "music-video",
+      "sectionName": "Music Video",
+      "slug": "music-video",
+      "tags": [
+        "music-video",
+        "advanced",
+        "music-video"
+      ]
+    },
+    {
+      "title": "Travel / space: location board, light and spatial continuity",
+      "summary": "What gives away an AI travel film is rarely the face — it is the space: a door flips sides, the view outside changes, furniture jumps. Draw the floor plan before you chase beauty.",
+      "basePath": "/en/travel/",
+      "url": "https://ai.tvcn.org/en/travel/",
+      "lang": "en",
+      "section": "travel",
+      "sectionName": "Travel & Space",
+      "slug": "travel",
+      "tags": [
+        "travel",
+        "advanced",
+        "travel"
+      ]
+    },
+    {
+      "title": "Wan, LTX or Hunyuan: choosing local, long-take and 4K models",
+      "summary": "Local video is not one model to rule them all. Wan 2.2 5B is the entry point, 14B fits social media, Wan 3.0 on cloud fills the 30-second gap, LTX-2.5 handles 4K and long takes, and Hunyuan 1.5 gives a local cinematic look.",
+      "basePath": "/en/models/wan-ltx/",
+      "url": "https://ai.tvcn.org/en/models/wan-ltx/",
+      "lang": "en",
+      "section": "models",
+      "sectionName": "Models",
+      "slug": "models-wan-ltx",
+      "tags": [
+        "models",
+        "advanced",
+        "models-wan-ltx"
+      ]
+    },
+    {
+      "title": "AI auto-editing: it removes grunt work, not the director",
+      "summary": "Auto-editors handle transcription, rough cuts, captions, clip splitting and beat sync. They cannot tell which performance is best, build a narrative or mix your sound. The right loop is AI rough cut → human selects → human fine cut.",
+      "basePath": "/en/tools/auto-edit/",
+      "url": "https://ai.tvcn.org/en/tools/auto-edit/",
+      "lang": "en",
+      "section": "tools",
+      "sectionName": "Tools",
+      "slug": "tools-auto-edit",
+      "tags": [
+        "tools",
+        "beginner",
+        "tools-auto-edit"
+      ]
+    },
+    {
+      "title": "Project, assets, versions and backup: find anything in 10 minutes",
+      "summary": "A short drama is not one file; it is a pile of shots, references, versions and licences. Without naming rules and backups, by day three you will be opening twenty files called 'final'.",
+      "basePath": "/en/workflow/",
+      "url": "https://ai.tvcn.org/en/workflow/",
+      "lang": "en",
+      "section": "workflow",
+      "sectionName": "Workflow",
+      "slug": "workflow",
+      "tags": [
+        "workflow",
+        "beginner",
+        "workflow"
       ]
     }
   ]

@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>A named tool stack + one backup per category.</b></div><div class="v5-ai-task-item"><span>Time</span><b>20 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0–100/month</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You want to install all 21. You will not finish a video.</b></div></div>
   <div class="article-meta"><span>Tools</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-036.jpg" alt="Clapperboards &amp; production tools: documentary photograph (not AI-generated)." width="1100" height="1137" loading="lazy" decoding="async">
+  <figcaption>Clapperboards &amp; production tools: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Chakma_film_clapperboard_(variant).png" target="_blank" rel="noopener">Podangtang</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-036">photo ledger</a><br><span class="media-credit">&quot;Chakma film clapperboard (variant).png&quot; by Podangtang, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Six categories, not 21 equals</a></li><li><a href="#s2">All 21 tools</a></li><li><a href="#s3">Official page screenshots: read the limits</a></li><li><a href="#s4">Free commercial-use footage: real footage, not AI output</a></li><li><a href="#s5">Minimum viable stack</a></li><li><a href="#s6">What each tool is bad at</a></li><li><a href="#s7">Buying rule</a></li><li><a href="#s8">Prerequisites</a></li><li><a href="#s9">Steps</a></li><li><a href="#s10">Checks</a></li><li><a href="#s11">Troubleshooting</a></li><li><a href="#s12">Time and cost</a></li><li><a href="#s13">Page basis</a></li><li><a href="#s14">Downloads</a></li><li><a href="#s15">Next</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Six categories, not 21 equals</h2>
@@ -62,44 +69,44 @@
 <h2 id="s2">All 21 tools</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Tool</th><th>Access</th><th>Use it for</th><th>Do not use for</th></tr></thead><tbody><tr><td>ComfyUI</td><td>Local</td><td>Node workflows, batch, privacy</td><td>First-day users; 8GB 4K</td></tr><tr><td>ComfyUI Manager</td><td>Local</td><td>Install nodes, find missing</td><td>Version conflicts</td></tr><tr><td>Jimeng</td><td>Cloud</td><td>Seedance video, images, storyboard, character library</td><td>Exact label text, 4K</td></tr><tr><td>Kling</td><td>Cloud</td><td>Action, lip sync, extend, 4K mode</td><td>Cheap bulk tests</td></tr><tr><td>Hailuo / MiniMax</td><td>Cloud</td><td>H3 video, native audio, references</td><td>30s, local 2K</td></tr><tr><td>Runway</td><td>Cloud</td><td>Gen-4.5 cinematic, Aleph edit, B-roll</td><td>Long takes, dialogue</td></tr><tr><td>Veo / Gemini</td><td>Cloud</td><td>Veo 3.1 cinematic, 4K, native audio</td><td>8s+ single take, cheap bulk</td></tr><tr><td>Xiaoyunque</td><td>Cloud</td><td>Drama agent: script→board→previs→gen→voice→rework</td><td>Complex shots without a human</td></tr><tr><td>Jianying</td><td>Desktop</td><td>Edit, captions, AI text-to-video, rough cut, long-to-short</td><td>Complex color, film finishing</td></tr><tr><td>CapCut</td><td>Desktop/mobile</td><td>AutoCut, auto captions, repurpose</td><td>Fine control, region locks</td></tr><tr><td>DaVinci Resolve</td><td>Desktop</td><td>Edit, color, Fairlight audio</td><td>Beginners on deadline</td></tr><tr><td>Premiere Pro</td><td>Desktop</td><td>Industry edit, team handoff</td><td>Low-end machines</td></tr><tr><td>AIMIX</td><td>Desktop</td><td>Transcript editing, 30 shorts, FCP XML/SRT</td><td>Creative story structure</td></tr><tr><td>Descript</td><td>Desktop/cloud</td><td>Text-based editing, remove filler, transcribe</td><td>Chinese emotion, complex VFX</td></tr><tr><td>Opus Clip</td><td>Cloud</td><td>Long-to-short, score segments, captions</td><td>Judging performance</td></tr><tr><td>ElevenLabs</td><td>Cloud</td><td>Voice, clone, multilingual</td><td>No-consent cloning, long emotion</td></tr><tr><td>Doubao / iFlytek</td><td>Cloud</td><td>Chinese TTS, voice-over</td><td>Commercial terms without checking</td></tr><tr><td>HeyGen</td><td>Cloud</td><td>Avatar, lip sync</td><td>Long lines, side faces</td></tr><tr><td>Hedra</td><td>Cloud</td><td>Avatar, lip sync</td><td>Long lines, disclosure</td></tr><tr><td>LatentSync / Wav2Lip</td><td>Local</td><td>Local lip sync, privacy, batch</td><td>Bad source, stiff mouth</td></tr><tr><td>Topaz Video AI</td><td>Desktop</td><td>Upscale, denoise, interpolate</td><td>Rebuilding a broken face</td></tr></tbody></table></div>
 <h2 id="s3">Official page screenshots: read the limits</h2>
-<p><img src="../../assets/evidence/comfyui.png" alt="Official ComfyUI system requirements page screenshot" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/evidence/comfyui.png" alt="Official ComfyUI system requirements page screenshot" loading="lazy" decoding="async" width="1280" height="800"></p>
 <p>— Official public page · raw screenshot · Captured 2026-11-25</p>
 <p><strong>ComfyUI system requirements</strong></p>
 <p>Read the supported NVIDIA / AMD / Intel / Apple backends, Python 3.13 and browser requirements. Check your GPU is on the list before installing. This is an entry gate, not output quality.</p>
 <p><a href="https://docs.comfy.org/zh/installation/system_requirements" target="_blank" rel="noopener">Open official page ↗</a></p>
-<p><img src="../../assets/evidence/minimax-h3.png" alt="MiniMax H3 open-source announcement screenshot showing 2K and 15-second specs" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/evidence/minimax-h3.png" alt="MiniMax H3 open-source announcement screenshot showing 2K and 15-second specs" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— Official public page · raw screenshot · Captured 2026-11-25</p>
 <p><strong>MiniMax H3 open-source note</strong></p>
 <p>Read the System Overview: 2K, 15 seconds, native stereo audio. That is the model ceiling, not your finished quality. The page is dated 2026-08-03.</p>
 <p><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">Open official page ↗</a></p>
-<p><img src="../../assets/evidence/kling-40.png" alt="Official Kling 4.0 user guide page screenshot" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/evidence/kling-40.png" alt="Official Kling 4.0 user guide page screenshot" loading="lazy" decoding="async" width="1280" height="800"></p>
 <p>— Official public page · raw screenshot · Captured 2026-11-25</p>
 <p><strong>Kling 4.0 user guide</strong></p>
 <p>Read how 4.0 describes complex motion, cross-reference consistency and control. The page is marked 4 November 2026. A guide is a vendor claim, not your test result.</p>
 <p><a href="https://kling.ai/quickstart/kling-4-model-user-guide" target="_blank" rel="noopener">Open official page ↗</a></p>
-<p><img src="../../assets/evidence/seedance-25.png" alt="Seedance 2.5 product page screenshot showing 30-second and reference specs" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/evidence/seedance-25.png" alt="Seedance 2.5 product page screenshot showing 30-second and reference specs" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— Official public page · raw screenshot · Captured 2026-11-25</p>
 <p><strong>Seedance 2.5 product page</strong></p>
 <p>Read the 30-second single run, up to 50 references (30 images / 10 videos / 10 audio) and the credit note. Thirty seconds is a ceiling, not a guarantee per take.</p>
 <p><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Open official page ↗</a></p>
-<p><img src="../../assets/evidence/heygen.png" alt="Official HeyGen pricing page screenshot showing Free, Creator and Pro monthly prices" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/evidence/heygen.png" alt="Official HeyGen pricing page screenshot showing Free, Creator and Pro monthly prices" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— Official public page · raw screenshot · Captured 2026-11-25</p>
 <p><strong>HeyGen pricing page</strong></p>
 <p>Read Free / Creator $29 / Pro $49 monthly and their credits. The Pro card mentions Seedance 2.5 access. Prices move; recheck the page before buying.</p>
 <p><a href="https://www.heygen.com/pricing" target="_blank" rel="noopener">Open official page ↗</a></p>
-<p><img src="../../assets/evidence/runway.png" alt="Official Runway pricing page screenshot showing four plans and credits" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/evidence/runway.png" alt="Official Runway pricing page screenshot showing four plans and credits" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— Official public page · raw screenshot · Captured 2026-11-25</p>
 <p><strong>Runway pricing page</strong></p>
 <p>Read Free 125 credits, Standard $12/625, Pro $28/2250, Max $76/9500 (annual view) plus 4K and watermark limits. Credits are not finished seconds.</p>
 <p><a href="https://runway.com/pricing" target="_blank" rel="noopener">Open official page ↗</a></p>
 <h2 id="s4">Free commercial-use footage: real footage, not AI output</h2>
-<p><img src="../../assets/samples/pexels-rain-window-13619802.jpg" alt="示例视频封面" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/samples/pexels-rain-window-13619802.jpg" alt="示例视频封面" loading="lazy" decoding="async" width="960" height="540"></p>
 <p><a href="../../assets/samples/pexels-rain-window-13619802.mp4">▶ 示例视频（MP4）</a></p>
 <p>— Free commercial-use real footage · not AI-generated · 960×540 · 10s</p>
 <p><strong>Raindrops sliding down a window</strong></p>
 <p>10s trim, 960×540, 30fps, no audio. Useful for comparing texture, motion continuity, compression and rain foley; not model output.</p>
 <p>Joey D. / Pexels <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">License ↗</a> <a href="https://www.pexels.com/video/raindrops-on-a-window-glass-13619802/" target="_blank" rel="noopener">Pexels ↗</a> <a href="../../assets/samples/pexels-rain-window-13619802.mp4">Download MP4 ↓</a></p>
-<p><img src="../../assets/samples/pexels-coffee-pour-6950167.jpg" alt="示例视频封面" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/samples/pexels-coffee-pour-6950167.jpg" alt="示例视频封面" loading="lazy" decoding="async" width="960" height="540"></p>
 <p><a href="../../assets/samples/pexels-coffee-pour-6950167.mp4">▶ 示例视频（MP4）</a></p>
 <p>— Free commercial-use real footage · not AI-generated · 960×540 · 10s</p>
 <p><strong>Slow-motion coffee pour</strong></p>
@@ -156,7 +163,8 @@
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

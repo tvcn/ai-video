@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一张按任务分的工具链 + 21 张工具卡。</b></div><div class="v5-ai-task-item"><span>时间</span><b>20–30 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想收集所有工具的人；工具越多，产出越少。</b></div></div>
   <div class="article-meta"><span>工具</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先分清：软件、模型、工作流</a></li><li><a href="#s2">按任务选工具</a></li><li><a href="#s3">官方公开页截图：先看限制</a></li><li><a href="#s4">免费商用实拍样片：不是 AI 生成，用来做对照</a></li><li><a href="#s5">三套工具链，不要混着买</a></li><li><a href="#s6">常见误买</a></li><li><a href="#s7">先决条件</a></li><li><a href="#s8">21 张工具卡</a></li><li><a href="#s9">操作步骤</a></li><li><a href="#s10">验收清单</a></li><li><a href="#s11">卡住了怎么查</a></li><li><a href="#s12">时间与成本</a></li><li><a href="#s13">本页口径</a></li><li><a href="#s14">本页下载物</a></li><li><a href="#s15">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../assets/media/photos/photo-039.jpg" alt="场记板与拍摄工具：真实记录照片（非 AI 生成）。" width="1100" height="620" loading="lazy" decoding="async">
+  <figcaption>场记板与拍摄工具：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:1992-04-24_Filmklappe_Filmschindel_Gedanken_2.jpg" target="_blank" rel="noopener">Bernd Schwabe in Hannover</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/photos/#photo-039">图片台账</a><br><span class="media-credit">《1992-04-24 Filmklappe Filmschindel Gedanken 2.jpg》，作者：Bernd Schwabe in Hannover，来源：Wikimedia Commons，许可：CC BY SA 4.0（https://creativecommons.org/licenses/by-sa/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先分清：软件、模型、工作流</a></li><li><a href="#s2">按任务选工具</a></li><li><a href="#s3">官方公开页截图：先看限制</a></li><li><a href="#s4">免费商用实拍样片：不是 AI 生成，用来做对照</a></li><li><a href="#s5">三套工具链，不要混着买</a></li><li><a href="#s6">常见误买</a></li><li><a href="#s7">先决条件</a></li><li><a href="#s8">21 张工具卡</a></li><li><a href="#s9">操作步骤</a></li><li><a href="#s10">验收清单</a></li><li><a href="#s11">卡住了怎么查</a></li><li><a href="#s12">时间与成本</a></li><li><a href="#s13">本页口径</a></li><li><a href="#s14">本页下载物</a></li><li><a href="#s15">下一步</a></li><li><a href="#s16">常见失败与误读</a></li><li><a href="#s17">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">先分清：软件、模型、工作流</h2>
 <p>ComfyUI 是软件/前端，不是模型；Wan、H3、LTX 是模型/权重；工作流是节点连接和参数。剪映是剪辑软件，不是生成模型；Seedance/Kling 是云服务，背后是模型。</p>
@@ -64,44 +71,44 @@
 <h2 id="s2">按任务选工具</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>任务</th><th>主工具</th><th>替代</th><th>不要</th></tr></thead><tbody><tr><td>90 秒短剧</td><td>小云雀 + Seedance/Kling/H3 + 剪映</td><td>Wan 本地 + DaVinci</td><td>一个模型硬扛 16 镜头</td></tr><tr><td>15 秒</td><td>即梦 + 剪映</td><td>可灵/Wan 5B</td><td>先装 ComfyUI</td></tr><tr><td>产品</td><td>H3/Seedance + 剪映</td><td>Kling + FLUX 关键帧</td><td>Runway（无音频/短）</td></tr><tr><td>口播</td><td>可灵/HeyGen/Hedra + 剪映</td><td>LatentSync 本地</td><td>先做脸后写稿</td></tr><tr><td>本地/私密</td><td>ComfyUI + Wan/Hunyuan/LTX</td><td>云补 2K</td><td>8GB 硬跑 14B</td></tr><tr><td>自动粗剪</td><td>剪映/小云雀/AIMIX</td><td>Descript/Opus</td><td>指望一键成片</td></tr></tbody></table></div>
 <h2 id="s3">官方公开页截图：先看限制</h2>
-<p><img src="../assets/evidence/comfyui.png" alt="ComfyUI 官方文档系统要求页截图" loading="lazy" decoding="async"></p>
+<p><img src="../assets/evidence/comfyui.png" alt="ComfyUI 官方文档系统要求页截图" loading="lazy" decoding="async" width="1280" height="800"></p>
 <p>— 官方公开页 · 原始截图 · 读取 2026-11-25</p>
 <p><strong>ComfyUI 系统要求</strong></p>
 <p>看支持的 NVIDIA / AMD / Intel / Apple 后端、Python 3.13 与浏览器要求；先确认你的显卡在不在列表里。这是安装门槛，不是生成质量。</p>
 <p><a href="https://docs.comfy.org/zh/installation/system_requirements" target="_blank" rel="noopener">打开官方页 ↗</a></p>
-<p><img src="../assets/evidence/minimax-h3.png" alt="MiniMax H3 开源公告页截图，显示 2K 与 15 秒规格" loading="lazy" decoding="async"></p>
+<p><img src="../assets/evidence/minimax-h3.png" alt="MiniMax H3 开源公告页截图，显示 2K 与 15 秒规格" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— 官方公开页 · 原始截图 · 读取 2026-11-25</p>
 <p><strong>MiniMax H3 开源说明</strong></p>
 <p>看 System Overview 里的 2K、15 秒与原生立体声；这是模型能力上限，不是你的成片质量。页脚日期为 2026-08-03。</p>
 <p><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">打开官方页 ↗</a></p>
-<p><img src="../assets/evidence/kling-40.png" alt="Kling 4.0 官方用户指南页截图" loading="lazy" decoding="async"></p>
+<p><img src="../assets/evidence/kling-40.png" alt="Kling 4.0 官方用户指南页截图" loading="lazy" decoding="async" width="1280" height="800"></p>
 <p>— 官方公开页 · 原始截图 · 读取 2026-11-25</p>
 <p><strong>Kling 4.0 用户指南</strong></p>
 <p>看 4.0 对复杂动作、跨参考一致性与可控性的表述；页内标注 2026-11-04 更新。指南是官方说明，不等于你的实拍结果。</p>
 <p><a href="https://kling.ai/quickstart/kling-4-model-user-guide" target="_blank" rel="noopener">打开官方页 ↗</a></p>
-<p><img src="../assets/evidence/seedance-25.png" alt="Seedance 2.5 官方产品页截图，显示 30 秒与参考素材规格" loading="lazy" decoding="async"></p>
+<p><img src="../assets/evidence/seedance-25.png" alt="Seedance 2.5 官方产品页截图，显示 30 秒与参考素材规格" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— 官方公开页 · 原始截图 · 读取 2026-11-25</p>
 <p><strong>Seedance 2.5 产品页</strong></p>
 <p>看单次 30 秒、最多 50 个参考素材（30 图 / 10 视频 / 10 音频）和积分计费提示；30 秒是上限，不是每段都稳定。</p>
 <p><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">打开官方页 ↗</a></p>
-<p><img src="../assets/evidence/heygen.png" alt="HeyGen 官方价格页截图，显示 Free、Creator、Pro 月价" loading="lazy" decoding="async"></p>
+<p><img src="../assets/evidence/heygen.png" alt="HeyGen 官方价格页截图，显示 Free、Creator、Pro 月价" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— 官方公开页 · 原始截图 · 读取 2026-11-25</p>
 <p><strong>HeyGen 价格页</strong></p>
 <p>看 Free / Creator $29 / Pro $49 的月价与 credits；Pro 卡提到 Seedance 2.5 接入。价格会变，购买前按当天页面复核。</p>
 <p><a href="https://www.heygen.com/pricing" target="_blank" rel="noopener">打开官方页 ↗</a></p>
-<p><img src="../assets/evidence/runway.png" alt="Runway 官方价格页截图，显示四档套餐与 credits" loading="lazy" decoding="async"></p>
+<p><img src="../assets/evidence/runway.png" alt="Runway 官方价格页截图，显示四档套餐与 credits" loading="lazy" decoding="async" width="1280" height="900"></p>
 <p>— 官方公开页 · 原始截图 · 读取 2026-11-25</p>
 <p><strong>Runway 价格页</strong></p>
 <p>看 Free 125 credits、Standard $12/625、Pro $28/2250、Max $76/9500（年付口径）以及 4K / 无水印限制；credits 不等于成片秒数。</p>
 <p><a href="https://runway.com/pricing" target="_blank" rel="noopener">打开官方页 ↗</a></p>
 <h2 id="s4">免费商用实拍样片：不是 AI 生成，用来做对照</h2>
-<p><img src="../assets/samples/pexels-rain-window-13619802.jpg" alt="示例视频封面" loading="lazy" decoding="async"></p>
+<p><img src="../assets/samples/pexels-rain-window-13619802.jpg" alt="示例视频封面" loading="lazy" decoding="async" width="960" height="540"></p>
 <p><a href="../assets/samples/pexels-rain-window-13619802.mp4">▶ 示例视频（MP4）</a></p>
 <p>— 免费商用实拍素材 · 非 AI 生成 · 960×540 · 10s</p>
 <p><strong>雨滴滑过玻璃窗</strong></p>
 <p>10 秒裁切，960×540，30fps，无音轨。适合对照纹理、运动连续性、压缩和雨声拟音；不是模型生成。</p>
 <p>Joey D. / Pexels <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">许可 ↗</a> <a href="https://www.pexels.com/video/raindrops-on-a-window-glass-13619802/" target="_blank" rel="noopener">Pexels ↗</a> <a href="../assets/samples/pexels-rain-window-13619802.mp4">下载 MP4 ↓</a></p>
-<p><img src="../assets/samples/pexels-coffee-pour-6950167.jpg" alt="示例视频封面" loading="lazy" decoding="async"></p>
+<p><img src="../assets/samples/pexels-coffee-pour-6950167.jpg" alt="示例视频封面" loading="lazy" decoding="async" width="960" height="540"></p>
 <p><a href="../assets/samples/pexels-coffee-pour-6950167.mp4">▶ 示例视频（MP4）</a></p>
 <p>— 免费商用实拍素材 · 非 AI 生成 · 960×540 · 10s</p>
 <p><strong>慢动作咖啡倒入杯中</strong></p>
@@ -131,6 +138,10 @@
 <p>选完工具去 <a href="../models/">/models/</a> 选模型；不要先下载权重。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../lab/">AI 实验室 →</a></li><li><a href="../models/">模型矩阵 →</a></li><li><a href="../tools/comfyui/">ComfyUI →</a></li><li><a href="../tools/auto-edit/">自动剪辑 →</a></li><li><a href="../start/budget/">预算 →</a></li></ul>
+<h2 id="s16">常见失败与误读</h2>
+<p>常见失败是显存爆掉、节点版本冲突和模型文件放错目录；误读是看到别人截图能跑就认为自己的配置也能跑。先记录 1 次最小复现，不要一上来装几十个插件。</p>
+<h2 id="s17">具体算例</h2>
+<p>例如在 8GB 显存机器上跑第一条 5 秒、768p 样片：装 2 个必要节点包，按 1 张参考图生成 1 次，记录显存峰值和耗时；若单次超过 10 分钟，就把镜头拆成 3 秒再测，而不是直接堆批次。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://docs.comfy.org/" target="_blank" rel="noopener">ComfyUI 文档</a></li><li><a href="https://www.aimix.pro/aimix-v1-4-9-ai-editing-update.html" target="_blank" rel="noopener">AIMIX</a></li></ul>
 </article>
@@ -158,7 +169,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

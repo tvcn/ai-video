@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>每个角色 6–10 张参考 + 一页角色卡 + 授权记录。</b></div><div class="v5-ai-task-item"><span>时间</span><b>2–4 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0–80</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础可，需耐心</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想用明星脸/未授权真人脸做商用片的人；本站不提供这类做法。</b></div></div>
   <div class="article-meta"><span>短剧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-002.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="1100" height="1469" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Asghar_Ali_Ghanchi-bts-onset.jpg" target="_blank" rel="noopener">Benjamin.lucas.10000</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-002">图片台账</a><br><span class="media-credit">《Asghar Ali Ghanchi-bts-onset.jpg》，作者：Benjamin.lucas.10000，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：先锁角色，再生产镜头</a></li><li><a href="#s2">任务关系图：锚点如何传到镜头</a></li><li><a href="#s3">角色卡要写什么</a></li><li><a href="#s4">图像模型怎么选</a></li><li><a href="#s5">一致性测试：3 角度 × 3 光向</a></li><li><a href="#s6">漂移对照：先定位哪个锚点变了</a></li><li><a href="#s7">决策表：看到漂移先改什么</a></li><li><a href="#s8">完整代入例：C01 角色包（虚构示例）</a></li><li><a href="#s9">边界：角色包不能保证什么</a></li><li><a href="#s10">授权与版权底线</a></li><li><a href="#s11">先决条件</a></li><li><a href="#s12">这一步用什么工具</a></li><li><a href="#s13">这一步用什么模型</a></li><li><a href="#s14">操作步骤</a></li><li><a href="#s15">可复制提示词 / 参数</a></li><li><a href="#s16">验收清单</a></li><li><a href="#s17">卡住了怎么查</a></li><li><a href="#s18">时间与成本</a></li><li><a href="#s19">本页口径</a></li><li><a href="#s20">本页下载物</a></li><li><a href="#s21">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：先锁角色，再生产镜头</h2>
@@ -62,7 +69,7 @@
 <p>角色包是镜头生成的输入，不是素材库装饰：参考图编号必须进入 Shot List 的 refs，角色卡版本必须能被每次生成记录引用。未通过测试或授权不全时，停止生成，先补角色资产。</p>
 <h2 id="s2">任务关系图：锚点如何传到镜头</h2>
 <p>角色卡定义不可变锚点，主参考提供视觉基准；3×3 测试用来发现漂移；选出的 6–10 张图再通过 refs 绑定到镜头。下方是编辑流程示意，不是模型实测。</p>
-<p><img src="../../assets/diagrams/character.zh.svg" alt="角色卡十个锚点经过三乘三一致性测试，筛选为参考包并绑定镜头生成与漂移复核的流程图" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/character.zh.svg" alt="角色卡十个锚点经过三乘三一致性测试，筛选为参考包并绑定镜头生成与漂移复核的流程图" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 角色卡→主参考→3×3 一致性测试→参考包→镜头 refs；漂移时回到测试，不直接批量重抽。TVCN 原创示意图，非实测输出。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">角色卡要写什么</h2>
 <p>把角色拆成可复用的锚点：脸型（圆/方/长）、眉形（平/挑/断）、眼型（单/双/下垂）、鼻梁、唇形、发型（长度/分缝/卷直）、服装（颜色/材质/领口）、配饰（耳环/项链/疤）、光向（窗光/顶光/逆光）。</p>
@@ -149,7 +156,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

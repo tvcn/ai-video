@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>30–60 秒 9:16 口播片 + 分句录音/计时表 + 授权记录 + 字幕 + 封面 + 平台点击路径。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 小时</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥20–100</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想冒充真人/明星/专家的人；不做。</b></div></div>
   <div class="article-meta"><span>短视频</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-013.jpg" alt="布光与摄影棚：真实记录照片（非 AI 生成）。" width="1100" height="744" loading="lazy" decoding="async">
+  <figcaption>布光与摄影棚：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:NS-01455_-_Huge_Room_(Sound_Stage)_(51445072321).jpg" target="_blank" rel="noopener">Dennis G. Jarvis</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY SA 2.0</a> · <a href="https://tvcn.org/photos/#photo-013">图片台账</a><br><span class="media-credit">《NS-01455 - Huge Room (Sound Stage) (51445072321).jpg》，作者：Dennis G. Jarvis，来源：Wikimedia Commons，许可：CC BY SA 2.0（https://creativecommons.org/licenses/by-sa/2.0）</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">任务结论：六项放行，缺一项就回上一步</a></li><li><a href="#s2">生产链路：授权在生成之前，口型在字幕之前</a></li><li><a href="#s3">前置条件放行表</a></li><li><a href="#s4">完整示例稿：30 秒讲完&quot;手机拍产品先擦标签&quot;</a></li><li><a href="#s5">分句计时表：计划与实际分开填</a></li><li><a href="#s6">授权模板：范围不写清，等于没有放行</a></li><li><a href="#s7">平台点击路径：发布路径与观众路径分开</a></li><li><a href="#s8">口型工具与素材怎么选</a></li><li><a href="#s9">决策表：先修稿、声音还是形象</a></li><li><a href="#s10">验收清单与边界</a></li><li><a href="#s11">先决条件</a></li><li><a href="#s12">这一步用什么工具</a></li><li><a href="#s13">操作步骤</a></li><li><a href="#s14">可复制提示词 / 参数</a></li><li><a href="#s15">验收清单</a></li><li><a href="#s16">卡住了怎么查</a></li><li><a href="#s17">时间与成本</a></li><li><a href="#s18">本页口径</a></li><li><a href="#s19">本页下载物</a></li><li><a href="#s20">下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">任务结论：六项放行，缺一项就回上一步</h2>
@@ -64,7 +71,7 @@
 <h2 id="s2">生产链路：授权在生成之前，口型在字幕之前</h2>
 <p>授权门决定能不能继续；稿长门决定要不要删句。声音与形象通过后才生成口型，字幕最后按实际音频对齐，不能反过来让声音追字幕。</p>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>阶段</th><th>输入</th><th>输出</th><th>退回条件</th></tr></thead><tbody><tr><td>授权门</td><td>肖像/声音/内容范围</td><td>可签署或可替换的素材清单</td><td>范围不清：换虚拟人或停止</td></tr><tr><td>稿长门</td><td>完整稿 + 朗读预算</td><td>分句稿与实际录音</td><td>超时：删句，不先做脸</td></tr><tr><td>口型门</td><td>分句 WAV + 正面形象</td><td>逐句口型片段</td><td>错位：重出该句</td></tr><tr><td>发布门</td><td>成片 + 字幕 + 声明</td><td>平台设置记录</td><td>缺声明/授权：不发布</td></tr></tbody></table></div>
-<p><img src="../../assets/diagrams/talking-head.zh.svg" alt="口播制作链路：授权范围进入完整稿和分句计时，合格后生成声音与数字人口型，再做口型质检、字幕封面和平台发布；授权或口型失败分别回到授权与分句音频。" loading="lazy" decoding="async"></p>
+<p><img src="../../assets/diagrams/talking-head.zh.svg" alt="口播制作链路：授权范围进入完整稿和分句计时，合格后生成声音与数字人口型，再做口型质检、字幕封面和平台发布；授权或口型失败分别回到授权与分句音频。" loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— 口播数字人核心关系图（流程示意，非实测输出）：授权与口型各有一道独立回退门。 TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">前置条件放行表</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>条件</th><th>ready 的标准</th><th>缺了怎么办</th></tr></thead><tbody><tr><td>主题与受众</td><td>一句话结论；一个人群；一个行动</td><td>删掉第二个主题</td></tr><tr><td>完整稿</td><td>30–60 秒预算；句句可读；无未证实资质/数据</td><td>先改稿，不生成</td></tr><tr><td>肖像</td><td>本人或书面授权；用途/平台/期限/商用范围明确</td><td>换条款允许的虚拟人</td></tr><tr><td>声音</td><td>本人录音、可用 TTS 或授权克隆；许可已核对</td><td>不用真人音色，先换方案</td></tr><tr><td>口型素材</td><td>正面/微侧、清晰、无遮挡、嘴部区域完整</td><td>重拍头像或换工具</td></tr><tr><td>发布条件</td><td>平台、比例、声明方式、音乐/字体许可明确</td><td>补齐后再导出发布</td></tr></tbody></table></div>
@@ -179,7 +186,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

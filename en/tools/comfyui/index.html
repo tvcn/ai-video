@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>One local 5s clip + a hardware limit note + a decision: local or cloud.</b></div><div class="v5-ai-task-item"><span>Time</span><b>2–4 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0 + electricity</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>8GB laptop, no NVIDIA GPU, or a deadline today.</b></div></div>
   <div class="article-meta"><span>Tools</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Install order</a></li><li><a href="#s2">First run settings</a></li><li><a href="#s3">When to stop using local</a></li><li><a href="#s4">Stop conditions</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-035.jpg" alt="Clapperboards &amp; production tools: documentary photograph (not AI-generated)." width="1100" height="880" loading="lazy" decoding="async">
+  <figcaption>Clapperboards &amp; production tools: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:CMX-IMG_9561.JPG" target="_blank" rel="noopener">. Telecineguy at en.wikipedia</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-035">photo ledger</a><br><span class="media-credit">&quot;CMX-IMG 9561.JPG&quot; by . Telecineguy at en.wikipedia, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Install order</a></li><li><a href="#s2">First run settings</a></li><li><a href="#s3">When to stop using local</a></li><li><a href="#s4">Stop conditions</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li><li><a href="#s14">Common failures and misconceptions</a></li><li><a href="#s15">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Install order</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Step</th><th>Do</th><th>Check</th></tr></thead><tbody><tr><td>1</td><td>Install Python 3.11/3.12 + Git</td><td>python --version works</td></tr><tr><td>2</td><td>Clone ComfyUI, create venv</td><td>No global package conflicts</td></tr><tr><td>3</td><td>Install PyTorch CUDA build</td><td>torch.cuda.is_available() True</td></tr><tr><td>4</td><td>Install requirements</td><td>No red errors</td></tr><tr><td>5</td><td>Install ComfyUI-Manager</td><td>Manager button appears</td></tr><tr><td>6</td><td>Download Wan 2.2 5B + text encoder + VAE</td><td>Files in correct folders</td></tr><tr><td>7</td><td>Load official workflow</td><td>No missing nodes</td></tr><tr><td>8</td><td>Run 480p / 5s / batch 1</td><td>One clip exports</td></tr></tbody></table></div>
@@ -90,6 +97,10 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
 <p>Run Wan/LTX in <a href="../../../models/wan-ltx/">/models/wan-ltx/</a>, or go back to <a href="../../../en/tools/">/en/tools/</a> to compare cloud tools.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../../en/models/">Model matrix →</a></li><li><a href="../../../en/models/h3/">H3 →</a></li><li><a href="../../../start/budget/">Budget →</a></li></ul>
+<h2 id="s14">Common failures and misconceptions</h2>
+<p>Common failures are VRAM out-of-memory errors, node-version conflicts and model files in the wrong folder; the misconception is assuming another user screenshot means your machine can run it. Record 1 minimal reproduction before installing dozens of plugins.</p>
+<h2 id="s15">Worked example</h2>
+<p>For example, run a first 5-second 768p sample on an 8GB GPU: install 2 required node packs, generate 1 clip from 1 reference image, and log peak VRAM and runtime; if one run exceeds 10 minutes, cut the shot to 3 seconds before adding batches.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://docs.comfy.org/" target="_blank" rel="noopener">ComfyUI docs</a></li><li><a href="https://docs.comfy.org/zh/tutorials/video/wan/wan2_2" target="_blank" rel="noopener">Wan 2.2</a></li></ul>
 </article>
@@ -117,7 +128,8 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

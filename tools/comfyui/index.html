@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>5 秒 480/720p 片段 + 工作流 JSON + 显存/耗时记录。</b></div><div class="v5-ai-task-item"><span>时间</span><b>4–8 小时（第一次）</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0 + 电费</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>没有独显/只有核显的人；先用云，不要硬装。</b></div></div>
   <div class="article-meta"><span>工具</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">安装前检查：三件事</a></li><li><a href="#s2">Desktop 还是 Portable</a></li><li><a href="#s3">模型目录：放错是&quot;不显示&quot;的第一原因</a></li><li><a href="#s4">第一条 5 秒：固定参数，先不要创作</a></li><li><a href="#s5">升级路径：5B → 14B → H3/LTX</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">这一步用什么工具</a></li><li><a href="#s8">这一步用什么模型</a></li><li><a href="#s9">操作步骤</a></li><li><a href="#s10">可复制提示词 / 参数</a></li><li><a href="#s11">验收清单</a></li><li><a href="#s12">卡住了怎么查</a></li><li><a href="#s13">时间与成本</a></li><li><a href="#s14">本页口径</a></li><li><a href="#s15">本页下载物</a></li><li><a href="#s16">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-038.jpg" alt="场记板与拍摄工具：真实记录照片（非 AI 生成）。" width="960" height="1280" loading="lazy" decoding="async">
+  <figcaption>场记板与拍摄工具：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:13_Claqueta_amb_el_nom_de_Torredembarra%2C_al_carrer_d'Antoni_Roig.jpg" target="_blank" rel="noopener">Enric</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/photos/#photo-038">图片台账</a><br><span class="media-credit">《13 Claqueta amb el nom de Torredembarra, al carrer d'Antoni Roig.jpg》，作者：Enric，来源：Wikimedia Commons，许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">安装前检查：三件事</a></li><li><a href="#s2">Desktop 还是 Portable</a></li><li><a href="#s3">模型目录：放错是&quot;不显示&quot;的第一原因</a></li><li><a href="#s4">第一条 5 秒：固定参数，先不要创作</a></li><li><a href="#s5">升级路径：5B → 14B → H3/LTX</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">这一步用什么工具</a></li><li><a href="#s8">这一步用什么模型</a></li><li><a href="#s9">操作步骤</a></li><li><a href="#s10">可复制提示词 / 参数</a></li><li><a href="#s11">验收清单</a></li><li><a href="#s12">卡住了怎么查</a></li><li><a href="#s13">时间与成本</a></li><li><a href="#s14">本页口径</a></li><li><a href="#s15">本页下载物</a></li><li><a href="#s16">下一步</a></li><li><a href="#s17">常见失败与误读</a></li><li><a href="#s18">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">安装前检查：三件事</h2>
 <p>第一，确认显卡型号和显存：任务管理器/GPU-Z 看，不要凭记忆。第二，确认驱动是最新稳定版，不要用 beta。第三，确认 SSD 空间：Wan 2.2 5B + 文本编码器 + VAE + 缓存，至少留 60–100GB。</p>
@@ -112,6 +119,10 @@ seed：____；采样器：____；步数：____
 <p>5 秒跑通后，去 <a href="../../models/wan-ltx/">/models/wan-ltx/</a> 选 14B/LTX，或回 <a href="../../drama/shots/">/drama/shots/</a> 接短剧。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../models/wan-ltx/">Wan/LTX 深页 →</a></li><li><a href="../../models/">模型矩阵 →</a></li><li><a href="../../start/budget/">预算 →</a></li><li><a href="../../drama/shots/">短剧镜头 →</a></li></ul>
+<h2 id="s17">常见失败与误读</h2>
+<p>常见失败是显存爆掉、节点版本冲突和模型文件放错目录；误读是看到别人截图能跑就认为自己的配置也能跑。先记录 1 次最小复现，不要一上来装几十个插件。</p>
+<h2 id="s18">具体算例</h2>
+<p>例如在 8GB 显存机器上跑第一条 5 秒、768p 样片：装 2 个必要节点包，按 1 张参考图生成 1 次，记录显存峰值和耗时；若单次超过 10 分钟，就把镜头拆成 3 秒再测，而不是直接堆批次。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://docs.comfy.org/zh/installation/system_requirements" target="_blank" rel="noopener">ComfyUI 系统要求</a></li><li><a href="https://docs.comfy.org/zh/tutorials/video/wan/wan2_2" target="_blank" rel="noopener">ComfyUI Wan 2.2</a></li></ul>
 </article>
@@ -139,7 +150,8 @@ seed：____；采样器：____；步数：____
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

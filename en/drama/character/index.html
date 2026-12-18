@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,10 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>Per character: 6–10 selected references, one versioned character card, a 3×3 consistency test and a rights record.</b></div><div class="v5-ai-task-item"><span>Time</span><b>2–4 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0–80 planning allowance</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner; patience required</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Using a celebrity or an unauthorised real person's likeness for commercial work. This workflow does not provide that method.</b></div></div>
   <div class="article-meta"><span>Drama</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../../assets/media/photos/photo-088.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="825" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:%22Nicholas_of_Myra%22_film_set_2.jpg" target="_blank" rel="noopener">Shinerunner</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY SA 3.0</a> · <a href="https://tvcn.org/en/photos/#photo-088">photo ledger</a><br><span class="media-credit">&quot;&quot;Nicholas of Myra&quot; film set 2.jpg&quot; by Shinerunner, via Wikimedia Commons, CC BY SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)</span></figcaption>
+</figure>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Task conclusion: lock identity before producing shots</a></li><li><a href="#s2">Task map: how anchors reach the shots</a></li><li><a href="#s3">Write anchors a reviewer can actually check</a></li><li><a href="#s4">Choose an image route by constraint</a></li><li><a href="#s5">Consistency test: three angles × three light setups</a></li><li><a href="#s6">Drift review: identify the changed anchor</a></li><li><a href="#s7">Decision table: what to change first</a></li><li><a href="#s8">Complete worked example: C01 reference pack</a></li><li><a href="#s9">Boundaries: what a reference pack cannot guarantee</a></li><li><a href="#s10">Rights and likeness floor</a></li><li><a href="#s11">Prerequisites</a></li><li><a href="#s12">Steps</a></li><li><a href="#s13">Copy-ready prompts / settings</a></li><li><a href="#s14">Checks</a></li><li><a href="#s15">Troubleshooting</a></li><li><a href="#s16">Time and cost</a></li><li><a href="#s17">Page basis</a></li><li><a href="#s18">Downloads</a></li><li><a href="#s19">Next</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Task conclusion: lock identity before producing shots</h2>
@@ -62,7 +69,7 @@
 <p>The pack is an input to shot generation. Selected IDs go into the storyboard's refs, and the card version is cited in every generation log. If identity or rights fail, stop and repair the asset rather than scaling the failure to sixteen shots.</p>
 <h2 id="s2">Task map: how anchors reach the shots</h2>
 <p>The card defines fixed anchors, the master image sets the visual baseline, the 3×3 grid exposes drift, and the selected pack binds to shot refs. This is an editorial workflow, not model output or a benchmark.</p>
-<p><img src="../../../assets/diagrams/character.en.svg" alt="Flow from a character card through a front master reference and a three-angle by three-light test to a selected reference pack, shot references and drift review." loading="lazy" decoding="async"></p>
+<p><img src="../../../assets/diagrams/character.en.svg" alt="Flow from a character card through a front master reference and a three-angle by three-light test to a selected reference pack, shot references and drift review." loading="lazy" decoding="async" width="1280" height="720"></p>
 <p>— Character card → master reference → 3×3 test → 6–10 selected references → shot refs → drift review. A failed identity gate returns to the test instead of triggering blind batch generation. The diagram is an original workflow illustration, not a measured model comparison. Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></p>
 <h2 id="s3">Write anchors a reviewer can actually check</h2>
 <p>Separate face shape, brow, eyes, nose, lips, hair part, costume, accessories and light direction. Do not write cool presence or ordinary. Write narrow face, straight brows, black center-parted hair, grey turtleneck, small silver ring on the left ear and soft window light from camera right.</p>
@@ -146,7 +153,8 @@ Negative: celebrity likeness, face replacement, additional people, text, brand l
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

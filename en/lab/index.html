@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>One recipe timeline + one three-tool stack + one first-test record.</b></div><div class="v5-ai-task-item"><span>Time</span><b>10–40 minutes</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You want one-click finished video. This gives recipes, order and checks, not generation.</b></div></div>
   <div class="article-meta"><span>Lab</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Three demos: structure first, not the highlight reel</a></li><li><a href="#s2">10-second tool picker: four questions, three cards</a></li><li><a href="#s3">Prerequisites</a></li><li><a href="#s4">Steps</a></li><li><a href="#s5">Copy-ready prompts / settings</a></li><li><a href="#s6">Checks</a></li><li><a href="#s7">Troubleshooting</a></li><li><a href="#s8">Time and cost</a></li><li><a href="#s9">Page basis</a></li><li><a href="#s10">Downloads</a></li><li><a href="#s11">Next</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-001.jpg" alt="Film &amp; TV production: documentary photograph (not AI-generated)." width="1100" height="778" loading="lazy" decoding="async">
+  <figcaption>Film &amp; TV production: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:%22%D0%91%D0%B5%D0%B7%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D1%8C%22_%D0%B7%D0%B9%D0%BE%D0%BC%D0%BA%D0%B8_3.jpg" target="_blank" rel="noopener">Arkadiy 1978</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-001">photo ledger</a><br><span class="media-credit">&quot;&quot;Безвихідь&quot; зйомки 3.jpg&quot; by Arkadiy 1978, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Three demos: structure first, not the highlight reel</a></li><li><a href="#s2">10-second tool picker: four questions, three cards</a></li><li><a href="#s3">Prerequisites</a></li><li><a href="#s4">Steps</a></li><li><a href="#s5">Copy-ready prompts / settings</a></li><li><a href="#s6">Checks</a></li><li><a href="#s7">Troubleshooting</a></li><li><a href="#s8">Time and cost</a></li><li><a href="#s9">Page basis</a></li><li><a href="#s10">Downloads</a></li><li><a href="#s11">Next</a></li><li><a href="#s12">Common failures and misconceptions</a></li><li><a href="#s13">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Three demos: structure first, not the highlight reel</h2>
 <p>This is not model footage and not a rendered still. It is three shot recipes you can run: time, shot size, action, model, sound and prompt core on one timeline.</p>
@@ -169,6 +176,10 @@ Negative: face swap, extra hands, garbled text, camera shake, background jump.</
 <p>Take the selected stack to <a href="../../en/drama/">/en/drama/</a>, <a href="../../en/short/15s/">/en/short/15s/</a> or <a href="../../en/tools/">/en/tools/</a>; run the first 5s.</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../en/tools/">Tool hub →</a></li><li><a href="../../en/models/">Model matrix →</a></li><li><a href="../../en/drama/">Drama →</a></li><li><a href="../../en/short/15s/">First 15s →</a></li></ul>
+<h2 id="s12">Common failures and misconceptions</h2>
+<p>Common failures are using different prompts for each model and scoring by taste alone; the misconception is treating one run as a general conclusion. Avoid a single sample and lock conditions while recording full results.</p>
+<h2 id="s13">Worked example</h2>
+<p>For example, run one model comparison: use the same 5-second prompt across 3 models, generate 2 clips per model (6 total), score each on clarity, motion, text and audio from 1 to 5, and record 1 table before choosing.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://platform.minimaxi.com/docs/guides/pricing-paygo" target="_blank" rel="noopener">MiniMax H3 pricing</a></li><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5</a></li><li><a href="https://kling.ai/quickstart/kling-4-model-user-guide" target="_blank" rel="noopener">Kling 4.0 Guide</a></li></ul>
 </article>
@@ -196,7 +207,8 @@ Negative: face swap, extra hands, garbled text, camera shake, background jump.</
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
-      <li><a href="https://tvcn.org/en/image-credits/">Image credits</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
     </ul></div>
   </div>

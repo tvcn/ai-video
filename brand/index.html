@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>30–60 秒 16:9 或 9:16 成片 + mood board + 音乐授权。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 天</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥50–200</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>需要产品卖点/口播的人；去 /short/product/ 或 /short/talking-head/。</b></div></div>
   <div class="article-meta"><span>品牌与商业片</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先做 mood board，不写&quot;高级感&quot;</a></li><li><a href="#s2">5–8 个空镜的结构</a></li><li><a href="#s3">统一色调的四个动作</a></li><li><a href="#s4">无对白不等于无声音</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">这一步用什么模型</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">可复制提示词 / 参数</a></li><li><a href="#s10">验收清单</a></li><li><a href="#s11">卡住了怎么查</a></li><li><a href="#s12">时间与成本</a></li><li><a href="#s13">本页口径</a></li><li><a href="#s14">本页下载物</a></li><li><a href="#s15">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../assets/media/photos/photo-001.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="1100" height="778" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:%22%D0%91%D0%B5%D0%B7%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D1%8C%22_%D0%B7%D0%B9%D0%BE%D0%BC%D0%BA%D0%B8_3.jpg" target="_blank" rel="noopener">Arkadiy 1978</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-001">图片台账</a><br><span class="media-credit">《&quot;Безвихідь&quot; зйомки 3.jpg》，作者：Arkadiy 1978，许可：CC0（无需署名，仍保留来源）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先做 mood board，不写&quot;高级感&quot;</a></li><li><a href="#s2">5–8 个空镜的结构</a></li><li><a href="#s3">统一色调的四个动作</a></li><li><a href="#s4">无对白不等于无声音</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">这一步用什么模型</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">可复制提示词 / 参数</a></li><li><a href="#s10">验收清单</a></li><li><a href="#s11">卡住了怎么查</a></li><li><a href="#s12">时间与成本</a></li><li><a href="#s13">本页口径</a></li><li><a href="#s14">本页下载物</a></li><li><a href="#s15">下一步</a></li><li><a href="#s16">常见失败与误读</a></li><li><a href="#s17">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">先做 mood board，不写&quot;高级感&quot;</h2>
 <p>mood board 不是拼美图，是定 5 个参数：色温（冷/暖）、对比（高/低）、饱和（高/低）、光质（硬/柔）、运动（静/慢推/手持）。把这 5 个参数写成一句话，后面每个镜头都按它生成。</p>
@@ -98,6 +105,10 @@
 <p>氛围片稳定后，去 <a href="../music-video/">/music-video/</a> 做节拍剪辑，或去 <a href="../travel/">/travel/</a> 做空间连贯。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../short/">短视频总览 →</a></li><li><a href="../music-video/">MV/概念 →</a></li><li><a href="../travel/">旅拍/空间 →</a></li><li><a href="../models/">模型矩阵 →</a></li></ul>
+<h2 id="s16">常见失败与误读</h2>
+<p>常见失败是色调前后不一致、字幕样式超过 3 种和品牌露出过晚；误读是镜头越多越有氛围。避免堆素材，先定 1 套视觉规则再拍。</p>
+<h2 id="s17">具体算例</h2>
+<p>例如做一条 30 秒品牌氛围片：拍 6 个各 5 秒的 B-roll 镜头，统一 1 套色调和 1 种字幕样式，保留 2 个备选结尾，最后按 3 个平台比例各导出 1 版。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://dev.runwayml.com/" target="_blank" rel="noopener">Runway Gen-4.5</a></li><li><a href="https://fal.ai/veo-3.1" target="_blank" rel="noopener">Veo 3.1</a></li></ul>
 </article>
@@ -125,7 +136,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>

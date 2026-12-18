@@ -24,6 +24,9 @@
 <link rel="stylesheet" href="../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
 <body class="v5-page v5-standalone v5-site-ai ">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -55,7 +58,11 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>90 秒配音 WAV + 读音校对表 + 授权记录。</b></div><div class="v5-ai-task-item"><span>时间</span><b>40–70 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0–100</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>需要明星声线、方言表演或实时互动客服的项目，应走真人配音或专门对话方案。</b></div></div>
   <div class="article-meta"><span>知识与技巧</span><span>TVCN AI Desk</span><span>编辑 2026-11-28</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">三类声音方案怎么选</a></li><li><a href="#s2">听起来假通常不是模型问题</a></li><li><a href="#s3">交付前必须听的 4 处</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li></ol></nav>
+<figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-003.jpg" alt="影视拍摄现场：真实记录照片（非 AI 生成）。" width="1100" height="889" loading="lazy" decoding="async">
+  <figcaption>影视拍摄现场：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:1960_Ray_Culley_in_front_of_35mm_Mitchell_camera_1.png" target="_blank" rel="noopener">75Portlewes</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/photos/#photo-003">图片台账</a><br><span class="media-credit">《1960 Ray Culley in front of 35mm Mitchell camera 1.png》，作者：75Portlewes，来源：Wikimedia Commons，许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0）</span></figcaption>
+</figure>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">三类声音方案怎么选</a></li><li><a href="#s2">听起来假通常不是模型问题</a></li><li><a href="#s3">交付前必须听的 4 处</a></li><li><a href="#s4">先决条件</a></li><li><a href="#s5">这一步用什么工具</a></li><li><a href="#s6">这一步用什么模型</a></li><li><a href="#s7">操作步骤</a></li><li><a href="#s8">可复制提示词 / 参数</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">下一步</a></li><li><a href="#s14">常见失败与误读</a></li><li><a href="#s15">具体算例</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">三类声音方案怎么选</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>方案</th><th>适合</th><th>要核对</th><th>不要用于</th></tr></thead><tbody><tr><td>预设 TTS</td><td>说明片、教程、快节奏口播</td><td>商用条款与字数额度</td><td>要求个人声线的品牌片</td></tr><tr><td>授权音色库</td><td>广告、产品片</td><td>声音来源与授权范围</td><td>模仿真实名人</td></tr><tr><td>真人声音克隆</td><td>固定栏目配音</td><td>本人书面同意与使用期限</td><td>未经同意的公开人物声音</td></tr></tbody></table></div>
@@ -86,6 +93,10 @@
 <p>配音完成后，去 /drama/audio/ 做口型与环境声，或去 /deliver/export/ 核对导出规格。</p>
 <p><strong>相关阅读</strong></p>
 <ul><li><a href="../../drama/audio/">配音与口型 →</a></li><li><a href="../../short/talking-head/">口播 →</a></li><li><a href="../../deliver/export/">导出与 QC →</a></li></ul>
+<h2 id="s14">常见失败与误读</h2>
+<p>常见失败是专有名词被自动字幕改错、数字漏字和时间轴错位；误读是把语音自然等同于内容准确。不要跳过人工校对，也不要把自动结果直接当终版。</p>
+<h2 id="s15">具体算例</h2>
+<p>例如一段 60 秒、约 150 字的口播：自动字幕生成后检查 5 处（人名、数字、同音字、断句、时间轴），按 1 分钟音频花 2 分钟校对预留时间，最终只导出 1 个带字幕版本。</p>
 <p><strong>参考来源</strong>（参考来源，价格与可用性以官方页为准。）</p>
 <ul><li><a href="https://elevenlabs.io/" target="_blank" rel="noopener">ElevenLabs</a></li><li><a href="https://www.heygen.com/" target="_blank" rel="noopener">HeyGen</a></li></ul>
 </article>
@@ -113,7 +124,8 @@
     <div><h3>关于与帮助</h3><ul>
       <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
-      <li><a href="https://tvcn.org/image-credits/">图片与版权说明</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
       <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>
