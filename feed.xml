@@ -25,7 +25,7 @@
       <title>品牌/氛围片：空镜、B-roll、统一色调</title>
       <link>https://ai.tvcn.org/brand/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/brand/</guid>
-      <description>没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验&quot;统一&quot;：色调、运镜、质感、节奏，缺一个就像素材拼盘。</description>
+      <description>没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验\&quot;统一\&quot;：色调、运镜、质感、节奏，缺一个就像素材拼盘。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -46,7 +46,7 @@
       <title>角色圣经：6–10 张参考，锁住同一张脸</title>
       <link>https://ai.tvcn.org/drama/character/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/drama/character/</guid>
-      <description>生成一百张脸不难，难的是第 100 张还像同一个人。角色卡不是一句&quot;短发冷脸&quot;，是正面、3/4 侧、侧面、全身、两种表情、两套服装，加上固定描述和授权记录。</description>
+      <description>生成一百张脸不难，难的是第 100 张还像同一个人。角色卡不是一句\&quot;短发冷脸\&quot;，是正面、3/4 侧、侧面、全身、两种表情、两套服装，加上固定描述和授权记录。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -67,14 +67,14 @@
       <title>短剧总览：90 秒一集，16 个镜头</title>
       <link>https://ai.tvcn.org/drama/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/drama/</guid>
-      <description>短剧不是&quot;把长视频剪短&quot;，是每 15 秒给一个新信息、每集留一个未解问题。首版毕业作品：90 秒、16 镜头、2 个角色、1080p 9:16。</description>
+      <description>短剧不是\&quot;把长视频剪短\&quot;，是每 15 秒给一个新信息、每集留一个未解问题。首版毕业作品：90 秒、16 镜头、2 个角色、1080p 9:16。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>剧本：一句 logline，五段 90 秒</title>
       <link>https://ai.tvcn.org/drama/script/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/drama/script/</guid>
-      <description>剧本不是文学，是拍摄指令。完成标准不是&quot;写完了&quot;，而是 5 个节拍、16 个镜头、90 秒和每条台词都能交给分镜，不需要再猜剧情。</description>
+      <description>剧本不是文学，是拍摄指令。完成标准不是\&quot;写完了\&quot;，而是 5 个节拍、16 个镜头、90 秒和每条台词都能交给分镜，不需要再猜剧情。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -151,42 +151,42 @@
       <title>MiniMax H3：5–15 秒、原生音频、云 2K / 本地 768p</title>
       <link>https://ai.tvcn.org/models/h3/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/models/h3/</guid>
-      <description>H3 是少数开放权重、能本地跑、还带原生音频的视频模型。但它不是&quot;全能&quot;：单段 5–15 秒，本地只 768p，2K 在云，许可有地区/商用限制。</description>
+      <description>H3 是少数开放权重、能本地跑、还带原生音频的视频模型。但它不是\&quot;全能\&quot;：单段 5–15 秒，本地只 768p，2K 在云，许可有地区/商用限制。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>模型矩阵：按镜头选，不按排行榜选</title>
       <link>https://ai.tvcn.org/models/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/models/</guid>
-      <description>没有&quot;最强模型&quot;，只有&quot;在这个镜头、这个条件、这个预算下最适合&quot;。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。</description>
+      <description>没有\&quot;最强模型\&quot;，只有\&quot;在这个镜头、这个条件、这个预算下最适合\&quot;。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>Seedance 2.5 / Kling 4.0：30 秒、动作、角色怎么选</title>
       <link>https://ai.tvcn.org/models/seedance-kling/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/models/seedance-kling/</guid>
-      <description>Seedance 强在 4–30 秒、多参考、可编辑；Kling 强在动作、人物、4K 模式和口型。不要问&quot;谁更强&quot;，问&quot;这个镜头谁更稳&quot;。</description>
+      <description>Seedance 强在 4–30 秒、多参考、可编辑；Kling 强在动作、人物、4K 模式和口型。不要问\&quot;谁更强\&quot;，问\&quot;这个镜头谁更稳\&quot;。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>Wan / LTX / Hunyuan：本地、长镜头、4K 怎么选</title>
       <link>https://ai.tvcn.org/models/wan-ltx/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/models/wan-ltx/</guid>
-      <description>本地视频不是&quot;一个模型解决所有&quot;。Wan 2.2 5B 适合入门，14B 适合社媒，Wan 3.0 云补 30 秒，LTX-2.5 做 4K/长镜头，Hunyuan 1.5 做本地电影感。</description>
+      <description>本地视频不是\&quot;一个模型解决所有\&quot;。Wan 2.2 5B 适合入门，14B 适合社媒，Wan 3.0 云补 30 秒，LTX-2.5 做 4K/长镜头，Hunyuan 1.5 做本地电影感。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>MV/概念片：节拍、风格、转场</title>
       <link>https://ai.tvcn.org/music-video/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/music-video/</guid>
-      <description>MV 不是&quot;给视频配一首歌&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。</description>
+      <description>MV 不是\&quot;给视频配一首歌\&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>第一条 15 秒：3 个镜头，3 秒钩子</title>
       <link>https://ai.tvcn.org/short/15s/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/short/15s/</guid>
-      <description>今天的毕业作品不是&quot;学会所有模型&quot;，是发出一条 9:16、15 秒、3 个镜头、有钩子、有字幕的片。2 小时内做完，不追求完美。</description>
+      <description>今天的毕业作品不是\&quot;学会所有模型\&quot;，是发出一条 9:16、15 秒、3 个镜头、有钩子、有字幕的片。2 小时内做完，不追求完美。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -214,21 +214,21 @@
       <title>产品广告：瓶型、标签、材质都不许变形</title>
       <link>https://ai.tvcn.org/short/product/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/short/product/</guid>
-      <description>任务结论：产品片的放行标准不是&quot;高级感&quot;，而是观众仍能认出同一件产品。先建立产品真值，再生成；包装字不准时回到干净底片贴字，不能用字幕盖住乱码。</description>
+      <description>任务结论：产品片的放行标准不是\&quot;高级感\&quot;，而是观众仍能认出同一件产品。先建立产品真值，再生成；包装字不准时回到干净底片贴字，不能用字幕盖住乱码。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>口播数字人：先授权，再像；先写稿，再做脸</title>
       <link>https://ai.tvcn.org/short/talking-head/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/short/talking-head/</guid>
-      <description>任务结论：口播片不是&quot;换一张会动的脸&quot;。授权、稿长、声音、口型、字幕和平台声明六项全部通过，才算完成；形象相似不能替代任何一项。</description>
+      <description>任务结论：口播片不是\&quot;换一张会动的脸\&quot;。授权、稿长、声音、口型、字幕和平台声明六项全部通过，才算完成；形象相似不能替代任何一项。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>硬件与预算：云、本地、混合，哪条更划算</title>
       <link>https://ai.tvcn.org/start/budget/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/start/budget/</guid>
-      <description>不要用&quot;显卡价格&quot;做预算。用&quot;成片秒数 × 单价 × 重试 + 订阅 + 人工&quot;算总账。这一页给你三套配置和一条回本公式。</description>
+      <description>不要用\&quot;显卡价格\&quot;做预算。用\&quot;成片秒数 × 单价 × 重试 + 订阅 + 人工\&quot;算总账。这一页给你三套配置和一条回本公式。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -249,14 +249,14 @@
       <title>路线与条件：先判断你该走云还是本地</title>
       <link>https://ai.tvcn.org/start/route/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/start/route/</guid>
-      <description>不要先问&quot;哪个模型最强&quot;。先回答四个问题：想做什么、手里有什么、能花多少、多久要交。答案决定你该走云、本地，还是混合。</description>
+      <description>不要先问\&quot;哪个模型最强\&quot;。先回答四个问题：想做什么、手里有什么、能花多少、多久要交。答案决定你该走云、本地，还是混合。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
       <title>AI 自动剪辑：能省粗活，不能替导演</title>
       <link>https://ai.tvcn.org/tools/auto-edit/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/tools/auto-edit/</guid>
-      <description>自动剪辑能做转写、粗剪、字幕、拆条、踩点；不能判断哪条表演最好、不能建立叙事、不能替你做混音。正确用法是&quot;AI 粗剪 → 人选条 → 人精剪&quot;。</description>
+      <description>自动剪辑能做转写、粗剪、字幕、拆条、踩点；不能判断哪条表演最好、不能建立叙事、不能替你做混音。正确用法是\&quot;AI 粗剪 → 人选条 → 人精剪\&quot;。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -270,7 +270,7 @@
       <title>工具全景：每一步用什么软件</title>
       <link>https://ai.tvcn.org/tools/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/tools/</guid>
-      <description>工具不是按&quot;最强&quot;排，是按&quot;这一步要什么&quot;选。先看任务，再看工具；先跑通，再订阅；先一个前端，再全家桶。</description>
+      <description>工具不是按\&quot;最强\&quot;排，是按\&quot;这一步要什么\&quot;选。先看任务，再看工具；先跑通，再订阅；先一个前端，再全家桶。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -284,7 +284,7 @@
       <title>项目/素材/版本/备份：10 分钟找到任何东西</title>
       <link>https://ai.tvcn.org/workflow/</link>
       <guid isPermaLink="true">https://ai.tvcn.org/workflow/</guid>
-      <description>短剧不是一条片，是一堆素材、参考、版本、授权。没有命名和备份，第三天你就会打开 20 个&quot;最终版&quot;。</description>
+      <description>短剧不是一条片，是一堆素材、参考、版本、授权。没有命名和备份，第三天你就会打开 20 个\&quot;最终版\&quot;。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>

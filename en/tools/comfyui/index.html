@@ -19,7 +19,7 @@
 <meta property="og:url" content="https://ai.tvcn.org/en/tools/comfyui/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ComfyUI for video: install order, first 5s, and when to stop","description":"ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.","inLanguage":"en","url":"https://ai.tvcn.org/en/tools/comfyui/","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/tools/comfyui/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ComfyUI for video: install order, first 5s, and when to stop","description":"ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.","inLanguage":"en","url":"https://ai.tvcn.org/en/tools/comfyui/","datePublished":"2026-11-28","dateModified":"2026-12-18","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/tools/comfyui/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css">
 <link rel="stylesheet" href="../../../assets/v5.css">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
@@ -56,7 +56,7 @@
   <h1>ComfyUI for video: install order, first 5s, and when to stop</h1>
   <p class="article-deck">ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>One local 5s clip + a hardware limit note + a decision: local or cloud.</b></div><div class="v5-ai-task-item"><span>Time</span><b>2–4 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0 + electricity</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>8GB laptop, no NVIDIA GPU, or a deadline today.</b></div></div>
-  <div class="article-meta"><span>Tools</span><span>TVCN AI Desk</span><span>Updated 2026-11-28</span></div>
+  <div class="article-meta"><span>Tools</span><span>TVCN AI Desk</span><span>Updated 2026-12-18</span><span>Price/version check 2026-12-18 · next 2027-01-01</span></div>
 </header>
 <figure class="article-photo v5-ai-photo">
   <img src="../../../assets/media/photos/photo-035.jpg" alt="Clapperboards &amp; production tools: documentary photograph (not AI-generated)." width="1100" height="880" loading="lazy" decoding="async">
@@ -90,7 +90,7 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
 <h2 id="s10">Time and cost</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Basis</th><th>Note</th></tr></thead><tbody><tr><td>Install</td><td>2–4h</td><td>One time</td></tr><tr><td>5s 480p</td><td>electricity</td><td>8GB+ offload</td></tr><tr><td>5s 720p</td><td>electricity</td><td>16GB+</td></tr></tbody></table></div>
 <h2 id="s11">Page basis</h2>
-<ul><li>Version and date: tool and model parameters were checked on 2026-11-26 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it.</li><li>License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.</li><li>Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.</li><li>Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.</li></ul>
+<ul><li>Version and date: tool and model parameters were checked on checked 2026-12-18 against official public pages and the cards here. Prices, quotas, queues and regional availability change; re-check the official page before you run it. Next price and version review: 2027-01-01.</li><li>License: the tool or model's own license and commercial terms govern. “Free / open source / see official” here is a finding label, not a licensing conclusion.</li><li>Reproducibility: the steps, prompts, settings and checks are reproducible; queue position, model version and account quota are not. Re-test with the troubleshooting table.</li><li>Asset labels: real footage is marked “not AI-generated”; official screenshots are marked “official public page”; unlabelled images are illustrative, not this page's test output.</li></ul>
 <h2 id="s12">Downloads</h2>
 <ul><li><a href="../../../assets/templates/en/comfyui-setup.md">ComfyUI setup log</a> Version/VRAM/time</li></ul>
 <h2 id="s13">Next</h2>
@@ -100,12 +100,14 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
 <h2 id="s14">Common failures and misconceptions</h2>
 <p>Common failures are VRAM out-of-memory errors, node-version conflicts and model files in the wrong folder; the misconception is assuming another user screenshot means your machine can run it. Record 1 minimal reproduction before installing dozens of plugins.</p>
 <h2 id="s15">Worked example</h2>
-<p>For example, run a first 5-second 768p sample on an 8GB GPU: install 2 required node packs, generate 1 clip from 1 reference image, and log peak VRAM and runtime; if one run exceeds 10 minutes, cut the shot to 3 seconds before adding batches.</p>
+<p>For example, on an 8GB laptop install ComfyUI plus one video node pack, render one 3-second 768p clip from a still image, and watch VRAM peak and runtime; if peak exceeds 7GB or runtime passes 12 minutes, reduce to 2 seconds or switch to a cloud run before building a batch.</p>
 <p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
 <ul><li><a href="https://docs.comfy.org/" target="_blank" rel="noopener">ComfyUI docs</a></li><li><a href="https://docs.comfy.org/zh/tutorials/video/wan/wan2_2" target="_blank" rel="noopener">Wan 2.2</a></li></ul>
 </article>
+<div class="related v5-ai-related" aria-label="Related guides"><a href="../../../en/tools/">21 AI video tools: what each one is actually for →</a> <a href="../../../en/tools/auto-edit/">AI auto-editing: it removes grunt work, not the director →</a> <a href="../../../en/start/route/">Pick your first AI video route in 10 minutes →</a></div>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/tools/en/comfyui.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BAI%20feedback%5D%20ComfyUI%20for%20video%3A%20install%20order%2C%20first%205s%2C%20and%20when%20to%20stop" target="_blank" rel="noopener">✍️ Report an issue</a>
   <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../">AI Video home →</a>
 </div>
