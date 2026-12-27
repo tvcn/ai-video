@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09 · TVCN AI 做视频</title>
+<meta name="description" content="RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/run/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09 · TVCN AI 做视频">
+<meta property="og:description" content="RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/run/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09","description":"RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/run/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/run/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-run">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/run/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/" aria-current="page">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">实战片场 · 参考机实跑主样片</p>
+  <h1>参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09</h1>
+  <p class="article-deck">RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>50 秒 1920×1080 横屏成片、final.srt、qc.md、10 站实跑日志与横屏样例包</b></div><div class="v5-ai-task-item"><span>时间</span><b>参考机约 1 个工作日（含共享 GPU 排队，见下方实测）</b></div><div class="v5-ai-task-item"><span>花费</span><b>纯本地 0 元；电费与硬件自有</b></div><div class="v5-ai-task-item"><span>难度</span><b>照着 10 个工位做即可，会复制命令、看表格</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想要一键出片、把生成画质当 1080p 原生或当作普遍画质承诺的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A（24GB）</span><span>许可：需逐项核对</span><span>约 15 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：横屏 50 秒、故事三幕、10 站重跑</a></li><li><a href="#section-2">10 站实跑记录</a></li><li><a href="#section-3">关键数字速查（全部来自本机日志）</a></li><li><a href="#section-4">已知不足与边界（如实写）</a></li><li><a href="#section-5">参考来源</a></li><li><a href="#section-6">怎么用这份记录</a></li><li><a href="#section-7">复现与边界</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：横屏 50 秒、故事三幕、10 站重跑</h2>
+<p>这一页是 <strong>2026-12-27 V2 参考机实跑主样片</strong> 的逐站记录：固定项目《渡口的灯》（50.000 秒、1920×1080、24 fps、10 镜 × 5 秒、5 句中文旁白、零对白）在 RTX 5090 Laptop 24GB · Windows 11 · ComfyUI 0.50.0 · FFmpeg 9.0.1 上按 00 → 09 实跑一遍。所有耗时、显存、响度与成片规格都来自本机原始日志；成片、字幕、关键帧、分轨、日志与样例包在页内可下载。</p>
+<ul>
+<li><strong>AI 生成 · 参考机实跑主样片，不是普遍画质承诺。</strong> 换显卡、模型版本或 seed，结果会变；本轮保留了未选中的 take 与失败经验。</li>
+<li><strong>故事与节奏</strong>：横屏三幕——守（0–20s）→ 灯（20–40s）→ 交（40–50s），10 镜 × 5 秒，5 句旁白全部推动情节，零对白。</li>
+<li><strong>声画路线</strong>：Qwen-Image 2512 出 5 张参考板 + 10 张 1280×720 逐镜首帧 → LTX-2.5（1280×704 原生 / 24fps / 121 帧）每镜 2–3 条 take 共 24 条（另 S03 同步无人物提示词并加 vneg 后重跑 1 条，合计 25 条）→ render-cut 按 10 个切点硬切 → mix-audio 五类分轨（旁白整轨 / BGM / 动态环境声 / 10 个动作音效）→ loudnorm 两遍 → 冷青暖黄调色 + unsharp + 轻颗粒 + 暗角 + 片头标题 + 5 条中文字幕 → QC 7 项。</li>
+<li><strong>许可口径</strong>：主模型 LTX-2.5（有限制的免费商用：实体年营收约 &lt; US$10M，以官方最新条款为准）；Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 为 Apache-2.0，faster-whisper 为 MIT；片头/字幕字体换成开源 <strong>LXGW WenKai Medium（SIL OFL 1.1）</strong>，不再使用系统宋体/微软雅黑；环境声与 10 个音效为 Python 程序化自制。<strong>MiniMax H3 只做本地技术对照，不公开输出、不进入成片；SeedVR2 本轮未接入、未使用。</strong></li>
+<li><strong>零限制替代</strong>：新项目若要求完全免费商用、无使用限制，视频改用 Wan 2.2 5B（Apache-2.0）；本片未启用，仅作兜底登记。</li>
+</ul>
+<figure class="studio-figure" data-studio-figure="shot-map">
+<img src="../../assets/studio/diagrams/shot-map.svg" alt="《渡口的灯》十镜时间轴与情绪曲线：0 到 50 秒依次为开场、日常、起风、阻碍、发现、决定、转折、靠岸、交接、余韵，五条旁白落在 0.6、5.8、15.5、30.6、45.4 秒" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>图 1 · 十镜时间轴、情绪曲线与五句旁白的位置 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h3>主样片规格一览</h3>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">维度</th><th scope="col">《渡口的灯》</th></tr>
+</thead>
+<tbody>
+<tr><td>画幅与时长</td><td><strong>16:9 横屏 1920×1080 / 24fps / 50.000 秒 / 1200 帧</strong></td></tr>
+<tr><td>故事</td><td><strong>三幕十拍：撤渡倒计时 → 暴雨末班船 → 重亮渡口灯 → 两代人交灯</strong>；5 句旁白推动情节</td></tr>
+<tr><td>关键帧</td><td><strong>横屏 1280×720，5 张参考板 + 10 张首帧（首轮 15 任务 + q2 重跑 4 任务）</strong></td></tr>
+<tr><td>镜头</td><td><strong>10 镜：英雄镜 S01/S06/S07/S10 各 3 条、其余各 2 条 = 24 条，另 S03 无人物重跑 1 条，共 25 条；1280×704 原生 24fps</strong></td></tr>
+<tr><td>声音</td><td><strong>5 句旁白（15 条 take 选 5）+ 50 秒定制 BGM（2 选 1）+ 50 秒动态天气环境声（黄昏→风起→暴雨→雨弱→清晨）+ 10 个动作音效</strong></td></tr>
+<tr><td>后期</td><td><strong>冷青阴影 + 暖黄高光、unsharp、轻胶片颗粒、暗角、片头中英文标题（0.8–4.0s）、5 条中文字幕、开源字体</strong></td></tr>
+<tr><td>成片规格</td><td><strong>H.264 High 11,365 kbps · AAC 194k · 72,282,965 B · −14.23 LUFS / TP −1.29 dBTP / LRA 6.40</strong></td></tr>
+</tbody>
+</table></div>
+<h2 id="section-2">10 站实跑记录</h2>
+<section class="studio-widget studio-run-page" data-studio-run aria-label="参考机实跑记录">
+<div class="studio-run-hero">
+  <div class="studio-run-video">
+    <video controls preload="metadata" playsinline poster="../../assets/studio/sample/final-poster.jpg"><source src="../../assets/studio/sample/final.mp4" type="video/mp4">你的浏览器不支持 HTML5 视频，可直接下载下方成片。</video>
+    <p class="studio-run-disclaimer">参考机实跑主样片 · AI 生成画面/旁白/配乐/音效（音效为程序化自制）· 非真人拍摄、非真人配音、非人工盲评、非商业成片交付。</p>
+  </div>
+  <div class="studio-run-summary">
+    <div class="studio-run-stats"><div class="studio-run-stat"><b>50.000 秒</b><span>1920×1080 / 24fps · 10 镜 · 5 句旁白</span></div><div class="studio-run-stat"><b>7 / 7</b><span>QC 检查通过 · -14.1 LUFS / -1.5 dBTP</span></div><div class="studio-run-stat"><b>约 29.1 分钟</b><span>GPU 推理合计（关键帧+BGM+LTX；不含排队 731.4 分钟）</span></div><div class="studio-run-stat"><b>23,936 MiB</b><span>GPU 显存峰值（整卡采样）</span></div><div class="studio-run-stat"><b>25 → 10</b><span>LTX-2.5 take 选片（英雄镜 3 条，其余 2 条）</span></div><div class="studio-run-stat"><b>106.25 MB</b><span>站点样片资产 + 样例包（成片 68.93 MB）</span></div></div>
+    <div class="studio-run-actions"><a class="studio-btn studio-btn-primary" href="../../assets/studio/sample/final.mp4" download>⬇ 下载成片 MP4</a>
+    <a class="studio-btn" href="../../assets/studio/sample/final.srt" download>字幕 final.srt</a>
+    <a class="studio-btn" href="../../assets/studio/sample/qc.md">QC 报告</a>
+    <a class="studio-btn" href="../../assets/studio/downloads/ferry-lamp-sample-kit.zip" download>⬇ 样片样例包 sample-kit</a>
+    <a class="studio-btn studio-btn-ghost" href="../../assets/studio/sample/run-2026-12-27.json">run.json</a></div>
+    <p class="studio-widget-note studio-run-kitsha">样例包 <code>ferry-lamp-sample-kit.zip</code> · SHA-256 <code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></p>
+    <p class="studio-widget-note">全部数字来自本机 2026-12-27 的原始日志（10_logs/ 与 sample/logs/）。本轮 01–03 由制作流程直接定稿，未调用 Ollama，已如实标注；LTX-2.5 原生 1280×704，经后期放大 1920×1080；未使用 SeedVR2。MiniMax H3 只做本地技术对照、未入成片、未公开输出。</p>
+  </div>
+</div>
+<ol class="studio-run-timeline">
+<li class="studio-run-step" id="step-00">
+  <div class="studio-run-step-head"><span class="studio-run-num">00</span><div class="studio-run-step-title"><h3>立项 · 放宽到横屏 50 秒 <span class="studio-run-badge">完成</span></h3><p>把旧竖屏氛围片段升级为一条有目标、阻力、选择与交接的横屏三幕短片，同时保持本地免费商用硬门槛。</p></div><span class="studio-run-time">制作前准备，未单独计时</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>旧样片诊断、用户两条约束（横屏 16:9、故事性更强、整体质量更高）与模型选择顺序：可免费商用（含限额）→ 质量最高 → 限制更少。</dd></div><div><dt>真实结果</dt><dd>定稿《渡口的灯》：50 秒、1920×1080 横屏、24 fps、10 镜 × 5 秒、5 句旁白、零对白；三幕为「守（0–20s）→ 灯（20–40s）→ 交（40–50s）」。成片验收：1920×1080 / 24fps / 50±1s / H.264 High 10–14 Mbps / AAC 192k / −14±1 LUFS / TP ≤ −1 dBTP / 5 条字幕。</dd></div><div><dt>踩到的坑与修复</dt><dd>旧样片只有氛围、缺情节推动；这一版先把「谁、要什么、挡着什么、最后交出去什么」写清，再进生成。标题与字幕选开源字体 LXGW WenKai（OFL 1.1），不用系统宋体/微软雅黑，避免商用字体风险。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>硬件</td><td>Ultra 9 275HX · 63.4 GB RAM · RTX 5090 Laptop 24,463 MiB · driver 621.47</td></tr><tr><td>软件</td><td>ComfyUI 0.50.0 · FFmpeg 9.0.1 · Node v26.8.1 · Windows 11</td></tr><tr><td>规格</td><td>50.000s · 1920×1080 · 24fps · 10 镜 · 5 旁白 · 5 字幕</td></tr><tr><td>许可门槛</td><td>LTX-2.5（年营收限额内免费商用）优先；Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 均为 Apache-2.0；H3 未入成片</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>cat 00_brief/project-brief.md
+cat timeline.json</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>产物：</b><code>00_brief/project-brief.md</code> <code>timeline.json</code> <code>10_logs/environment.json</code></p>
+</li>
+<li class="studio-run-step" id="step-01">
+  <div class="studio-run-step-head"><span class="studio-run-num">01</span><div class="studio-run-step-title"><h3>故事 · 三幕十拍 <span class="studio-run-badge">完成</span></h3><p>把一句话写成有目标、阻碍、决定、转折与交接的十拍，配 5 句能推动情节的旁白。</p></div><span class="studio-run-time">未单独计时（本轮未调用 LLM）</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>00_brief/project-brief.md；原推荐案《渡口的灯》。</dd></div><div><dt>真实结果</dt><dd>十拍定稿：S01 开场（黄昏渡口、明天撤渡）→ S02 日常（擦灯三十年）→ S03 起风（火苗被风吹斜）→ S04 阻碍（暴雨空船）→ S05 发现（河心船灯闪三下）→ S06 决定（护火柴重亮灯）→ S07 转折（灯大亮、船转舵）→ S08 靠岸（阿海跨上码头）→ S09 交接（两代人交接灯环）→ S10 余韵（桥通、雨停、交灯）。旁白从「交代」变成「推动」。</dd></div><div><dt>踩到的坑与修复</dt><dd>不要先写主题金句再硬凑画面；每句旁白都绑定一个动作或信息点（撤渡、三十年、船没回、灯指路、交灯）。故事由人工与既有素材直接定稿，本轮没有重调 Ollama，页面不写“LLM 实跑”。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>结构</td><td>三幕「守 0–20s / 灯 20–40s / 交 40–50s」→ 10 镜 × 5 秒</td></tr><tr><td>人物</td><td>老周（约 60 岁老渡工）与阿海（约 22 岁年轻船夫），全片两人一灯</td></tr><tr><td>旁白</td><td>5 句、零对白；分别落在 S01 / S02 / S04 / S07 / S10</td></tr><tr><td>LLM</td><td>本轮未调用（已如实标注）；基准页保留 4 模型 × 4 题旧实验数据</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>cat 01_story/story-beats.md
+node -e &quot;import('./10_logs/content.mjs').then(m=&gt;console.log(m.VO))&quot;</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>产物：</b><code>01_story/story-beats.md</code></p>
+</li>
+<li class="studio-run-step" id="step-02">
+  <div class="studio-run-step-head"><span class="studio-run-num">02</span><div class="studio-run-step-title"><h3>剧本 · 5 句旁白与时间码 <span class="studio-run-badge">完成</span></h3><p>把五句旁白写成可朗读、可对齐、可回写的最终时间线。</p></div><span class="studio-run-time">未单独计时</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>01_story/story-beats.md；旁白初稿与 5 秒镜头格。</dd></div><div><dt>真实结果</dt><dd>五句旁白定稿（共 112 字，零对白），起点固定在各自镜头内：VO-1 0.6s、VO-2 5.8s、VO-3 15.5s、VO-4 30.6s、VO-5 45.4s；05 工位 TTS 实测 trim 后时长 3.507 / 3.417 / 3.885 / 3.168 / 3.300 秒，已回写 script.md、timeline.json 与字幕（字幕尾点 = 旁白尾点 + 0.12s）。</dd></div><div><dt>踩到的坑与修复</dt><dd>旧一版 script.md 的时间窗还是计划值，容易与 timeline 不一致；实测时长回写后统一以 timeline.json 为唯一真源，script.md 也同步为实测值。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>VO-1</td><td>0.6–4.107s · 3.507s · take 3 · 明天大桥通车，这个渡口就要撤了。</td></tr><tr><td>VO-2</td><td>5.8–9.217s · 3.417s · take 3 · 三十年，我每晚都在这儿点一盏灯。</td></tr><tr><td>VO-3</td><td>15.5–19.385s · 3.885s · take 3 · 可今晚最后一条船，还没回来。</td></tr><tr><td>VO-4</td><td>30.6–33.768s · 3.168s · take 2 · 只要灯还亮着，就有人能找到岸。</td></tr><tr><td>VO-5</td><td>45.4–48.7s · 3.300s · take 3 · 桥通了，这盏灯得有人接着点。</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>cat 02_script/script.md
+cat 10_logs/vo-prepare-log.json</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>产物：</b><code>02_script/script.md</code> <code>timeline.json</code></p>
+</li>
+<li class="studio-run-step" id="step-03">
+  <div class="studio-run-step-head"><span class="studio-run-num">03</span><div class="studio-run-step-title"><h3>分镜 · 10 行 × 11 列 <span class="studio-run-badge">完成</span></h3><p>把十拍落成顺/反打、景别、运动、首帧与声音一一对应的分镜表，直接喂给 04 与 06 工位。</p></div><span class="studio-run-time">未单独计时</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>02_script/script.md；timeline.json 的切点与旁白。</dd></div><div><dt>真实结果</dt><dd>shotlist.csv 定稿 10 行 × 11 列（shot_id, start_s, end_s, duration_s, scale, move, beat, keyframe, video_takes, key_visual, voice_over），切点 0/5/10/15/20/25/30/35/40/45/50 秒；关键镜 S01/S06/S07/S10 各排 3 条 take，其余 2 条，共 24 条。</dd></div><div><dt>踩到的坑与修复</dt><dd>旧版分镜 vo 列只写编号、且 take 数写 3–4 条会导致脚本与文档不一致；这一版把镜头时长固定 5 秒、take 数写死在表里并与 batch-run.mjs 对齐；每镜只拍一个动作，避免 LTX 5 秒里塞两件事。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>表格</td><td>10 行 × 11 列；切点 0–50s，每镜 5s</td></tr><tr><td>take 配额</td><td>S01/S06/S07/S10 各 3 条；其余 6 镜各 2 条；合计 24 条（S01 × 3、S02 × 2、S03 × 2、S04 × 2、S05 × 2、S06 × 3、S07 × 3、S08 × 2、S09 × 2、S10 × 3）</td></tr><tr><td>声音摆位</td><td>10 个动作音效：S01 挂灯、S02 擦布、S03 风起+雷、S04 缆绳、S06 火柴+灯焰、S08 船碰+脚步、S09 灯环</td></tr><tr><td>景别/运动</td><td>大远景 4 镜、中景 2 镜、全景 1 镜、特写 3 镜；推近/横移/拉远各 1–3 镜，其余固定微移</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>cat 03_storyboard/shotlist.csv
+node 10_logs/batch-run.mjs ltx S01 1,2,3</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>产物：</b><code>03_storyboard/shotlist.csv</code></p>
+</li>
+<li class="studio-run-step" id="step-04">
+  <div class="studio-run-step-head"><span class="studio-run-num">04</span><div class="studio-run-step-title"><h3>关键帧 · Qwen-Image 2512 横屏 1280×720 <span class="studio-run-badge">完成</span></h3><p>先定老周、阿海与两个渡口场景的视觉锚点，再为 10 镜各出一张 1280×720 首帧，交给 LTX 做图生视频。</p></div><span class="studio-run-time">GPU 执行合计 157.8 秒（19 个任务），不含排队 21993.8 秒</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>03_storyboard/shotlist.csv；10_logs/content.mjs 中的 BOARDS / SHOTS 提示词与负面词；横屏工作流 qwen-image-2512-t2i-1280x720.json。</dd></div><div><dt>真实结果</dt><dd>Qwen-Image 2512 通过 ComfyUI 横屏工作流跑完 19/19 个任务：5 张角色/场景板（K1 老周两版、K2 阿海、K3 黄昏渡口、K4 暴雨渡口）+ 10 张逐镜首帧（1280×720）。单任务执行 6–20.2 秒，峰值显存 23,678 MiB。选片：S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2；成片统一经 LTX 1280×704 生成，不在关键帧阶段放大。</dd></div><div><dt>踩到的坑与修复</dt><dd>横屏工作流不是把竖屏 JSON 改个尺寸就完事：latent 与 LTX 节点宽高必须成对改，run-comfy-workflow.mjs 的 KNOWN 映射也要补新文件名。提示词里继续避开可读文字（渡口木牌不写汉字），防止招牌乱码；人物一致性靠同一段外貌锚点重复写，不靠 LoRA。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>任务与成功率</td><td>19/19 成功（boards + 逐镜 q1）</td></tr><tr><td>耗时</td><td>执行 6–20.2 秒/任务；合计 157.8 秒；排队 21993.8 秒</td></tr><tr><td>显存峰值</td><td>23,678 MiB（nvidia-smi 整卡采样）</td></tr><tr><td>选片</td><td>boards: K1_laozhou_t2, K2_ahai, K3_dock_dusk, K4_dock_storm；逐镜: S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2</td></tr><tr><td>产物规格</td><td>1280×720 PNG；无文字招牌；10 张首帧 + 5 张参考板</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/batch-run.mjs qwen
+cat generator/studio-local/ferry-lamp-film/10_logs/keyframes.csv</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../assets/studio/sample/evidence/04-boards.jpg" alt="5 张角色与场景参考板联系表：老周两版、阿海、黄昏渡口、暴雨渡口" width="1560" height="590" loading="lazy" decoding="async"><figcaption>04 工位产物：Qwen-Image 2512 生成的角色与场景参考板（1280×720）。</figcaption></figure>
+<figure class="studio-figure studio-run-figure"><img src="../../assets/studio/sample/evidence/04-keyframes.jpg" alt="《渡口的灯》10 镜终稿关键帧 5×2 联系表" width="1936" height="444" loading="lazy" decoding="async"><figcaption>10 张逐镜首帧（按 S01–S10 从左到右、从上到下排列），供 LTX-2.5 做 5 秒图生视频。</figcaption></figure>
+  <p class="studio-run-outputs"><b>产物：</b><code>04_keyframes/boards/</code> <code>04_keyframes/final/shot_s01_final.png … shot_s10_final.png</code> <code>10_logs/keyframes.csv</code> <code>10_logs/keyframes-log.jsonl</code></p>
+</li>
+<li class="studio-run-step" id="step-05">
+  <div class="studio-run-step-head"><span class="studio-run-num">05</span><div class="studio-run-step-title"><h3>声音 · 旁白 / 配乐 / 动态环境 / 10 音效 <span class="studio-run-badge">完成</span></h3><p>用可商用的本地模型与自制素材，做出 5 条旁白、50 秒配乐、一条随剧情变化的环境声轨和 10 个动作音效，并统一电平。</p></div><span class="studio-run-time">TTS 15 条 245.9 秒（CPU）· BGM 2 条 20.3 秒（GPU）· ASR 27.3 秒（CPU）</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>02_script/script.md 的 5 句旁白；05_audio/ 输出目录；音乐工作流 ace15-bgm-take1/2.json；自制音频脚本 make_audio_assets.py。</dd></div><div><dt>真实结果</dt><dd>旁白：Qwen3-TTS 0.6B CustomVoice（Apache-2.0，speaker Uncle_Fu，CPU）出 15 条 take，3 取 1；选片 VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3，裁首尾静音、转 48 kHz/24-bit、RMS 统一约 −19 dBFS：VO-1 take 3 3.51s；VO-2 take 3 3.42s；VO-3 take 3 3.89s；VO-4 take 2 3.17s；VO-5 take 3 3.3s。BGM：ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒 instrumental，选 take 1（-28.3–-24 LUFS 原始，转 48 kHz/24-bit，成片里按实测电平调增益）。环境声与音效：Python numpy/scipy 程序化自制 50 秒动态天气床 + 10 个动作音效（共 11 个文件，无第三方采样）。ASR：faster-whisper small（CPU int8）回听 15 条 take 与成片（27.3 秒）。</dd></div><div><dt>踩到的坑与修复</dt><dd>TTS 的 vo_3 take1 漏了“可”字，靠 ASR 回听 + 逐条比对文本才排除；BGM 初版电平未知，不能直接按固定 −11 dB 混，需先测 LUFS 再回写 timeline 的 beds 增益并重跑 mix-audio。SFX 全是自制合成，不写成录音棚素材。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>旁白 TTS</td><td>Qwen3-TTS 15 条 / 245.9 秒；load 2.6s；峰值 0.82</td></tr><tr><td>旁白成品</td><td>VO-1..5 = 3.51 / 3.42 / 3.89 / 3.17 / 3.3 s</td></tr><tr><td>配乐 BGM</td><td>ACE-Step 1.5 turbo 2 条，take1 15.4s / take2 4.9s；选 take 1；成片增益 3 dB</td></tr><tr><td>环境声</td><td>amb_weather.wav 50s 立体声：黄昏→风起→暴雨→雨弱→清晨（自制）</td></tr><tr><td>音效与 ASR</td><td>10 个动作音效（自制）；faster-whisper small 回听 15 条 + 成片</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>D:/aigc/tts-venv/Scripts/python.exe 10_logs/tts_qwen3.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/asr_takes.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/prepare_vo.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/make_audio_assets.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/asr_check.py 08_finish/final.mp4</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../assets/studio/sample/evidence/05-audio-waveforms.jpg" alt="四条音频波形自上而下：旁白整轨、配乐、动态环境声、成片混音" width="1200" height="600" loading="lazy" decoding="async"><figcaption>05 工位波形：旁白整轨（黄）、50 秒配乐（蓝）、动态环境声（绿）、成片混音（红），自上而下；全部来自真实 WAV。</figcaption></figure>
+  <p class="studio-run-outputs"><b>产物：</b><code>05_audio/vo_1.wav … vo_5.wav</code> <code>05_audio/vo.wav</code> <code>05_audio/bgm.wav</code> <code>05_audio/amb_weather.wav</code> <code>05_audio/sfx_*.wav × 10</code> <code>10_logs/tts-log.json</code> <code>10_logs/bgm-log.json</code> <code>10_logs/asr-result.json</code> <code>10_logs/license-ledger.csv</code></p>
+</li>
+<li class="studio-run-step" id="step-06">
+  <div class="studio-run-step-head"><span class="studio-run-num">06</span><div class="studio-run-step-title"><h3>镜头生成 · LTX-2.5 1280×704 横屏 5 秒 <span class="studio-run-badge">完成</span></h3><p>用 LTX-2.5 图生视频为 10 镜各出 2–3 条 5 秒 take，统一 24fps、原生 1280×704，选片并写清淘汰原因。</p></div><span class="studio-run-time">GPU 执行合计 1566.1 秒（约 26.1 分钟）；排队 21893.1 秒</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>04_keyframes/final 的 10 张首帧；03_storyboard/shotlist.csv 的 10 条运动提示；横屏工作流 ltx25-i2v-1280x704-5s.json；batch-run.mjs ltx。</dd></div><div><dt>真实结果</dt><dd>官方 LTX-2.5 横屏工作流 1280×704 / 121 帧 / 24 fps：25/25 条 take 成功（S01 × 3、S02 × 2、S03 × 2、S04 × 2、S05 × 2、S06 × 3、S07 × 3、S08 × 2、S09 × 2、S10 × 3），单条执行 58.4–78.2 秒，合计 1566.1 秒，峰值显存 23,936 MiB。逐镜选片：S01 take3、S02 take2、S03 take3、S04 take1、S05 take1、S06 take1、S07 take2、S08 take2、S09 take2、S10 take1；其余 take 因脸部/手部漂移、构图偏移或灯焰过曝被淘汰，全部保留在 06_takes/raw 与本页联系表中。MiniMax H3 只做本地技术对照，未进入成片、未公开输出；Wan 2.2 为无限制兜底。</dd></div><div><dt>踩到的坑与修复</dt><dd>共享 GPU 队列被其他项目长任务穿插，单条实际开跑前可能等数分钟；batch-run.mjs 一次性占位并轮询，elapsed_s 取 execution_start→execution_success 的真实执行耗时，queue_s 单列，不混写成“生成很快”。5 秒 hard cut 仍是节奏限制，不把 LTX 生成的 121 帧当 1080p 原生画质。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>成功与耗时</td><td>25/25 成功；执行 58.4–78.2 秒/条；合计 1566.1 秒（约 26.1 分钟）</td></tr><tr><td>显存与排队</td><td>执行峰值 23,936 MiB；排队累计 21893.1 秒（共享队列）</td></tr><tr><td>规格</td><td>1280×704 原生 · 24 fps · 121 帧 = 5.04 秒 → 硬切到 5.000 秒</td></tr><tr><td>选中</td><td>S01 take3、S02 take2、S03 take3、S04 take1、S05 take1、S06 take1、S07 take2、S08 take2、S09 take2、S10 take1</td></tr><tr><td>淘汰原因</td><td>逐镜记录见 shot-log.csv（脸型/手部/构图/灯焰亮度）；所有 raw take 与联系表公开可查</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/batch-run.mjs ltx
+node generator/studio-local/ferry-lamp-film/10_logs/make-evidence-v2.mjs
+cat generator/studio-local/ferry-lamp-film/10_logs/shot-log.csv</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../assets/studio/sample/evidence/06-takes-mid.jpg" alt="LTX-2.5 全部 24 条 take 的中间帧联系表，6 列逐镜排列" width="1940" height="1116" loading="lazy" decoding="async"><figcaption>06 工位产物：25 条 LTX-2.5 take 的 2.6 秒中间帧（按镜头与 take 顺序排列），包含未选中的版本。</figcaption></figure>
+  <p class="studio-run-outputs"><b>产物：</b><code>06_takes/raw/v2_s01_take1…v2_s10_take3.mp4 × 24</code> <code>06_takes/good/S01.mp4 … S10.mp4</code> <code>10_logs/shot-log.csv</code> <code>10_logs/takes-log.jsonl</code></p>
+</li>
+<li class="studio-run-step" id="step-07">
+  <div class="studio-run-step-head"><span class="studio-run-num">07</span><div class="studio-run-step-title"><h3>剪辑 · 10 镜硬切粗剪 <span class="studio-run-badge">完成</span></h3><p>把 10 条选中 take 按时间线硬切成 50 秒粗剪，不渲染字幕和调色，先确认节奏与接点。</p></div><span class="studio-run-time">14.4 秒</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>06_takes/good/S01–S10.mp4；timeline.json 的 10 镜起止与 grade 参数。</dd></div><div><dt>真实结果</dt><dd>render-cut.mjs 按 timeline.json 的 10 个切点（0–50 秒）硬切并统一缩放裁切到 1920×1080 / 24 fps，CRF 15、无音轨，输出 07_edit/edit_v1.mp4；单次渲染 14.4 秒。剪完逐镜检查接点：S04→S05 从老周背影切到过肩看河心，S06→S07 从火柴特写跳到灯大亮，S09→S10 从手部交接拉到清晨大桥。</dd></div><div><dt>踩到的坑与修复</dt><dd>render-cut.mjs 原来把 1080×1920 / 30 fps 写死，横屏必须改成读 timeline.grade；输入目录要求 S01.mp4…S10.mp4 命名一致，选片脚本负责从 raw take 复制成标准名。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>剪辑脚本</td><td>render-cut.mjs 读 timeline.grade，10 镜硬切，CRF 15，-an</td></tr><tr><td>输出</td><td>07_edit/edit_v1.mp4 · 1920×1080 · 24 fps · 50.000 秒 · 无音轨</td></tr><tr><td>渲染耗时</td><td>14.4 s</td></tr><tr><td>切点</td><td>0 / 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 s</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>node content/video-production-course/ai/studio/assets/studio/scripts/render-cut.mjs --timeline timeline.json --shots 06_takes/good --out 07_edit/edit_v1.mp4 --crf 15</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../assets/studio/sample/evidence/07-edit-timeline.jpg" alt="成片 10 镜时间线抽帧 5×2 联系表（每镜 2.5 秒处）" width="1936" height="444" loading="lazy" decoding="async"><figcaption>07 工位检查：成片 10 镜各取 2.5 秒中间帧（S01–S10，从左到右、从上到下），核对镜头顺序、接点与字幕前画面。</figcaption></figure>
+  <p class="studio-run-outputs"><b>产物：</b><code>07_edit/edit_v1.mp4</code> <code>10_logs/render-cut.log</code></p>
+</li>
+<li class="studio-run-step" id="step-08">
+  <div class="studio-run-step-head"><span class="studio-run-num">08</span><div class="studio-run-step-title"><h3>混音 / 调色 / 字幕 / 导出 / QC <span class="studio-run-badge">完成</span></h3><p>把粗剪、5 轨声音、冷青暖黄调色、片头标题、5 条字幕和轻颗粒合成 1920×1080 成片，过 7 项自动 QC。</p></div><span class="studio-run-time">混音 0.5s · loudnorm 1.8s · 终版编码 22.1s · 海报/QC 2.6s</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>07_edit/edit_v1.mp4；05_audio/vo.wav、bgm.wav、amb_weather.wav、sfx_*.wav；timeline.json；10_logs/fonts/LXGWWenKai-Medium.ttf。</dd></div><div><dt>真实结果</dt><dd>mix-audio.mjs 把旁白/配乐/动态环境声/10 个动作音效按 timeline 摆位混成 50 秒 48kHz 立体声，再两遍 loudnorm 到 −14 LUFS；final-encode 做冷青暖黄调色、unsharp、轻颗粒、暗角、片头中英文标题（0.8–4.0s 淡入淡出）、5 条底部中文字幕、首尾淡入淡出，H.264 High 10–14 Mbps + AAC 192k。成片实测：50.000 秒 / 1920×1080 / 24 fps / 11365 kbps / AAC 194k / 68.93 MB；响度 -14.1 LUFS / TP -1.5 dBTP / LRA 6.2；QC 7/7 通过。</dd></div><div><dt>踩到的坑与修复</dt><dd>本机 FFmpeg 的 drawtext 用 textfile= 读取中文时渲染为空白，改成 text='内联文本' 并统一用开源字体 LXGW WenKai 才正常；竖屏布局里的标题 y 坐标也要按 1080p 横屏重排，字幕 y=h-118。调色参数逐项实测：冷青阴影 + 暖黄高光，避免把黄昏河面压成死黑。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>成片规格</td><td>50.000s · 1920×1080 · 24fps · h264 High 11365 kbps · 68.93 MB</td></tr><tr><td>音频成片</td><td>aac 194k · 48kHz stereo · -14.1 LUFS · TP -1.5 dBTP · LRA 6.2</td></tr><tr><td>画面后期</td><td>eq 对比 1.07 / 饱和 1.06 / 冷青阴影 + 暖黄高光；unsharp 5:5:0.35；noise alls=5；vignette PI/6</td></tr><tr><td>标题与字幕</td><td>片头「渡 口 的 灯 / THE FERRY LAMP」0.8–4.0s；5 条中文字幕底部居中，字体 LXGW WenKai Medium (OFL 1.1)</td></tr><tr><td>QC 与响度</td><td>QC 7/7 通过；loudnorm 两遍 → -14.1 LUFS / TP -1.5 dBTP（QC 允许 −14±1 / ≤−1）</td></tr><tr><td>ASR 回听</td><td>faster-whisper 回听成片：完成（见 asr-result.json）；同音字差异按可接受处理</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/finish-film.mjs
+ffprobe -v error -print_format json -show_format -show_streams 08_finish/final.mp4
+node content/video-production-course/ai/studio/assets/studio/scripts/qc-report.mjs --file 08_finish/final.mp4 --timeline timeline.json --srt 08_finish/final.srt --out 08_finish/qc.md --json 08_finish/qc.json</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../assets/studio/sample/evidence/08-final-poster.jpg" alt="《渡口的灯》成片 32.4 秒海报帧：暴雨夜渡口亮着暖黄煤油灯，远处小船朝灯驶来" width="1280" height="720" loading="lazy" decoding="async"><figcaption>成片 32.4 秒抽帧（1920×1080 原帧缩小到 1280×720，已含调色与颗粒）。</figcaption></figure>
+  <p class="studio-run-outputs"><b>产物：</b><code>08_finish/final.mp4</code> <code>08_finish/final.srt</code> <code>08_finish/final-poster.jpg</code> <code>08_finish/qc.md</code> <code>08_finish/qc.json</code> <code>10_logs/ffprobe-final.json</code> <code>10_logs/loudnorm-pass1.json</code> <code>10_logs/loudnorm-pass2.json</code> <code>10_logs/asr-result.json</code></p>
+</li>
+<li class="studio-run-step" id="step-09">
+  <div class="studio-run-step-head"><span class="studio-run-num">09</span><div class="studio-run-step-title"><h3>交付 · 六件套与样例包 <span class="studio-run-badge">完成</span></h3><p>把成片、字幕、封面、许可说明、许可台账、成本耗时日志打包并逐文件 SHA-256；同步站点样片与样例包，旧竖屏片本地归档。</p></div><span class="studio-run-time">打包与哈希校验，未单独计时</span></div>
+  <dl class="studio-run-facts"><div><dt>实际输入</dt><dd>08_finish/ 成片与 QC；10_logs/license-ledger.csv、cost-time-log.csv、shot-log.csv、keyframes.csv、environment.json 等。</dd></div><div><dt>真实结果</dt><dd>09_delivery/ 收齐六件套（final.mp4、final.srt、cover.png、LICENSE-NOTES.md、license-ledger.csv、cost-time-log.csv）+ 支撑件（final-poster.jpg、qc.md、qc-checklist.md）+ manifest.json + sha256sums.txt，并打成本地交付 zip。站点 sample/ 共 70 个文件 / 76.09 MB；样例包 ferry-lamp-sample-kit.zip 共 77 个文件 / 30.16 MB，合计 106.25 MB。下载卡只保留横屏主样片配套文件。</dd></div><div><dt>踩到的坑与修复</dt><dd>哈希必须同时核对源目录、构建产物 out/ 与页面展示值；旧 kit 文件名被 studio.mjs 硬编码，替换主样片时一并改成 ferry-lamp-sample-kit.zip。样例包不放字体文件，只给 OFL 链接与字体名；模型许可按 2026-12-27 核验口径写明，商用前以官方最新条款复核。</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>项目</th><th>实测 / 记录</th></tr></thead><tbody><tr><td>交付六件套</td><td>final.mp4 · final.srt · cover.png · LICENSE-NOTES.md · license-ledger.csv · cost-time-log.csv</td></tr><tr><td>样例包</td><td>ferry-lamp-sample-kit.zip：77 文件 / 30.16 MB；SHA-256 见下载卡与 .sha256 校验文件（不在 run.json 内固化哈希，避免与样例包重建形成循环）</td></tr><tr><td>站点样片资产</td><td>sample/ 70 文件 / 76.09 MB（1080p 成片 68.93 MB + 10 关键帧 + 5 板 + 音频预览 + 证据图 + 日志）</td></tr><tr><td>合计与上限</td><td>站点 + 样例包 = 106.25 MB；按质量优先保留 1080p 原片，不再用旧 80 MB 预算硬压</td></tr><tr><td>许可与边界</td><td>逐项见 license-ledger.csv；仅本地演示、不上传不发布；无真人测试，AI 与脚本验收</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>真实命令与关键参数</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/make-logs-v2.mjs
+node generator/studio-local/ferry-lamp-film/10_logs/package-v2.mjs
+Get-FileHash content/video-production-course/ai/studio/assets/studio/downloads/ferry-lamp-sample-kit.zip -Algorithm SHA256</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>产物：</b><code>09_delivery/final.mp4</code> <code>09_delivery/final.srt</code> <code>09_delivery/cover.png</code> <code>09_delivery/LICENSE-NOTES.md</code> <code>09_delivery/license-ledger.csv</code> <code>09_delivery/cost-time-log.csv</code> <code>09_delivery/manifest.json</code> <code>09_delivery/sha256sums.txt</code> <code>downloads/ferry-lamp-sample-kit.zip</code></p>
+</li>
+</ol>
+</section>
+<h2 id="section-3">关键数字速查（全部来自本机日志）</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">阶段</th><th scope="col">模型 / 工具</th><th scope="col">实测</th><th scope="col">产物</th></tr>
+</thead>
+<tbody>
+<tr><td>00–03 文本与分镜</td><td>制作流程直接定稿（未调用 LLM，如实标注）</td><td>10 拍、5 句旁白共 112 字、10 行 × 11 列分镜，切点 0–50s</td><td>project-brief / story-beats / script / shotlist.csv / timeline.json</td></tr>
+<tr><td>04 关键帧</td><td>Qwen-Image 2512（横屏工作流）</td><td>19/19 个任务成功（首轮 15 + q2 重跑 4），GPU 执行 157.8 秒；峰值 23,678 MiB</td><td>5 张参考板 + 10 张 1280×720 终稿首帧（另留 4 张 q2 备选）</td></tr>
+<tr><td>05 声音</td><td>Qwen3-TTS 0.6B CustomVoice（CPU）+ ACE-Step 1.5 turbo</td><td>15 条 TTS 选 5（245.9 秒）；2 条 50s BGM 选 1（20.3 秒）；自制 50s 环境声 + 10 音效；ASR 回听 15 条 + 成片（27.3 秒）</td><td>vo.wav / bgm.wav / amb_weather.wav / sfx_*.wav × 10</td></tr>
+<tr><td>06 镜头</td><td>LTX-2.5 i2v 1280×704 5s</td><td>25 条 take 执行 1,566.1 秒（单条 58.4–78.2 秒）；峰值 23,936 MiB；不含共享队列 21,893.1 秒</td><td>25 条 raw take（含 S03 无人物重跑 1 条）→ 10 条 <code>06_takes/good/S01–S10.mp4</code></td></tr>
+<tr><td>07–08 剪辑导出</td><td>render-cut → mix-audio → loudnorm 两遍 → 调色/标题/字幕 → QC</td><td>render-cut 14.39s / mix-audio 0.45s / loudnorm-pass1 0.93s / loudnorm-pass2 0.9s / final-encode 22.09s / poster-ffprobe 0.57s / qc-report 2.01s</td><td>final.mp4 · final.srt · qc.md · final-poster.jpg</td></tr>
+<tr><td>09 交付</td><td>sha256 + manifest + sample-kit</td><td>站点样片 70 文件 / 76.09 MB；样例包 77 文件 / 30.16 MB；合计 106.25 MB</td><td>六件套 + manifest + ferry-lamp-sample-kit.zip</td></tr>
+</tbody>
+</table></div>
+<p><strong>成片实测</strong>：50.000 s · 1920×1080 · 24fps · 1200 帧 · H.264 High 11,365 kbps · AAC 194k · 72,282,965 B；<strong>音频实测</strong>：−14.23 LUFS · TP −1.29 dBTP · LRA 6.40 · 5 条字幕对齐；<strong>QC</strong>：7 / 7 通过。完整 JSON 与逐站数据在页面下方与 <code>assets/studio/sample/logs/</code>。</p>
+<h2 id="section-4">已知不足与边界（如实写）</h2>
+<ul>
+<li><strong>1080p 是后期放大，不是原生 1080p</strong>：LTX-2.5 原生 1280×704 → Lanczos + unsharp 到 1920×1080；SeedVR2 未接入。若要真正 1080p 细节，需要另测超分路线。</li>
+<li><strong>角色跨镜一致性有限</strong>：10 镜由 Qwen 首帧 + LTX 逐镜生成，老周/阿海在远景、侧脸与特写之间仍有脸型与手部漂移；选片只能择优，不能消除。</li>
+<li><strong>镜头全部 5 秒 hard cut</strong>：没有转场与更长镜头；这是 LTX 5 秒工作流的节奏边界。</li>
+<li><strong>没有真人盲评与真人观看测试</strong>：QC 为脚本自动检查 + AI/代理抽帧复核，页面不写成“人工验收通过”。</li>
+<li><strong>共享 GPU 队列</strong>：本轮关键帧、BGM、LTX 与另一个项目的任务共享队列，<code>queue_s</code> 单列，未混入 GPU 执行耗时。</li>
+<li><strong>H3 与 Wan 2.2</strong>：H3 只做本地技术对照、不公开输出；Wan 2.2 仅作无限制兜底候选，本轮未用于主样片。</li>
+</ul>
+<h2 id="section-5">参考来源</h2>
+<ul>
+<li>ComfyUI 许可原文（GPL-3.0）：https://github.com/comfyanonymous/ComfyUI/blob/master/LICENSE</li>
+<li>Qwen-Image / Qwen3-TTS 仓库：https://github.com/QwenLM</li>
+<li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
+<li>faster-whisper 仓库（MIT）：https://github.com/SYSTRAN/faster-whisper</li>
+<li>LXGW WenKai 字体（SIL OFL 1.1）：https://github.com/lxgw/LxgwWenKai</li>
+</ul>
+<h2 id="section-6">怎么用这份记录</h2>
+<ol>
+<li><strong>先看成品，再看数字</strong>：先播放或下载成片，确认 50 秒里 10 个镜头、三幕节奏、5 句旁白与片头/字幕是不是你想要的效果。</li>
+<li><strong>按工位对照</strong>：每一站都给出「实际输入 → 真实结果 → 踩坑与修复 → 实测表 → 产物」，卡在哪站就从哪站读起，再回到<a href="../../studio/keyframes/">工位 04 定妆与关键帧</a>、<a href="../../studio/voice/">工位 05 声音</a>、<a href="../../studio/video/">工位 06 镜头生成</a>看教程正文。</li>
+<li><strong>下载复现</strong>：页面顶部可下载成片、<code>final.srt</code>、QC 报告、样例包；更大的起始资料包在<a href="../../studio/downloads/">下载页</a>（v2.2.0，4 个工作流与《渡口的灯》50 秒 timeline 已统一）。</li>
+<li><strong>核对边界</strong>：本页只证明“这条路在参考机上跑通了”，不证明 macOS、AMD、8–12GB 显存或 CPU 也能跑出同样速度与画质；这些组合保留档位建议，未实机验证。</li>
+</ol>
+<h2 id="section-7">复现与边界</h2>
+<ul>
+<li>参考机配置与软件版本见<a href="../../studio/stack/hardware/">系统与硬件</a>与<a href="../../studio/stack/models/">模型矩阵</a>；耗时与显存均为单机单日实测，不是长期平均。</li>
+<li>01–03 工位本轮未调用 Ollama；<a href="../../studio/benchmarks/">基准页</a>只列《渡口的灯》V2 端到端实测，不混算其他项目的数字。</li>
+<li>成片只使用可商用（或限额内免费商用）模型与素材；字体为开源 LXGW WenKai（OFL 1.1）；逐项证据见<a href="../../studio/stack/licenses/">许可页</a>与样例包内 <code>license-ledger.csv</code>。</li>
+<li>模板、图解、样例包与 10 个工位正文全部统一为《渡口的灯》V2 口径；站点与下载卡只主推这一版。</li>
+</ul>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/keyframes/">工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧 →</a> <a href="../../studio/voice/">工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 →</a> <a href="../../studio/video/">工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片 →</a> <a href="../../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/run.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%8F%82%E8%80%83%E6%9C%BA%E5%AE%9E%E8%B7%91%E8%AE%B0%E5%BD%95%EF%BC%9A%E3%80%8A%E6%B8%A1%E5%8F%A3%E7%9A%84%E7%81%AF%E3%80%8B50%20%E7%A7%92%E6%A8%AA%E5%B1%8F%E4%B8%BB%E6%A0%B7%E7%89%87%E4%BB%8E%2000%20%E5%88%B0%2009" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

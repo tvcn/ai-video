@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账 · TVCN AI 做视频</title>
+<meta name="description" content="实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/deliver/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账 · TVCN AI 做视频">
+<meta property="og:description" content="实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/deliver/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账","description":"实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/deliver/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/deliver/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/deliver/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">工位 09 · 交付</p>
+  <h1>工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账</h1>
+  <p class="article-deck">实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>交付 zip、README、manifest.json、SHA256SUMS.txt、license-ledger.csv、evidence 6 图</b></div><div class="v5-ai-task-item"><span>时间</span><b>约 20 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门：会复制命令、会对清单</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>交一堆散文件、没有校验和或许可台账的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A/B/C 通用（纯文件操作）</span><span>许可：需逐项核对</span><span>约 10 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：交付不是“发个视频”，是让别人能验收、能复现、能商用</a></li><li><a href="#section-2">输入与前置检查</a></li><li><a href="#section-3">本地路线（主栏）</a></li><li><a href="#section-4">可复制提示词 / 模板</a></li><li><a href="#section-5">完整代入例：《渡口的灯》</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">常见失败与修复</a></li><li><a href="#section-8">成本与耗时</a></li><li><a href="#section-9">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：交付不是“发个视频”，是让别人能验收、能复现、能商用</h2>
+<p>交付包要同时回答三个问题：<strong>成片是什么（规格 + 校验和）？怎么再做一遍（脚本 + 日志 + 时间线）？能不能商用（许可台账）？</strong></p>
+<ul>
+<li><strong>核心 6 件交付物</strong>：<code>08_finish/final.mp4</code>、<code>08_finish/final.srt</code>、<code>08_finish/cover.png</code>、海报帧（<code>final-poster.jpg</code> / <code>final-poster-web.jpg</code>）、<code>timeline.json</code>、<code>08_finish/qc.md</code> + <code>qc.json</code>。</li>
+<li><strong>两层包别混</strong>：交付 zip 是给甲方/合作者的完整包（约 71.65 MiB）；站点样板包 <code>ferry-lamp-sample-kit.zip</code> 是去掉大体积中间文件的轻量包（77 文件 / 30.16 MiB），用于跟着教材复现。</li>
+<li><strong>校验和与台账必带</strong>：每个文件登记字节数 + SHA-256，写在 <code>manifest.json</code> 与 <code>SHA256SUMS.txt</code>；模型、字体、音乐、音效、素材逐条进 <code>license-ledger.csv</code>，自制写“自制”，限额许可写明条款。</li>
+</ul>
+<p><strong>不适合谁</strong>：只交一个 <code>final.mp4</code>、不给时间线、日志或许可说明的人。</p>
+<h2 id="section-2">输入与前置检查</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">输入</th><th scope="col">从哪里来</th><th scope="col">没有会怎样</th></tr>
+</thead>
+<tbody>
+<tr><td><code>08_finish/</code> 成片、字幕、海报、封面、QC</td><td>工位 08</td><td>没有可交付的核心成品</td></tr>
+<tr><td>工程目录 <code>00_plan … 10_logs</code></td><td>全流程</td><td>别人无法复现，返工找不到源头</td></tr>
+<tr><td><code>timeline.json</code></td><td>工程根</td><td>时间线、旁白、音效位置没有单一真源</td></tr>
+<tr><td><code>license-ledger.csv</code></td><td>各工位随手登记</td><td>交付时补不齐许可，不能声明可商用</td></tr>
+<tr><td>打包命令</td><td>PowerShell <code>Compress-Archive</code> 或 <code>tar</code></td><td>散文件传丢，校验和与包内文件对不上</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">本地路线（主栏）</h2>
+<ol>
+<li><strong>冻结版本</strong>：确认 <code>qc.md</code> 7/7 通过、成片 SHA-256 已记录；冻结后不再改 <code>final.mp4</code>，任何重出都换新日期版本号并重写清单。</li>
+<li><strong>写 <code>README.md</code></strong>：一句话说明、成片规格、10 镜清单、选片表、许可要点、参考机实测（耗时/显存/响度）、如何复现 6 条命令、已知瑕疵（如 S10 远景隐约镜框为保留小瑕疵）。</li>
+<li><strong>写 <code>manifest.json</code></strong>：顶层含 <code>project</code>、<code>version</code>、<code>generated_at</code>、<code>files</code>（路径 / 字节数 / SHA-256）、<code>deliverables</code> 6 件索引、<code>license_summary</code>；同时输出 <code>SHA256SUMS.txt</code>（标准 <code>sha256  path</code> 两列）。</li>
+<li><strong>归档目录核对</strong>：<code>00_plan / 01_story / 02_script / 03_storyboard / 04_keyframes / 05_audio / 06_takes（raw + good）/ 07_edit / 08_finish / 09_delivery / 10_logs</code> 齐全；<code>required-files.txt</code> 列出必备文件。</li>
+<li><strong>打 zip 并复算哈希</strong>：把工程目录打成 <code>09_delivery/ferry-lamp-delivery-20261227.zip</code>，立刻用 <code>Get-FileHash</code> / <code>sha256sum</code> 复算 zip 并记录到交付说明。</li>
+<li><strong>另出轻量样板包</strong>：<code>ferry-lamp-sample-kit.zip</code>（不含 raw take、模型权重、ComfyUI 本体），随包带 <code>.sha256</code> 与 <code>.manifest.json</code>，用于站点下载与复现。</li>
+</ol>
+<p><strong>直接跑</strong></p>
+<pre class="v5-code"><code class="language-powershell"># 在工程根目录（ferry-lamp-film）下
+# 1) 给关键交付物写 SHA-256 清单
+Get-ChildItem 08_finish\final.mp4, 08_finish\final.srt, 08_finish\cover.png, timeline.json -File |
+  ForEach-Object { &quot;{0}  {1}&quot; -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name } |
+  Tee-Object 09_delivery\SHA256SUMS.txt
+
+# 2) 打完整交付包（含 00–10 工程目录，约 72 MiB）
+Compress-Archive -Path 00_plan,01_story,02_script,03_storyboard,04_keyframes,05_audio,06_takes,07_edit,08_finish,09_delivery,10_logs,timeline.json,README.md `
+  -DestinationPath 09_delivery\ferry-lamp-delivery-20261227.zip -CompressionLevel Optimal
+
+# 3) 复算压缩包哈希
+(Get-FileHash 09_delivery\ferry-lamp-delivery-20261227.zip -Algorithm SHA256).Hash.ToLower()</code></pre>
+<h2 id="section-4">可复制提示词 / 模板</h2>
+<pre class="v5-code"><code class="language-text">[manifest.json 结构模板]
+{
+  &quot;project&quot;: &quot;ferry-lamp-film&quot;,
+  &quot;title&quot;: &quot;渡口的灯 The Ferry Lamp&quot;,
+  &quot;version&quot;: &quot;2026-12-27&quot;,
+  &quot;spec&quot;: { &quot;duration_s&quot;: 50.0, &quot;width&quot;: 1920, &quot;height&quot;: 1080, &quot;fps&quot;: 24, &quot;loudness_lufs&quot;: -14.23, &quot;true_peak_dbtp&quot;: -1.29 },
+  &quot;deliverables&quot;: [&quot;08_finish/final.mp4&quot;, &quot;08_finish/final.srt&quot;, &quot;08_finish/cover.png&quot;, &quot;08_finish/final-poster.jpg&quot;, &quot;timeline.json&quot;, &quot;08_finish/qc.md&quot;],
+  &quot;files&quot;: [
+    { &quot;path&quot;: &quot;08_finish/final.mp4&quot;, &quot;bytes&quot;: 72282965, &quot;sha256&quot;: &quot;02a944b9ce5acd397324a5ca24cc33295edb92850df6a016e52f8d3c48f34c03&quot; }
+  ],
+  &quot;license_summary&quot;: &quot;见 license-ledger.csv；LTX-2.5 限额免费商用，其余 Apache-2.0 / MIT / OFL 1.1 / 自制&quot;
+}</code></pre>
+<figure class="studio-figure" data-studio-figure="station-deliver">
+<img src="../../assets/studio/diagrams/station-deliver.svg" alt="工位 09 交付结构：00 到 09 十个归档层与交付压缩包，核心六件交付物 final.mp4、final.srt、cover.png、海报、timeline.json、qc 报告，附 SHA-256 清单与许可台账" width="960" height="460" loading="lazy" decoding="async">
+<figcaption>图 1 · 交付不止成片：目录结构、六件交付物、校验和与许可台账 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-5">完整代入例：《渡口的灯》</h2>
+<p><strong>核心六件交付物（实测）</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">交付物</th><th scope="col">文件</th><th scope="col">规格 / 字节数</th><th scope="col">SHA-256（前 16 位）</th></tr>
+</thead>
+<tbody>
+<tr><td>成片</td><td><code>08_finish/final.mp4</code></td><td>50.000s · 1920×1080 · 24fps · 72,282,965 B</td><td><code>02a944b9ce5acd39…</code></td></tr>
+<tr><td>字幕</td><td><code>08_finish/final.srt</code></td><td>5 条 · 394 B</td><td><code>f3851bbbee29b718…</code></td></tr>
+<tr><td>封面图</td><td><code>08_finish/cover.png</code></td><td>1920×1080 · 1,516,302 B</td><td><code>a3a40497d6f4a323…</code></td></tr>
+<tr><td>海报帧</td><td><code>final-poster.jpg</code> / <code>final-poster-web.jpg</code></td><td>193,659 B / 1280×720</td><td>记入 <code>SHA256SUMS.txt</code></td></tr>
+<tr><td>单一时间线</td><td><code>timeline.json</code></td><td>10 镜 / 5 句旁白 / 10 音效 / 5 字幕</td><td>记入 <code>SHA256SUMS.txt</code></td></tr>
+<tr><td>QC 报告</td><td><code>08_finish/qc.md</code>、<code>qc.json</code></td><td>7 / 7 通过；−14.23 LUFS / TP −1.29 dBTP</td><td>记入 <code>SHA256SUMS.txt</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>打包产物与站点资产（实测）</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">包 / 资产</th><th scope="col">内容</th><th scope="col">大小 / 文件数</th><th scope="col">SHA-256</th></tr>
+</thead>
+<tbody>
+<tr><td><code>ferry-lamp-delivery-20261227.zip</code></td><td>00–10 工程目录 + 时间线 + README + 清单</td><td>75,133,118 B（71.65 MiB）</td><td><code>15584dd21a067240eb8a48d5b7956ff2b4496f561fd8a3496625f5c256f6015d</code></td></tr>
+<tr><td><code>ferry-lamp-sample-kit.zip</code></td><td>轻量样板包（脚本、工作流、模板、日志、终选素材，不含 raw take / 权重 / ComfyUI）</td><td>77 文件 · 31,626,359 B（30.16 MiB）</td><td><code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></td></tr>
+<tr><td>站点样板资产</td><td><code>content/.../assets/studio/sample/</code>（含 .sha256 / .manifest.json）</td><td>70 文件 · 79,783,472 B（76.09 MB）</td><td>见 <code>sample-kit.zip.sha256</code></td></tr>
+<tr><td>入门包</td><td><code>local-ai-film-pack.zip</code> v2.2.0（starter pack）</td><td>85 文件 · 168,488 B</td><td><code>75bbd008e44f60d438885697e510b5baa27f9904df5c55e071f082531f0125db</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>许可台账（逐项）</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">资产</th><th scope="col">来源 / 模型</th><th scope="col">许可</th><th scope="col">商用口径</th></tr>
+</thead>
+<tbody>
+<tr><td>10 条镜头视频</td><td>LTX-2.5（本地 i2v）</td><td>限额免费商用（约年营收 &lt; US$10M；不得直接竞争）</td><td>已登记，台账如实注明</td></tr>
+<tr><td>10 张首帧 + 5 张板</td><td>Qwen-Image 2512</td><td>Apache-2.0</td><td>可商用，无附加限制</td></tr>
+<tr><td>5 句旁白</td><td>Qwen3-TTS 0.6B CustomVoice（Uncle_Fu）</td><td>Apache-2.0</td><td>可商用</td></tr>
+<tr><td>配乐</td><td>ACE-Step 1.5 turbo（2 条选 1）</td><td>Apache-2.0</td><td>可商用</td></tr>
+<tr><td>环境声 + 10 音效</td><td>numpy / scipy 自制</td><td>自制（项目原创）</td><td>可商用，无第三方采样</td></tr>
+<tr><td>ASR 回核</td><td>faster-whisper small</td><td>MIT</td><td>仅回听，不入成片</td></tr>
+<tr><td>字幕字体</td><td>LXGW WenKai Medium v1.530</td><td>SIL OFL 1.1</td><td>可嵌入成片与再分发</td></tr>
+<tr><td>对照模型</td><td>MiniMax H3（仅本地对照）</td><td>未入片、未公开</td><td>不随包分发、不用于成片</td></tr>
+<tr><td>兜底模型</td><td>Wan 2.2 5B</td><td>Apache-2.0</td><td>本片未启用；零限制新项目首选</td></tr>
+</tbody>
+</table></div>
+<p><strong>证据图 6 张</strong>：<code>04-boards.jpg</code>、<code>04-keyframes.jpg</code>、<code>05-audio-waveforms.jpg</code>、<code>06-takes-mid.jpg</code>、<code>07-edit-timeline.jpg</code>、<code>08-final-poster.jpg</code>，随包放 <code>09_delivery/evidence/</code>。</p>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>00–09 与 <code>10_logs/</code> 目录齐全，<code>required-files.txt</code> 内必备文件全部存在</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>6 件核心交付物齐全且版本一致（没有“海报是旧版、成片是新版”）</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>manifest.json</code> 与 <code>SHA256SUMS.txt</code> 覆盖全部交付文件，复算一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>zip 包生成后复算 SHA-256 并与交付说明一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>license-ledger.csv</code> 每个素材都有许可/自制说明与来源</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 限额条款已写明；非商用/研究许可模型未进成片；H3 未入片</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>README 写明成片规格、10 镜选片、6 条复现命令、已知瑕疵</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>证据图 6 张齐全，均为真实产物抽帧/波形，不含伪造数据</span></label></li>
+</ul>
+<h2 id="section-7">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>对方解压后说哈希对不上</td><td>zip 重新压缩过，或 <code>SHA256SUMS.txt</code> 是旧版</td><td>不要改包内文件，按 <code>SHA256SUMS.txt</code> 校验包内文件</td><td>重新生成 <code>manifest.json</code> 并复算 zip 哈希写回交付说明</td></tr>
+<tr><td>包体过大发不出去</td><td>把 raw take、模型权重、ComfyUI 本体都打进去了</td><td>完整包另出轻量 <code>sample-kit.zip</code>（不含 raw / 权重 / ComfyUI）</td><td>README 写清两个包的用途与大小</td></tr>
+<tr><td>台账里“音效来源”空着</td><td>自制音效没登记</td><td>逐条补“自制（numpy/scipy 合成）”并写脚本路径</td><td>若用了外部采样，补来源链接与许可</td></tr>
+<tr><td>成片重出后清单没更新</td><td>改了 <code>final.mp4</code> 没重跑哈希</td><td>重算字节数与 SHA-256</td><td>重打 zip 并更新 <code>manifest.json</code>、<code>SHA256SUMS.txt</code>、README</td></tr>
+<tr><td><code>local-ai-film-pack.zip</code> 版本与 manifest 文件数不一致</td><td>增删文件后忘了重打 starter pack</td><td>重跑打包脚本</td><td>同步 manifest 的 <code>files</code> 数与版本号并重测</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>写 README / manifest / 台账核对</td><td>约 15 分钟</td></tr>
+<tr><td>打 zip + 复算哈希</td><td>约 1–2 分钟（72 MiB 本地）</td></tr>
+<tr><td>全套工程 GPU 纯执行合计</td><td>1,744.2 秒（约 29.1 分钟；关键帧 157.8 + BGM 20.3 + LTX 1,566.1）</td></tr>
+<tr><td>全套工程 GPU 峰值显存</td><td>23,936 MiB（LTX 阶段）</td></tr>
+<tr><td>花费</td><td>0 元</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">参考来源与下一步</h2>
+<ul>
+<li>GNU coreutils <code>sha256sum</code> 手册：https://www.gnu.org/software/coreutils/manual/html_node/sha2-utilities.html</li>
+<li>Microsoft Learn <code>Get-FileHash</code>：https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-filehash</li>
+<li>SIL Open Font License 1.1：https://openfontlicense.org/</li>
+<li>Apache License 2.0：https://www.apache.org/licenses/LICENSE-2.0</li>
+</ul>
+<p>下一步：<a href="../../studio/downloads/">资料包与模板下载</a>，或回到 <a href="../../studio/">10 个工位总览</a> 用模板开自己的项目。</p>
+</article>
+<nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/finish/"><small>← 上一站 · 工位 08</small>工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md →</a><a class="is-next" href="../../studio/downloads/"><small>走完了 → 下载资料包</small>下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全 →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/finish/">工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md →</a> <a href="../../studio/downloads/">下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全 →</a> <a href="../../studio/stack/licenses/">许可与合规：模型、字体、音乐、音效四本台账怎么记 →</a> <a href="../../studio/stack/models/">本地模型与许可矩阵：先过免费商用门槛，再按质量选 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/deliver.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%B7%A5%E4%BD%8D%2009%20%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%BD%92%E6%A1%A3%EF%BC%9A6%20%E4%BB%B6%E4%BA%A4%E4%BB%98%E7%89%A9%E3%80%81SHA-256%20%E6%B8%85%E5%8D%95%E4%B8%8E%E8%AE%B8%E5%8F%AF%E5%8F%B0%E8%B4%A6" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

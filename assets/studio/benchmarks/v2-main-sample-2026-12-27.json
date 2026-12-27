@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-27",
+  "project": "ferry-lamp",
+  "title": {
+    "zh": "《渡口的灯》",
+    "en": "The Ferry Lamp"
+  },
+  "machine": {
+    "date": "2026-12-27",
+    "timezone": "UTC+8",
+    "computer": {
+      "os": "Windows 11",
+      "shell": "PowerShell 7.6.4",
+      "cpu": "Intel Core Ultra 9 275HX",
+      "ram_gb": 63.4,
+      "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "vram_mib": 24463,
+      "driver": "621.47"
+    },
+    "software": {
+      "comfyui": "0.50.0",
+      "python": "3.11.9",
+      "node": "v26.8.1",
+      "ffmpeg": "9.0.1"
+    },
+    "models": {
+      "image": "Qwen-Image 2512 (ComfyUI, Apache-2.0)",
+      "video": "LTX-2.5 i2v 1280x704 5s (capped free commercial licence; H3 comparison only, not in film)",
+      "tts": "Qwen3-TTS-12Hz-0.6B-CustomVoice (CPU float32, Apache-2.0)",
+      "bgm": "ACE-Step 1.5 turbo (Apache-2.0)",
+      "asr": "faster-whisper small (CPU int8, MIT)",
+      "font": "LXGW WenKai Medium v1.530 (SIL OFL 1.1)"
+    },
+    "notes": "共享 GPU 队列；本轮 LTX/关键帧/BGM 的 elapsed_s 为 ComfyUI execution_start→execution_success，queue_s 为提交到开跑的排队时间；整卡显存由 nvidia-smi 轮询采样。"
+  },
+  "stages": {
+    "keyframes": {
+      "model": "Qwen-Image 2512",
+      "license": "Apache-2.0",
+      "jobs": 19,
+      "ok": 19,
+      "elapsed_s": 157.8,
+      "elapsed_min_s": 6,
+      "elapsed_max_s": 20.2,
+      "peak_vram_mib": 23678,
+      "queue_s": 21993.8
+    },
+    "video": {
+      "model": "LTX-2.5 i2v 1280x704 5s",
+      "license": "capped free commercial (annual revenue below about US$10M; no direct competition; check official terms)",
+      "takes": 25,
+      "ok": 25,
+      "elapsed_s": 1566.1,
+      "elapsed_min_s": 58.4,
+      "elapsed_max_s": 78.2,
+      "peak_vram_mib": 23936,
+      "queue_s": 21893.1
+    },
+    "tts": {
+      "model": "Qwen3-TTS 0.6B CustomVoice",
+      "license": "Apache-2.0",
+      "device": "CPU",
+      "speaker": "Uncle_Fu",
+      "takes": 15,
+      "selected": [
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "elapsed_s": 245.9,
+      "load_s": 2.6
+    },
+    "bgm": {
+      "model": "ACE-Step 1.5 turbo",
+      "license": "Apache-2.0",
+      "takes": 2,
+      "selected": 1,
+      "elapsed_s": 20.3,
+      "peak_vram_mib": 14600
+    },
+    "asr": {
+      "model": "faster-whisper small (CPU int8)",
+      "license": "MIT",
+      "takes": 15,
+      "elapsed_s": 27.3,
+      "final_load_s": 43.72,
+      "final_elapsed_s": 3.41,
+      "language_probability": 1
+    },
+    "finish": {
+      "timing": [
+        {
+          "step": "render-cut",
+          "elapsed_s": 14.39
+        },
+        {
+          "step": "mix-audio",
+          "elapsed_s": 0.45
+        },
+        {
+          "step": "loudnorm-pass1",
+          "elapsed_s": 0.93
+        },
+        {
+          "step": "loudnorm-pass2",
+          "elapsed_s": 0.9
+        },
+        {
+          "step": "final-encode",
+          "elapsed_s": 22.09
+        },
+        {
+          "step": "poster-ffprobe",
+          "elapsed_s": 0.57
+        },
+        {
+          "step": "qc-report",
+          "elapsed_s": 2.01
+        }
+      ],
+      "loudnorm_pass1": {
+        "input_i": "-18.12",
+        "input_tp": "0.01",
+        "input_lra": "8.80",
+        "input_thresh": "-28.53",
+        "output_i": "-14.39",
+        "output_tp": "-1.50",
+        "output_lra": "6.30",
+        "output_thresh": "-24.69",
+        "normalization_type": "dynamic",
+        "target_offset": "0.39"
+      },
+      "loudnorm_pass2": {
+        "input_i": "-18.12",
+        "input_tp": "0.01",
+        "input_lra": "8.80",
+        "input_thresh": "-28.53",
+        "output_i": "-14.11",
+        "output_tp": "-1.50",
+        "output_lra": "6.20",
+        "output_thresh": "-24.41",
+        "normalization_type": "dynamic",
+        "target_offset": "0.11"
+      }
+    }
+  },
+  "final": {
+    "duration_s": 50,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 1200,
+    "video": "h264 High L4.2 · 11,365 kbps · yuv420p",
+    "audio": "aac 48 kHz stereo · 194 kbps",
+    "bytes": 72282965,
+    "sha256": "02a944b9ce5acd397324a5ca24cc33295edb92850df6a016e52f8d3c48f34c03",
+    "loudness": {
+      "integrated_lufs": -14.23,
+      "true_peak_dbtp": -1.29,
+      "lra": 6.4
+    }
+  },
+  "qc": {
+    "passed": 7,
+    "total": 7,
+    "all_pass": true,
+    "checks": [
+      {
+        "id": 1,
+        "name": "分辨率",
+        "expect": "1920×1080",
+        "actual": "1920×1080",
+        "pass": true
+      },
+      {
+        "id": 2,
+        "name": "帧率",
+        "expect": "24fps",
+        "actual": "24.00fps (24/1)",
+        "pass": true
+      },
+      {
+        "id": 3,
+        "name": "时长",
+        "expect": "50±1s",
+        "actual": "50.000s",
+        "pass": true
+      },
+      {
+        "id": 4,
+        "name": "视频编码/码率",
+        "expect": "H.264 High · 10–14 Mbps",
+        "actual": "h264 High · 11365 kbps",
+        "pass": true
+      },
+      {
+        "id": 5,
+        "name": "音频编码/参数",
+        "expect": "AAC 192k · 48kHz · 立体声",
+        "actual": "aac 194 kbps · 48000Hz · 2ch",
+        "pass": true
+      },
+      {
+        "id": 6,
+        "name": "响度与真峰值",
+        "expect": "−14±1 LUFS · TP ≤ −1 dBTP",
+        "actual": "-14.23 LUFS · -1.29 dBTP (LRA 6.40)",
+        "pass": true
+      },
+      {
+        "id": 7,
+        "name": "字幕条数与时间码",
+        "expect": "5 条，与旁白入出点一致（±0.11s）",
+        "actual": "5 条 · 对齐",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "1080p is a finishing upscale from 1280x704 native LTX output; SeedVR2 was not integrated.",
+    "Cross-shot character consistency is limited; selection only picks the best take.",
+    "Every cut is a hard cut at 5.000 s.",
+    "No human blind review; QC is scripted checks plus AI frame review.",
+    "Shared GPU queue is reported separately from GPU execution.",
+    "MiniMax H3 was a local comparison only and is not in the film; Wan 2.2 5B is the zero-limit fallback and was not used."
+  ]
+}

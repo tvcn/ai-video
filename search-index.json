@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-17",
-  "total": 82,
+  "total": 122,
   "items": [
     {
       "title": "关于与编辑标准",
@@ -1230,6 +1230,606 @@
         "workflow",
         "beginner",
         "workflow"
+      ]
+    },
+    {
+      "title": "实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）",
+      "summary": "实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。",
+      "basePath": "/studio/",
+      "url": "https://ai.tvcn.org/studio/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio"
+      ]
+    },
+    {
+      "title": "Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)",
+      "summary": "Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.",
+      "basePath": "/en/studio/",
+      "url": "https://ai.tvcn.org/en/studio/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio"
+      ]
+    },
+    {
+      "title": "《渡口的灯》：50 秒横屏主样片项目拆解",
+      "summary": "实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。",
+      "basePath": "/studio/project/",
+      "url": "https://ai.tvcn.org/studio/project/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-project",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-project"
+      ]
+    },
+    {
+      "title": "The Ferry Lamp: the 50-second landscape main sample project",
+      "summary": "Studio's main sample The Ferry Lamp: 50 s landscape 16:9, 1920×1080, 24 fps, 10 shots × 5 s, five narration lines and no dialogue; two leads (Lao Zhou, Ahai), one ferry dock, one brass storm lamp. Contains the three-act ten-beat story, ten-shot table, five narration lines, 00–10 folder tree and completion gates that all ten stations reuse.",
+      "basePath": "/en/studio/project/",
+      "url": "https://ai.tvcn.org/en/studio/project/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-project",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-project"
+      ]
+    },
+    {
+      "title": "系统与硬件选择器：5 步拿到你的本地 AI 推荐栈",
+      "summary": "按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。",
+      "basePath": "/studio/choose/",
+      "url": "https://ai.tvcn.org/studio/choose/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-choose",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-choose"
+      ]
+    },
+    {
+      "title": "System and hardware selector: your local AI stack in five steps",
+      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, Wan 2.2 5B as the unrestricted video option or LTX-2.5 as used in The Ferry Lamp under its limited terms, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 and faster-whisper. Includes licence order, tier rules, read-only checks and a private in-browser calculation with no login and no upload.",
+      "basePath": "/en/studio/choose/",
+      "url": "https://ai.tvcn.org/en/studio/choose/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-choose",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-choose"
+      ]
+    },
+    {
+      "title": "本地硬件与系统：三档配置、三系统差异与只读检测",
+      "summary": "本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为无限制兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。",
+      "basePath": "/studio/stack/hardware/",
+      "url": "https://ai.tvcn.org/studio/stack/hardware/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-stack-hardware",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-stack-hardware"
+      ]
+    },
+    {
+      "title": "Local hardware and systems: three tiers, three operating systems, one read-only check",
+      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.",
+      "basePath": "/en/studio/stack/hardware/",
+      "url": "https://ai.tvcn.org/en/studio/stack/hardware/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-stack-hardware",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-stack-hardware"
+      ]
+    },
+    {
+      "title": "安装与联调：8 个检查点，从零装好本地 AI 出片环境",
+      "summary": "本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。",
+      "basePath": "/studio/stack/install/",
+      "url": "https://ai.tvcn.org/studio/stack/install/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-stack-install",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-stack-install"
+      ]
+    },
+    {
+      "title": "Install and integration: eight checkpoints from bare machine to local AI studio",
+      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.",
+      "basePath": "/en/studio/stack/install/",
+      "url": "https://ai.tvcn.org/en/studio/stack/install/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-stack-install",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-stack-install"
+      ]
+    },
+    {
+      "title": "本地模型与许可矩阵：先过免费商用门槛，再按质量选",
+      "summary": "本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。",
+      "basePath": "/studio/stack/models/",
+      "url": "https://ai.tvcn.org/studio/stack/models/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-stack-models",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-stack-models"
+      ]
+    },
+    {
+      "title": "Local models and licences: pass the free-commercial gate first, then pick quality",
+      "summary": "Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.",
+      "basePath": "/en/studio/stack/models/",
+      "url": "https://ai.tvcn.org/en/studio/stack/models/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-stack-models",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-stack-models"
+      ]
+    },
+    {
+      "title": "许可与合规：模型、字体、音乐、音效四本台账怎么记",
+      "summary": "本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 <US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。",
+      "basePath": "/studio/stack/licenses/",
+      "url": "https://ai.tvcn.org/studio/stack/licenses/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-stack-licenses",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-stack-licenses"
+      ]
+    },
+    {
+      "title": "Licensing and compliance: how to keep four ledgers for models, fonts, music and effects",
+      "summary": "A practical licensing page for local AI filmmaking: pass the “unrestricted free commercial first” gate, then classify each item into four levels: unrestricted, capped, territory/attribution and non-commercial. Covers LTX-2.5's roughly US$10M revenue cap and no-direct-competition clause, MiniMax H3 kept local-only and absent from the film, and banned non-commercial or research licences such as FLUX.1 dev, FLUX.2 klein 9B and Qwen-Image 2.1. Includes The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.",
+      "basePath": "/en/studio/stack/licenses/",
+      "url": "https://ai.tvcn.org/en/studio/stack/licenses/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-stack-licenses",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-stack-licenses"
+      ]
+    },
+    {
+      "title": "本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测",
+      "summary": "实战片场基准页：2026-12-27 在 RTX 5090 Laptop 24GB 参考机上实测 50 秒横屏主样片《渡口的灯》全流程——Qwen-Image 2512 跑 19 个任务（157.8 秒，峰值 23,678 MiB）、Qwen3-TTS 15 条 take（245.9 秒）+ ACE-Step 1.5 两条 BGM（20.3 秒）、LTX-2.5 跑 25 条 1280×704 take（1,566.1 秒，峰值 23,936 MiB）、FFmpeg 剪辑 14.4 秒 / 终版编码 22.09 秒 / loudnorm 两遍、成片 −14.23 LUFS / TP −1.29 dBTP / LRA 6.40、QC 7/7。附逐阶段实测表、同类对比口径与把数据写回 bench.jsonl 的方法。",
+      "basePath": "/studio/benchmarks/",
+      "url": "https://ai.tvcn.org/studio/benchmarks/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-benchmarks",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-benchmarks"
+      ]
+    },
+    {
+      "title": "Local benchmarks: The Ferry Lamp 50-second landscape film end to end",
+      "summary": "Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.",
+      "basePath": "/en/studio/benchmarks/",
+      "url": "https://ai.tvcn.org/en/studio/benchmarks/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-benchmarks",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-benchmarks"
+      ]
+    },
+    {
+      "title": "工位 00 立项：30 分钟把 Brief、硬件与授权钉死",
+      "summary": "实战片场第 0 站：用一页 Brief 固定交付规格、范围红线、验收口径与预算，用只读自检脚本拿到硬件读数，用 license-ledger.csv 先登记软件、权重与声音。2026-12-27 主样片《渡口的灯》就是从这里立项：50 秒横屏、10 镜 × 5 秒、2 个角色、1 盏煤油灯；先把三张纸写清，后面 9 个工位少一半返工。",
+      "basePath": "/studio/brief/",
+      "url": "https://ai.tvcn.org/studio/brief/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-brief",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-brief"
+      ]
+    },
+    {
+      "title": "Station 00 Brief: lock the brief, the hardware and the licence in 30 minutes",
+      "summary": "Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware numbers; fill in license-ledger.csv before downloading models or recording voice. Finish these three documents before Station 01 Story and save half of the later rework.",
+      "basePath": "/en/studio/brief/",
+      "url": "https://ai.tvcn.org/en/studio/brief/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-brief",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-brief"
+      ]
+    },
+    {
+      "title": "工位 01 故事：用十拍和三幕把 50 秒立住",
+      "summary": "实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。",
+      "basePath": "/studio/story/",
+      "url": "https://ai.tvcn.org/studio/story/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-story",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-story"
+      ]
+    },
+    {
+      "title": "Station 01 Story: turn the brief into three acts, ten beats and five narration lines",
+      "summary": "Studio station 1: build a 50-second story that actually holds: three acts, ten beats of 5 seconds each and five narration lines that push the plot. Includes the full The Ferry Lamp beat sheet, measured narration durations, copy-ready local LLM prompts for Qwen2.5 in Ollama (optional), and hard checks for timing and story logic. The sample story was written by hand; no LLM was called.",
+      "basePath": "/en/studio/story/",
+      "url": "https://ai.tvcn.org/en/studio/story/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-story",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-story"
+      ]
+    },
+    {
+      "title": "工位 02 剧本：把十拍写成三场、5 句旁白时间码与 5 张字幕卡",
+      "summary": "实战片场第 2 站：把十拍故事落成可拍的剧本与旁白表——三场戏（黄昏渡口 / 暴雨夜 / 清晨）、5 句旁白实测时间码、5 张后期字幕卡、零对白与写作红线。可用本地 Qwen2.5 出初稿再人工定稿；含 3 条可复制提示词、完整代入例《渡口的灯》和验收清单。",
+      "basePath": "/studio/script/",
+      "url": "https://ai.tvcn.org/studio/script/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-script",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-script"
+      ]
+    },
+    {
+      "title": "Station 02 Script: turn ten beats into three shootable scenes, timecodes and subtitle cards",
+      "summary": "Studio station 2: turn the beat sheet into a shootable script and narration table: three scenes (dusk ferry, storm night, dawn), five narration lines with measured in/out points, five subtitle cards and writing limits. Includes three copy-ready prompts, the full The Ferry Lamp script and an acceptance checklist.",
+      "basePath": "/en/studio/script/",
+      "url": "https://ai.tvcn.org/en/studio/script/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-script",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-script"
+      ]
+    },
+    {
+      "title": "工位 03 分镜：10 行 × 11 列的分镜表，别边生成边想",
+      "summary": "实战片场第 3 站：把三场剧本落成 10 行 × 11 列的 shotlist.csv（镜号、起止秒、景别、运镜、拍点、首帧、take 配额、关键画面、旁白）。每镜固定 5 秒、切点 0/5/…/50；首轮 24 条 take 外加 S03 重跑 1 条，合计 25 条。含列定义、拆镜规则、可复制提示词、完整代入例《渡口的灯》和一个能直接用的 CSV 模板。",
+      "basePath": "/studio/storyboard/",
+      "url": "https://ai.tvcn.org/studio/storyboard/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-storyboard",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-storyboard"
+      ]
+    },
+    {
+      "title": "Station 03 Storyboard: a 10-row, 11-column shot list before any generation",
+      "summary": "Studio station 3: turn the script into a 10-row, 11-column shotlist.csv and the single-source timeline.json: shot ID, start, end, duration, shot size, camera move, beat, keyframe, video take quota, key visual and narration. Includes column rules, splitting rules, a copy-ready checklist prompt, the full The Ferry Lamp shot list with 24 first-round takes plus one S03 rerun, and a ready-to-use CSV template.",
+      "basePath": "/en/studio/storyboard/",
+      "url": "https://ai.tvcn.org/en/studio/storyboard/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-storyboard",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-storyboard"
+      ]
+    },
+    {
+      "title": "工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧",
+      "summary": "实战片场第 4 站：用 ComfyUI + Qwen-Image 2512（Apache-2.0）先出 5 张角色/场景板——老周三视图两版、阿海三视图、黄昏渡口、暴雨渡口——再逐镜生成 10 张 1280×720 首帧，身份或构图不稳的 S03/S04/S05/S10 二选一重出。含提示词、负面词、锚点一致性核对、19 个任务参考机实测与验收清单。",
+      "basePath": "/studio/keyframes/",
+      "url": "https://ai.tvcn.org/studio/keyframes/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-keyframes",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-keyframes"
+      ]
+    },
+    {
+      "title": "Station 04 Keyframes: lock boards first, then render ten landscape first frames",
+      "summary": "Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.",
+      "basePath": "/en/studio/keyframes/",
+      "url": "https://ai.tvcn.org/en/studio/keyframes/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-keyframes",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-keyframes"
+      ]
+    },
+    {
+      "title": "工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效",
+      "summary": "实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。",
+      "basePath": "/studio/voice/",
+      "url": "https://ai.tvcn.org/studio/voice/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-voice",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-voice"
+      ]
+    },
+    {
+      "title": "Station 05 Voice and sound: narration, score, ambience and effects on four separate stems",
+      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.",
+      "basePath": "/en/studio/voice/",
+      "url": "https://ai.tvcn.org/en/studio/voice/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-voice",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-voice"
+      ]
+    },
+    {
+      "title": "工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片",
+      "summary": "实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。",
+      "basePath": "/studio/video/",
+      "url": "https://ai.tvcn.org/studio/video/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-video",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-video"
+      ]
+    },
+    {
+      "title": "Station 06 Shot generation: pass the licence gate first, then pick the best takes",
+      "summary": "Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.",
+      "basePath": "/en/studio/video/",
+      "url": "https://ai.tvcn.org/en/studio/video/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-video",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-video"
+      ]
+    },
+    {
+      "title": "工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪",
+      "summary": "实战片场第 7 站：纯命令行剪辑路线。单一时间线真源 timeline.json 定好 10 镜 × 5 秒的切点（0/5/…/50），render-cut.mjs 自动把 10 条 good 镜头等比铺满 1920×1080、统一 24fps、逐镜静音并硬切成 50.000 秒粗剪 edit_v1.mp4，同时输出日志。DaVinci Resolve / Kdenlive 只作可选。",
+      "basePath": "/studio/edit/",
+      "url": "https://ai.tvcn.org/studio/edit/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-edit",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-edit"
+      ]
+    },
+    {
+      "title": "Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script",
+      "summary": "Studio station 7: a command-line editing route. The single timeline source of truth, timeline.json, fixes ten 5-second shots and cut points 0/5/…/50. render-cut.mjs scales each good shot to fill 1920×1080, normalises to 24 fps, strips audio and hard-cuts a 50.000-second edit_v1.mp4, with a log. DaVinci Resolve / Kdenlive are optional for viewing only.",
+      "basePath": "/en/studio/edit/",
+      "url": "https://ai.tvcn.org/en/studio/edit/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-edit",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-edit"
+      ]
+    },
+    {
+      "title": "工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md",
+      "summary": "实战片场第 8 站：mix-audio.mjs 按 timeline.json 把 5 句旁白、BGM、动态环境声与 10 个动作音效摆位混成 50 秒 48kHz/24bit 立体声；FFmpeg loudnorm 两遍校到 −14 LUFS、真峰值 ≤ −1 dBTP；再按 1920×1080 / 24fps、H.264 High 10–14 Mbps、AAC 192k/48k 导出 final.mp4，做冷青暖黄调色、片头标题与 5 条字幕；qc-report.mjs 一次跑完 7 项 QC。含实测数据与验收清单。",
+      "basePath": "/studio/finish/",
+      "url": "https://ai.tvcn.org/studio/finish/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-finish",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-finish"
+      ]
+    },
+    {
+      "title": "Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md",
+      "summary": "Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.",
+      "basePath": "/en/studio/finish/",
+      "url": "https://ai.tvcn.org/en/studio/finish/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-finish",
+      "tags": [
+        "studio",
+        "intermediate",
+        "studio-finish"
+      ]
+    },
+    {
+      "title": "工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账",
+      "summary": "实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。",
+      "basePath": "/studio/deliver/",
+      "url": "https://ai.tvcn.org/studio/deliver/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-deliver",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-deliver"
+      ]
+    },
+    {
+      "title": "Station 09 Delivery and archive: six deliverables, a SHA-256 manifest and the licence ledger",
+      "summary": "The last Studio station: pack The Ferry Lamp into a deliverable package that can be checked, reproduced and cleared for commercial use. Use the 00–09 folder structure; the six core deliverables are final.mp4, final.srt, cover.png, poster, timeline.json and the QC report. Every file gets bytes and SHA-256 hashes in manifest.json and SHA256SUMS.txt; licence-ledger.csv registers every model, font, score and effect. Measured zip sizes, verification commands and an acceptance checklist.",
+      "basePath": "/en/studio/deliver/",
+      "url": "https://ai.tvcn.org/en/studio/deliver/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-deliver",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-deliver"
+      ]
+    },
+    {
+      "title": "参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09",
+      "summary": "RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。",
+      "basePath": "/studio/run/",
+      "url": "https://ai.tvcn.org/studio/run/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-run",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-run"
+      ]
+    },
+    {
+      "title": "Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09",
+      "summary": "On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.",
+      "basePath": "/en/studio/run/",
+      "url": "https://ai.tvcn.org/en/studio/run/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-run",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-run"
+      ]
+    },
+    {
+      "title": "下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全",
+      "summary": "实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。",
+      "basePath": "/studio/downloads/",
+      "url": "https://ai.tvcn.org/studio/downloads/",
+      "lang": "zh",
+      "section": "studio",
+      "sectionName": "实战片场",
+      "slug": "studio-downloads",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-downloads"
+      ]
+    },
+    {
+      "title": "Downloads: templates, scripts, workflows, benchmark data and The Ferry Lamp sample kit",
+      "summary": "Studio downloads: local-ai-film-pack.zip (v2.2.0) holds 24 templates (12 per language), 2 read-only self-check scripts, 4 Node production scripts (run-comfy-workflow, render-cut, mix-audio, qc-report), 4 ComfyUI API workflows plus models.json, the 50-second The Ferry Lamp timeline.json, V2 end-to-end measurements and 38 original SVG diagrams. Includes ferry-lamp-sample-kit.zip (77 files / 30.16 MiB: 480p preview, 3 selected 5 s takes, 10 final first frames, 5 boards, audio stems and real logs). All templates, workflows, diagrams and benchmarks now use The Ferry Lamp ten-shot V2 spec; the old portrait example has been removed.",
+      "basePath": "/en/studio/downloads/",
+      "url": "https://ai.tvcn.org/en/studio/downloads/",
+      "lang": "en",
+      "section": "studio",
+      "sectionName": "Studio",
+      "slug": "studio-downloads",
+      "tags": [
+        "studio",
+        "beginner",
+        "studio-downloads"
       ]
     }
   ]

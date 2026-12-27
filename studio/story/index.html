@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>工位 01 故事：用十拍和三幕把 50 秒立住 · TVCN AI 做视频</title>
+<meta name="description" content="实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/story/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="工位 01 故事：用十拍和三幕把 50 秒立住 · TVCN AI 做视频">
+<meta property="og:description" content="实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/story/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 01 故事：用十拍和三幕把 50 秒立住","description":"实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/story/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/story/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/story/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">工位 01 · 故事</p>
+  <h1>工位 01 故事：用十拍和三幕把 50 秒立住</h1>
+  <p class="article-deck">实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>story-beats.md（十拍表 + 三幕）、logline.txt、5 句旁白与 1–3 次 LLM 运行记录（如调用）</b></div><div class="v5-ai-task-item"><span>时间</span><b>12–20 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元（本地电费忽略不计）</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门：会跑一条 ollama 命令</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想让模型替你定结局、又不愿意自己改稿的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：B/C 用 7B Q4；A 用 14B Q4_K_M 或 Q5_K_M</span><span>许可：无风险项</span><span>约 9 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：模型负责“给结构、挑毛病”，结局必须你来定</a></li><li><a href="#section-2">输入与前置检查</a></li><li><a href="#section-3">本地路线（主栏）</a></li><li><a href="#section-4">完整代入例：《渡口的灯》</a></li><li><a href="#section-5">验收清单</a></li><li><a href="#section-6">常见失败与修复</a></li><li><a href="#section-7">成本与耗时</a></li><li><a href="#section-8">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：模型负责“给结构、挑毛病”，结局必须你来定</h2>
+<p>先把 50 秒压成<strong>三幕、十拍、五句旁白</strong>：每一拍只干一件事，5 句旁白只在关键信息点出现，其余 5 镜留画面与声音呼吸。</p>
+<ul>
+<li>本站主样片《渡口的灯》的三幕：<strong>守（0–20s）→ 灯（20–40s）→ 交（40–50s）</strong>；十拍分别是开场、日常、起风、阻碍、发现、决定、转折、靠岸、交接、余韵。</li>
+<li>你只让本地 LLM 做两件事：把一句话扩成十拍草稿；挑出“哪一拍交代不清、哪一拍会让观众出戏”。<strong>结局与旁白定稿由人来写。</strong></li>
+<li>旁白不写成“主题金句合集”：每句绑一个动作或信息点（撤渡、三十年、船没回、灯指路、交灯），每句 ≤ 5 秒。</li>
+</ul>
+<p><strong>不适合谁</strong>：想让模型替你定结局、或者不愿意自己改第二稿的人。AI 给的第一稿通常“每拍都对、但每拍都不疼”。</p>
+<h2 id="section-2">输入与前置检查</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">输入</th><th scope="col">从哪里来</th><th scope="col">没有会怎样</th></tr>
+</thead>
+<tbody>
+<tr><td><code>01_brief/project-brief.md</code></td><td>工位 00</td><td>不知道 50 秒要装什么、红线在哪</td></tr>
+<tr><td>一句话故事（Logline）</td><td>自己写或从 Brief 抽</td><td>十拍会散成十个漂亮废镜头</td></tr>
+<tr><td>运行目录</td><td><code>ferry-lamp-film/10_logs/</code> 已建</td><td>提示词、seed、输出没处记</td></tr>
+<tr><td>时长与镜头配额</td><td>50 秒 / 10 镜 / 5 句旁白</td><td>写到第 8 拍才发现装不下</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">本地路线（主栏）</h2>
+<ol>
+<li><strong>先手写一句话</strong>：用“谁 + 要什么 + 挡着什么 + 最后交出去什么”写出 Logline；先不要写“讲述……的温情故事”这类主题词。</li>
+<li><strong>列三幕与十拍</strong>：按 0–20s / 20–40s / 40–50s 分三幕，每拍先写时间窗（每拍 5 秒）和“观众此刻的问题”。</li>
+<li><strong>可选：让本地 LLM 扩写或挑错</strong>：<code>ollama run qwen2.5:14b-instruct</code>（B/C 档用 7B），温度 0.6，只输入 Brief 与 Logline，要求“不新增角色与场景、不改结局”。把 seed 与原始输出记进 <code>10_logs/story-runs.jsonl</code>。</li>
+<li><strong>人工压十拍</strong>：删掉模型多写的“第二天清晨”“内心独白”等超时长或不可拍的内容；把“恍然大悟”改成看得见的动作。</li>
+<li><strong>写 5 句旁白</strong>：每句 ≤ 20 个汉字、≤ 5 秒；分别落在 S01 / S02 / S04 / S07 / S10，给 S03 / S05 / S06 / S08 / S09 留白。</li>
+<li><strong>定稿</strong>：把十拍表、5 句旁白、人的改动写进 <code>01_story/story-beats.md</code>；如果没调用 LLM，就如实写“人工定稿，本轮未调用 LLM”。</li>
+</ol>
+<p><strong>提示词 A · 十拍草稿（变量：<code>{Logline}</code>）</strong></p>
+<pre class="v5-code"><code class="language-text">下面是一个 50 秒横屏短片的一句话故事。请只做四件事：
+1) 写成三幕（0–20 秒 / 20–40 秒 / 40–50 秒）共十拍，每拍恰好 5 秒；
+2) 每拍用“时间窗 + 一句看得见的画面描述 + 观众此刻的问题”表示；
+3) 写 5 句旁白，每句不超过 20 个汉字，只放在第 1、2、4、7、10 拍；
+4) 不要新增角色、道具和读心描写，不要写对白。
+一句话故事：{Logline}</code></pre>
+<figure class="studio-figure" data-studio-figure="station-story">
+<img src="../../assets/studio/diagrams/station-story.svg" alt="工位 01 故事：三幕十拍，从守到灯到交，五句旁白只落在关键信息点" width="960" height="380" loading="lazy" decoding="async">
+<figcaption>图 1 · 50 秒不是“更长的短片”：三幕十拍，旁白只点题不解释 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-4">完整代入例：《渡口的灯》</h2>
+<ul>
+<li><strong>Logline</strong>：明天大桥通车、渡口就要撤了；老渡工老周在最后一个暴雨夜把灯点亮，等回最后一条船，把灯交到年轻船夫阿海手里。</li>
+<li><strong>三幕</strong>：守（0–20s）挂灯、擦灯、起风、等船 → 灯（20–40s）见船灯、护火点灯、灯亮引船、船靠岸 → 交（40–50s）递灯交接、清晨余韵。</li>
+<li><strong>人物</strong>：老周（约 60 岁，老渡工，深藏青粗布外套、脖搭灰白毛巾）与阿海（约 22 岁，年轻船夫，深橄榄绿旧雨披）；全片两人一灯，零对白。</li>
+</ul>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">拍</th><th scope="col">时间</th><th scope="col">镜头</th><th scope="col">发生什么</th><th scope="col">观众此刻的问题</th><th scope="col">旁白</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0–5s</td><td>S01 开场</td><td>黄昏渡口，老周背对镜头把煤油灯挂上木桩</td><td>这个渡口怎么了？</td><td>VO-1 明天大桥通车，这个渡口就要撤了。</td></tr>
+<tr><td>2</td><td>5–10s</td><td>S02 日常</td><td>老周低头用旧布擦灯罩，暖光照亮侧脸</td><td>今晚为什么还要点灯？</td><td>VO-2 三十年，我每晚都在这儿点一盏灯。</td></tr>
+<tr><td>3</td><td>10–15s</td><td>S03 起风</td><td>江风骤起，灯焰被吹斜但未熄灭，第一阵雨点打上灯罩（无人物）</td><td>灯撑得住吗？</td><td>（无）</td></tr>
+<tr><td>4</td><td>15–20s</td><td>S04 阻碍</td><td>暴雨夜，老周背影望漆黑翻浪的江面，空缆绳摇晃</td><td>船还会回来吗？</td><td>VO-3 可今晚最后一条船，还没回来。</td></tr>
+<tr><td>5</td><td>20–25s</td><td>S05 发现</td><td>过肩望见江心小木船船灯在雨幕里闪了三下</td><td>那是最后一条船吗？</td><td>（无）</td></tr>
+<tr><td>6</td><td>25–30s</td><td>S06 决定</td><td>老周双手挡风护火，把火柴凑近灯芯，火苗重新燃亮</td><td>他为什么还要把灯点得更亮？</td><td>（无）</td></tr>
+<tr><td>7</td><td>30–35s</td><td>S07 转折</td><td>码头灯大亮切开雨幕，远处小木船转向灯光驶来</td><td>船能找到岸吗？</td><td>VO-4 只要灯还亮着，就有人能找到岸。</td></tr>
+<tr><td>8</td><td>35–40s</td><td>S08 靠岸</td><td>小木船靠岸，阿海跨上湿滑码头，抬手抹雨望向灯</td><td>来人是谁？</td><td>（无）</td></tr>
+<tr><td>9</td><td>40–45s</td><td>S09 交接</td><td>特写：老周苍老的手把灯提环递过去，阿海的手接住握紧</td><td>灯会交给谁？</td><td>（无）</td></tr>
+<tr><td>10</td><td>45–50s</td><td>S10 余韵</td><td>清晨雨停雾起，远处斜拉桥横跨江面，一老一少并立望桥，余灯与渡船</td><td>明天会怎样？</td><td>VO-5 桥通了，这盏灯得有人接着点。</td></tr>
+</tbody>
+</table></div>
+<p><strong>五句旁白（共 75 个汉字，定稿实测 3.507 / 3.417 / 3.885 / 3.168 / 3.300 秒）</strong>：</p>
+<ol>
+<li>明天大桥通车，这个渡口就要撤了。（S01，0.6–4.107s）</li>
+<li>三十年，我每晚都在这儿点一盏灯。（S02，5.8–9.217s）</li>
+<li>可今晚最后一条船，还没回来。（S04，15.5–19.385s）</li>
+<li>只要灯还亮着，就有人能找到岸。（S07，30.6–33.768s）</li>
+<li>桥通了，这盏灯得有人接着点。（S10，45.4–48.7s）</li>
+</ol>
+<p><strong>人工做的事</strong>：把初稿里的“回忆三十年”压成“擦灯”一个动作；删掉解释性旁白，只留五句推动信息；把“他下定决心”改成“双手挡风护火点灯”；让结尾落在一老一少并立望桥，而不是喊口号。主样片本轮<strong>未调用 LLM</strong>，故事由人工与既有素材直接定稿，页面不写“LLM 实跑”。</p>
+<h2 id="section-5">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>十拍齐全、每拍恰好 5 秒，三幕边界清楚（0–20 / 20–40 / 40–50）</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每拍只有一句看得见的画面描述，没有心理活动与抽象词</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>没有新增角色、场景、道具；全片两人一灯</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>旁白恰好 5 句、每句 ≤ 20 个汉字，分别落在 S01/S02/S04/S07/S10</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>5 句旁白分别绑定一个信息点，不重复画面里已有的动作</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>结局由人定稿，没有被 LLM 改掉</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>如调用 LLM，<code>story-runs.jsonl</code> 记录了模型、温度、seed 与原始输出；没调用就如实写“未调用”</span></label></li>
+</ul>
+<h2 id="section-6">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>十拍像十个并列的漂亮镜头</td><td>没有“目标—阻碍—转折—交接”</td><td>先补 Logline 的“要什么、挡着什么、交什么”</td><td>把不推动情节的拍并入相邻拍</td></tr>
+<tr><td>旁白像散文诗，读完超过 5 秒</td><td>一句塞了两个信息点</td><td>拆句，只留一个动作或信息点</td><td>删掉画面已经演出来的那句</td></tr>
+<tr><td>10 拍装不满 50 秒 / 装不下</td><td>每拍时长没写死</td><td>规定每拍 5 秒、一镜一拍</td><td>改事件密度，不加镜头</td></tr>
+<tr><td>LLM 总想加新角色或闪回</td><td>提示词没写“不改结局、不加角色”</td><td>把红线写进系统提示</td><td>换更小模型或直接人工定稿</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-7">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>手写 Logline 与三幕</td><td>5 分钟</td></tr>
+<tr><td>本地 LLM 跑 1 次十拍草稿（可选）</td><td>1–3 分钟，7B 显存约 7GB</td></tr>
+<tr><td>人工压十拍 + 写 5 句旁白</td><td>10–15 分钟</td></tr>
+<tr><td>《渡口的灯》本轮</td><td>未单独计时；未调用 LLM</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">参考来源与下一步</h2>
+<ul>
+<li>Ollama 官方文档与模型库：https://ollama.com/library/qwen2.5</li>
+<li>Qwen2.5 官方仓库：https://github.com/QwenLM/Qwen2.5</li>
+</ul>
+<p>下一步：<a href="../../studio/script/">工位 02 剧本</a>，把十拍写成可拍的分场、5 句旁白时间码与 5 张字幕卡。</p>
+</article>
+<nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/brief/"><small>← 上一站 · 工位 00</small>工位 00 立项：30 分钟把 Brief、硬件与授权钉死 →</a><a class="is-next" href="../../studio/script/"><small>下一站 · 工位 02 →</small>工位 02 剧本：把十拍写成三场、5 句旁白时间码与 5 张字幕卡 →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/brief/">工位 00 立项：30 分钟把 Brief、硬件与授权钉死 →</a> <a href="../../studio/script/">工位 02 剧本：把十拍写成三场、5 句旁白时间码与 5 张字幕卡 →</a> <a href="../../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a> <a href="../../studio/stack/models/">本地模型与许可矩阵：先过免费商用门槛，再按质量选 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/story.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%B7%A5%E4%BD%8D%2001%20%E6%95%85%E4%BA%8B%EF%BC%9A%E7%94%A8%E5%8D%81%E6%8B%8D%E5%92%8C%E4%B8%89%E5%B9%95%E6%8A%8A%2050%20%E7%A7%92%E7%AB%8B%E4%BD%8F" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

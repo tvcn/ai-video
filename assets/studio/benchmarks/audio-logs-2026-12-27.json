@@ -1,0 +1,367 @@
+{
+  "tts": {
+    "model_dir": "D:\\aigc\\models\\Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "license": "Apache-2.0",
+    "speaker": "Uncle_Fu",
+    "instruct": "用低沉、沙哑、克制、略带风霜感的语气，像六十岁的老渡工在雨夜里平静地讲故事，语速稍慢，停顿自然，普通话。",
+    "load_s": 2.6,
+    "total_s": 248.5,
+    "rows": [
+      {
+        "file": "vo_1_take1.wav",
+        "text": "明天大桥通车，这个渡口就要撤了。",
+        "take": 1,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 5.2,
+        "peak": 0.7233,
+        "rms": 0.0923,
+        "elapsed_s": 15.93
+      },
+      {
+        "file": "vo_1_take2.wav",
+        "text": "明天大桥通车，这个渡口就要撤了。",
+        "take": 2,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 6.64,
+        "peak": 0.7861,
+        "rms": 0.0727,
+        "elapsed_s": 25.93
+      },
+      {
+        "file": "vo_1_take3.wav",
+        "text": "明天大桥通车，这个渡口就要撤了。",
+        "take": 3,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 4.16,
+        "peak": 0.7652,
+        "rms": 0.1004,
+        "elapsed_s": 12.22
+      },
+      {
+        "file": "vo_2_take1.wav",
+        "text": "三十年，我每晚都在这儿点一盏灯。",
+        "take": 1,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 5.44,
+        "peak": 0.4539,
+        "rms": 0.0532,
+        "elapsed_s": 16.2
+      },
+      {
+        "file": "vo_2_take2.wav",
+        "text": "三十年，我每晚都在这儿点一盏灯。",
+        "take": 2,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 3.84,
+        "peak": 0.5439,
+        "rms": 0.053,
+        "elapsed_s": 11.59
+      },
+      {
+        "file": "vo_2_take3.wav",
+        "text": "三十年，我每晚都在这儿点一盏灯。",
+        "take": 3,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 3.84,
+        "peak": 0.6035,
+        "rms": 0.093,
+        "elapsed_s": 11.55
+      },
+      {
+        "file": "vo_3_take1.wav",
+        "text": "可今晚最后一条船，还没回来。",
+        "take": 1,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 4.96,
+        "peak": 0.7198,
+        "rms": 0.0635,
+        "elapsed_s": 15.35
+      },
+      {
+        "file": "vo_3_take2.wav",
+        "text": "可今晚最后一条船，还没回来。",
+        "take": 2,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 3.52,
+        "peak": 0.7405,
+        "rms": 0.1035,
+        "elapsed_s": 11.37
+      },
+      {
+        "file": "vo_3_take3.wav",
+        "text": "可今晚最后一条船，还没回来。",
+        "take": 3,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 4.32,
+        "peak": 0.8249,
+        "rms": 0.1097,
+        "elapsed_s": 14.6
+      },
+      {
+        "file": "vo_4_take1.wav",
+        "text": "只要灯还亮着，就有人能找到岸。",
+        "take": 1,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 5.6,
+        "peak": 0.7067,
+        "rms": 0.0746,
+        "elapsed_s": 38.24
+      },
+      {
+        "file": "vo_4_take2.wav",
+        "text": "只要灯还亮着，就有人能找到岸。",
+        "take": 2,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 3.52,
+        "peak": 0.5601,
+        "rms": 0.0632,
+        "elapsed_s": 10.3
+      },
+      {
+        "file": "vo_4_take3.wav",
+        "text": "只要灯还亮着，就有人能找到岸。",
+        "take": 3,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 4.8,
+        "peak": 0.6958,
+        "rms": 0.0816,
+        "elapsed_s": 13.92
+      },
+      {
+        "file": "vo_5_take1.wav",
+        "text": "桥通了，这盏灯得有人接着点。",
+        "take": 1,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 5.92,
+        "peak": 0.7396,
+        "rms": 0.0839,
+        "elapsed_s": 17.52
+      },
+      {
+        "file": "vo_5_take2.wav",
+        "text": "桥通了，这盏灯得有人接着点。",
+        "take": 2,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 4.32,
+        "peak": 0.7943,
+        "rms": 0.0922,
+        "elapsed_s": 19.53
+      },
+      {
+        "file": "vo_5_take3.wav",
+        "text": "桥通了，这盏灯得有人接着点。",
+        "take": 3,
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "speaker": "Uncle_Fu",
+        "device": "cpu",
+        "sr": 24000,
+        "duration_s": 3.84,
+        "peak": 0.8046,
+        "rms": 0.0795,
+        "elapsed_s": 11.68
+      }
+    ]
+  },
+  "bgm": {
+    "selected_take": 1,
+    "selected_file": "v2_bgm_take1_00001.flac",
+    "final_file": "05_audio/bgm.wav",
+    "final_format": "50.000 s / 48000 Hz / stereo / pcm_s24le",
+    "final_gain_db": 3,
+    "final_lufs_after_gain": -21.02,
+    "final_integrated_lufs": -24.02,
+    "final_true_peak_dbtp": -4.18,
+    "final_lra_lu": 21.5,
+    "selection_note_zh": "两条 50.0 秒同提示词对照：take1 原始 -24.02 LUFS / 真峰值 -4.18 dBTP，开头 1.85 秒自然弱起，随后从 -41 dB 缓升到结尾约 -28 dB，正好托住「黄昏孤寂→暴雨→天亮」的三幕曲线；take2 原始 -28.32 LUFS / -10.25 dBTP，起拍就在 -27.5 dB，铺在首句旁白下容易抢人声。选 take1，+3 dB 入混（有效约 -21 LUFS），首尾由 mix-audio 做 1.5 s / 2.0 s 淡入淡出。无人工听审，按电平包络与 LUFS/峰值指标选择，如实标注非真人听评。",
+    "takes": [
+      {
+        "take": 1,
+        "file": "v2_bgm_take1_00001.flac",
+        "elapsed_s": 15.4,
+        "queue_s": 1320.6,
+        "peak_vram_mib": 14464,
+        "peak_util_pct": 100,
+        "lufs_in": -24.02,
+        "true_peak_dbtp": -4.18,
+        "lra_lu": 21.5,
+        "duration_s": 50,
+        "selected": true
+      },
+      {
+        "take": 2,
+        "file": "v2_bgm_take2_00001.flac",
+        "elapsed_s": 4.9,
+        "queue_s": 1336,
+        "peak_vram_mib": 14600,
+        "peak_util_pct": 89,
+        "lufs_in": -28.32,
+        "true_peak_dbtp": -10.25,
+        "lra_lu": 11.2,
+        "duration_s": 50,
+        "selected": false
+      }
+    ],
+    "note": "Seed 20261231/20261232, ACE-Step 1.5 turbo, 66 bpm, D minor, 50.0 s, prompt in content.mjs BGM. No human listening test; selection is metric-based and labelled as such."
+  },
+  "asr": {
+    "target": "final.mp4",
+    "model": "faster-whisper small (CPU int8, non-human check)",
+    "license": "MIT (Whisper MIT)",
+    "language": "zh",
+    "duration_s": 50,
+    "load_s": 43.72,
+    "elapsed_s": 3.41,
+    "language_probability": 1,
+    "segments": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "明天大橋通車"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "text": "這個渡口就要撤了"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "text": "三十年"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "text": "我每晚都在這點一盞燈"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "可今晚最後一條船"
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "還沒回來"
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "text": "只要灯还亮着就有人能找到暗"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "text": "瞧通了"
+      },
+      {
+        "start": 46,
+        "end": 49,
+        "text": "这盏灯得有人接着点"
+      }
+    ],
+    "text": "明天大橋通車這個渡口就要撤了三十年我每晚都在這點一盞燈可今晚最後一條船還沒回來只要灯还亮着就有人能找到暗瞧通了这盏灯得有人接着点"
+  },
+  "audio_assets": {
+    "generator": "procedural numpy/scipy synthesis, self-generated (no third-party samples)",
+    "sr": 48000,
+    "files": [
+      {
+        "file": "amb_weather.wav",
+        "seconds": 50,
+        "peak_dbfs": -4.15
+      },
+      {
+        "file": "sfx_wipe.wav",
+        "seconds": 2.2,
+        "peak_dbfs": -6.02
+      },
+      {
+        "file": "sfx_gale.wav",
+        "seconds": 2.8,
+        "peak_dbfs": -5.19
+      },
+      {
+        "file": "sfx_thunder.wav",
+        "seconds": 4.2,
+        "peak_dbfs": -4.44
+      },
+      {
+        "file": "sfx_rope.wav",
+        "seconds": 2.4,
+        "peak_dbfs": -4.44
+      },
+      {
+        "file": "sfx_match.wav",
+        "seconds": 1.8,
+        "peak_dbfs": -4.44
+      },
+      {
+        "file": "sfx_flame.wav",
+        "seconds": 2.6,
+        "peak_dbfs": -5.19
+      },
+      {
+        "file": "sfx_lamp_hang.wav",
+        "seconds": 1.4,
+        "peak_dbfs": -6.94
+      },
+      {
+        "file": "sfx_lamp_handle.wav",
+        "seconds": 1.6,
+        "peak_dbfs": -7.96
+      },
+      {
+        "file": "sfx_boat_bump.wav",
+        "seconds": 2.8,
+        "peak_dbfs": -3.1
+      },
+      {
+        "file": "sfx_steps.wav",
+        "seconds": 2.8,
+        "peak_dbfs": -5.19
+      }
+    ]
+  }
+}

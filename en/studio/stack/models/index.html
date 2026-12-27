@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Local models and licences: pass the free-commercial gate first, then pick quality · TVCN AI Video</title>
+<meta name="description" content="Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/stack/models/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Local models and licences: pass the free-commercial gate first, then pick quality · TVCN AI Video">
+<meta property="og:description" content="Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/stack/models/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Local models and licences: pass the free-commercial gate first, then pick quality","description":"Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/stack/models/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/stack/models/"}</script>
+<link rel="stylesheet" href="../../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../../assets/studio.css">
+<link rel="stylesheet" href="../../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-stack">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../../studio/stack/models/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../../en/studio/">Hub</a><a href="../../../../en/studio/project/">Project</a><a href="../../../../en/studio/choose/">Chooser</a><a href="../../../../en/studio/benchmarks/">Benchmarks</a><a href="../../../../en/studio/run/">Run log</a><a href="../../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">LOCAL STACK · MODELS</p>
+  <h1>Local models and licences: pass the free-commercial gate first, then pick quality</h1>
+  <p class="article-deck">Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>Your own download list: one primary and one backup per model type, with quantisation, disk, VRAM and licence</b></div><div class="v5-ai-task-item"><span>time</span><b>10 minutes to choose; 30–120 minutes to download depending on bandwidth</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY, only disk and electricity</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: read parameter counts, quantisation suffixes and licence names</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who wants to publish commercially without checking licences</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-03-27</span><span>Hardware：A/B/C</span><span>Licence: check each item</span><span>~12 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: licences veto first, quality only ranks the survivors</a></li><li><a href="#section-2">Model matrix by station</a></li><li><a href="#section-3">Quantisation and VRAM</a></li><li><a href="#section-4">Worked example: what the sample used and did not use</a></li><li><a href="#section-5">Acceptance checklist</a></li><li><a href="#section-6">Common failures and fixes</a></li><li><a href="#section-7">Cost and time</a></li><li><a href="#section-8">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: licences veto first, quality only ranks the survivors</h2>
+<p>The most common mistake in local AI film production is choosing on looks alone, or treating “free below a revenue cap” as “unlimited commercial use”. The order is fixed:</p>
+<ol>
+<li><strong>Gate 1 — licence</strong>: choose models that are fully free for commercial use with no restrictions, preferring <strong>Apache-2.0 / MIT / CC0</strong>. Non-commercial or research licences (FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1, F5-TTS / ChatTTS, MusicGen) are banned.</li>
+<li><strong>Gate 2 — quality</strong>: among models that pass, pick the best picture, stability and control; at equal quality pick fewer restrictions and lower VRAM.</li>
+<li><strong>Gate 3 — limited terms</strong>: revenue caps, territory exclusions and UI attribution are only acceptable when explicitly accepted and written into <code>license-ledger.csv</code> with clauses, link, verification date and applicable entity.</li>
+</ol>
+<p><strong>What the sample used</strong> (all recorded): Qwen-Image 2512 (Apache-2.0) for images, LTX-2.5 (free commercial below roughly US$10M annual revenue, no direct competition — limited terms) for video, Qwen3-TTS 0.6B CustomVoice (Apache-2.0) for narration, ACE-Step 1.5 turbo (Apache-2.0) for the score, numpy/scipy self-made ambience and effects, faster-whisper small (MIT) for ASR, LXGW WenKai Medium (OFL 1.1) for subtitles. <strong>For a truly unrestricted new project, switch video to Wan 2.2 5B (Apache-2.0).</strong></p>
+<figure class="studio-figure" data-studio-figure="model-matrix">
+<img src="../../../../assets/studio/diagrams/model-matrix-en.svg" alt="Local model matrix: Qwen-Image 2512, LTX-2.5 and Wan 2.2 5B, Qwen3-TTS, ACE-Step 1.5, faster-whisper, plus the banned non-commercial models" width="960" height="460" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Pick models by station: green passes the gate, orange/red are limited or banned <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-2">Model matrix by station</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Primary (sample run)</th><th scope="col">Licence</th><th scope="col">Reference measurement</th><th scope="col">Backup / fallback</th><th scope="col">Banned</th></tr>
+</thead>
+<tbody>
+<tr><td>04 Keyframes</td><td><strong>Qwen-Image 2512</strong> (T2I, 1280×720 landscape)</td><td>Apache-2.0 (unrestricted)</td><td>19 tasks 157.8 s (6.0–20.2 s each), peak 23,678 MiB</td><td>Tier B/C: lower resolution or cloud</td><td>FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1</td></tr>
+<tr><td>06 Video (sample)</td><td><strong>LTX-2.5</strong> (I2V, 1280×704, 121 frames, 24 fps)</td><td>LTX-2.x community licence: free commercial below about US$10M revenue; no direct competition</td><td>25 takes 1,566.1 s (58.4–78.2 s each), peak 23,936 MiB</td><td>Wan 2.2 5B for zero restriction</td><td>Any non-commercial/research video weight</td></tr>
+<tr><td>06 Video (unrestricted)</td><td><strong>Wan 2.2 5B</strong> (Apache-2.0)</td><td>Apache-2.0 (unrestricted)</td><td>Not used in this film; measure on your machine</td><td>Tier B first choice at 576p/720p</td><td>—</td></tr>
+<tr><td>06 Comparison</td><td>MiniMax H3</td><td>Many limits: territory, disclosure</td><td>Local comparison only, not published, not in the film or pack</td><td>Do not publish</td><td>Never use H3 output in a public film</td></tr>
+<tr><td>01 Story (optional)</td><td>Qwen2.5 14B Q4_K_M / 7B Q4_K_M via Ollama</td><td>Apache-2.0</td><td>Sample story hand-drafted, <strong>no LLM call</strong></td><td>7B saves VRAM, 14B steadier</td><td>Any non-commercial text weight</td></tr>
+<tr><td>05 Narration</td><td><strong>Qwen3-TTS 0.6B CustomVoice</strong> (speaker Uncle_Fu, CPU)</td><td>Apache-2.0</td><td>15 takes 245.9 s (CPU)</td><td>Runs on CPU; no GPU needed</td><td>F5-TTS / ChatTTS (NC); unauthorised voices</td></tr>
+<tr><td>05 Score</td><td><strong>ACE-Step 1.5 turbo</strong> (50 s instrumental, 2 → 1)</td><td>Apache-2.0</td><td>2 takes 20.3 s, peak 14,600 MiB</td><td>Ambience-only is also valid</td><td>MusicGen (weights NC)</td></tr>
+<tr><td>05 Ambience / effects</td><td>numpy + scipy self-made</td><td>Project original</td><td>50 s dynamic weather bed + 10 effects</td><td>CC0 from res.tvcn.org with proof</td><td>Unknown “free pack” sources</td></tr>
+<tr><td>05/08 ASR</td><td>faster-whisper small (CPU int8)</td><td>MIT</td><td>15 takes 27.3 s; final transcribe 3.41 s</td><td>QC only, not in film</td><td>Unclear ASR weights</td></tr>
+<tr><td>08 Subtitle font</td><td>LXGW WenKai Medium v1.530</td><td>SIL OFL 1.1</td><td>5 subtitles + title rendered cleanly</td><td>Source Han Sans (OFL)</td><td>Commercial fonts without licence</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Quantisation and VRAM</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Precision</th><th scope="col">Meaning</th><th scope="col">Relative VRAM</th><th scope="col">Note</th></tr>
+</thead>
+<tbody>
+<tr><td>FP16 / BF16</td><td>16-bit</td><td>100% (baseline)</td><td>Usually too large for 24GB on big models</td></tr>
+<tr><td>FP8</td><td>8-bit float</td><td>About 50–55%</td><td>Supported on RTX 40/50</td></tr>
+<tr><td>INT8</td><td>8-bit integer</td><td>About 50%</td><td>Wide compatibility</td></tr>
+<tr><td>NVFP4</td><td>4-bit + scaling</td><td>About 25–30%</td><td>Best native support on RTX 40/50; LTX-2.5, Qwen-Image 2512 and Wan 5B use low-bit weights on the reference machine</td></tr>
+<tr><td>GGUF Q4_K_M</td><td>4-bit quantised LLM</td><td>7B ~5GB; 14B ~9–10GB</td><td>Optional text drafting</td></tr>
+</tbody>
+</table></div>
+<p>Budget from <code>nvidia-smi</code> MiB, not the box label: the reference card showed 24,463 MiB, Qwen-Image peaked at 23,678 MiB and LTX-2.5 at 23,936 MiB, leaving only 500–600 MiB. Never keep image and video workflows resident together.</p>
+<h2 id="section-4">Worked example: what the sample used and did not use</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Model / tool</th><th scope="col">Role in The Ferry Lamp</th><th scope="col">Licence entry</th><th scope="col">In final film</th></tr>
+</thead>
+<tbody>
+<tr><td>Qwen-Image 2512</td><td>5 boards + 10 first frames + 4 q2 reruns (19 tasks)</td><td>Apache-2.0</td><td>Yes (10 frames)</td></tr>
+<tr><td>LTX-2.5</td><td>10 shots × 2–3 takes = 25 at 1280×704, 10 selected</td><td>Community licence: below about US$10M, no direct competition; logged</td><td>Yes (10 shots)</td></tr>
+<tr><td>Qwen3-TTS 0.6B CustomVoice</td><td>5 lines × 3 takes = 15, 5 selected</td><td>Apache-2.0</td><td>Yes (5 lines)</td></tr>
+<tr><td>ACE-Step 1.5 turbo</td><td>2 × 50 s scores, take 1 selected</td><td>Apache-2.0</td><td>Yes (<code>bgm.wav</code>)</td></tr>
+<tr><td>numpy / scipy</td><td>50 s dynamic bed + 10 action effects</td><td>Self-made</td><td>Yes</td></tr>
+<tr><td>faster-whisper small</td><td>Take and final ASR checks</td><td>MIT</td><td>No (QC only)</td></tr>
+<tr><td>LXGW WenKai Medium</td><td>Title and 5 subtitles</td><td>SIL OFL 1.1</td><td>Yes (burned in)</td></tr>
+<tr><td>MiniMax H3</td><td>Local comparison only</td><td>Not in film</td><td>No</td></tr>
+<tr><td>Wan 2.2 5B</td><td>Fallback candidate, not enabled</td><td>Apache-2.0</td><td>No</td></tr>
+<tr><td>Qwen2.5</td><td>Optional text, not called</td><td>Apache-2.0</td><td>No</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-5">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>One primary and one backup per model type, with name, version, licence and link</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>No FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1, F5-TTS, ChatTTS or MusicGen in a commercial project</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Unrestricted free commercial models preferred; limited/territory/attribution terms logged</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 revenue cap and no-direct-competition clause recorded; zero-restriction projects use Wan 2.2 5B</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Voice source has a licence or consent record; no unauthorised cloning</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>At least one local measurement recorded (time, peak VRAM), not only reference numbers</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>VRAM budget from real <code>nvidia-smi</code> MiB with about 1GB headroom</span></label></li>
+</ul>
+<h2 id="section-6">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>A commercial film used a non-commercial model</td><td>Chose by looks, skipped the model card</td><td>Check every model on <a href="../../../../en/studio/stack/licenses/">Licences</a></td><td>Regenerate that station with an Apache-2.0 model; drop old outputs</td></tr>
+<tr><td>LTX-2.5 treated as unlimited</td><td>Read “free commercial” and skipped the cap</td><td>Record revenue threshold and no-competition clause</td><td>Over the cap or need zero restriction? Switch to Wan 2.2 5B</td></tr>
+<tr><td>24GB card OOMs</td><td>Image and video workflows resident</td><td>Close idle workflows, restart ComfyUI</td><td>Lower resolution or use a lower-bit build; log <code>peak_vram_mib</code></td></tr>
+<tr><td>Narration sounds like a celebrity</td><td>Unauthorised reference audio used</td><td>Stop and delete those takes</td><td>Use a licensed CustomVoice speaker or your own recording</td></tr>
+<tr><td>Keyframes work singly but fail in batches</td><td>Ignoring peak VRAM and task spacing</td><td>Queue one task at a time, no concurrency</td><td>Use a batch script that logs time and peak VRAM</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-7">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
+</thead>
+<tbody>
+<tr><td>Tier A full model download</td><td>About 120–160GB disk</td></tr>
+<tr><td>Tier B model download</td><td>About 35–40GB disk</td></tr>
+<tr><td>Sample model licence cost</td><td>0 CNY (LTX-2.5 in-limit; others Apache-2.0 / MIT / OFL / self-made)</td></tr>
+<tr><td>Total GPU compute</td><td>1,744.2 s ≈ 29.1 min</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Sources and next step</h2>
+<ul>
+<li>Wan 2.2 (Apache-2.0): https://github.com/Wan-Video/Wan2.2</li>
+<li>Qwen-Image (Apache-2.0): https://github.com/QwenLM/Qwen-Image</li>
+<li>Qwen3-TTS (Apache-2.0): https://github.com/QwenLM/Qwen3-TTS</li>
+<li>ACE-Step (Apache-2.0): https://github.com/ace-step/ACE-Step</li>
+<li>LTX-Video: https://github.com/Lightricks/LTX-Video</li>
+</ul>
+<p>Next: read <a href="../../../../en/studio/stack/licenses/">Licences</a> clause by clause, or start downloading at <a href="../../../../en/studio/keyframes/">Station 04 Keyframes</a>.</p>
+</article>
+
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/models.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Local%20models%20and%20licences%3A%20pass%20the%20free-commercial%20gate%20first%2C%20then%20pick%20quality" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../../assets/v5.js" defer></script>
+<script src="../../../../assets/studio.js" defer></script>
+</body>
+</html>

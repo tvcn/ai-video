@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>系统与硬件选择器：5 步拿到你的本地 AI 推荐栈 · TVCN AI 做视频</title>
+<meta name="description" content="按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/choose/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="系统与硬件选择器：5 步拿到你的本地 AI 推荐栈 · TVCN AI 做视频">
+<meta property="og:description" content="按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/choose/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"系统与硬件选择器：5 步拿到你的本地 AI 推荐栈","description":"按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/choose/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/choose/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-tool">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/choose/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/" aria-current="page">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">选择器 · CHOOSE YOUR STACK</p>
+  <h1>系统与硬件选择器：5 步拿到你的本地 AI 推荐栈</h1>
+  <p class="article-deck">按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>你的档位（A/B/C）、推荐工具与模型、禁止项、必须先测项</b></div><div class="v5-ai-task-item"><span>时间</span><b>2–5 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元，不需要登录</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门：会选单选项即可</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>不想检测、只想直接看结论的人（可直接读下面的规则表）</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-03-27</span><span>硬件：A/B/C</span><span>许可：无风险项</span><span>约 8 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：先认档位，再选模型，最后才谈出片</a></li><li><a href="#section-2">5 步选择（照顺序回答）</a></li><li><a href="#section-3">三档推荐栈（按许可门槛整理）</a></li><li><a href="#section-4">只读检测：先看你机器真实底子</a></li><li><a href="#section-5">完整代入例：《渡口的灯》怎么选档</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">常见失败与修复</a></li><li><a href="#section-8">成本与耗时</a></li><li><a href="#section-9">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：先认档位，再选模型，最后才谈出片</h2>
+<p>本地 AI 出片卡住，九成不是“模型不够强”，而是<strong>档位错配</strong>：12GB 显存硬上 24GB 级视频模型，或者 32GB 统一内存的 Mac 选了 Windows 教程里的 CUDA 方案。这个选择器只做一件事：用 5 个问题把你归到 A / B / C 三档，给出推荐栈、禁止项和“必须先测项”。</p>
+<ul>
+<li>所有计算都在你的浏览器里完成，<strong>不登录、不读设备、不上传</strong>；结果只保存在本机 <code>localStorage</code>，也可以复制成分享链接发给同事。</li>
+<li>选型顺序固定：<strong>先过许可门槛 → 过门槛后质量优先 → 同质量选限制更少</strong>。新项目首选完全免费商用、无使用限制的 Apache-2.0 / MIT 模型；限额免费商用只在要求放宽时使用并写进台账；非商用/研究许可直接排除。</li>
+<li>参考机主样片《渡口的灯》是 A 档实跑：Qwen-Image 2512 出 5 板 + 10 首帧，LTX-2.5 出 25 条 1280×704 take，Qwen3-TTS 0.6B 出 5 句旁白，ACE-Step 1.5 出配乐，numpy/scipy 自制 10 个音效，FFmpeg 导出 50 秒 1080p24 成片（−14.23 LUFS，QC 7/7）。</li>
+</ul>
+<figure class="studio-figure" data-studio-figure="choose-flow">
+<img src="../../assets/studio/diagrams/choose-flow.svg" alt="5 步选择流程：操作系统、显卡与显存、内存与磁盘、创作目标、许可门槛，最后得到 A、B 或 C 档推荐栈" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>图 1 · 5 个问题定档位：先看硬件与目标，再过许可门槛 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<form class="studio-widget studio-choose" data-studio-choose data-lang="zh" data-hrefs="{&quot;hardware&quot;:&quot;../../studio/stack/hardware/&quot;,&quot;install&quot;:&quot;../../studio/stack/install/&quot;,&quot;models&quot;:&quot;../../studio/stack/models/&quot;,&quot;licenses&quot;:&quot;../../studio/stack/licenses/&quot;,&quot;benchmarks&quot;:&quot;../../studio/benchmarks/&quot;}" novalidate>
+<fieldset data-q="os">
+  <legend>第 1 步 · 系统</legend>
+  <div class="studio-opts"><label class="studio-opt"><input type="radio" name="os" value="win"><span>Windows 10 / 11</span></label><label class="studio-opt"><input type="radio" name="os" value="mac"><span>macOS（Apple 芯片或 Intel）</span></label><label class="studio-opt"><input type="radio" name="os" value="linux"><span>Ubuntu / Linux</span></label><label class="studio-opt"><input type="radio" name="os" value="unknown"><span>不清楚</span></label></div>
+</fieldset>
+<fieldset data-q="gpu">
+  <legend>第 2 步 · 显卡</legend>
+  <div class="studio-opts"><label class="studio-opt"><input type="radio" name="gpu" value="nvidia"><span>NVIDIA 独显（CUDA）</span></label><label class="studio-opt"><input type="radio" name="gpu" value="apple"><span>Apple 芯片（M 系列）</span></label><label class="studio-opt"><input type="radio" name="gpu" value="other"><span>AMD / Intel 独显或核显</span></label><label class="studio-opt"><input type="radio" name="gpu" value="unknown"><span>不清楚</span></label></div>
+</fieldset>
+<fieldset data-q="vram">
+  <legend>第 3 步 · 显存（按你的显卡选对应项）</legend>
+  <div class="studio-opts"><label class="studio-opt"><input type="radio" name="vram" value="24"><span>24GB 及以上</span></label><label class="studio-opt"><input type="radio" name="vram" value="16"><span>16GB</span></label><label class="studio-opt"><input type="radio" name="vram" value="12"><span>12GB</span></label><label class="studio-opt"><input type="radio" name="vram" value="8"><span>8GB 及以下</span></label><label class="studio-opt"><input type="radio" name="vram" value="mem32"><span>统一内存 32GB 及以上（macOS）</span></label><label class="studio-opt"><input type="radio" name="vram" value="mem16"><span>统一内存 16GB（macOS）</span></label><label class="studio-opt"><input type="radio" name="vram" value="unknown"><span>不清楚</span></label></div>
+</fieldset>
+<fieldset data-q="ramdisk">
+  <legend>第 4 步 · 内存与磁盘</legend>
+  <div class="studio-opts"><label class="studio-opt"><input type="radio" name="ramdisk" value="high"><span>32GB+ 内存 · 100GB+ 空闲磁盘</span></label><label class="studio-opt"><input type="radio" name="ramdisk" value="mid"><span>16–32GB 内存 · 50–100GB 空闲</span></label><label class="studio-opt"><input type="radio" name="ramdisk" value="low"><span>8GB 内存 或 不到 50GB 空闲</span></label><label class="studio-opt"><input type="radio" name="ramdisk" value="unknown"><span>不清楚</span></label></div>
+</fieldset>
+<fieldset data-q="goal">
+  <legend>第 5 步 · 目标与约束</legend>
+  <div class="studio-opts"><label class="studio-opt"><input type="radio" name="goal" value="commercial"><span>商用交付（要发布或交客户）</span></label><label class="studio-opt"><input type="radio" name="goal" value="hobby"><span>个人练习与作品</span></label><label class="studio-opt"><input type="radio" name="goal" value="learn"><span>先学会流程</span></label></div>
+</fieldset>
+<div class="studio-choose-actions">
+  <button type="submit" class="studio-btn studio-btn-primary">看我的档位</button>
+  <button type="button" class="studio-btn studio-btn-ghost" data-choose-reset>清空重选</button>
+  <button type="button" class="studio-btn studio-btn-ghost" data-choose-copy>复制分享链接</button>
+</div>
+<p class="studio-choose-msg" data-choose-msg role="status" aria-live="polite"></p>
+<div class="studio-result" data-choose-result hidden aria-live="polite"></div>
+<p class="studio-widget-note">五步都在你的浏览器里本地计算（<code>tvcn.studio.profile.v1</code>），不登录、不上传；答案会写进地址栏参数，复制链接就能分享同一份选择。结果只是首版 9 条规则，不替代只读自检脚本。</p>
+<noscript><p class="studio-widget-note">选择器需要 JavaScript；不开脚本也可以直接看本页的规则表，按 9 条规则自己对照档位。</p></noscript>
+</form>
+<h2 id="section-2">5 步选择（照顺序回答）</h2>
+<ol>
+<li><strong>操作系统</strong>：Windows / Linux + NVIDIA 走 CUDA（教程主线）；macOS Apple 芯片 32GB 统一内存以上归 B 档（偏慢，视频用 Wan 2.2 5B 试片，大模型走云补位）。</li>
+<li><strong>显卡与显存</strong>：24GB 及以上为 A 档；12–16GB 为 B 档；8GB、核显或无独显为 C 档（本地做文本/声音/剪辑，视频走云补位）。</li>
+<li><strong>内存与磁盘</strong>：A 档建议 64GB 内存 + 200GB 空闲磁盘；B 档建议 32GB 内存 + 80GB 空闲磁盘；磁盘不够先清 ComfyUI 缓存再下模型。</li>
+<li><strong>创作目标</strong>：要 50 秒横屏成片（像《渡口的灯》）→ A 档；只要 5 秒单镜测试或 720p 短片 → B 档；只要剧本/分镜/字幕/剪辑 → C 档也能做。</li>
+<li><strong>许可门槛</strong>：能不能接受“有年营收限额的免费商用”？不能接受 → 视频只选 Wan 2.2 5B（Apache-2.0），图像只选 Apache-2.0/MIT 模型；能接受 → 可把 LTX-2.5 列入候选并登记限额条款。</li>
+</ol>
+<h2 id="section-3">三档推荐栈（按许可门槛整理）</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">档位</th><th scope="col">硬件参考</th><th scope="col">文本（可选）</th><th scope="col">图像</th><th scope="col">视频</th><th scope="col">声音与字幕</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>A</strong></td><td>24GB 显存（RTX 3090 / 4090 / 5090 Laptop 等），64GB 内存</td><td>Qwen2.5 14B Q4_K_M（Apache-2.0，可选）</td><td>Qwen-Image 2512（Apache-2.0，峰值约 23.7GB）</td><td>零限制：Wan 2.2 5B（Apache-2.0）；本片实跑：LTX-2.5（限额免费商用，已登记）</td><td>Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）+ ACE-Step 1.5（Apache-2.0）+ faster-whisper small（MIT）</td></tr>
+<tr><td><strong>B</strong></td><td>12–16GB 显存；Apple 芯片 32GB 统一内存</td><td>Qwen2.5 7B Q4_K_M（16GB 可试 14B Q4）</td><td>16GB 可试 Qwen-Image 2512 降分辨率/量化版；12GB 走云补位</td><td>Wan 2.2 5B 576p / 720p（Apache-2.0）</td><td>Qwen3-TTS 0.6B CustomVoice（CPU 也能跑）+ ACE-Step 1.5 + faster-whisper small</td></tr>
+<tr><td><strong>C</strong></td><td>8GB 显存、核显、无独显或 Apple 16GB 内存</td><td>本地 Qwen2.5 3B/7B 写草稿，或云端</td><td>云端按许可自查</td><td>云端按许可自查；剪辑/字幕/声音仍可本地</td><td>Qwen3-TTS（CPU）+ faster-whisper（CPU）+ FFmpeg 剪辑导出</td></tr>
+</tbody>
+</table></div>
+<p><strong>按质量排序的候选（过许可门槛后）</strong></p>
+<ul>
+<li><strong>视频</strong>：需要高画质且能接受限额 → LTX-2.5（约年营收 &lt;US$10M 免费商用，不得直接竞争，已入《渡口的灯》台账）；要求完全无限制 → Wan 2.2 5B（Apache-2.0）；MiniMax H3 只做本地同题对照，不公开输出、不入成片。</li>
+<li><strong>图像</strong>：Qwen-Image 2512（Apache-2.0）主线，中文语义强、横屏 1280×720 人脸与服饰稳定；《渡口的灯》5 张参考板 + 10 张终选首帧全部由它生成。</li>
+<li><strong>旁白与配乐</strong>：Qwen3-TTS 0.6B CustomVoice（Apache-2.0）15 条 take 选 5；ACE-Step 1.5 turbo（Apache-2.0）2 条 50 秒选 1。</li>
+<li><strong>明确禁用（非商用 / 研究许可）</strong>：FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS / ChatTTS、MusicGen。</li>
+</ul>
+<h2 id="section-4">只读检测：先看你机器真实底子</h2>
+<pre class="v5-code"><code class="language-powershell"># Windows PowerShell：看显卡、显存、内存与磁盘（只读，不改任何设置）
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
+Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory
+Get-PSDrive -PSProvider FileSystem | Select-Object Name,@{n='FreeGB';e={[math]::Round($_.Free/1GB,1)}}
+ffmpeg -version | Select-Object -First 1</code></pre>
+<pre class="v5-code"><code class="language-bash"># Linux：同样的只读信息
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
+free -h &amp;&amp; df -h
+ffmpeg -version | head -n 1</code></pre>
+<p><strong>参考机读数</strong>（RTX 5090 Laptop 24GB 实跑配置）：Ultra 9 275HX · 63.4GB 内存 · 24,463 MiB 显存 · 驱动 621.47 · FFmpeg 9.0.1 · ComfyUI 0.50.0 · Node v26.8.1；LTX 阶段显存峰值 23,936 MiB，Qwen-Image 峰值 23,678 MiB，BGM 峰值 14,600 MiB。</p>
+<h2 id="section-5">完整代入例：《渡口的灯》怎么选档</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">问题</th><th scope="col">《渡口的灯》的答案</th><th scope="col">结论</th></tr>
+</thead>
+<tbody>
+<tr><td>操作系统与显卡</td><td>Windows 11 + RTX 5090 Laptop 24GB</td><td>走 CUDA 主线，A 档</td></tr>
+<tr><td>内存与磁盘</td><td>63.4GB 内存；工程 + 模型 + 样例约 100GB+</td><td>满足 A 档</td></tr>
+<tr><td>创作目标</td><td>50 秒横屏 16:9、10 镜、5 句旁白、强故事</td><td>只有 A 档能全本地一次跑完</td></tr>
+<tr><td>许可门槛</td><td>能接受 LTX-2.5 限额条款并如实登记；平台素材同时要求完全免费商用</td><td>图像/声音全选 Apache-2.0；视频如实登记 LTX-2.5，零限制改 Wan 2.2</td></tr>
+<tr><td>必须先测项</td><td>LTX-2.5 单条 5 秒耗时与显存；Qwen-Image 2512 单张 1280×720 耗时；Qwen3-TTS CPU 单句耗时</td><td>跑完再批量排队</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已用只读命令读到显卡、显存、内存、磁盘与 FFmpeg 版本</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已定档位 A/B/C，并知道本档能跑什么、不能跑什么</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已按许可门槛筛选模型：完全无限制优先，限额免费商用已知道要登记</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>视频候选只来自 Apache-2.0 / MIT 或已确认限额条款的模型</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>明确排除 FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS、ChatTTS、MusicGen</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已经跑过至少 1 个单条测试并记下峰值显存与耗时</span></label></li>
+</ul>
+<h2 id="section-7">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>12GB 显存硬上 LTX-2.5 爆显存</td><td>按教程默认 A 档配置走</td><td>改为 B 档：视频用 Wan 2.2 5B 576p/720p</td><td>图像/大视频走云补位，本地只做声音与剪辑</td></tr>
+<tr><td>只看到模型效果，没看许可</td><td>直接下 HF 热门权重</td><td>回<a href="../../studio/stack/licenses/">许可与合规</a>逐项核对</td><td>非商用/研究许可立即移除；改用 Apache-2.0 模型重出</td></tr>
+<tr><td>商用项目里混进限额模型却没登记</td><td>忘了 LTX-2.5 不是无限制许可</td><td>在 <code>license-ledger.csv</code> 补条款、链接与核验日期</td><td>要求零限制就换 Wan 2.2 5B 重出镜头</td></tr>
+<tr><td>macOS 上跑 Windows CUDA 教程</td><td>系统与教程错配</td><td>走 MLX 或轻量路线，视频先试 Wan 2.2 5B</td><td>大模型走云补位</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>选择器本身</td><td>2–5 分钟，0 元，不需要登录</td></tr>
+<tr><td>A 档模型下载</td><td>约 120–160GB 磁盘（主用 + 对照全下）</td></tr>
+<tr><td>B 档模型下载</td><td>约 35–40GB 磁盘</td></tr>
+<tr><td>A 档实跑整套《渡口的灯》</td><td>GPU 纯执行 29.1 分钟 + 人工 6–10 小时</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">参考来源与下一步</h2>
+<ul>
+<li>Wan 2.2 官方仓库（Apache-2.0）：https://github.com/Wan-Video/Wan2.2</li>
+<li>Qwen-Image 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen-Image</li>
+<li>Qwen3-TTS 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen3-TTS</li>
+<li>ACE-Step 官方仓库（Apache-2.0）：https://github.com/ace-step/ACE-Step</li>
+</ul>
+<p>下一步：<a href="../../studio/stack/hardware/">硬件档位与显存预算</a> 或直接看<a href="../../studio/stack/install/">本地安装</a>。</p>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/stack/hardware/">本地硬件与系统：三档配置、三系统差异与只读检测 →</a> <a href="../../studio/stack/install/">安装与联调：8 个检查点，从零装好本地 AI 出片环境 →</a> <a href="../../studio/stack/models/">本地模型与许可矩阵：先过免费商用门槛，再按质量选 →</a> <a href="../../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/choose.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%A1%AC%E4%BB%B6%E9%80%89%E6%8B%A9%E5%99%A8%EF%BC%9A5%20%E6%AD%A5%E6%8B%BF%E5%88%B0%E4%BD%A0%E7%9A%84%E6%9C%AC%E5%9C%B0%20AI%20%E6%8E%A8%E8%8D%90%E6%A0%88" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

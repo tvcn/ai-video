@@ -1,0 +1,61 @@
+{
+  "generator": "procedural numpy/scipy synthesis, self-generated (no third-party samples)",
+  "sr": 48000,
+  "files": [
+    {
+      "file": "amb_weather.wav",
+      "seconds": 50.0,
+      "peak_dbfs": -4.15
+    },
+    {
+      "file": "sfx_wipe.wav",
+      "seconds": 2.2,
+      "peak_dbfs": -6.02
+    },
+    {
+      "file": "sfx_gale.wav",
+      "seconds": 2.8,
+      "peak_dbfs": -5.19
+    },
+    {
+      "file": "sfx_thunder.wav",
+      "seconds": 4.2,
+      "peak_dbfs": -4.44
+    },
+    {
+      "file": "sfx_rope.wav",
+      "seconds": 2.4,
+      "peak_dbfs": -4.44
+    },
+    {
+      "file": "sfx_match.wav",
+      "seconds": 1.8,
+      "peak_dbfs": -4.44
+    },
+    {
+      "file": "sfx_flame.wav",
+      "seconds": 2.6,
+      "peak_dbfs": -5.19
+    },
+    {
+      "file": "sfx_lamp_hang.wav",
+      "seconds": 1.4,
+      "peak_dbfs": -6.94
+    },
+    {
+      "file": "sfx_lamp_handle.wav",
+      "seconds": 1.6,
+      "peak_dbfs": -7.96
+    },
+    {
+      "file": "sfx_boat_bump.wav",
+      "seconds": 2.8,
+      "peak_dbfs": -3.1
+    },
+    {
+      "file": "sfx_steps.wav",
+      "seconds": 2.8,
+      "peak_dbfs": -5.19
+    }
+  ]
+}

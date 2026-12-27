@@ -1,0 +1,58 @@
+{
+  "target": "final.mp4",
+  "model": "faster-whisper small (CPU int8, non-human check)",
+  "license": "MIT (Whisper MIT)",
+  "language": "zh",
+  "duration_s": 50.0,
+  "load_s": 43.72,
+  "elapsed_s": 3.41,
+  "language_probability": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "明天大橋通車"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "這個渡口就要撤了"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "三十年"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "我每晚都在這點一盞燈"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "可今晚最後一條船"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "還沒回來"
+    },
+    {
+      "start": 30.0,
+      "end": 34.0,
+      "text": "只要灯还亮着就有人能找到暗"
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "text": "瞧通了"
+    },
+    {
+      "start": 46.0,
+      "end": 49.0,
+      "text": "这盏灯得有人接着点"
+    }
+  ],
+  "text": "明天大橋通車這個渡口就要撤了三十年我每晚都在這點一盞燈可今晚最後一條船還沒回來只要灯还亮着就有人能找到暗瞧通了这盏灯得有人接着点"
+}

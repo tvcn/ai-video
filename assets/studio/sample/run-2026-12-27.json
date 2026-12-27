@@ -1,0 +1,1111 @@
+{
+  "date": "2026-12-27",
+  "slug": "ferry-lamp-film",
+  "title": {
+    "zh": "《渡口的灯》· 参考机实跑记录（横屏 50 秒主样片）",
+    "en": "The Ferry Lamp · reference-machine run log (50 s landscape main sample)"
+  },
+  "disclaimer": {
+    "zh": "参考机实跑主样片 · AI 生成画面/旁白/配乐/音效（音效为程序化自制）· 非真人拍摄、非真人配音、非人工盲评、非商业成片交付。",
+    "en": "Reference-machine main sample · AI-generated visuals, narration, music and synthesised effects · not live footage, not human voice acting, not a human blind review, not a commercial delivery."
+  },
+  "note": {
+    "zh": "全部数字来自本机 2026-12-27 的原始日志（10_logs/ 与 sample/logs/）。本轮 01–03 由制作流程直接定稿，未调用 Ollama，已如实标注；LTX-2.5 原生 1280×704，经后期放大 1920×1080；未使用 SeedVR2。MiniMax H3 只做本地技术对照、未入成片、未公开输出。",
+    "en": "All numbers come from raw logs on the reference machine on 2026-12-27 (10_logs/ and sample/logs/). Stations 01–03 were finalised directly in the production pass without calling Ollama, stated plainly. LTX-2.5 ran at 1280×704 native and was upscaled to 1920×1080 in finishing; SeedVR2 was not used. MiniMax H3 was a local technical comparison only, not in the film and not published."
+  },
+  "stats": [
+    {
+      "value": {
+        "zh": "50.000 秒",
+        "en": "50.000 s"
+      },
+      "label": {
+        "zh": "1920×1080 / 24fps · 10 镜 · 5 句旁白",
+        "en": "1920×1080 / 24fps · 10 shots · 5 VO lines"
+      }
+    },
+    {
+      "value": {
+        "zh": "7 / 7",
+        "en": "7 / 7"
+      },
+      "label": {
+        "zh": "QC 检查通过 · -14.1 LUFS / -1.5 dBTP",
+        "en": "QC checks passed · -14.1 LUFS / -1.5 dBTP"
+      }
+    },
+    {
+      "value": {
+        "zh": "约 29.1 分钟",
+        "en": "~29.1 min"
+      },
+      "label": {
+        "zh": "GPU 推理合计（关键帧+BGM+LTX；不含排队 731.4 分钟）",
+        "en": "GPU inference total (keyframes+BGM+LTX; queue 731.4 min excluded)"
+      }
+    },
+    {
+      "value": {
+        "zh": "23,936 MiB",
+        "en": "23,936 MiB"
+      },
+      "label": {
+        "zh": "GPU 显存峰值（整卡采样）",
+        "en": "Peak VRAM (whole-card sampling)"
+      }
+    },
+    {
+      "value": {
+        "zh": "25 → 10",
+        "en": "25 → 10"
+      },
+      "label": {
+        "zh": "LTX-2.5 take 选片（英雄镜 3 条，其余 2 条）",
+        "en": "LTX-2.5 takes → selected shots (3 for hero shots, 2 otherwise)"
+      }
+    },
+    {
+      "value": {
+        "zh": "106.25 MB",
+        "en": "106.25 MB"
+      },
+      "label": {
+        "zh": "站点样片资产 + 样例包（成片 68.93 MB）",
+        "en": "Site sample assets + kit (film 68.93 MB)"
+      }
+    }
+  ],
+  "summary": {
+    "finalSpec": {
+      "zh": "50.000 s · 1920×1080 · 24fps · H.264 High 11365 kbps · AAC 194k · 68.93 MB",
+      "en": "50.000 s · 1920×1080 · 24 fps · H.264 High 11365 kbps · AAC 194k · 68.93 MB"
+    },
+    "gpuInference": {
+      "zh": "约 29.1 分钟（关键帧 19 任务 157.8 秒 + BGM 2 条 20.3 秒 + LTX 25 条 take 1566.1 秒；不含共享队列等待 731.4 分钟）",
+      "en": "~29.1 min (19 keyframe jobs 157.8 s + 2 BGM takes 20.3 s + 25 LTX takes 1566.1 s; shared-queue wait 731.4 min excluded)"
+    },
+    "peakVram": {
+      "zh": "23,936 MiB（整卡采样；关键帧 23,678 / LTX 23,936 / BGM 14,600）",
+      "en": "23,936 MiB (whole-card sampling; keyframes 23,678 / LTX 23,936 / BGM 14,600)"
+    },
+    "audioSpec": {
+      "zh": "-14.1 LUFS · TP -1.5 dBTP · LRA 6.2 · 5 条字幕对齐",
+      "en": "-14.1 LUFS · TP -1.5 dBTP · LRA 6.2 · 5 subtitles aligned"
+    },
+    "qc": {
+      "zh": "7 / 7 通过",
+      "en": "7 / 7 passed"
+    },
+    "rework": {
+      "zh": "旧竖屏片重做为横屏 50 秒；drawtext textfile 空白改为内联文本 + 开源字体 LXGW WenKai；render-cut/qc-report 改读 timeline.grade；BGM 按实测电平回写增益；SeedVR2 未接入（原生 1280×704 后期放大）",
+      "en": "Rebuilt portrait sample as 50 s landscape; blank drawtext textfile fixed with inline text + open font LXGW WenKai; render-cut/qc-report now read timeline.grade; BGM gain written back after measuring; SeedVR2 not integrated (1280×704 native upscaled in finishing)"
+    }
+  },
+  "deliverables": {
+    "video": "final.mp4",
+    "poster": "final-poster.jpg",
+    "srt": "final.srt",
+    "qc": "qc.md",
+    "kit": "ferry-lamp-sample-kit.zip",
+    "data": "run-2026-12-27.json"
+  },
+  "stations": [
+    {
+      "id": "00",
+      "name": {
+        "zh": "立项 · 放宽到横屏 50 秒",
+        "en": "Brief · widened to 50 s landscape"
+      },
+      "goal": {
+        "zh": "把旧竖屏氛围片段升级为一条有目标、阻力、选择与交接的横屏三幕短片，同时保持本地免费商用硬门槛。",
+        "en": "Upgrade the earlier portrait mood piece into a 50 s landscape three-act short with goal, obstacle, choice and handover, keeping free commercial use as a hard gate."
+      },
+      "input": {
+        "zh": "旧样片诊断、用户两条约束（横屏 16:9、故事性更强、整体质量更高）与模型选择顺序：可免费商用（含限额）→ 质量最高 → 限制更少。",
+        "en": "Diagnosis of the old sample, two user constraints (16:9 landscape, stronger story, higher overall quality) and the model order: free commercial use (capped licences allowed) → best quality → fewest limits."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "制作前准备，未单独计时",
+        "en": "Pre-production; not timed separately"
+      },
+      "result": {
+        "zh": "定稿《渡口的灯》：50 秒、1920×1080 横屏、24 fps、10 镜 × 5 秒、5 句旁白、零对白；三幕为「守（0–20s）→ 灯（20–40s）→ 交（40–50s）」。成片验收：1920×1080 / 24fps / 50±1s / H.264 High 10–14 Mbps / AAC 192k / −14±1 LUFS / TP ≤ −1 dBTP / 5 条字幕。",
+        "en": "Final brief for The Ferry Lamp: 50 s, 1920×1080 landscape, 24 fps, 10 shots × 5 s, 5 narration lines, no dialogue. Three acts: Keep (0–20 s) → Lamp (20–40 s) → Handover (40–50 s). Acceptance: 1920×1080 / 24fps / 50±1 s / H.264 High 10–14 Mbps / AAC 192k / −14±1 LUFS / TP ≤ −1 dBTP / 5 subtitles."
+      },
+      "pitfall": {
+        "zh": "旧样片只有氛围、缺情节推动；这一版先把「谁、要什么、挡着什么、最后交出去什么」写清，再进生成。标题与字幕选开源字体 LXGW WenKai（OFL 1.1），不用系统宋体/微软雅黑，避免商用字体风险。",
+        "en": "The old piece had mood but no dramatic drive. This version first settles who wants what, what blocks it and what is handed over, before generating anything. Title and subtitles use open-source LXGW WenKai (OFL 1.1) instead of proprietary system fonts."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "硬件",
+            "en": "Hardware"
+          },
+          {
+            "zh": "Ultra 9 275HX · 63.4 GB RAM · RTX 5090 Laptop 24,463 MiB · driver 621.47",
+            "en": "Ultra 9 275HX · 63.4 GB RAM · RTX 5090 Laptop 24,463 MiB · driver 621.47"
+          }
+        ],
+        [
+          {
+            "zh": "软件",
+            "en": "Software"
+          },
+          {
+            "zh": "ComfyUI 0.50.0 · FFmpeg 9.0.1 · Node v26.8.1 · Windows 11",
+            "en": "ComfyUI 0.50.0 · FFmpeg 9.0.1 · Node v26.8.1 · Windows 11"
+          }
+        ],
+        [
+          {
+            "zh": "规格",
+            "en": "Specs"
+          },
+          {
+            "zh": "50.000s · 1920×1080 · 24fps · 10 镜 · 5 旁白 · 5 字幕",
+            "en": "50.000 s · 1920×1080 · 24 fps · 10 shots · 5 VO lines · 5 subtitles"
+          }
+        ],
+        [
+          {
+            "zh": "许可门槛",
+            "en": "Licence gate"
+          },
+          {
+            "zh": "LTX-2.5（年营收限额内免费商用）优先；Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 均为 Apache-2.0；H3 未入成片",
+            "en": "LTX-2.5 (free commercial under revenue cap) first; Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 are Apache-2.0; H3 not in film"
+          }
+        ]
+      ],
+      "commands": [
+        "cat 00_brief/project-brief.md",
+        "cat timeline.json"
+      ],
+      "media": [],
+      "outputs": [
+        "00_brief/project-brief.md",
+        "timeline.json",
+        "10_logs/environment.json"
+      ]
+    },
+    {
+      "id": "01",
+      "name": {
+        "zh": "故事 · 三幕十拍",
+        "en": "Story · three acts, ten beats"
+      },
+      "goal": {
+        "zh": "把一句话写成有目标、阻碍、决定、转折与交接的十拍，配 5 句能推动情节的旁白。",
+        "en": "Turn the logline into ten beats with goal, obstacle, decision, turn and handover, plus 5 narration lines that move the plot."
+      },
+      "input": {
+        "zh": "00_brief/project-brief.md；原推荐案《渡口的灯》。",
+        "en": "00_brief/project-brief.md; the recommended premise The Ferry Lamp."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "未单独计时（本轮未调用 LLM）",
+        "en": "Not timed separately (no LLM call this round)"
+      },
+      "result": {
+        "zh": "十拍定稿：S01 开场（黄昏渡口、明天撤渡）→ S02 日常（擦灯三十年）→ S03 起风（火苗被风吹斜）→ S04 阻碍（暴雨空船）→ S05 发现（河心船灯闪三下）→ S06 决定（护火柴重亮灯）→ S07 转折（灯大亮、船转舵）→ S08 靠岸（阿海跨上码头）→ S09 交接（两代人交接灯环）→ S10 余韵（桥通、雨停、交灯）。旁白从「交代」变成「推动」。",
+        "en": "Ten beats finalised: S01 opening (dusk dock, the crossing closes tomorrow) → S02 routine (thirty years of wiping the lamp) → S03 wind rises (flame bends) → S04 obstacle (empty boat in the storm) → S05 discovery (a boat lamp blinks three times) → S06 decision (shield the match, relight) → S07 turn (the dock lamp blazes, the boat turns) → S08 landing (Ahai steps onto the pier) → S09 handover (two generations pass the lamp ring) → S10 coda (bridge open, rain gone, lamp passed). Narration drives the plot instead of explaining the theme."
+      },
+      "pitfall": {
+        "zh": "不要先写主题金句再硬凑画面；每句旁白都绑定一个动作或信息点（撤渡、三十年、船没回、灯指路、交灯）。故事由人工与既有素材直接定稿，本轮没有重调 Ollama，页面不写“LLM 实跑”。",
+        "en": "Do not start from a thematic slogan and force pictures onto it; each narration line is tied to an action or information point (closing, thirty years, missing boat, lamp guides home, passing it on). The story was finalised directly by the producer; Ollama was not called this round, and we do not claim an LLM run."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "结构",
+            "en": "Structure"
+          },
+          {
+            "zh": "三幕「守 0–20s / 灯 20–40s / 交 40–50s」→ 10 镜 × 5 秒",
+            "en": "Three acts Keep 0–20 s / Lamp 20–40 s / Handover 40–50 s → 10 shots × 5 s"
+          }
+        ],
+        [
+          {
+            "zh": "人物",
+            "en": "Characters"
+          },
+          {
+            "zh": "老周（约 60 岁老渡工）与阿海（约 22 岁年轻船夫），全片两人一灯",
+            "en": "Lao Zhou (a ferryman around 60) and Ahai (a young boatman around 22); two people and one lamp"
+          }
+        ],
+        [
+          {
+            "zh": "旁白",
+            "en": "Narration"
+          },
+          {
+            "zh": "5 句、零对白；分别落在 S01 / S02 / S04 / S07 / S10",
+            "en": "5 lines, no dialogue; placed in S01 / S02 / S04 / S07 / S10"
+          }
+        ],
+        [
+          {
+            "zh": "LLM",
+            "en": "LLM"
+          },
+          {
+            "zh": "本轮未调用（已如实标注）；基准页保留 4 模型 × 4 题旧实验数据",
+            "en": "Not called this round (stated plainly); the benchmarks page keeps the earlier 4-model × 4-prompt experiment"
+          }
+        ]
+      ],
+      "commands": [
+        "cat 01_story/story-beats.md",
+        "node -e \"import('./10_logs/content.mjs').then(m=>console.log(m.VO))\""
+      ],
+      "media": [],
+      "outputs": [
+        "01_story/story-beats.md"
+      ]
+    },
+    {
+      "id": "02",
+      "name": {
+        "zh": "剧本 · 5 句旁白与时间码",
+        "en": "Script · five lines and timecodes"
+      },
+      "goal": {
+        "zh": "把五句旁白写成可朗读、可对齐、可回写的最终时间线。",
+        "en": "Write five narration lines that can be performed, aligned and written back into a single timeline."
+      },
+      "input": {
+        "zh": "01_story/story-beats.md；旁白初稿与 5 秒镜头格。",
+        "en": "01_story/story-beats.md; first narration draft and the 5 s shot grid."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "未单独计时",
+        "en": "Not timed separately"
+      },
+      "result": {
+        "zh": "五句旁白定稿（共 112 字，零对白），起点固定在各自镜头内：VO-1 0.6s、VO-2 5.8s、VO-3 15.5s、VO-4 30.6s、VO-5 45.4s；05 工位 TTS 实测 trim 后时长 3.507 / 3.417 / 3.885 / 3.168 / 3.300 秒，已回写 script.md、timeline.json 与字幕（字幕尾点 = 旁白尾点 + 0.12s）。",
+        "en": "Five narration lines finalised (112 Chinese characters, no dialogue), each anchored inside its shot: VO-1 at 0.6 s, VO-2 at 5.8 s, VO-3 at 15.5 s, VO-4 at 30.6 s, VO-5 at 45.4 s. After TTS at station 05, trimmed durations 3.507 / 3.417 / 3.885 / 3.168 / 3.300 s were written back to script.md, timeline.json and the subtitles (subtitle end = VO end + 0.12 s)."
+      },
+      "pitfall": {
+        "zh": "旧一版 script.md 的时间窗还是计划值，容易与 timeline 不一致；实测时长回写后统一以 timeline.json 为唯一真源，script.md 也同步为实测值。",
+        "en": "An earlier draft kept planned windows in script.md, which drifts from the timeline; after measurement, timeline.json is the single source of truth and script.md follows the measured durations."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "VO-1",
+            "en": "VO-1"
+          },
+          {
+            "zh": "0.6–4.107s · 3.507s · take 3 · 明天大桥通车，这个渡口就要撤了。",
+            "en": "0.6–4.107 s · 3.507 s · take 3 · Tomorrow the new bridge opens. This ferry crossing closes."
+          }
+        ],
+        [
+          {
+            "zh": "VO-2",
+            "en": "VO-2"
+          },
+          {
+            "zh": "5.8–9.217s · 3.417s · take 3 · 三十年，我每晚都在这儿点一盏灯。",
+            "en": "5.8–9.217 s · 3.417 s · take 3 · For thirty years, I have lit a lamp here every night."
+          }
+        ],
+        [
+          {
+            "zh": "VO-3",
+            "en": "VO-3"
+          },
+          {
+            "zh": "15.5–19.385s · 3.885s · take 3 · 可今晚最后一条船，还没回来。",
+            "en": "15.5–19.385 s · 3.885 s · take 3 · But tonight, the last boat still has not come back."
+          }
+        ],
+        [
+          {
+            "zh": "VO-4",
+            "en": "VO-4"
+          },
+          {
+            "zh": "30.6–33.768s · 3.168s · take 2 · 只要灯还亮着，就有人能找到岸。",
+            "en": "30.6–33.768 s · 3.168 s · take 2 · While the lamp still burns, someone can find the shore."
+          }
+        ],
+        [
+          {
+            "zh": "VO-5",
+            "en": "VO-5"
+          },
+          {
+            "zh": "45.4–48.7s · 3.300s · take 3 · 桥通了，这盏灯得有人接着点。",
+            "en": "45.4–48.7 s · 3.300 s · take 3 · The bridge is open. Someone has to keep this lamp lit."
+          }
+        ]
+      ],
+      "commands": [
+        "cat 02_script/script.md",
+        "cat 10_logs/vo-prepare-log.json"
+      ],
+      "media": [],
+      "outputs": [
+        "02_script/script.md",
+        "timeline.json"
+      ]
+    },
+    {
+      "id": "03",
+      "name": {
+        "zh": "分镜 · 10 行 × 11 列",
+        "en": "Storyboard · 10 rows × 11 columns"
+      },
+      "goal": {
+        "zh": "把十拍落成顺/反打、景别、运动、首帧与声音一一对应的分镜表，直接喂给 04 与 06 工位。",
+        "en": "Turn the ten beats into a storyboard that links shot size, camera move, first frame and sound, feeding stations 04 and 06 directly."
+      },
+      "input": {
+        "zh": "02_script/script.md；timeline.json 的切点与旁白。",
+        "en": "02_script/script.md; cut points and narration in timeline.json."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "未单独计时",
+        "en": "Not timed separately"
+      },
+      "result": {
+        "zh": "shotlist.csv 定稿 10 行 × 11 列（shot_id, start_s, end_s, duration_s, scale, move, beat, keyframe, video_takes, key_visual, voice_over），切点 0/5/10/15/20/25/30/35/40/45/50 秒；关键镜 S01/S06/S07/S10 各排 3 条 take，其余 2 条，共 24 条。",
+        "en": "shotlist.csv finalised: 10 rows × 11 columns (shot_id, start_s, end_s, duration_s, scale, move, beat, keyframe, video_takes, key_visual, voice_over), cut points 0/5/10/15/20/25/30/35/40/45/50 s. Hero shots S01/S06/S07/S10 get 3 takes each, the rest 2, total 24 takes."
+      },
+      "pitfall": {
+        "zh": "旧版分镜 vo 列只写编号、且 take 数写 3–4 条会导致脚本与文档不一致；这一版把镜头时长固定 5 秒、take 数写死在表里并与 batch-run.mjs 对齐；每镜只拍一个动作，避免 LTX 5 秒里塞两件事。",
+        "en": "An earlier storyboard draft had inconsistent take counts; this version fixes every shot at 5 s, writes the exact take count into the sheet and matches batch-run.mjs. Each shot carries one action only, so LTX does not have to squeeze two beats into 5 s."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "表格",
+            "en": "Sheet"
+          },
+          {
+            "zh": "10 行 × 11 列；切点 0–50s，每镜 5s",
+            "en": "10 rows × 11 columns; cut points 0–50 s, 5 s per shot"
+          }
+        ],
+        [
+          {
+            "zh": "take 配额",
+            "en": "Take budget"
+          },
+          {
+            "zh": "S01/S06/S07/S10 各 3 条；其余 6 镜各 2 条；合计 24 条（S01 × 3、S02 × 2、S03 × 2、S04 × 2、S05 × 2、S06 × 3、S07 × 3、S08 × 2、S09 × 2、S10 × 3）",
+            "en": "S01/S06/S07/S10: 3 each; other 6 shots: 2 each; 24 total (S01 × 3, S02 × 2, S03 × 2, S04 × 2, S05 × 2, S06 × 3, S07 × 3, S08 × 2, S09 × 2, S10 × 3)"
+          }
+        ],
+        [
+          {
+            "zh": "声音摆位",
+            "en": "Sound cues"
+          },
+          {
+            "zh": "10 个动作音效：S01 挂灯、S02 擦布、S03 风起+雷、S04 缆绳、S06 火柴+灯焰、S08 船碰+脚步、S09 灯环",
+            "en": "10 action cues: S01 hang, S02 wipe, S03 gale+thunder, S04 rope, S06 match+flame, S08 bump+steps, S09 lamp handle"
+          }
+        ],
+        [
+          {
+            "zh": "景别/运动",
+            "en": "Scale/move"
+          },
+          {
+            "zh": "大远景 4 镜、中景 2 镜、全景 1 镜、特写 3 镜；推近/横移/拉远各 1–3 镜，其余固定微移",
+            "en": "4 extreme wides, 2 mediums, 1 wide, 3 close-ups; push-in / truck / pull-out on selected shots, rest locked or micro-move"
+          }
+        ]
+      ],
+      "commands": [
+        "cat 03_storyboard/shotlist.csv",
+        "node 10_logs/batch-run.mjs ltx S01 1,2,3"
+      ],
+      "media": [],
+      "outputs": [
+        "03_storyboard/shotlist.csv"
+      ]
+    },
+    {
+      "id": "04",
+      "name": {
+        "zh": "关键帧 · Qwen-Image 2512 横屏 1280×720",
+        "en": "Keyframes · Qwen-Image 2512 1280×720 landscape"
+      },
+      "goal": {
+        "zh": "先定老周、阿海与两个渡口场景的视觉锚点，再为 10 镜各出一张 1280×720 首帧，交给 LTX 做图生视频。",
+        "en": "Fix the visual anchors for Lao Zhou, Ahai and the two dock states, then produce one 1280×720 first frame per shot for LTX image-to-video."
+      },
+      "input": {
+        "zh": "03_storyboard/shotlist.csv；10_logs/content.mjs 中的 BOARDS / SHOTS 提示词与负面词；横屏工作流 qwen-image-2512-t2i-1280x720.json。",
+        "en": "03_storyboard/shotlist.csv; BOARDS / SHOTS prompts and negatives in 10_logs/content.mjs; landscape workflow qwen-image-2512-t2i-1280x720.json."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "GPU 执行合计 157.8 秒（19 个任务），不含排队 21993.8 秒",
+        "en": "GPU execution 157.8 s across 19 jobs; queue wait 21993.8 s excluded"
+      },
+      "result": {
+        "zh": "Qwen-Image 2512 通过 ComfyUI 横屏工作流跑完 19/19 个任务：5 张角色/场景板（K1 老周两版、K2 阿海、K3 黄昏渡口、K4 暴雨渡口）+ 10 张逐镜首帧（1280×720）。单任务执行 6–20.2 秒，峰值显存 23,678 MiB。选片：S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2；成片统一经 LTX 1280×704 生成，不在关键帧阶段放大。",
+        "en": "Qwen-Image 2512 ran 19/19 jobs through the landscape ComfyUI workflow: 5 character/scene boards (two Lao Zhou options, Ahai, dusk dock, storm dock) + 10 shot first frames at 1280×720. Per-job execution 6–20.2 s, peak VRAM 23,678 MiB. Selected: S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2. Frames feed LTX at 1280×704 native; no upscaling at this station."
+      },
+      "pitfall": {
+        "zh": "横屏工作流不是把竖屏 JSON 改个尺寸就完事：latent 与 LTX 节点宽高必须成对改，run-comfy-workflow.mjs 的 KNOWN 映射也要补新文件名。提示词里继续避开可读文字（渡口木牌不写汉字），防止招牌乱码；人物一致性靠同一段外貌锚点重复写，不靠 LoRA。",
+        "en": "A landscape workflow is not just a size swap: latent and LTX node dimensions must change in pairs, and the KNOWN map in run-comfy-workflow.mjs must learn the new filenames. Prompts still avoid readable Chinese on wooden signs; character consistency comes from repeating the same appearance anchors, not a LoRA."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "任务与成功率",
+            "en": "Jobs and pass rate"
+          },
+          "19/19 成功（boards + 逐镜 q1）"
+        ],
+        [
+          {
+            "zh": "耗时",
+            "en": "Execution time"
+          },
+          {
+            "zh": "执行 6–20.2 秒/任务；合计 157.8 秒；排队 21993.8 秒",
+            "en": "Execution 6–20.2 s/job; 157.8 s total; queue 21993.8 s"
+          }
+        ],
+        [
+          {
+            "zh": "显存峰值",
+            "en": "Peak VRAM"
+          },
+          "23,678 MiB（nvidia-smi 整卡采样）"
+        ],
+        [
+          {
+            "zh": "选片",
+            "en": "Selections"
+          },
+          {
+            "zh": "boards: K1_laozhou_t2, K2_ahai, K3_dock_dusk, K4_dock_storm；逐镜: S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2",
+            "en": "boards: K1_laozhou_t2, K2_ahai, K3_dock_dusk, K4_dock_storm; shots: S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2"
+          }
+        ],
+        [
+          {
+            "zh": "产物规格",
+            "en": "Output spec"
+          },
+          {
+            "zh": "1280×720 PNG；无文字招牌；10 张首帧 + 5 张参考板",
+            "en": "1280×720 PNG; no readable signs; 10 first frames + 5 reference boards"
+          }
+        ]
+      ],
+      "commands": [
+        "node generator/studio-local/ferry-lamp-film/10_logs/batch-run.mjs qwen",
+        "cat generator/studio-local/ferry-lamp-film/10_logs/keyframes.csv"
+      ],
+      "media": [
+        {
+          "src": "evidence/04-boards.jpg",
+          "alt": {
+            "zh": "5 张角色与场景参考板联系表：老周两版、阿海、黄昏渡口、暴雨渡口",
+            "en": "Contact sheet of five character and scene boards: two Lao Zhou options, Ahai, dusk dock, storm dock"
+          },
+          "caption": {
+            "zh": "04 工位产物：Qwen-Image 2512 生成的角色与场景参考板（1280×720）。",
+            "en": "Station 04 output: character and scene boards generated by Qwen-Image 2512 (1280×720)."
+          },
+          "width": 1560,
+          "height": 590
+        },
+        {
+          "src": "evidence/04-keyframes.jpg",
+          "alt": {
+            "zh": "《渡口的灯》10 镜终稿关键帧 5×2 联系表",
+            "en": "Five-by-two contact sheet of the ten final keyframes for The Ferry Lamp"
+          },
+          "caption": {
+            "zh": "10 张逐镜首帧（按 S01–S10 从左到右、从上到下排列），供 LTX-2.5 做 5 秒图生视频。",
+            "en": "Ten shot first frames (S01–S10, left to right, top to bottom) used by LTX-2.5 for 5 s image-to-video."
+          },
+          "width": 1936,
+          "height": 444
+        }
+      ],
+      "outputs": [
+        "04_keyframes/boards/",
+        "04_keyframes/final/shot_s01_final.png … shot_s10_final.png",
+        "10_logs/keyframes.csv",
+        "10_logs/keyframes-log.jsonl"
+      ]
+    },
+    {
+      "id": "05",
+      "name": {
+        "zh": "声音 · 旁白 / 配乐 / 动态环境 / 10 音效",
+        "en": "Sound · narration / music / ambience / ten effects"
+      },
+      "goal": {
+        "zh": "用可商用的本地模型与自制素材，做出 5 条旁白、50 秒配乐、一条随剧情变化的环境声轨和 10 个动作音效，并统一电平。",
+        "en": "Build five narration lines, 50 s music, one story-driven ambience bed and ten action effects with commercially usable local models and self-made assets, then normalise levels."
+      },
+      "input": {
+        "zh": "02_script/script.md 的 5 句旁白；05_audio/ 输出目录；音乐工作流 ace15-bgm-take1/2.json；自制音频脚本 make_audio_assets.py。",
+        "en": "Five lines from 02_script/script.md; 05_audio/ output folder; music workflows ace15-bgm-take1/2.json; self-made audio script make_audio_assets.py."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "TTS 15 条 245.9 秒（CPU）· BGM 2 条 20.3 秒（GPU）· ASR 27.3 秒（CPU）",
+        "en": "TTS 15 takes 245.9 s (CPU) · BGM 2 takes 20.3 s (GPU) · ASR 27.3 s (CPU)"
+      },
+      "result": {
+        "zh": "旁白：Qwen3-TTS 0.6B CustomVoice（Apache-2.0，speaker Uncle_Fu，CPU）出 15 条 take，3 取 1；选片 VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3，裁首尾静音、转 48 kHz/24-bit、RMS 统一约 −19 dBFS：VO-1 take 3 3.51s；VO-2 take 3 3.42s；VO-3 take 3 3.89s；VO-4 take 2 3.17s；VO-5 take 3 3.3s。BGM：ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒 instrumental，选 take 1（-28.3–-24 LUFS 原始，转 48 kHz/24-bit，成片里按实测电平调增益）。环境声与音效：Python numpy/scipy 程序化自制 50 秒动态天气床 + 10 个动作音效（共 11 个文件，无第三方采样）。ASR：faster-whisper small（CPU int8）回听 15 条 take 与成片（27.3 秒）。",
+        "en": "Narration: Qwen3-TTS 0.6B CustomVoice (Apache-2.0, speaker Uncle_Fu, CPU) made 15 takes, 3 per line; kept takes VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3, trimmed, converted to 48 kHz / 24-bit and normalised to RMS about −19 dBFS: VO-1 take 3 3.51s; VO-2 take 3 3.42s; VO-3 take 3 3.89s; VO-4 take 2 3.17s; VO-5 take 3 3.3s. Music: ACE-Step 1.5 turbo (Apache-2.0) made two 50 s instrumental beds; take 1 kept (-28.3–-24 LUFS raw, converted to 48 kHz / 24-bit, gain tuned after measurement). Ambience and effects: Python numpy/scipy synthesised a 50 s adaptive weather bed + 10 action effects (11 files, no third-party samples). ASR: faster-whisper small (CPU int8) listened back to 15 takes and the final mix (27.3 s)."
+      },
+      "pitfall": {
+        "zh": "TTS 的 vo_3 take1 漏了“可”字，靠 ASR 回听 + 逐条比对文本才排除；BGM 初版电平未知，不能直接按固定 −11 dB 混，需先测 LUFS 再回写 timeline 的 beds 增益并重跑 mix-audio。SFX 全是自制合成，不写成录音棚素材。",
+        "en": "TTS vo_3 take 1 dropped a word, caught by ASR playback plus text comparison. BGM level was unknown, so it could not be mixed at a fixed gain: measure LUFS first, write the gain back into timeline.beds and re-run mix-audio. All effects are procedural synthesis and are labelled as such."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "旁白 TTS",
+            "en": "Narration TTS"
+          },
+          {
+            "zh": "Qwen3-TTS 15 条 / 245.9 秒；load 2.6s；峰值 0.82",
+            "en": "Qwen3-TTS 15 takes / 245.9 s; load 2.6 s; peak 0.82"
+          }
+        ],
+        [
+          {
+            "zh": "旁白成品",
+            "en": "Final VO"
+          },
+          "VO-1..5 = 3.51 / 3.42 / 3.89 / 3.17 / 3.3 s"
+        ],
+        [
+          {
+            "zh": "配乐 BGM",
+            "en": "Music"
+          },
+          {
+            "zh": "ACE-Step 1.5 turbo 2 条，take1 15.4s / take2 4.9s；选 take 1；成片增益 3 dB",
+            "en": "ACE-Step 1.5 turbo 2 takes, take 1 15.4 s / take 2 4.9 s; kept take 1; film gain 3 dB"
+          }
+        ],
+        [
+          {
+            "zh": "环境声",
+            "en": "Ambience"
+          },
+          {
+            "zh": "amb_weather.wav 50s 立体声：黄昏→风起→暴雨→雨弱→清晨（自制）",
+            "en": "amb_weather.wav 50 s stereo: dusk → wind → storm → easing → dawn (self-made)"
+          }
+        ],
+        [
+          {
+            "zh": "音效与 ASR",
+            "en": "Effects and ASR"
+          },
+          {
+            "zh": "10 个动作音效（自制）；faster-whisper small 回听 15 条 + 成片",
+            "en": "10 action effects (self-made); faster-whisper small on 15 takes + final"
+          }
+        ]
+      ],
+      "commands": [
+        "D:/aigc/tts-venv/Scripts/python.exe 10_logs/tts_qwen3.py",
+        "D:/aigc/tts-venv/Scripts/python.exe 10_logs/asr_takes.py",
+        "D:/aigc/tts-venv/Scripts/python.exe 10_logs/prepare_vo.py",
+        "D:/aigc/tts-venv/Scripts/python.exe 10_logs/make_audio_assets.py",
+        "D:/aigc/tts-venv/Scripts/python.exe 10_logs/asr_check.py 08_finish/final.mp4"
+      ],
+      "media": [
+        {
+          "src": "evidence/05-audio-waveforms.jpg",
+          "alt": {
+            "zh": "四条音频波形自上而下：旁白整轨、配乐、动态环境声、成片混音",
+            "en": "Four waveform strips from top to bottom: narration, music, adaptive ambience and final mix"
+          },
+          "caption": {
+            "zh": "05 工位波形：旁白整轨（黄）、50 秒配乐（蓝）、动态环境声（绿）、成片混音（红），自上而下；全部来自真实 WAV。",
+            "en": "Station 05 waveforms: narration (yellow), 50 s music (blue), adaptive ambience (green), final mix (red), top to bottom; all rendered from the real WAV files."
+          },
+          "width": 1200,
+          "height": 600
+        }
+      ],
+      "outputs": [
+        "05_audio/vo_1.wav … vo_5.wav",
+        "05_audio/vo.wav",
+        "05_audio/bgm.wav",
+        "05_audio/amb_weather.wav",
+        "05_audio/sfx_*.wav × 10",
+        "10_logs/tts-log.json",
+        "10_logs/bgm-log.json",
+        "10_logs/asr-result.json",
+        "10_logs/license-ledger.csv"
+      ]
+    },
+    {
+      "id": "06",
+      "name": {
+        "zh": "镜头生成 · LTX-2.5 1280×704 横屏 5 秒",
+        "en": "Video · LTX-2.5 1280×704 landscape, 5 s"
+      },
+      "goal": {
+        "zh": "用 LTX-2.5 图生视频为 10 镜各出 2–3 条 5 秒 take，统一 24fps、原生 1280×704，选片并写清淘汰原因。",
+        "en": "Use LTX-2.5 image-to-video to generate 2–3 five-second takes per shot at 24 fps and 1280×704 native, then select one take per shot and record why the others were rejected."
+      },
+      "input": {
+        "zh": "04_keyframes/final 的 10 张首帧；03_storyboard/shotlist.csv 的 10 条运动提示；横屏工作流 ltx25-i2v-1280x704-5s.json；batch-run.mjs ltx。",
+        "en": "Ten first frames from 04_keyframes/final; ten motion prompts from shotlist.csv; landscape workflow ltx25-i2v-1280x704-5s.json; batch-run.mjs ltx."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "GPU 执行合计 1566.1 秒（约 26.1 分钟）；排队 21893.1 秒",
+        "en": "GPU execution 1566.1 s (~26.1 min); queue wait 21893.1 s"
+      },
+      "result": {
+        "zh": "官方 LTX-2.5 横屏工作流 1280×704 / 121 帧 / 24 fps：25/25 条 take 成功（S01 × 3、S02 × 2、S03 × 2、S04 × 2、S05 × 2、S06 × 3、S07 × 3、S08 × 2、S09 × 2、S10 × 3），单条执行 58.4–78.2 秒，合计 1566.1 秒，峰值显存 23,936 MiB。逐镜选片：S01 take3、S02 take2、S03 take3、S04 take1、S05 take1、S06 take1、S07 take2、S08 take2、S09 take2、S10 take1；其余 take 因脸部/手部漂移、构图偏移或灯焰过曝被淘汰，全部保留在 06_takes/raw 与本页联系表中。MiniMax H3 只做本地技术对照，未进入成片、未公开输出；Wan 2.2 为无限制兜底。",
+        "en": "Official LTX-2.5 landscape workflow at 1280×704 / 121 frames / 24 fps: 25/25 takes succeeded (S01 × 3, S02 × 2, S03 × 2, S04 × 2, S05 × 2, S06 × 3, S07 × 3, S08 × 2, S09 × 2, S10 × 3), per-take execution 58.4–78.2 s, 1566.1 s total, peak VRAM 23,936 MiB. Picks: S01 take 3, S02 take 2, S03 take 3, S04 take 1, S05 take 1, S06 take 1, S07 take 2, S08 take 2, S09 take 2, S10 take 1; rejected takes (face or hand drift, framing shifts, over-bright flame) are kept in 06_takes/raw and the contact sheet. MiniMax H3 was a local technical comparison only, not in the film and not published; Wan 2.2 remains the unrestricted fallback."
+      },
+      "pitfall": {
+        "zh": "共享 GPU 队列被其他项目长任务穿插，单条实际开跑前可能等数分钟；batch-run.mjs 一次性占位并轮询，elapsed_s 取 execution_start→execution_success 的真实执行耗时，queue_s 单列，不混写成“生成很快”。5 秒 hard cut 仍是节奏限制，不把 LTX 生成的 121 帧当 1080p 原生画质。",
+        "en": "The shared GPU queue was interleaved with long jobs from another project, so a take could wait minutes before starting; batch-run.mjs submits all jobs once and polls them, logging real execution time (execution_start → execution_success) separately from queue_s. Five-second hard cuts remain a pacing limit, and 121 LTX frames are not native 1080p."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "成功与耗时",
+            "en": "Pass and timing"
+          },
+          {
+            "zh": "25/25 成功；执行 58.4–78.2 秒/条；合计 1566.1 秒（约 26.1 分钟）",
+            "en": "25/25 ok; 58.4–78.2 s/take; 1566.1 s total (~26.1 min)"
+          }
+        ],
+        [
+          {
+            "zh": "显存与排队",
+            "en": "VRAM and queue"
+          },
+          {
+            "zh": "执行峰值 23,936 MiB；排队累计 21893.1 秒（共享队列）",
+            "en": "Execution peak 23,936 MiB; queue wait 21893.1 s total (shared queue)"
+          }
+        ],
+        [
+          {
+            "zh": "规格",
+            "en": "Spec"
+          },
+          {
+            "zh": "1280×704 原生 · 24 fps · 121 帧 = 5.04 秒 → 硬切到 5.000 秒",
+            "en": "1280×704 native · 24 fps · 121 frames = 5.04 s → trimmed to 5.000 s hard cuts"
+          }
+        ],
+        [
+          {
+            "zh": "选中",
+            "en": "Picks"
+          },
+          {
+            "zh": "S01 take3、S02 take2、S03 take3、S04 take1、S05 take1、S06 take1、S07 take2、S08 take2、S09 take2、S10 take1",
+            "en": "S01 take 3, S02 take 2, S03 take 3, S04 take 1, S05 take 1, S06 take 1, S07 take 2, S08 take 2, S09 take 2, S10 take 1"
+          }
+        ],
+        [
+          {
+            "zh": "淘汰原因",
+            "en": "Reject notes"
+          },
+          {
+            "zh": "逐镜记录见 shot-log.csv（脸型/手部/构图/灯焰亮度）；所有 raw take 与联系表公开可查",
+            "en": "Per-shot reasons in shot-log.csv (face, hands, framing, flame brightness); all raw takes and the contact sheet are shown"
+          }
+        ]
+      ],
+      "commands": [
+        "node generator/studio-local/ferry-lamp-film/10_logs/batch-run.mjs ltx",
+        "node generator/studio-local/ferry-lamp-film/10_logs/make-evidence-v2.mjs",
+        "cat generator/studio-local/ferry-lamp-film/10_logs/shot-log.csv"
+      ],
+      "media": [
+        {
+          "src": "evidence/06-takes-mid.jpg",
+          "alt": {
+            "zh": "LTX-2.5 全部 24 条 take 的中间帧联系表，6 列逐镜排列",
+            "en": "Contact sheet of mid-frames from all 24 LTX-2.5 takes, six columns in shot order"
+          },
+          "caption": {
+            "zh": "06 工位产物：25 条 LTX-2.5 take 的 2.6 秒中间帧（按镜头与 take 顺序排列），包含未选中的版本。",
+            "en": "Station 06 output: 2.6 s mid-frames of all 25 LTX-2.5 takes in shot/take order, including rejected versions."
+          },
+          "width": 1940,
+          "height": 1116
+        }
+      ],
+      "outputs": [
+        "06_takes/raw/v2_s01_take1…v2_s10_take3.mp4 × 24",
+        "06_takes/good/S01.mp4 … S10.mp4",
+        "10_logs/shot-log.csv",
+        "10_logs/takes-log.jsonl"
+      ]
+    },
+    {
+      "id": "07",
+      "name": {
+        "zh": "剪辑 · 10 镜硬切粗剪",
+        "en": "Edit · ten-shot hard-cut rough cut"
+      },
+      "goal": {
+        "zh": "把 10 条选中 take 按时间线硬切成 50 秒粗剪，不渲染字幕和调色，先确认节奏与接点。",
+        "en": "Hard-cut the ten selected takes into a 50 s rough cut without titles or grading, to check pacing and joins first."
+      },
+      "input": {
+        "zh": "06_takes/good/S01–S10.mp4；timeline.json 的 10 镜起止与 grade 参数。",
+        "en": "06_takes/good/S01–S10.mp4; ten shot timings and grade settings in timeline.json."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "14.4 秒",
+        "en": "14.4 s"
+      },
+      "result": {
+        "zh": "render-cut.mjs 按 timeline.json 的 10 个切点（0–50 秒）硬切并统一缩放裁切到 1920×1080 / 24 fps，CRF 15、无音轨，输出 07_edit/edit_v1.mp4；单次渲染 14.4 秒。剪完逐镜检查接点：S04→S05 从老周背影切到过肩看河心，S06→S07 从火柴特写跳到灯大亮，S09→S10 从手部交接拉到清晨大桥。",
+        "en": "render-cut.mjs hard-cut the ten timeline segments (0–50 s), scaled and cropped to 1920×1080 / 24 fps at CRF 15 with no audio, writing 07_edit/edit_v1.mp4 in 14.4 s. Joins checked after the cut: S04→S05 from Lao Zhou's back to the over-shoulder river view; S06→S07 from match close-up to the blazing lamp; S09→S10 from hands to the misty bridge at dawn."
+      },
+      "pitfall": {
+        "zh": "render-cut.mjs 原来把 1080×1920 / 30 fps 写死，横屏必须改成读 timeline.grade；输入目录要求 S01.mp4…S10.mp4 命名一致，选片脚本负责从 raw take 复制成标准名。",
+        "en": "render-cut.mjs used to hard-code 1080×1920 / 30 fps; landscape required reading timeline.grade. The shots folder expects S01.mp4…S10.mp4 names, and the selection step copies chosen raw takes to those canonical names."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "剪辑脚本",
+            "en": "Script"
+          },
+          {
+            "zh": "render-cut.mjs 读 timeline.grade，10 镜硬切，CRF 15，-an",
+            "en": "render-cut.mjs reads timeline.grade, 10 hard cuts, CRF 15, -an"
+          }
+        ],
+        [
+          {
+            "zh": "输出",
+            "en": "Output"
+          },
+          {
+            "zh": "07_edit/edit_v1.mp4 · 1920×1080 · 24 fps · 50.000 秒 · 无音轨",
+            "en": "07_edit/edit_v1.mp4 · 1920×1080 · 24 fps · 50.000 s · no audio"
+          }
+        ],
+        [
+          {
+            "zh": "渲染耗时",
+            "en": "Render time"
+          },
+          "14.4 s"
+        ],
+        [
+          {
+            "zh": "切点",
+            "en": "Cut points"
+          },
+          "0 / 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 s"
+        ]
+      ],
+      "commands": [
+        "node content/video-production-course/ai/studio/assets/studio/scripts/render-cut.mjs --timeline timeline.json --shots 06_takes/good --out 07_edit/edit_v1.mp4 --crf 15"
+      ],
+      "media": [
+        {
+          "src": "evidence/07-edit-timeline.jpg",
+          "alt": {
+            "zh": "成片 10 镜时间线抽帧 5×2 联系表（每镜 2.5 秒处）",
+            "en": "Five-by-two contact sheet of the ten final film shots at their 2.5 s midpoint"
+          },
+          "caption": {
+            "zh": "07 工位检查：成片 10 镜各取 2.5 秒中间帧（S01–S10，从左到右、从上到下），核对镜头顺序、接点与字幕前画面。",
+            "en": "Station 07 check: mid-frames of the ten final shots at +2.5 s (S01–S10, left to right, top to bottom) to verify order, joins and picture before subtitles."
+          },
+          "width": 1936,
+          "height": 444
+        }
+      ],
+      "outputs": [
+        "07_edit/edit_v1.mp4",
+        "10_logs/render-cut.log"
+      ]
+    },
+    {
+      "id": "08",
+      "name": {
+        "zh": "混音 / 调色 / 字幕 / 导出 / QC",
+        "en": "Finish · mix, grade, subtitles, encode, QC"
+      },
+      "goal": {
+        "zh": "把粗剪、5 轨声音、冷青暖黄调色、片头标题、5 条字幕和轻颗粒合成 1920×1080 成片，过 7 项自动 QC。",
+        "en": "Combine the rough cut, five sound groups, cool-teal/warm-amber grade, opening title, five subtitles and light grain into a 1920×1080 master, then pass the seven automated QC checks."
+      },
+      "input": {
+        "zh": "07_edit/edit_v1.mp4；05_audio/vo.wav、bgm.wav、amb_weather.wav、sfx_*.wav；timeline.json；10_logs/fonts/LXGWWenKai-Medium.ttf。",
+        "en": "07_edit/edit_v1.mp4; 05_audio/vo.wav, bgm.wav, amb_weather.wav, sfx_*.wav; timeline.json; 10_logs/fonts/LXGWWenKai-Medium.ttf."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "混音 0.5s · loudnorm 1.8s · 终版编码 22.1s · 海报/QC 2.6s",
+        "en": "Mix 0.5 s · loudnorm 1.8 s · final encode 22.1 s · poster/QC 2.6 s"
+      },
+      "result": {
+        "zh": "mix-audio.mjs 把旁白/配乐/动态环境声/10 个动作音效按 timeline 摆位混成 50 秒 48kHz 立体声，再两遍 loudnorm 到 −14 LUFS；final-encode 做冷青暖黄调色、unsharp、轻颗粒、暗角、片头中英文标题（0.8–4.0s 淡入淡出）、5 条底部中文字幕、首尾淡入淡出，H.264 High 10–14 Mbps + AAC 192k。成片实测：50.000 秒 / 1920×1080 / 24 fps / 11365 kbps / AAC 194k / 68.93 MB；响度 -14.1 LUFS / TP -1.5 dBTP / LRA 6.2；QC 7/7 通过。",
+        "en": "mix-audio.mjs places narration, music, adaptive ambience and ten action effects on the 50 s 48 kHz stereo timeline, then two-pass loudnorm targets −14 LUFS. final-encode applies the cool-teal/warm-amber grade, unsharp, light grain, vignette, opening Chinese/English title (fade 0.8–4.0 s), five bottom-centred Chinese subtitles and head/tail fades, then encodes H.264 High 10–14 Mbps + AAC 192k. Measured: 50.000 s / 1920×1080 / 24 fps / 11365 kbps / AAC 194k / 68.93 MB; loudness -14.1 LUFS / TP -1.5 dBTP / LRA 6.2; QC 7/7 passed."
+      },
+      "pitfall": {
+        "zh": "本机 FFmpeg 的 drawtext 用 textfile= 读取中文时渲染为空白，改成 text='内联文本' 并统一用开源字体 LXGW WenKai 才正常；竖屏布局里的标题 y 坐标也要按 1080p 横屏重排，字幕 y=h-118。调色参数逐项实测：冷青阴影 + 暖黄高光，避免把黄昏河面压成死黑。",
+        "en": "On this FFmpeg build drawtext textfile= rendered Chinese as blank; inline text='…' with the open-source LXGW WenKai font fixed it. Title positions were re-laid out for 1080p landscape, subtitles at y=h-118. Grade parameters were tuned by eye on real frames (cool-teal shadows, warm-amber highlights) without crushing the dusk river into black."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "成片规格",
+            "en": "Master spec"
+          },
+          {
+            "zh": "50.000s · 1920×1080 · 24fps · h264 High 11365 kbps · 68.93 MB",
+            "en": "50.000 s · 1920×1080 · 24 fps · h264 High 11365 kbps · 68.93 MB"
+          }
+        ],
+        [
+          {
+            "zh": "音频成片",
+            "en": "Audio master"
+          },
+          {
+            "zh": "aac 194k · 48kHz stereo · -14.1 LUFS · TP -1.5 dBTP · LRA 6.2",
+            "en": "aac 194k · 48 kHz stereo · -14.1 LUFS · TP -1.5 dBTP · LRA 6.2"
+          }
+        ],
+        [
+          {
+            "zh": "画面后期",
+            "en": "Visual finish"
+          },
+          {
+            "zh": "eq 对比 1.07 / 饱和 1.06 / 冷青阴影 + 暖黄高光；unsharp 5:5:0.35；noise alls=5；vignette PI/6",
+            "en": "eq contrast 1.07 / saturation 1.06 / cool-teal shadows + warm-amber highlights; unsharp 5:5:0.35; noise alls=5; vignette PI/6"
+          }
+        ],
+        [
+          {
+            "zh": "标题与字幕",
+            "en": "Title and subs"
+          },
+          {
+            "zh": "片头「渡 口 的 灯 / THE FERRY LAMP」0.8–4.0s；5 条中文字幕底部居中，字体 LXGW WenKai Medium (OFL 1.1)",
+            "en": "Opening title 渡口的灯 / THE FERRY LAMP 0.8–4.0 s; five bottom-centred Chinese subtitles in LXGW WenKai Medium (OFL 1.1)"
+          }
+        ],
+        [
+          {
+            "zh": "QC 与响度",
+            "en": "QC and loudness"
+          },
+          {
+            "zh": "QC 7/7 通过；loudnorm 两遍 → -14.1 LUFS / TP -1.5 dBTP（QC 允许 −14±1 / ≤−1）",
+            "en": "QC 7/7 passed; two-pass loudnorm → -14.1 LUFS / TP -1.5 dBTP (QC allows −14±1 / ≤−1)"
+          }
+        ],
+        [
+          {
+            "zh": "ASR 回听",
+            "en": "ASR listen-back"
+          },
+          {
+            "zh": "faster-whisper 回听成片：完成（见 asr-result.json）；同音字差异按可接受处理",
+            "en": "faster-whisper on final: done (see asr-result.json); homophone variants accepted"
+          }
+        ]
+      ],
+      "commands": [
+        "node generator/studio-local/ferry-lamp-film/10_logs/finish-film.mjs",
+        "ffprobe -v error -print_format json -show_format -show_streams 08_finish/final.mp4",
+        "node content/video-production-course/ai/studio/assets/studio/scripts/qc-report.mjs --file 08_finish/final.mp4 --timeline timeline.json --srt 08_finish/final.srt --out 08_finish/qc.md --json 08_finish/qc.json"
+      ],
+      "media": [
+        {
+          "src": "evidence/08-final-poster.jpg",
+          "alt": {
+            "zh": "《渡口的灯》成片 32.4 秒海报帧：暴雨夜渡口亮着暖黄煤油灯，远处小船朝灯驶来",
+            "en": "Poster frame at 32.4 s of The Ferry Lamp: a warm kerosene lamp on the stormy dock as a small boat turns toward it"
+          },
+          "caption": {
+            "zh": "成片 32.4 秒抽帧（1920×1080 原帧缩小到 1280×720，已含调色与颗粒）。",
+            "en": "Frame at 32.4 s of the final film (1920×1080 master downscaled to 1280×720, grade and grain included)."
+          },
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "outputs": [
+        "08_finish/final.mp4",
+        "08_finish/final.srt",
+        "08_finish/final-poster.jpg",
+        "08_finish/qc.md",
+        "08_finish/qc.json",
+        "10_logs/ffprobe-final.json",
+        "10_logs/loudnorm-pass1.json",
+        "10_logs/loudnorm-pass2.json",
+        "10_logs/asr-result.json"
+      ]
+    },
+    {
+      "id": "09",
+      "name": {
+        "zh": "交付 · 六件套与样例包",
+        "en": "Deliver · six-piece pack and sample kit"
+      },
+      "goal": {
+        "zh": "把成片、字幕、封面、许可说明、许可台账、成本耗时日志打包并逐文件 SHA-256；同步站点样片与样例包，旧竖屏片本地归档。",
+        "en": "Package the film, subtitles, cover, licence notes, licence ledger and cost/time log with per-file SHA-256; refresh the site sample and kit, archiving the old portrait film locally."
+      },
+      "input": {
+        "zh": "08_finish/ 成片与 QC；10_logs/license-ledger.csv、cost-time-log.csv、shot-log.csv、keyframes.csv、environment.json 等。",
+        "en": "08_finish/ master and QC; 10_logs/license-ledger.csv, cost-time-log.csv, shot-log.csv, keyframes.csv, environment.json and other logs."
+      },
+      "status": "done",
+      "statusLabel": {
+        "zh": "完成",
+        "en": "Done"
+      },
+      "elapsed": {
+        "zh": "打包与哈希校验，未单独计时",
+        "en": "Packaging and hash checks; not timed separately"
+      },
+      "result": {
+        "zh": "09_delivery/ 收齐六件套（final.mp4、final.srt、cover.png、LICENSE-NOTES.md、license-ledger.csv、cost-time-log.csv）+ 支撑件（final-poster.jpg、qc.md、qc-checklist.md）+ manifest.json + sha256sums.txt，并打成本地交付 zip。站点 sample/ 共 70 个文件 / 76.09 MB；样例包 ferry-lamp-sample-kit.zip 共 77 个文件 / 30.16 MB，合计 106.25 MB。下载卡只保留横屏主样片配套文件。",
+        "en": "09_delivery/ holds the six-piece pack (final.mp4, final.srt, cover.png, LICENSE-NOTES.md, license-ledger.csv, cost-time-log.csv) + supporting files (final-poster.jpg, qc.md, qc-checklist.md) + manifest.json + sha256sums.txt, zipped locally. The site sample/ has 70 files / 76.09 MB; ferry-lamp-sample-kit.zip has 77 files / 30.16 MB; combined 106.25 MB. The download cards list only the landscape main-sample companion files."
+      },
+      "pitfall": {
+        "zh": "哈希必须同时核对源目录、构建产物 out/ 与页面展示值；旧 kit 文件名被 studio.mjs 硬编码，替换主样片时一并改成 ferry-lamp-sample-kit.zip。样例包不放字体文件，只给 OFL 链接与字体名；模型许可按 2026-12-27 核验口径写明，商用前以官方最新条款复核。",
+        "en": "Hashes must be checked across the source folder, build output out/ and the value shown on the page. The old kit filename was hard-coded in studio.mjs and was switched to ferry-lamp-sample-kit.zip together with the main sample. The kit does not bundle font files, only the font name and OFL link; model licences are stated as verified on 2026-12-27 and must be rechecked against current official terms before commercial use."
+      },
+      "metrics": [
+        [
+          {
+            "zh": "交付六件套",
+            "en": "Six-piece pack"
+          },
+          {
+            "zh": "final.mp4 · final.srt · cover.png · LICENSE-NOTES.md · license-ledger.csv · cost-time-log.csv",
+            "en": "final.mp4 · final.srt · cover.png · LICENSE-NOTES.md · license-ledger.csv · cost-time-log.csv"
+          }
+        ],
+        [
+          {
+            "zh": "样例包",
+            "en": "Sample kit"
+          },
+          {
+            "zh": "ferry-lamp-sample-kit.zip：77 文件 / 30.16 MB；SHA-256 见下载卡与 .sha256 校验文件（不在 run.json 内固化哈希，避免与样例包重建形成循环）",
+            "en": "ferry-lamp-sample-kit.zip: 77 files / 30.16 MB; SHA-256 shown on the download card and .sha256 file (not frozen inside run.json to avoid a rebuild cycle with the kit)"
+          }
+        ],
+        [
+          {
+            "zh": "站点样片资产",
+            "en": "Site sample assets"
+          },
+          {
+            "zh": "sample/ 70 文件 / 76.09 MB（1080p 成片 68.93 MB + 10 关键帧 + 5 板 + 音频预览 + 证据图 + 日志）",
+            "en": "sample/ 70 files / 76.09 MB (1080p film 68.93 MB + 10 keyframes + 5 boards + audio previews + evidence + logs)"
+          }
+        ],
+        [
+          {
+            "zh": "合计与上限",
+            "en": "Total and budget"
+          },
+          {
+            "zh": "站点 + 样例包 = 106.25 MB；按质量优先保留 1080p 原片，不再用旧 80 MB 预算硬压",
+            "en": "Site + kit = 106.25 MB; the 1080p master is kept because quality comes first; the old 80 MB budget is not used to squeeze it"
+          }
+        ],
+        [
+          {
+            "zh": "许可与边界",
+            "en": "Licence and scope"
+          },
+          {
+            "zh": "逐项见 license-ledger.csv；仅本地演示、不上传不发布；无真人测试，AI 与脚本验收",
+            "en": "Per-item details in license-ledger.csv; local demo only, not uploaded or published; no human test, AI and script checks only"
+          }
+        ]
+      ],
+      "commands": [
+        "node generator/studio-local/ferry-lamp-film/10_logs/make-logs-v2.mjs",
+        "node generator/studio-local/ferry-lamp-film/10_logs/package-v2.mjs",
+        "Get-FileHash content/video-production-course/ai/studio/assets/studio/downloads/ferry-lamp-sample-kit.zip -Algorithm SHA256"
+      ],
+      "media": [],
+      "outputs": [
+        "09_delivery/final.mp4",
+        "09_delivery/final.srt",
+        "09_delivery/cover.png",
+        "09_delivery/LICENSE-NOTES.md",
+        "09_delivery/license-ledger.csv",
+        "09_delivery/cost-time-log.csv",
+        "09_delivery/manifest.json",
+        "09_delivery/sha256sums.txt",
+        "downloads/ferry-lamp-sample-kit.zip"
+      ]
+    }
+  ]
+}

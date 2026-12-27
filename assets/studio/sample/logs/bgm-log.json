@@ -1,0 +1,17 @@
+{
+  "selected_take": 1,
+  "selected_file": "v2_bgm_take1_00001.flac",
+  "final_file": "05_audio/bgm.wav",
+  "final_format": "50.000 s / 48000 Hz / stereo / pcm_s24le",
+  "final_gain_db": 3.0,
+  "final_lufs_after_gain": -21.02,
+  "final_integrated_lufs": -24.02,
+  "final_true_peak_dbtp": -4.18,
+  "final_lra_lu": 21.5,
+  "selection_note_zh": "两条 50.0 秒同提示词对照：take1 原始 -24.02 LUFS / 真峰值 -4.18 dBTP，开头 1.85 秒自然弱起，随后从 -41 dB 缓升到结尾约 -28 dB，正好托住「黄昏孤寂→暴雨→天亮」的三幕曲线；take2 原始 -28.32 LUFS / -10.25 dBTP，起拍就在 -27.5 dB，铺在首句旁白下容易抢人声。选 take1，+3 dB 入混（有效约 -21 LUFS），首尾由 mix-audio 做 1.5 s / 2.0 s 淡入淡出。无人工听审，按电平包络与 LUFS/峰值指标选择，如实标注非真人听评。",
+  "takes": [
+    {"take": 1, "file": "v2_bgm_take1_00001.flac", "elapsed_s": 15.4, "queue_s": 1320.6, "peak_vram_mib": 14464, "peak_util_pct": 100, "lufs_in": -24.02, "true_peak_dbtp": -4.18, "lra_lu": 21.5, "duration_s": 50.0, "selected": true},
+    {"take": 2, "file": "v2_bgm_take2_00001.flac", "elapsed_s": 4.9, "queue_s": 1336, "peak_vram_mib": 14600, "peak_util_pct": 89, "lufs_in": -28.32, "true_peak_dbtp": -10.25, "lra_lu": 11.2, "duration_s": 50.0, "selected": false}
+  ],
+  "note": "Seed 20261231/20261232, ACE-Step 1.5 turbo, 66 bpm, D minor, 50.0 s, prompt in content.mjs BGM. No human listening test; selection is metric-based and labelled as such."
+}

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Station 05 Voice and sound: narration, score, ambience and effects on four separate stems · TVCN AI Video</title>
+<meta name="description" content="Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/voice/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Station 05 Voice and sound: narration, score, ambience and effects on four separate stems · TVCN AI Video">
+<meta property="og:description" content="Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/voice/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 05 Voice and sound: narration, score, ambience and effects on four separate stems","description":"Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/voice/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/voice/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../studio/voice/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../en/studio/">Hub</a><a href="../../../en/studio/project/">Project</a><a href="../../../en/studio/choose/">Chooser</a><a href="../../../en/studio/benchmarks/">Benchmarks</a><a href="../../../en/studio/run/">Run log</a><a href="../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">STATION 05 · VOICE</p>
+  <h1>Station 05 Voice and sound: narration, score, ambience and effects on four separate stems</h1>
+  <p class="article-deck">Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>vo.wav (five lines), bgm.wav (50 s), amb_weather.wav (50 s), ten sfx wav files and audio-cue.md</b></div><div class="v5-ai-task-item"><span>time</span><b>30–45 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY (local generation + self-made synthesis)</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: handle voice rights, stems and levels</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who wants to clone a celebrity or streamer voice</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware：Narration and ASR run on CPU; score generation needs about 14GB VRAM (reference peak 14,600 MiB)</span><span>Licence: check each item</span><span>~10 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: four stems, kept separate</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable prompts</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: four stems, kept separate</h2>
+<p>Sound is not “add music at the end”; it sets the cutting rhythm. Station 05 produces four stems: <strong>five narration lines, a 50-second score, a dynamic 50-second ambience and ten action effects</strong>, all 48 kHz / 24-bit WAV, then placed by <code>timeline.json</code>.</p>
+<ul>
+<li><strong>Narration</strong>: Qwen3-TTS 0.6B CustomVoice (Apache-2.0), speaker <code>Uncle_Fu</code>, CPU; 3 takes per line, 15 takes total; ASR-check each take, trim silence and normalise RMS to about −19 dBFS. Picked takes: 3 / 3 / 3 / 2 / 3.</li>
+<li><strong>Score</strong>: ACE-Step 1.5 turbo (Apache-2.0), two 50-second instrumentals, pick take 1; measure LUFS before deciding the mix gain (+3.0 dB, fade in 1.5 s, fade out 2.0 s).</li>
+<li><strong>Ambience and effects</strong>: numpy + scipy synthesis, no third-party samples; the ledger says “self-made”. The 50 s ambience moves dusk river → wind → storm → rain easing → dawn, mixed at −8.0 dB with 0.6 s fade-in.</li>
+<li><strong>Voice rights</strong>: use only a clearly licensed synthetic speaker or your own recording; never clone someone without permission.</li>
+</ul>
+<p><strong>Not for</strong>: cloning a celebrity or streamer voice, or dropping random “free” sound packs into a commercial film.</p>
+<h2 id="section-2">Inputs and pre-flight</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
+</thead>
+<tbody>
+<tr><td>Five narration lines and in points</td><td><a href="../../../en/studio/script/">Station 02</a></td><td>No cue times</td></tr>
+<tr><td>Action timings</td><td><code>shotlist.csv</code> and <code>timeline.json</code></td><td>Effects miss the action</td></tr>
+<tr><td>Voice licence note</td><td>Model card / consent record</td><td>Can't declare commercial use</td></tr>
+<tr><td>Output folders</td><td><code>05_audio/</code>, <code>10_logs/</code></td><td>Stems and logs mix up</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Local route (main path)</h2>
+<ol>
+<li><strong>Generate narration takes</strong>: 3 takes per line with Qwen3-TTS (CPU), filenames <code>vo_1_take1.wav … vo_5_take3.wav</code>, 48 kHz / 24-bit mono.</li>
+<li><strong>ASR-check and pick</strong>: transcribe every take with faster-whisper small (CPU int8); reject any take with missing or changed words. Trim head/tail silence and normalise RMS; record picks in <code>vo-selection.json</code>.</li>
+<li><strong>Generate the score</strong>: two ACE-Step 1.5 turbo 50 s instrumentals (66 bpm, D minor, no drums, no vocals); measure LUFS and pick take 1. Write gain, fades and source into <code>timeline.json</code> beds.</li>
+<li><strong>Synthesise ambience and ten effects</strong>: create <code>amb_weather.wav</code> and <code>sfx_*.wav</code> with numpy/scipy; place each effect 0.1–0.2 s before its action point; tails may ring over a cut by up to 1 s.</li>
+<li><strong>Place on the timeline</strong>: VO starts at 0.6, 5.8, 15.5, 30.6 and 45.4 seconds; effects follow the table below.</li>
+<li><strong>Write <code>audio-cue.md</code></strong>: source, licence, duration, gain and timecode for every file; Stations 07 and 08 read the same JSON.</li>
+</ol>
+<h2 id="section-4">Copyable prompts</h2>
+<pre class="v5-code"><code class="language-text">[VO line prompt · restrained, slow, no rising ending]
+明天大桥通车，这个渡口就要撤了。</code></pre>
+<pre class="v5-code"><code class="language-text">[BGM prompt]
+cinematic ambient folk score, solo cello, soft felt piano, distant warm strings, slow emotional build from lonely dusk through tense rain to hopeful release, instrumental, no vocals, no drums, 66 bpm, D minor, 50 seconds</code></pre>
+<figure class="studio-figure" data-studio-figure="station-voice">
+<img src="../../../assets/studio/diagrams/station-voice-en.svg" alt="Four sound stems: five narration lines at 0.6 to 4.107, 5.8 to 9.217, 15.5 to 19.385, 30.6 to 33.768 and 45.4 to 48.7 seconds; a 50-second score; dynamic ambience; ten effects aligned to action points" width="960" height="400" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Four stems on the 50-second timeline: narration, score, ambience and ten action effects <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">VO</th><th scope="col">Shot</th><th scope="col">In–out</th><th scope="col">Duration</th><th scope="col">Take</th><th scope="col">Line</th></tr>
+</thead>
+<tbody>
+<tr><td>VO-1</td><td>S01</td><td>0.6–4.107 s</td><td>3.507 s</td><td>3</td><td>明天大桥通车，这个渡口就要撤了。</td></tr>
+<tr><td>VO-2</td><td>S02</td><td>5.8–9.217 s</td><td>3.417 s</td><td>3</td><td>三十年，我每晚都在这儿点一盏灯。</td></tr>
+<tr><td>VO-3</td><td>S04</td><td>15.5–19.385 s</td><td>3.885 s</td><td>3</td><td>可今晚最后一条船，还没回来。</td></tr>
+<tr><td>VO-4</td><td>S07</td><td>30.6–33.768 s</td><td>3.168 s</td><td>2</td><td>只要灯还亮着，就有人能找到岸。</td></tr>
+<tr><td>VO-5</td><td>S10</td><td>45.4–48.7 s</td><td>3.300 s</td><td>3</td><td>桥通了，这盏灯得有人接着点。</td></tr>
+</tbody>
+</table></div>
+<p><strong>Score and ambience</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Stem</th><th scope="col">File</th><th scope="col">Source / licence</th><th scope="col">Mix placement</th></tr>
+</thead>
+<tbody>
+<tr><td>BGM</td><td><code>bgm.wav</code></td><td>ACE-Step 1.5 turbo (Apache-2.0), take 1 of 2, 50 s</td><td>+3.0 dB; fade in 1.5 s / fade out 2.0 s</td></tr>
+<tr><td>AMB</td><td><code>amb_weather.wav</code></td><td>numpy/scipy self-made, 50 s weather bed</td><td>−8.0 dB; fade in 0.6 s</td></tr>
+</tbody>
+</table></div>
+<p><strong>Ten action effects (all self-made)</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">ID</th><th scope="col">File</th><th scope="col">Shot</th><th scope="col">Start</th><th scope="col">Duration</th><th scope="col">Action</th><th scope="col">Gain</th></tr>
+</thead>
+<tbody>
+<tr><td>SFX-1</td><td>sfx_lamp_hang.wav</td><td>S01</td><td>2.15 s</td><td>1.4 s</td><td>2.20 s hang lamp</td><td>−8 dB</td></tr>
+<tr><td>SFX-2</td><td>sfx_wipe.wav</td><td>S02</td><td>5.80 s</td><td>2.2 s</td><td>5.90 s wipe cloth</td><td>−12 dB</td></tr>
+<tr><td>SFX-3</td><td>sfx_gale.wav</td><td>S03</td><td>10.10 s</td><td>2.8 s</td><td>10.30 s wind rises</td><td>−9 dB</td></tr>
+<tr><td>SFX-4</td><td>sfx_thunder.wav</td><td>S03</td><td>11.40 s</td><td>4.2 s</td><td>11.60 s thunder</td><td>−10 dB</td></tr>
+<tr><td>SFX-5</td><td>sfx_rope.wav</td><td>S04</td><td>15.80 s</td><td>2.4 s</td><td>16.00 s loose rope</td><td>−10 dB</td></tr>
+<tr><td>SFX-6</td><td>sfx_match.wav</td><td>S06</td><td>25.55 s</td><td>1.8 s</td><td>25.65 s strike match</td><td>−7 dB</td></tr>
+<tr><td>SFX-7</td><td>sfx_flame.wav</td><td>S06</td><td>26.35 s</td><td>2.6 s</td><td>26.50 s flame relights</td><td>−8 dB</td></tr>
+<tr><td>SFX-8</td><td>sfx_boat_bump.wav</td><td>S08</td><td>35.20 s</td><td>2.8 s</td><td>35.30 s boat bumps dock</td><td>−7 dB</td></tr>
+<tr><td>SFX-9</td><td>sfx_steps.wav</td><td>S08</td><td>36.35 s</td><td>2.8 s</td><td>36.45 s steps on dock</td><td>−9 dB</td></tr>
+<tr><td>SFX-10</td><td>sfx_lamp_handle.wav</td><td>S09</td><td>41.45 s</td><td>1.6 s</td><td>41.55 s lamp handle</td><td>−6 dB</td></tr>
+</tbody>
+</table></div>
+<p><strong>Reference measurements</strong>: Qwen3-TTS 15 takes 245.9 s (CPU); ACE-Step 2 takes 20.3 s, peak 14,600 MiB; faster-whisper 15 takes + final film 27.3 s. TTS take <code>vo_3_take1</code> dropped a character and was caught by ASR; BGM gain was rewritten after measuring raw LUFS.</p>
+<figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/05-audio-waveforms.jpg" alt="Four audio waveform rows: narration full track, 50-second score, dynamic weather ambience and final mix" width="1200" height="600" loading="lazy" decoding="async"><figcaption>Station 05 waveforms: narration (yellow), score (blue), dynamic ambience (green) and final mix (red), from the real WAV files. <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Narration, score, ambience and effects are separate 48 kHz / 24-bit WAV files</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Five lines under 5 s, no overlap, each inside its own shot</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>At least 2 takes per line; ASR check shows no missing or changed words</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Each effect starts within 0.25 s before its action; tails over a cut ≤ 1 s</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Score and ambience gains come from measured LUFS, not a guess</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every item is in <code>license-ledger.csv</code> (self-made or CC0 source)</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Voice rights traceable; no unauthorised cloning</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>audio-cue.md</code> matches <code>timeline.json</code></span></label></li>
+</ul>
+<h2 id="section-7">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Narration is buried under music</td><td>Score gain guessed without measuring LUFS</td><td>Measure raw BGM and VO levels</td><td>Rewrite beds gain in <code>timeline.json</code> and rerun <code>mix-audio.mjs</code></td></tr>
+<tr><td>One TTS line drops a word</td><td>Only waveform checked, not text</td><td>Transcribe each take with faster-whisper</td><td>Use another take or add punctuation and regenerate</td></tr>
+<tr><td>Effect lands half a second early or late</td><td>Placed at shot start instead of action point</td><td>Set <code>start_s</code> 0.1–0.2 s before <code>action_at_s</code></td><td>Rewrite SFX cues and remix</td></tr>
+<tr><td>Ambience has one flat loudness</td><td>Static noise loop</td><td>Build a dynamic envelope: dusk → wind → storm → dawn</td><td>Mix under the film at −8 dB</td></tr>
+<tr><td>“Free effects pack” has no licence</td><td>No source page evidence</td><td>Prefer CC0 entries from res.tvcn.org and keep proof</td><td>If unavailable, synthesise it yourself and log as self-made</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
+</thead>
+<tbody>
+<tr><td>Narration TTS, 15 takes (CPU)</td><td>245.9 s</td></tr>
+<tr><td>Score, 2 takes (GPU)</td><td>20.3 s, peak 14,600 MiB</td></tr>
+<tr><td>ASR, 15 takes + final film (CPU)</td><td>27.3 s</td></tr>
+<tr><td>Money</td><td>0 CNY</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">Sources and next step</h2>
+<ul>
+<li>Qwen3-TTS (Apache-2.0): https://github.com/QwenLM/Qwen3-TTS</li>
+<li>ACE-Step (Apache-2.0): https://github.com/ace-step/ACE-Step</li>
+<li>faster-whisper (MIT): https://github.com/SYSTRAN/faster-whisper</li>
+<li>Free commercial media library: <a href="https://res.tvcn.org/">res.tvcn.org</a></li>
+</ul>
+<p>Next: <a href="../../../en/studio/video/">Station 06 Video</a> — use the ten first frames and five narration durations to generate 2–3 takes per shot.</p>
+</article>
+<nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/keyframes/"><small>← Previous · Station 04</small>Station 04 Keyframes: lock boards first, then render ten landscape first frames →</a><a class="is-next" href="../../../en/studio/video/"><small>Next · Station 06 →</small>Station 06 Shot generation: pass the licence gate first, then pick the best takes →</a></nav>
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/voice.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Station%2005%20Voice%20and%20sound%3A%20narration%2C%20score%2C%20ambience%20and%20effects%20on%20four%20separate%20stems" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

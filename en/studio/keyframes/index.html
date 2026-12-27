@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Station 04 Keyframes: lock boards first, then render ten landscape first frames · TVCN AI Video</title>
+<meta name="description" content="Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/keyframes/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Station 04 Keyframes: lock boards first, then render ten landscape first frames · TVCN AI Video">
+<meta property="og:description" content="Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/keyframes/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 04 Keyframes: lock boards first, then render ten landscape first frames","description":"Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/keyframes/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/keyframes/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../studio/keyframes/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../en/studio/">Hub</a><a href="../../../en/studio/project/">Project</a><a href="../../../en/studio/choose/">Chooser</a><a href="../../../en/studio/benchmarks/">Benchmarks</a><a href="../../../en/studio/run/">Run log</a><a href="../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">STATION 04 · KEYFRAMES</p>
+  <h1>Station 04 Keyframes: lock boards first, then render ten landscape first frames</h1>
+  <p class="article-deck">Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>5 reference boards, 10 first frames at 1280×720, q1/q2 candidates and a keyframe log</b></div><div class="v5-ai-task-item"><span>time</span><b>40–60 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: swap prompts, read seeds, pick frames</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who skips the boards and starts batch sampling</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware：A: 24GB VRAM (peak 23,678 MiB); B: lower resolution/quantised or cloud; C: cloud top-up</span><span>Licence: check each item</span><span>~12 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: boards first, ten frames second, four reruns third</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable prompts</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: boards first, ten frames second, four reruns third</h2>
+<p>Keyframes decide whether the film holds together. If Lao Zhou wears glasses in one frame or the storm dock has two lamps, no video model can fix it. Station 04 therefore does <strong>one thing</strong>: lock identity and setting, then render ten landscape first frames.</p>
+<ul>
+<li><strong>Model</strong>: Qwen-Image 2512 only, Apache-2.0, ComfyUI workflow <code>qwen-image-2512-t2i-1280x720.json</code>; output 1280×720 landscape.</li>
+<li><strong>Boards (5)</strong>: Lao Zhou t1/t2, Ahai, dusk ferry dock, storm ferry dock. The lamp is described in the dock boards and every shot prompt; no separate prop board was run in V2.</li>
+<li><strong>Tasks (19) = 5 boards + 10 first frames (q1) + 4 second passes (q2)</strong> for S03, S04, S05 and S10.</li>
+<li><strong>Final pick</strong>: boards K1_laozhou_t2, K2, K3, K4; first frames S01/S02/S06/S07/S08/S09 use q1, and S03/S04/S05/S10 use q2.</li>
+</ul>
+<p><strong>Hard licence rule</strong>: use unrestricted free commercial models first (Apache-2.0 / MIT), and never put non-commercial or research weights (FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1) into the pipeline. Qwen-Image 2512 is Apache-2.0.</p>
+<p><strong>Not for</strong>: people who skip the boards and go straight to batch sampling; fixing a character later costs ten times more.</p>
+<h2 id="section-2">Inputs and pre-flight</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
+</thead>
+<tbody>
+<tr><td>Ten-row shot list</td><td><a href="../../../en/studio/storyboard/">Station 03</a></td><td>Unknown frames and anchors</td></tr>
+<tr><td>Character descriptions</td><td>Brief: Lao Zhou, Ahai; no glasses, no beard</td><td>Faces drift between shots</td></tr>
+<tr><td>Workflow and runner</td><td><code>workflows/qwen-image-2512-t2i-1280x720.json</code>, <code>scripts/run-comfy-workflow.mjs</code></td><td>Can't submit tasks or log seeds</td></tr>
+<tr><td>Output folders</td><td><code>04_keyframes/boards</code>, <code>04_keyframes/final</code>, <code>10_logs/</code></td><td>Candidates and finals mix up</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Local route (main path)</h2>
+<ol>
+<li><strong>Start ComfyUI</strong> on <code>127.0.0.1:8188</code> and confirm the workflow loads.</li>
+<li><strong>Render five boards</strong> with seeds 20261231 (Lao Zhou t1), 20261232 (Lao Zhou t2), 20261231 (Ahai), 20261231 (dusk dock), 20261231 (storm dock). Record prompt, seed, elapsed and peak VRAM in <code>keyframes-log.jsonl</code>.</li>
+<li><strong>Pick the identity anchors</strong>: Lao Zhou t2 because the face is lean and weathered, no glasses, no beard, navy jacket and grey towel read clearly; reject t1 if the beard is heavier.</li>
+<li><strong>Render ten first frames (q1)</strong> with seeds S01 20261234, S02 20261241, S03 20261248, S04 20261255, S05 20261262, S06 20261269, S07 20261276, S08 20261283, S09 20261290, S10 20261297.</li>
+<li><strong>Render q2 only where q1 fails a hard rule</strong>: - S03 q1: glasses and beard drift, flame looks strange → q2 seed <strong>20262248</strong>, no people, only the brass lamp on the post. - S04 q1: Lao Zhou wears glasses and there are two lamps → q2 seed <strong>20262255</strong>, no glasses, one hung lamp, white waves, empty rope. - S05 q1: face shows a moustache and a raised bright lamp, contradicting S06 → q2 seed <strong>20262262</strong>, grey hair and towel from behind, small boat lamp. - S10 q1: Ahai becomes a child in a blue jacket and Lao Zhou wears glasses → q2 seed <strong>20262297</strong>, two backs side by side facing the cable bridge.</li>
+<li><strong>Copy finals</strong> into <code>04_keyframes/final/shot_sXX_final.png</code> and write <code>keyframe-selection.json</code> with chosen candidate, seed and reason.</li>
+</ol>
+<p><strong>Run one task</strong></p>
+<pre class="v5-code"><code class="language-powershell" lang="zh-CN">node scripts/run-comfy-workflow.mjs workflows/qwen-image-2512-t2i-1280x720.json `
+  --prompt &quot;暴雨夜，老式木质渡口码头，六十岁摆渡人老周背影站在码头边望向江面，清瘦黝黑、短灰白发、不戴眼镜、不留胡须、深藏青粗布对襟外套、脖搭灰白毛巾；江面白浪翻涌，空缆绳在风雨中摇晃，木桩上仅挂着一盏黄铜煤油防风灯，暖黄灯光，冷青暴雨夜，电影感，写实，16:9，横屏，无文字，无水印。&quot; `
+  --seed 20262255 --prefix studio/v2_kf_s04_q2 --out out/keyframes</code></pre>
+<h2 id="section-4">Copyable prompts</h2>
+<pre class="v5-code"><code class="language-text" lang="zh-CN">[Character anchor · Lao Zhou]
+约六十岁中国摆渡人老周，清瘦黝黑，短灰白发，不戴眼镜、不留胡须，深藏青粗布对襟外套、袖口卷起，脖搭灰白毛巾，神情克制，写实电影感，自然光，16:9，无文字。</code></pre>
+<pre class="v5-code"><code class="language-text" lang="zh-CN">[Character anchor · Ahai]
+约二十二岁中国青年阿海，短黑发，肤色偏深，深橄榄绿旧雨披（帽兜放下），内穿深灰粗布衣，裤脚湿透，神情朴实，写实电影感，16:9，无文字。</code></pre>
+<pre class="v5-code"><code class="language-text" lang="zh-CN">[Shared negative]
+可读文字，字幕，水印，Logo，多余手指，手部畸形，人物脸变形，五官漂移，卡通，动漫，过曝，塑料质感，多余灯，眼镜，胡须，现代建筑，错误肤色。</code></pre>
+<figure class="studio-figure" data-studio-figure="station-keyframes">
+<img src="../../../assets/studio/diagrams/station-keyframes-en.svg" alt="Keyframes flow: five boards first, then ten 1280x720 first frames, then four q2 reruns for S03 S04 S05 S10; final ten frames feed LTX-2.5" width="960" height="440" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Five boards + ten first frames + four q2 reruns = 19 Qwen-Image 2512 tasks <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Task group</th><th scope="col">Count</th><th scope="col">Seeds</th><th scope="col">Outcome</th></tr>
+</thead>
+<tbody>
+<tr><td>Boards</td><td>5</td><td>Lao Zhou 20261231 / 20261232, Ahai 20261231, dusk 20261231, storm 20261231</td><td>Adopted K1_laozhou_t2, K2, K3, K4</td></tr>
+<tr><td>First frames q1</td><td>10</td><td>S01 20261234, S02 20261241, S03 20261248, S04 20261255, S05 20261262, S06 20261269, S07 20261276, S08 20261283, S09 20261290, S10 20261297</td><td>S01, S02, S06, S07, S08, S09 adopted</td></tr>
+<tr><td>Second pass q2</td><td>4</td><td>S03 20262248, S04 20262255, S05 20262262, S10 20262297</td><td>All four adopted</td></tr>
+<tr><td>Total</td><td><strong>19</strong></td><td>—</td><td>5 boards + 10 final frames</td></tr>
+</tbody>
+</table></div>
+<p><strong>Reference-machine measurements</strong>: 19 tasks, 6.0–20.2 s per task, 157.8 s execution in total, 21,993.8 s shared queue, peak 23,678 MiB.</p>
+<figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/04-boards.jpg" alt="Five reference boards generated by Qwen-Image 2512: Lao Zhou take 1 and take 2, Ahai, dusk ferry dock and storm ferry dock" width="1200" height="600" loading="lazy" decoding="async"><figcaption>The five boards and candidates: identity and palette are locked before the ten shot frames. <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
+<figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/04-keyframes.jpg" alt="Contact sheet of Qwen-Image 2512 first frames for the ten shots, including q1 and q2 candidates for S03, S04, S05 and S10" width="1200" height="600" loading="lazy" decoding="async"><figcaption>Ten final first frames plus the rejected q1 candidates: the four reruns fixed glasses, extra lamps, faces and age. <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Five boards exist and at least one identity anchor per character is chosen</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Ten final first frames at 1280×720, named <code>shot_s01_final.png … shot_s10_final.png</code></span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Lao Zhou: no glasses, no beard, grey short hair, navy jacket, grey towel in every shot</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Ahai: about 22, dark olive rain cape, dark grey clothes in S08–S10</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>S03 has no person; S04 has exactly one lamp; S05 shows back of head only</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>keyframes-log.jsonl</code> records prompt, seed, elapsed_s, queue_s, peak_vram_mib for all 19 tasks</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>keyframe-selection.json</code> records chosen candidate, seed and reason</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Model licence is Apache-2.0 / MIT or otherwise cleared; no non-commercial weights used</span></label></li>
+</ul>
+<h2 id="section-7">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Lao Zhou gets glasses or a beard</td><td>Negative prompt lacks 眼镜/胡须, or q1 reused</td><td>Add 不戴眼镜、不留胡须 to positive and 眼镜、胡须 to negative</td><td>Rerun only that shot's keyframe; do not rerun the whole set</td></tr>
+<tr><td>S03 grows an old man in a headscarf</td><td>“Close-up” without an explicit no-person rule</td><td>Rewrite prompt to “only the brass lamp on the post, no people”</td><td>Put 人物、人影、人脸、老人 in the shot-specific negative</td></tr>
+<tr><td>S04 shows two lamps</td><td>Composition brought in a second light</td><td>Rewrite as “only one hung lamp on the post”</td><td>Inspect the frame before sending to video</td></tr>
+<tr><td>Faces drift between S01 and S05</td><td>No character board used</td><td>Go back to the anchor board and copy its exact description</td><td>Use back view or over-shoulder where possible</td></tr>
+<tr><td>24GB card runs out of memory</td><td>Image workflow and another workflow resident</td><td>Close idle ComfyUI workflows</td><td>Lower resolution or use a quantised build; record peak_vram_mib</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
+</thead>
+<tbody>
+<tr><td>19 tasks on RTX 5090 Laptop 24GB</td><td>157.8 s execution + 21,993.8 s queue</td></tr>
+<tr><td>Per task</td><td>6.0–20.2 s</td></tr>
+<tr><td>Peak VRAM</td><td>23,678 MiB</td></tr>
+<tr><td>Money</td><td>0 CNY</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">Sources and next step</h2>
+<ul>
+<li>Qwen-Image official repository: https://github.com/QwenLM/Qwen-Image</li>
+<li>ComfyUI documentation: https://docs.comfy.org/</li>
+<li>Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0</li>
+<li>Reference run: <a href="../../../en/studio/run/">Reference run</a></li>
+</ul>
+<p>Next: <a href="../../../en/studio/voice/">Station 05 Voice</a> — narrate, score and sound the film, or go to <a href="../../../en/studio/video/">Station 06 Video</a> to animate these ten frames.</p>
+</article>
+<nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/storyboard/"><small>← Previous · Station 03</small>Station 03 Storyboard: a 10-row, 11-column shot list before any generation →</a><a class="is-next" href="../../../en/studio/voice/"><small>Next · Station 05 →</small>Station 05 Voice and sound: narration, score, ambience and effects on four separate stems →</a></nav>
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/keyframes.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Station%2004%20Keyframes%3A%20lock%20boards%20first%2C%20then%20render%20ten%20landscape%20first%20frames" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

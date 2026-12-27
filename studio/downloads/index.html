@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全 · TVCN AI 做视频</title>
+<meta name="description" content="实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/downloads/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全 · TVCN AI 做视频">
+<meta property="og:description" content="实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/downloads/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全","description":"实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/downloads/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/downloads/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-downloads">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/downloads/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/" aria-current="page">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">下载 · DOWNLOADS</p>
+  <h1>下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全</h1>
+  <p class="article-deck">实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一个解压即用的 ferry-lamp-film 起始目录 + 校验过哈希的资料包与《渡口的灯》样例包</b></div><div class="v5-ai-task-item"><span>时间</span><b>下载 1 分钟；解压与核对 3 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想跳过校验、直接从不明网盘拿模板的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A/B/C 通用</span><span>许可：需逐项核对</span><span>约 6 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：两个包分工不同，先校验再解压</a></li><li><a href="#section-2">资料包 v2.2.0 里有什么</a></li><li><a href="#section-3">实跑样例包《渡口的灯》里有什么</a></li><li><a href="#section-4">下载后 3 步启用</a></li><li><a href="#section-5">完整示例：代入例《渡口的灯》怎么用这些资料</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">常见失败与修复</a></li><li><a href="#section-8">成本与耗时</a></li><li><a href="#section-9">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：两个包分工不同，先校验再解压</h2>
+<p>站内资料分两类：<strong>起步用的资料包</strong>（小、全、带模板与脚本）和<strong>对照用的实跑样例包</strong>（大、带成片预览、关键帧与真实日志）。全部用《渡口的灯》同一套 50 秒时间线，不再混用旧教学例。</p>
+<div class="studio-downloads" data-studio-downloads>
+<div class="studio-dl-card">
+  <div>
+    <h3>local-ai-film-pack.zip <span class="studio-tag">v2.2.0</span></h3>
+    <p>解压即用：85 个文件 · 24 个模板（中英各 12）· 6 个脚本（2 个只读自检 + 4 个生产脚本）· 6 个 workflows 文件（ComfyUI 工作流 + README + models.json） · 8 份基准数据 · 38 张 SVG 图解 · timeline.json · README 与逐文件清单</p>
+    <div class="studio-dl-meta">
+      <span>大小：<b>164.5 KB</b>（168,488 字节） · 生成日期 2026-12-27</span>
+      <span>SHA-256：<code>75bbd008e44f60d438885697e510b5baa27f9904df5c55e071f082531f0125db</code></span>
+      <span>许可：原创模板、脚本、图解与基准数据为 CC BY-SA 4.0（署名 TVCN 实战片场）；不含任何模型权重或第三方素材</span>
+    </div>
+  </div>
+  <div class="studio-dl-actions">
+    <a class="studio-btn studio-btn-primary" href="../../assets/studio/downloads/local-ai-film-pack.zip" download>⬇ 下载 zip</a>
+    <a class="studio-btn" href="../../assets/studio/downloads/local-ai-film-pack.zip.sha256" download>下载 .sha256</a>
+    <a class="studio-btn studio-btn-ghost" href="../../assets/studio/downloads/media-manifest.json">media-manifest.json</a>
+  </div>
+</div>
+<div class="studio-dl-card">
+  <div>
+    <h3>ferry-lamp-sample-kit.zip <span class="studio-tag">参考机实跑主样片 · 横屏 50 秒</span></h3>
+    <p>《渡口的灯》50 秒横屏成片实跑样例包：480p 成片预览（带片头标题与中文字幕）+ 3 条 5 秒精选 LTX-2.5 take（1280×704）+ 10 张终稿关键帧与角色/场景板 + 5 轨 WAV 分轨（旁白整轨 / 配乐 / 动态环境声 / 10 个动作音效）+ final.srt、qc.md/qc.json、timeline.json、项目文档与真实日志（许可台账、耗时、take 判定）。完整 24 条原始 take 与 1080p 成片留本机，站点 /studio/run/ 可看。</p>
+    <div class="studio-dl-meta">
+      <span>大小：<b>30.16 MB</b>（31,626,359 字节） · 77 个文件 · 2026-12-27</span>
+      <span>SHA-256：<code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></span>
+      <span>标注：AI 生成 · 参考机实跑样例；模型与工具许可见包内 license-ledger.csv 与 README，商用前请逐项核对最新条款；字体为开源 LXGW WenKai（OFL 1.1）</span>
+    </div>
+  </div>
+  <div class="studio-dl-actions">
+    <a class="studio-btn studio-btn-primary" href="../../assets/studio/downloads/ferry-lamp-sample-kit.zip" download>⬇ 下载 sample-kit</a>
+    <a class="studio-btn" href="../../assets/studio/downloads/ferry-lamp-sample-kit.zip.sha256" download>下载 .sha256</a>
+    <a class="studio-btn studio-btn-ghost" href="../../studio/run/">看实跑记录</a>
+  </div>
+</div>
+<div class="studio-dl-cats"><div class="studio-dl-cat"><b>24</b><span>模板</span></div><div class="studio-dl-cat"><b>6</b><span>脚本（只读自检 + 生产脚本）</span></div><div class="studio-dl-cat"><b>6</b><span>ComfyUI 工作流与模型清单</span></div><div class="studio-dl-cat"><b>8</b><span>基准数据</span></div><div class="studio-dl-cat"><b>38</b><span>SVG 图解</span></div><div class="studio-dl-cat"><b>3</b><span>根目录</span></div></div>
+<p class="studio-widget-note">核对命令：Windows <code>Get-FileHash .\local-ai-film-pack.zip -Algorithm SHA256</code>；macOS / Linux <code>shasum -a 256 local-ai-film-pack.zip</code>。哈希一致再解压。清单共 85 个文件，下表列出其中 84 个（media-manifest.json 自身不列入哈希）。</p>
+<details open><summary>模板（24 个文件）</summary><div class="studio-table-wrap"><table class="studio-table studio-manifest-table"><thead><tr><th>路径</th><th>字节</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>templates/en/00-project-brief.md</code></td><td class="num">3,642 B</td><td class="hash">7c37bcda9efdbddb95dd8f310925ca94b2de119144c6e25b39b393c687dbe6aa</td></tr>
+<tr><td><code>templates/en/01-story-beats.md</code></td><td class="num">3,401 B</td><td class="hash">dc46bc6186b056dda85696c67509d606555aaff6638aabedda396855ad7c1dee</td></tr>
+<tr><td><code>templates/en/02-script.md</code></td><td class="num">3,456 B</td><td class="hash">49972cf38477d87d414ee460254854522a064ff3da94351b588daafea456859e</td></tr>
+<tr><td><code>templates/en/03-shotlist.csv</code></td><td class="num">4,803 B</td><td class="hash">1f7c464a447c63adbb34b00557fe36ad1cde2edad1c43b549557671411f7cb1c</td></tr>
+<tr><td><code>templates/en/04-character-sheet.md</code></td><td class="num">3,823 B</td><td class="hash">05423a31e7a987c78b5135ce16faabf286024babbdc1435ec292e419fdf80b7b</td></tr>
+<tr><td><code>templates/en/05-audio-cue.md</code></td><td class="num">2,920 B</td><td class="hash">81f7c57fec95a020e8f440a1f5ae5e414b229dd8f75cac7d3708008f60056e1a</td></tr>
+<tr><td><code>templates/en/06-prompt-pack.md</code></td><td class="num">17,522 B</td><td class="hash">fa74abf47d4a5fd4562e0073de912f7a64a88ff9c6ad2ed36e74a7e02b82a9d3</td></tr>
+<tr><td><code>templates/en/07-edit-timeline.csv</code></td><td class="num">2,413 B</td><td class="hash">f72c402af9c861305ca7430584cbc01230761d3c239e21581d0f5a244e200880</td></tr>
+<tr><td><code>templates/en/08-qc-checklist.md</code></td><td class="num">2,595 B</td><td class="hash">8a6a8a11a4534ef15b1524c323fddc6070faf5838a8d9ba65035ca1d8818b635</td></tr>
+<tr><td><code>templates/en/09-cost-time-log.csv</code></td><td class="num">1,174 B</td><td class="hash">5803df5886719725ae0a739896b5c59f27addec18787c099d3e3a6c49cafd9d2</td></tr>
+<tr><td><code>templates/en/10-license-ledger.csv</code></td><td class="num">2,117 B</td><td class="hash">704583c58b9cc6d7f22215e12502915f37e71c910a0bd25aad5257193375fbaa</td></tr>
+<tr><td><code>templates/en/11-archive-manifest.md</code></td><td class="num">1,464 B</td><td class="hash">310132611a66b0cfd0f303c4e08d67e51ab58f87eff29f1d025d8df604cafdeb</td></tr>
+<tr><td><code>templates/zh/00-project-brief.md</code></td><td class="num">3,604 B</td><td class="hash">382145e33b420a0ba353b0d29f5465945bd85c38261674259b9bf4ba6f31ed65</td></tr>
+<tr><td><code>templates/zh/01-story-beats.md</code></td><td class="num">2,914 B</td><td class="hash">2f2ab5add9b3c22890b58c4367516ef46e11735117d2023166eade62a152a419</td></tr>
+<tr><td><code>templates/zh/02-script.md</code></td><td class="num">3,245 B</td><td class="hash">64216fcd98fa09d21372ac868520aa5c4992cb50d7cdd0aa8bb4a40f72e5f9de</td></tr>
+<tr><td><code>templates/zh/03-shotlist.csv</code></td><td class="num">4,493 B</td><td class="hash">df2985a250d145b56a355ad52084153198caceea47dfcd0d8ca9d9a3a402fd5e</td></tr>
+<tr><td><code>templates/zh/04-character-sheet.md</code></td><td class="num">3,605 B</td><td class="hash">599a6df38badc2e7668dfed37416e60ccdc2348349762d99eeba109be5809e6d</td></tr>
+<tr><td><code>templates/zh/05-audio-cue.md</code></td><td class="num">2,982 B</td><td class="hash">22cebf0ce386143170b77b1271a6ae594aa2969f1e061ef4020476d8d9dea404</td></tr>
+<tr><td><code>templates/zh/06-prompt-pack.md</code></td><td class="num">17,506 B</td><td class="hash">3de84ce4e81dacc53706b7da48d353a6da1d9679b5584c60a6ab12ba26837a2a</td></tr>
+<tr><td><code>templates/zh/07-edit-timeline.csv</code></td><td class="num">2,382 B</td><td class="hash">685f2e719fa93e14ed418fd995028bc392b3a6e8a74ebe96316b2dccc98b816c</td></tr>
+<tr><td><code>templates/zh/08-qc-checklist.md</code></td><td class="num">2,631 B</td><td class="hash">61fe36b4cdc24354de0fba9fb61221c0717d013534f8ee137d1deada25bd08ce</td></tr>
+<tr><td><code>templates/zh/09-cost-time-log.csv</code></td><td class="num">1,162 B</td><td class="hash">d9a897c3cb923e7fe3cb3ec93dc237c99e6d2e7f0b4db4fefd2824ae547044ee</td></tr>
+<tr><td><code>templates/zh/10-license-ledger.csv</code></td><td class="num">2,066 B</td><td class="hash">ae0969f2a8b0f5b80a31b8433d0893b4000c1dcd65a87ddb0d6c8842e8a8ee7b</td></tr>
+<tr><td><code>templates/zh/11-archive-manifest.md</code></td><td class="num">1,440 B</td><td class="hash">ddeaa5db5d627b9491c048c03827eda9da2deb1aa2d07744e02222a005985bfe</td></tr>
+</tbody></table></div></details>
+<details open><summary>脚本（只读自检 + 生产脚本）（6 个文件）</summary><div class="studio-table-wrap"><table class="studio-table studio-manifest-table"><thead><tr><th>路径</th><th>字节</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>scripts/check-local-ai.ps1</code></td><td class="num">3,062 B</td><td class="hash">9a86099f14efee0b6f7f3b0dca9aeda5ffa9ba22aab6e135db3a7daed423f851</td></tr>
+<tr><td><code>scripts/check-local-ai.sh</code></td><td class="num">2,527 B</td><td class="hash">08f02df587093662584fc03ab6ad3a9bdbf465abf7157194ed841c7950957a4f</td></tr>
+<tr><td><code>scripts/mix-audio.mjs</code></td><td class="num">5,813 B</td><td class="hash">39ff7dbc2dd460658f52f5f5396abf09899f66fc85deccd04dbfa7b8ae2093d5</td></tr>
+<tr><td><code>scripts/qc-report.mjs</code></td><td class="num">7,129 B</td><td class="hash">0669ca705f1618ddc98f6235218b596346f32c380c6336b72ef99af46559c6ba</td></tr>
+<tr><td><code>scripts/render-cut.mjs</code></td><td class="num">3,990 B</td><td class="hash">2a3b64eaaf6c23ff0bbb1b0b1854cf22cfa005e5911574f98a20cfa5ca0c5d55</td></tr>
+<tr><td><code>scripts/run-comfy-workflow.mjs</code></td><td class="num">8,535 B</td><td class="hash">ab264c0ee6c157ef102d48afaaa39f5c8086b5e6f7ef20f08de3cd3258024f15</td></tr>
+</tbody></table></div></details>
+<details><summary>ComfyUI 工作流与模型清单（6 个文件）</summary><div class="studio-table-wrap"><table class="studio-table studio-manifest-table"><thead><tr><th>路径</th><th>字节</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>workflows/ltx25-i2v-1280x704-5s.json</code></td><td class="num">4,394 B</td><td class="hash">eb46ad52fa3af9a35ccdc64e4c77145eb06a21d4095bddd23db4272145fac18a</td></tr>
+<tr><td><code>workflows/models.json</code></td><td class="num">6,323 B</td><td class="hash">fc947536afbbeffeb2317745db45e65baee5789e1ec4f1cb46c7ed6e319dedde</td></tr>
+<tr><td><code>workflows/qwen-image-2512-t2i-1280x720.json</code></td><td class="num">2,784 B</td><td class="hash">7883d7980ffb7679097c193a8f048f4c7ccc282bb334613dde6e97c520c1b6c8</td></tr>
+<tr><td><code>workflows/README.md</code></td><td class="num">5,783 B</td><td class="hash">fb9f2097d8708c1d9dee0f69659710242ae2ec5dd007b0062052b1b106a3dff6</td></tr>
+<tr><td><code>workflows/upscale-to-1920x1080.json</code></td><td class="num">484 B</td><td class="hash">af289d2f61b1a6951be770496819c61a8b589fda227eb8c0e7ff7845d20c4f13</td></tr>
+<tr><td><code>workflows/wan22-ti2v-5b-i2v-720p-5s.json</code></td><td class="num">2,679 B</td><td class="hash">d1750add05fc32fffd460e221cd39ac476252fb37ff89c4414837b278a838937</td></tr>
+</tbody></table></div></details>
+<details><summary>基准数据（8 个文件）</summary><div class="studio-table-wrap"><table class="studio-table studio-manifest-table"><thead><tr><th>路径</th><th>字节</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>benchmarks/ai-review-2026-12-27.md</code></td><td class="num">2,083 B</td><td class="hash">7d8d9f66090bdb818f70533ce9466f924addea7d6e8df027305fd607e1c617d6</td></tr>
+<tr><td><code>benchmarks/audio-logs-2026-12-27.json</code></td><td class="num">10,273 B</td><td class="hash">2c129f12a3f389840af5bb2e1258096a95c60e3f3c91c70aaf83c02a7886dee6</td></tr>
+<tr><td><code>benchmarks/finish-logs-2026-12-27.json</code></td><td class="num">7,146 B</td><td class="hash">5301f94fca53dff8456374339473305eb096d7c7b221733ff4736e83a2e2a595</td></tr>
+<tr><td><code>benchmarks/keyframes-log-2026-12-27.jsonl</code></td><td class="num">6,717 B</td><td class="hash">e908c012c118264f90a4c66ca82b1c58ed8e4126d1a975286c3336e4652d2759</td></tr>
+<tr><td><code>benchmarks/README.md</code></td><td class="num">2,468 B</td><td class="hash">fa37f6f1e715a636046deaa9c6f450165a3c0f45fbea999f7994f081686efa49</td></tr>
+<tr><td><code>benchmarks/stage-summary-2026-12-27.csv</code></td><td class="num">741 B</td><td class="hash">aeb8d292d277a96ea621bcaabb0e877f8e6539a138f6f57ba5c954168e7df846</td></tr>
+<tr><td><code>benchmarks/takes-log-2026-12-27.jsonl</code></td><td class="num">8,704 B</td><td class="hash">b39526955fab19a09d086aeb80bafc3d8968ba7eaa9da772bc171c4c13a7bd6a</td></tr>
+<tr><td><code>benchmarks/v2-main-sample-2026-12-27.json</code></td><td class="num">6,147 B</td><td class="hash">91fd546ddb10df6831abd03396d99695910b397314a0be6de4af7cea4f5c34c0</td></tr>
+</tbody></table></div></details>
+<details><summary>SVG 图解（38 个文件）</summary><div class="studio-table-wrap"><table class="studio-table studio-manifest-table"><thead><tr><th>路径</th><th>字节</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>diagrams/bench-scorecard-en.svg</code></td><td class="num">9,437 B</td><td class="hash">ae9384665044c5db6c8e562b7bf90580344dd4fef331534f63b1cbe98d6960d8</td></tr>
+<tr><td><code>diagrams/bench-scorecard.svg</code></td><td class="num">9,475 B</td><td class="hash">49a92e421dd952e38f9606024981a2134cdf38918f14fc16125aaedd2ee034bd</td></tr>
+<tr><td><code>diagrams/choose-flow-en.svg</code></td><td class="num">10,472 B</td><td class="hash">118949f2f532143f98f28dc289d1d264ed61ec6c021a8869157f048e6a743823</td></tr>
+<tr><td><code>diagrams/choose-flow.svg</code></td><td class="num">10,531 B</td><td class="hash">30a7d1476b90cd2c3bb6b70550422e15c483a3523a19e1a41e4a69315620f44e</td></tr>
+<tr><td><code>diagrams/downloads-pack-en.svg</code></td><td class="num">8,983 B</td><td class="hash">79c650b98495d04f36a4f5931c7bfeff82755256ea56107ced3b3b9830dc5dab</td></tr>
+<tr><td><code>diagrams/downloads-pack.svg</code></td><td class="num">9,037 B</td><td class="hash">c51e4009f4c76856d6a518b02e5c3b4aea1f16505847fdc907f3cc32dba65275</td></tr>
+<tr><td><code>diagrams/hardware-tiers-en.svg</code></td><td class="num">8,941 B</td><td class="hash">a7bcb59f31798e0a46d66fbcdda14c900ae5eab3cb75c6c30f7ede66ef2e2c18</td></tr>
+<tr><td><code>diagrams/hardware-tiers.svg</code></td><td class="num">8,963 B</td><td class="hash">f7be91d23f39f79357e65c06960c30069badfd9cd44efca00cc9b03094fb8c35</td></tr>
+<tr><td><code>diagrams/install-order-en.svg</code></td><td class="num">13,395 B</td><td class="hash">c87fb347b8db33c8da90d2bd7d8238917ae2f5f4dd869388e1fa34d352a5978d</td></tr>
+<tr><td><code>diagrams/install-order.svg</code></td><td class="num">13,396 B</td><td class="hash">b00613ba5fa305d5b5f9e33b37af5731698f39885e8961694a5d65d7cce8283f</td></tr>
+<tr><td><code>diagrams/license-flow-en.svg</code></td><td class="num">9,599 B</td><td class="hash">b7ad19b5acaa7f349663983663be0478cc344e7a580f5c8406384395fa89fdd0</td></tr>
+<tr><td><code>diagrams/license-flow.svg</code></td><td class="num">9,566 B</td><td class="hash">61d20f51e63c2a49efda344433b2ac5585f85c379682685e1279a737116fbc4c</td></tr>
+<tr><td><code>diagrams/model-matrix-en.svg</code></td><td class="num">12,962 B</td><td class="hash">e4943f1aae830b063d765ac3338e464150f96e35876093efe610b146f61d660d</td></tr>
+<tr><td><code>diagrams/model-matrix.svg</code></td><td class="num">12,991 B</td><td class="hash">0566688d71672d2b9dc023a11c31db94e6223309550f3b4a4153be5560ed4baa</td></tr>
+<tr><td><code>diagrams/shot-map-en.svg</code></td><td class="num">15,582 B</td><td class="hash">4ea932da982c9083c73b2dc3c7c2545801054f56c9ad1f047389e8284d31f4af</td></tr>
+<tr><td><code>diagrams/shot-map.svg</code></td><td class="num">15,549 B</td><td class="hash">02a0901739ae56b4d0258f9f6630ef74f12e535dfd91a66dd71f94c958adb3df</td></tr>
+<tr><td><code>diagrams/station-brief-en.svg</code></td><td class="num">6,109 B</td><td class="hash">5bc57d7d60b093fa504c8eb6d57cbaf22d4286645b2ac616f93f540dea1b404f</td></tr>
+<tr><td><code>diagrams/station-brief.svg</code></td><td class="num">6,070 B</td><td class="hash">8be80f9f69873814691b563a321de099b2696d69cf808ddf6535496e059f5d58</td></tr>
+<tr><td><code>diagrams/station-deliver-en.svg</code></td><td class="num">8,579 B</td><td class="hash">85a1273ed23f63bf7b23462016603e28137eaa86349f009c0c00af13b03a6fcf</td></tr>
+<tr><td><code>diagrams/station-deliver.svg</code></td><td class="num">8,610 B</td><td class="hash">953e9e247698e2f5a5124394a4343b0cb5ae96dc6209ba92a04e44346eaa9831</td></tr>
+<tr><td><code>diagrams/station-edit-en.svg</code></td><td class="num">15,978 B</td><td class="hash">9d7a994723805c64b979d2f74d644fac388c7cb98a0cd15492a07858a39c6418</td></tr>
+<tr><td><code>diagrams/station-edit.svg</code></td><td class="num">16,029 B</td><td class="hash">5cea4d156016f37a9b5eb523473dd07af635521265b1eeb47224aee2ed46e164</td></tr>
+<tr><td><code>diagrams/station-finish-en.svg</code></td><td class="num">10,134 B</td><td class="hash">e3743127d9cd7b5b1f07f6625eb158dfdd2c78c315e607d4b18d6218170e44e5</td></tr>
+<tr><td><code>diagrams/station-finish.svg</code></td><td class="num">10,120 B</td><td class="hash">513b76cad8bb3755906d5336bfca15fec3bf574f12ba721cd33d3463669aec2f</td></tr>
+<tr><td><code>diagrams/station-keyframes-en.svg</code></td><td class="num">10,245 B</td><td class="hash">890b9f8b6d533a796904260b65fa32c975d3993156db61afa8cdafcee4b2326c</td></tr>
+<tr><td><code>diagrams/station-keyframes.svg</code></td><td class="num">10,255 B</td><td class="hash">41e3684464134ade22695fc1e593b6e97e8a8c8cad296343883350abeccd80da</td></tr>
+<tr><td><code>diagrams/station-script-en.svg</code></td><td class="num">12,111 B</td><td class="hash">6c537926e5696b4bc0805cc5cfa1a858842ac1bce813e27e90c93efc00a35e7e</td></tr>
+<tr><td><code>diagrams/station-script.svg</code></td><td class="num">12,114 B</td><td class="hash">71865d13348a23097ef97408e5f0eeaa9fdc1801f7186b0a6915b3fc5d805577</td></tr>
+<tr><td><code>diagrams/station-story-en.svg</code></td><td class="num">11,880 B</td><td class="hash">9d7e892620ed838ae8a8bea09d185f49070ec3ecffb74cebe653705d165e49f6</td></tr>
+<tr><td><code>diagrams/station-story.svg</code></td><td class="num">11,840 B</td><td class="hash">5f1fa043b9610a392c66fee10a07c6670130ae96bf3a33534d93b7251c299f0f</td></tr>
+<tr><td><code>diagrams/station-storyboard-en.svg</code></td><td class="num">48,004 B</td><td class="hash">4114c8195b5a173813fd30a15fb3520774234c803e2ab917a807a821791132af</td></tr>
+<tr><td><code>diagrams/station-storyboard.svg</code></td><td class="num">48,113 B</td><td class="hash">8047e2d40c6fc8fa8d19d8c9bcfd502e868da61b8d1fe930ee1ba952d888c5a0</td></tr>
+<tr><td><code>diagrams/station-video-en.svg</code></td><td class="num">8,346 B</td><td class="hash">6811b570802210e5a0d78ebaf768a8df4871c3b7bcff083c07928273e27e925c</td></tr>
+<tr><td><code>diagrams/station-video.svg</code></td><td class="num">8,383 B</td><td class="hash">818cc109bc4b363a5e4e8656f008d894d5eebfc2d054b163e3a2c5dc431d7047</td></tr>
+<tr><td><code>diagrams/station-voice-en.svg</code></td><td class="num">10,538 B</td><td class="hash">a2898347105abd2c5444ab1746f3bf76bcea430a451d458882c3c2d33f2e1da2</td></tr>
+<tr><td><code>diagrams/station-voice.svg</code></td><td class="num">10,565 B</td><td class="hash">ef08c868ad7f11755b97e0218addee575e3784efd0584a30e91dbc86356fd4d2</td></tr>
+<tr><td><code>diagrams/studio-map-en.svg</code></td><td class="num">14,779 B</td><td class="hash">be4e516f16c871a45f0ed0125a10e5e46050f05bcfc583189e2a34185436f754</td></tr>
+<tr><td><code>diagrams/studio-map.svg</code></td><td class="num">14,799 B</td><td class="hash">0c2e3a1cf1921272fbf707ec394f7786b4210252e420745a7a5e11dd90f8cc42</td></tr>
+</tbody></table></div></details>
+<details><summary>根目录（2 个文件）</summary><div class="studio-table-wrap"><table class="studio-table studio-manifest-table"><thead><tr><th>路径</th><th>字节</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>README.md</code></td><td class="num">2,895 B</td><td class="hash">3b5cb028095a543bb9b4f84dff0e9b32821abf7f302e8e7896114249fd2f72fa</td></tr>
+<tr><td><code>timeline.json</code></td><td class="num">11,690 B</td><td class="hash">3e9a7228350de10e81fd54af681cd470ee0d77aca4f812d270c28775d29307dc</td></tr>
+</tbody></table></div></details>
+<noscript><p class="studio-dl-noscript">不开 JavaScript 也能下载：直接点上面的 <a href="../../assets/studio/downloads/local-ai-film-pack.zip">local-ai-film-pack.zip</a> 链接即可。</p></noscript>
+</div>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">下载</th><th scope="col">是什么</th><th scope="col">大小 / 文件数</th><th scope="col">SHA-256</th></tr>
+</thead>
+<tbody>
+<tr><td><code>downloads/local-ai-film-pack.zip</code></td><td>起步资料包 v2.2.0：模板、脚本、4 个工作流、时间线、V2 基准与图解</td><td>168,488 B · 85 文件</td><td><code>75bbd008e44f60d438885697e510b5baa27f9904df5c55e071f082531f0125db</code></td></tr>
+<tr><td><code>downloads/ferry-lamp-sample-kit.zip</code></td><td>《渡口的灯》轻量实跑样例包（不含 raw take / 模型权重 / ComfyUI 本体）</td><td>31,626,359 B（30.16 MiB）· 77 文件</td><td><code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></td></tr>
+<tr><td>站点样板资产目录 <code>sample/</code></td><td>样例包展开在站内，供页面直接引用预览与证据图</td><td>70 文件 · 79,783,472 B（76.09 MB）</td><td>见同目录 <code>ferry-lamp-sample-kit.zip.sha256</code></td></tr>
+</tbody>
+</table></div>
+<p>每个 zip 旁边都有同名 <code>.sha256</code> 与 <code>.manifest.json</code>（列出逐文件字节数与哈希），下载后先校验再解压；哈希对不上就重新下载，不要将就。</p>
+<figure class="studio-figure" data-studio-figure="downloads-pack">
+<img src="../../assets/studio/diagrams/downloads-pack.svg" alt="资料包结构：templates 中英各 12 个模板、scripts 六个脚本、workflows 工作流与许可清单、timeline.json、benchmarks 基准数据、diagrams 三十八张 SVG 图解" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>图 1 · 资料包 v2.2.0 六个分区，与《渡口的灯》50 秒时间线一一对应 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-2">资料包 v2.2.0 里有什么</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">目录</th><th scope="col">内容</th><th scope="col">怎么用</th></tr>
+</thead>
+<tbody>
+<tr><td><code>templates/zh/</code>、<code>templates/en/</code></td><td>中英各 12 个模板：00 项目简报、01 故事节拍、02 剧本、03 shotlist.csv、04 角色场景板、05 audio-cue.md、06 prompt-pack.md、07 edit-timeline.csv、08 QC 清单、09 成本耗时日志、10 许可台账、11 归档清单</td><td>建 <code>ferry-lamp-film/</code> 后按工位复制，已填好《渡口的灯》V2 数据</td></tr>
+<tr><td><code>scripts/</code></td><td>4 个 Node 生产脚本：<code>run-comfy-workflow.mjs</code>、<code>render-cut.mjs</code>、<code>mix-audio.mjs</code>、<code>qc-report.mjs</code>；2 个只读自检脚本：<code>check-local-ai.ps1</code>、<code>check-local-ai.sh</code></td><td>先跑自检确认环境，工位 04/06/07/08 直接调用</td></tr>
+<tr><td><code>workflows/</code></td><td>4 个 ComfyUI API 工作流（<code>qwen-image-2512-t2i-1280x720</code>、<code>ltx25-i2v-1280x704-5s</code>、<code>wan22-ti2v-5b-i2v-720p-5s</code> 零限制兜底、<code>upscale-to-1920x1080</code>）+ <code>models.json</code> 许可清单 + <code>README.md</code></td><td>04 关键帧用 Qwen-Image 2512 横屏工作流；06 本片用 LTX-2.5 1280×704，零限制新项目换 Wan 2.2 5B</td></tr>
+<tr><td><code>timeline.json</code></td><td>《渡口的灯》唯一时间线真源：10 镜切点、5 句旁白、10 个音效、5 条字幕、调色与导出参数</td><td>所有工位都读它，不要手改散落数字</td></tr>
+<tr><td><code>benchmarks/</code></td><td>参考机 2026-12-27《渡口的灯》V2 端到端实测：汇总 JSON、19 条关键帧与 25 条镜头原始日志、声音/后期日志、阶段汇总 CSV、AI 走查记录</td><td>做选型与排期时对照，不替代自己的实测</td></tr>
+<tr><td><code>diagrams/</code></td><td>38 张原创 SVG 图解（中英各 19）</td><td>离线看图，或对应站内页面</td></tr>
+<tr><td><code>README.md</code>、<code>media-manifest.json</code></td><td>包说明与文件清单（路径 / 字节数 / 哈希）</td><td>解压后先核对文件数是否为 85</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">实跑样例包《渡口的灯》里有什么</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">分类</th><th scope="col">内容</th><th scope="col">说明</th></tr>
+</thead>
+<tbody>
+<tr><td>成片预览</td><td>480p 预览、<code>final.srt</code>、<code>qc.md</code> / <code>qc.json</code>、海报与封面</td><td>成片 50.000 秒 / 1920×1080 / 24fps / −14.23 LUFS；预览用于低带宽快速看片</td></tr>
+<tr><td>镜头</td><td>3 条精选 5 秒 LTX-2.5 take（1280×704）</td><td>完整 25 条 raw take 与 10 条 good 不进轻量包，随交付 zip 提供</td></tr>
+<tr><td>关键帧</td><td>10 张终稿首帧、5 张角色/场景板（老周、阿海、黄昏渡口、暴雨夜渡口、黄铜煤油灯）与 q1/q2 对比</td><td>看得出 S03/S04/S05/S10 为什么选 q2</td></tr>
+<tr><td>声音</td><td>旁白 5 句、整轨 <code>vo.wav</code>、<code>bgm.wav</code>、<code>amb_weather.wav</code>、10 个 <code>sfx_*.wav</code></td><td>48 kHz / 24-bit，可与 <code>timeline.json</code> 对位</td></tr>
+<tr><td>工程与日志</td><td><code>timeline.json</code>、<code>shot-log.csv</code>、<code>takes-log.jsonl</code>、<code>keyframes-log.jsonl</code>、<code>take-selection.json</code>、<code>keyframe-selection.json</code>、<code>license-ledger.csv</code> 等</td><td>真实实跑记录，耗时不美化</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">下载后 3 步启用</h2>
+<ol>
+<li>先校验：用 <code>Get-FileHash</code> 或 <code>sha256sum</code> 核对两个 zip 的 SHA-256，与上表及 <code>.sha256</code> 文件一致再解压。</li>
+<li>再解压：把 <code>local-ai-film-pack.zip</code> 解到独立目录 <code>studio-pack/</code>，不要覆盖正在用的旧项目。</li>
+<li>最后建项目：按 <code>ferry-lamp-film/</code> 的 00–10 目录复制模板，从 00 项目简报开始逐站填空。</li>
+</ol>
+<pre class="v5-code"><code class="language-powershell"># 在解压后的目录里先核对哈希（Windows PowerShell）
+Get-FileHash .\local-ai-film-pack.zip -Algorithm SHA256
+Get-FileHash .\ferry-lamp-sample-kit.zip -Algorithm SHA256
+
+# 新建项目目录，把中文字典模板复制成 00–10 同构结构
+New-Item -ItemType Directory -Path .\ferry-lamp-film\00_brief,.\ferry-lamp-film\01_story,.\ferry-lamp-film\02_script,.\ferry-lamp-film\03_storyboard,.\ferry-lamp-film\04_keyframes,.\ferry-lamp-film\05_audio,.\ferry-lamp-film\06_takes\raw,.\ferry-lamp-film\06_takes\good,.\ferry-lamp-film\07_edit,.\ferry-lamp-film\08_finish,.\ferry-lamp-film\09_delivery,.\ferry-lamp-film\10_logs -Force
+
+Copy-Item .\templates\zh\00-project-brief.md .\ferry-lamp-film\00_brief\project-brief.md
+Copy-Item .\templates\zh\01-story-beats.md .\ferry-lamp-film\01_story\story-beats.md
+Copy-Item .\templates\zh\03-shotlist.csv .\ferry-lamp-film\03_storyboard\shotlist.csv
+Copy-Item .\templates\zh\06-prompt-pack.md .\ferry-lamp-film\10_logs\prompt-pack.md</code></pre>
+<pre class="v5-code"><code class="language-bash"># Linux / macOS 校验哈希
+sha256sum local-ai-film-pack.zip ferry-lamp-sample-kit.zip
+sha256sum -c ferry-lamp-sample-kit.zip.sha256</code></pre>
+<h2 id="section-5">完整示例：代入例《渡口的灯》怎么用这些资料</h2>
+<ul>
+<li>建项目：新建 <code>ferry-lamp-film/</code>，下含 <code>00_brief</code> 到 <code>10_logs</code> 共 11 个目录；把 <code>timeline.json</code> 放到工程根，作为唯一时间线。</li>
+<li>04 关键帧：把 <code>workflows/qwen-image-2512-t2i-1280x720.json</code> 与 <code>scripts/run-comfy-workflow.mjs</code> 放同构目录；按 5 张板 + 10 张首帧 + 4 张 q2 重跑的任务清单出图，种子与提示词见<a href="../../studio/keyframes/">工位 04</a>。</li>
+<li>05 声音：按 <code>05-audio-cue.md</code> 模板登记 5 句旁白（0.600 / 5.800 / 15.500 / 30.600 / 45.400 秒起）、10 个音效（2.15 / 5.80 / 10.10 / 11.40 / 15.80 / 25.55 / 26.35 / 35.20 / 36.35 / 41.45 秒起）与配乐/环境床增益。</li>
+<li>06 镜头：用 <code>workflows/ltx25-i2v-1280x704-5s.json</code> 跑 24 条首轮 + S03 重跑 1 条，共 25 条；<code>takes-log.jsonl</code> 记执行耗时与峰值显存。</li>
+<li>07/08/09：<code>render-cut.mjs</code> 出 14.4 秒粗剪；<code>mix-audio.mjs</code> + <code>qc-report.mjs</code> 验证 50 秒成片；最后按 <code>11-archive-manifest.md</code> 打交付包，校验和写入 <code>SHA256SUMS.txt</code>。</li>
+<li>想先看真实成品：解压 <code>ferry-lamp-sample-kit.zip</code>，对照 <code>sample/evidence/</code> 六张证据图与 <code>qc.json</code> 数字。</li>
+</ul>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>local-ai-film-pack.zip</code> 的 SHA-256 等于 <code>75bbd008…</code>，解压后文件数 85</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>ferry-lamp-sample-kit.zip</code> 的 SHA-256 等于 <code>220e297f…</code>，解压后文件数 77</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>templates/zh/</code> 与 <code>templates/en/</code> 各 12 个文件，且都是 10 镜 / 50 秒口径</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>timeline.json</code> 的 10 个切点是 0/5/10/…/50，5 句旁白入点是 0.6/5.8/15.5/30.6/45.4</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>workflows/models.json</code> 只列 V2 模型栈，非商用/研究许可模型已剔除；LTX-2.5 限额已登记，零限制新项目走 Wan 2.2 5B</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>解压目录与正在用的旧项目分开，不覆盖已有文件</span></label></li>
+</ul>
+<h2 id="section-7">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>解压后模板数据与页面示例不一致（镜数或时长不对）</td><td>浏览器下了缓存里的旧包</td><td>核对 zip SHA-256 是否为 <code>75bbd008…</code></td><td>清缓存重下 v2.2.0，检查文件数 85</td></tr>
+<tr><td>哈希对不上</td><td>下载中断或网盘二次压缩</td><td>重新下载并核对 <code>.sha256</code></td><td>仍不对就停用该文件，别解压</td></tr>
+<tr><td>样例包解压后找不到 raw take</td><td>轻量样板包本就不含 raw take / 权重 / ComfyUI</td><td>改下交付 zip 或按教程自己生成</td><td>看 <code>ferry-lamp-sample-kit.manifest.json</code> 确认 77 个文件</td></tr>
+<tr><td>解压进了正在用的项目目录</td><td>直接覆盖同名文件</td><td>解压到独立目录 <code>studio-pack/</code> 再挑需要的复制</td><td>先核对 <code>media-manifest.json</code>，确认被覆盖文件能否恢复</td></tr>
+<tr><td>中文模板在 Windows 记事本里乱码</td><td>编码不是 UTF-8</td><td>用 VS Code / Notepad++ 以 UTF-8 打开</td><td>确认没有用 GBK 另存覆盖</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>站点起步资料包（zip）</td><td>168.5 KB</td></tr>
+<tr><td>《渡口的灯》轻量样例包</td><td>31,626,359 B（30.16 MiB）</td></tr>
+<tr><td>交付 zip（完整工程）</td><td>75,133,118 B（71.65 MiB）</td></tr>
+<tr><td>全站样例资产 + 入门包合计</td><td>106.41 MB</td></tr>
+<tr><td>花费</td><td>0 元</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">参考来源与下一步</h2>
+<ul>
+<li>参考机实跑完整记录：<a href="../../studio/run/">参考机实跑记录</a></li>
+<li>交付与归档说明：<a href="../../studio/deliver/">工位 09 交付与归档</a></li>
+<li>ComfyUI 官方工作流文档：https://docs.comfy.org/</li>
+<li>FFmpeg loudnorm 参数说明：https://ffmpeg.org/ffmpeg-filters.html#loudnorm</li>
+<li>许可与合规总表：<a href="../../studio/stack/licenses/">许可与合规</a></li>
+</ul>
+<p>下一步：从<a href="../../studio/brief/">00 立项</a>开工，或先读<a href="../../studio/project/">样板项目</a>。</p>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/brief/">工位 00 立项：30 分钟把 Brief、硬件与授权钉死 →</a> <a href="../../studio/project/">《渡口的灯》：50 秒横屏主样片项目拆解 →</a> <a href="../../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a> <a href="../../studio/deliver/">工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/downloads.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E4%B8%8B%E8%BD%BD%E4%B8%8E%E8%B5%84%E6%96%99%E5%8C%85%EF%BC%9A%E6%A8%A1%E6%9D%BF%E3%80%81%E8%84%9A%E6%9C%AC%E3%80%81%E5%B7%A5%E4%BD%9C%E6%B5%81%E3%80%81%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E4%B8%8E%E3%80%8A%E6%B8%A1%E5%8F%A3%E7%9A%84%E7%81%AF%E3%80%8B%E6%A0%B7%E4%BE%8B%E4%B8%80%E6%AC%A1%E6%8B%BF%E5%85%A8" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

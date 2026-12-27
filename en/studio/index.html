@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp) · TVCN AI Video</title>
+<meta name="description" content="Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp) · TVCN AI Video">
+<meta property="og:description" content="Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)","description":"Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-hub">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../studio/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../en/studio/" aria-current="page">Hub</a><a href="../../en/studio/project/">Project</a><a href="../../en/studio/choose/">Chooser</a><a href="../../en/studio/benchmarks/">Benchmarks</a><a href="../../en/studio/run/">Run log</a><a href="../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">STUDIO · HANDS-ON SET</p>
+  <h1>Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)</h1>
+  <p class="article-deck">Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>A 50-second landscape master of The Ferry Lamp, a six-item delivery pack and a licence ledger</b></div><div class="v5-ai-task-item"><span>time</span><b>6–10 hours for the film (plus 1–2 hours for the first install)</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY on a local-only route; optional cloud top-up capped at 50 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner to intermediate: copy commands and read tables</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who wants a one-click film and skips time or licence records</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware：A/B/C</span><span>Licence: check each item</span><span>~12 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: make one 50-second landscape film end to end</a></li><li><a href="#section-2">The ten stations</a></li><li><a href="#section-3">Worked example: The Ferry Lamp</a></li><li><a href="#section-4">Three rules before you start</a></li><li><a href="#section-5">Acceptance checklist</a></li><li><a href="#section-6">Common failures and fixes</a></li><li><a href="#section-7">Cost and time</a></li><li><a href="#section-8">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: make one 50-second landscape film end to end</h2>
+<p>Studio is the third AI Video track, separate from the basics and the systematic course. It does one thing: take a fixed sample project, <em>The Ferry Lamp</em>, from brief (00) to delivery (09). Every station has declared inputs, outputs, tools, settings and an acceptance checklist. Pass the gate before you move on.</p>
+<ul>
+<li><strong>One sample everywhere</strong>: all ten lessons, templates, diagrams, the sample kit and the tests use <em>The Ferry Lamp</em>: <strong>50.000 s, 1920×1080, 24 fps, 10 shots × 5 s, five narration lines, no dialogue</strong>.</li>
+<li><strong>Local first</strong>: everything that can run locally has a local route (ComfyUI, FFmpeg, open weights). Cloud is only a one-screen fallback when VRAM is short.</li>
+<li><strong>Licence gate first</strong>: new projects choose fully free commercial models with no restrictions first (Apache-2.0 / MIT). Non-commercial or research licences (FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1) are banned. The sample used LTX-2.5, which is free commercial below roughly US$10M annual revenue with conditions; that is recorded in the ledger. For a zero-restriction project, switch video to Wan 2.2 5B (Apache-2.0).</li>
+<li><strong>No invented numbers</strong>: on the RTX 5090 Laptop 24GB reference machine the GPU-only compute total was <strong>1,744.2 s (about 29.1 min)</strong>; the final measured <strong>−14.23 LUFS, TP −1.29 dBTP, LRA 6.40</strong>, QC 7/7, and ASR found all five narration lines.</li>
+</ul>
+<p><strong>Not for</strong>: people who want a one-click film without time or licence records, or who want a three-minute multi-character drama right away. Finish this 50 s film first.</p>
+<section class="studio-widget studio-progress" data-studio-progress data-lang="en" data-strings="{&quot;saved&quot;:&quot;Saved on this device (%t)&quot;,&quot;failed&quot;:&quot;Local storage is blocked; progress cannot be saved&quot;,&quot;count&quot;:&quot;%d / %t done&quot;,&quot;doing&quot;:&quot;%n in progress&quot;,&quot;resetConfirm&quot;:&quot;Reset the progress of all ten stations? This cannot be undone.&quot;,&quot;resetDone&quot;:&quot;Cleared&quot;,&quot;exported&quot;:&quot;JSON file exported&quot;,&quot;exportName&quot;:&quot;studio-progress&quot;}" aria-label="Progress dashboard">
+<div class="studio-progress-head">
+  <div><strong>My ten-station progress</strong><span class="studio-progress-count" data-progress-count>0 / 10</span></div>
+  <div class="studio-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-label="Stations completed"><span data-progress-bar></span></div>
+</div>
+<ol class="studio-progress-list">
+<li data-station="00" data-active="todo"><span><a href="../../en/studio/brief/">00 Brief</a><span class="studio-min">15 min</span></span><div class="studio-tri" role="group" aria-label="00 Brief status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="01" data-active="todo"><span><a href="../../en/studio/story/">01 Story</a><span class="studio-min">12 min</span></span><div class="studio-tri" role="group" aria-label="01 Story status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="02" data-active="todo"><span><a href="../../en/studio/script/">02 Script</a><span class="studio-min">8 min</span></span><div class="studio-tri" role="group" aria-label="02 Script status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="03" data-active="todo"><span><a href="../../en/studio/storyboard/">03 Storyboard</a><span class="studio-min">15 min</span></span><div class="studio-tri" role="group" aria-label="03 Storyboard status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="04" data-active="todo"><span><a href="../../en/studio/keyframes/">04 Keyframes</a><span class="studio-min">40 min</span></span><div class="studio-tri" role="group" aria-label="04 Keyframes status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="05" data-active="todo"><span><a href="../../en/studio/voice/">05 Voice</a><span class="studio-min">20 min</span></span><div class="studio-tri" role="group" aria-label="05 Voice status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="06" data-active="todo"><span><a href="../../en/studio/video/">06 Video</a><span class="studio-min">60–150 min</span></span><div class="studio-tri" role="group" aria-label="06 Video status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="07" data-active="todo"><span><a href="../../en/studio/edit/">07 Edit</a><span class="studio-min">60 min</span></span><div class="studio-tri" role="group" aria-label="07 Edit status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="08" data-active="todo"><span><a href="../../en/studio/finish/">08 Finish</a><span class="studio-min">25 min</span></span><div class="studio-tri" role="group" aria-label="08 Finish status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+<li data-station="09" data-active="todo"><span><a href="../../en/studio/deliver/">09 Deliver</a><span class="studio-min">15 min</span></span><div class="studio-tri" role="group" aria-label="09 Deliver status"><button type="button" data-state="todo" aria-pressed="true">To do</button><button type="button" data-state="doing" aria-pressed="false">Doing</button><button type="button" data-state="done" aria-pressed="false">Done</button></div></li>
+</ol>
+<div class="studio-progress-actions">
+  <button type="button" class="studio-btn" data-progress-export>⬇ Export JSON</button>
+  <button type="button" class="studio-btn studio-btn-ghost" data-progress-reset>Reset</button>
+  <span class="studio-saved" data-progress-saved role="status" aria-live="polite"></span>
+</div>
+<p class="studio-widget-note">Stored only in this browser (<code>tvcn.studio.progress.v1</code>); no login, no upload. A new device or cleared cache resets it — export the JSON any time.</p>
+<noscript><p class="studio-widget-note">The progress dashboard needs JavaScript to save; the stations still work without it.</p></noscript>
+</section>
+<h2 id="section-2">The ten stations</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">What you do</th><th scope="col">Tool / model (sample run)</th><th scope="col">Output</th><th scope="col">Reference measurement</th></tr>
+</thead>
+<tbody>
+<tr><td>00 <a href="../../en/studio/brief/">Brief</a></td><td>One-liner, three sheets, specs, licence gate</td><td>Human + template</td><td><code>00_brief/project-brief.md</code></td><td>30 min</td></tr>
+<tr><td>01 <a href="../../en/studio/story/">Story</a></td><td>Three acts, ten beats, five narration lines</td><td>Qwen2.5 optional; sample written by hand, no LLM call</td><td><code>01_story/story-beats.md</code></td><td>30 min</td></tr>
+<tr><td>02 <a href="../../en/studio/script/">Script</a></td><td>Three scenes, VO table, prompt drafts</td><td>Text templates</td><td><code>02_script/script.md</code></td><td>20 min</td></tr>
+<tr><td>03 <a href="../../en/studio/storyboard/">Storyboard</a></td><td>10 shots × 5 s, ten cut points, take quota</td><td><code>timeline.json</code> as the single source of truth</td><td><code>03_storyboard/shotlist.csv</code></td><td>20 min</td></tr>
+<tr><td>04 <a href="../../en/studio/keyframes/">Keyframes</a></td><td>5 boards + 10 first frames (S03/S04/S05/S10 regenerated as q2)</td><td>ComfyUI + Qwen-Image 2512 (Apache-2.0)</td><td>10 final frames in <code>04_keyframes/final/</code></td><td>19 tasks, 157.8 s, peak 23,678 MiB</td></tr>
+<tr><td>05 <a href="../../en/studio/voice/">Voice</a></td><td>5 narration lines, 50 s score, dynamic ambience, 10 effects</td><td>Qwen3-TTS 0.6B CustomVoice (CPU) + ACE-Step 1.5 turbo + numpy/scipy + faster-whisper</td><td>Stems in <code>05_audio/</code></td><td>TTS 15 takes 245.9 s; BGM 2 takes 20.3 s</td></tr>
+<tr><td>06 <a href="../../en/studio/video/">Video</a></td><td>2–3 takes per shot, pick by inspected frames</td><td>ComfyUI + LTX-2.5 (limited free commercial); Wan 2.2 5B fallback; H3 local comparison only</td><td><code>06_takes/good/S01–S10.mp4</code></td><td>25 takes, 1,566.1 s, peak 23,936 MiB</td></tr>
+<tr><td>07 <a href="../../en/studio/edit/">Edit</a></td><td>Hard-cut 10 good shots into a 50 s rough cut</td><td>Node + FFmpeg <code>render-cut.mjs</code></td><td><code>07_edit/edit_v1.mp4</code></td><td>14.4 s</td></tr>
+<tr><td>08 <a href="../../en/studio/finish/">Finish</a></td><td>5 subtitles, two-pass loudnorm, grade, titles, 7 QC checks</td><td>FFmpeg + LXGW WenKai (OFL 1.1)</td><td><code>final.mp4</code>, <code>final.srt</code>, <code>qc.md</code></td><td>mix 0.45 s + final encode 22.09 s</td></tr>
+<tr><td>09 <a href="../../en/studio/deliver/">Deliver</a></td><td>Six deliverables, SHA-256 manifest, licence ledger</td><td>PowerShell / sha256sum</td><td><code>09_delivery/ferry-lamp-delivery-20261227.zip</code></td><td>75,133,118 B</td></tr>
+</tbody>
+</table></div>
+<figure class="studio-figure" data-studio-figure="studio-map">
+<img src="../../assets/studio/diagrams/studio-map-en.svg" alt="Studio ten-station route map: 00 brief, 01 story, 02 script, 03 storyboard, 04 keyframes, 05 voice, 06 video generation, 07 edit, 08 finish and 09 delivery, all following The Ferry Lamp" width="960" height="480" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Ten stations, one line: from three sheets to a 50 s landscape film and a delivery pack <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-3">Worked example: The Ferry Lamp</h2>
+<ul>
+<li><strong>Logline</strong>: the night before a new bridge opens, ferryman Lao Zhou lights the ferry lamp one last time; in a storm he waits for Ahai, the young man who has come to take the lamp, and hands it over to him.</li>
+<li><strong>Specs</strong>: 16:9 landscape, 1920×1080, 24 fps, 50.000 s, 10 shots × 5 s, five narration lines, no dialogue.</li>
+<li><strong>Three acts</strong>: Keep (0–20 s, S01–S04) → Light (20–40 s, S05–S08) → Handover (40–50 s, S09–S10).</li>
+<li><strong>Characters</strong>: Lao Zhou (about 60, lean and weathered, short grey hair, no glasses, no beard, dark navy coarse-cloth jacket, grey towel around his neck); Ahai (about 22, short black hair, dark olive rain cape with hood down, dark grey cloth clothes, wet trouser cuffs).</li>
+</ul>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Output</th><th scope="col">Key effort</th></tr>
+</thead>
+<tbody>
+<tr><td>00 Brief</td><td>Three sheets, specs, licence gate</td><td>About 30 min</td></tr>
+<tr><td>01 Story</td><td>Three acts, ten beats, five VO lines</td><td>About 30 min (no LLM call)</td></tr>
+<tr><td>02 Script</td><td>Three scenes (dusk ferry, storm night, dawn)</td><td>About 20 min</td></tr>
+<tr><td>03 Storyboard</td><td>10-row shotlist; 24 first-round takes + 1 S03 rerun</td><td>About 20 min</td></tr>
+<tr><td>04 Keyframes</td><td>19 Qwen-Image 2512 tasks (5 boards + 10 first frames + 4 reruns)</td><td>157.8 s run, 21,993.8 s queue, peak 23,678 MiB</td></tr>
+<tr><td>05 Voice</td><td>Qwen3-TTS 15 takes + ACE-Step 2 takes + 10 effects + dynamic ambience</td><td>TTS 245.9 s + BGM 20.3 s + ASR 27.3 s</td></tr>
+<tr><td>06 Video</td><td>LTX-2.5 25 takes (24 + 1 S03 rerun)</td><td>1,566.1 s run, 21,893.1 s queue, peak 23,936 MiB</td></tr>
+<tr><td>07 Edit</td><td>50.000 s rough cut, ten hard cuts</td><td>14.4 s</td></tr>
+<tr><td>08 Finish</td><td>final.mp4, final.srt, qc.md, cover and poster</td><td>mix 0.45 s + encode 22.09 s + QC 2.01 s</td></tr>
+<tr><td>09 Deliver</td><td>75,133,118 B zip + SHA-256 + licence ledger</td><td>About 20 min</td></tr>
+</tbody>
+</table></div>
+<p><strong>Final measurements</strong>: <code>final.mp4</code> is 72,282,965 B, H.264 High L4.2 at 11,365 kbps, AAC 48 kHz stereo 194 kbps, measured <strong>−14.23 LUFS / TP −1.29 dBTP / LRA 6.40</strong>, QC <strong>7/7</strong>. Full logs, commands and downloads are on the <a href="../../en/studio/run/">reference run page</a>.</p>
+<figure class="studio-figure"><img src="../../assets/studio/sample/evidence/08-final-poster.jpg" alt="The Ferry Lamp poster frame at 32.4 s: a stormy night ferry lit by a warm brass lamp, Lao Zhou's back at the pier, a small boat heading toward the light" width="1280" height="720" loading="lazy" decoding="async"><figcaption>The Ferry Lamp, frame at 32.4 s (AI-generated, reference-machine main sample). <span class="media-credit">AI-generated</span></figcaption></figure>
+<h2 id="section-4">Three rules before you start</h2>
+<ol>
+<li><strong>Pick a tier first</strong>: 24GB VRAM is tier A; 12–16GB is tier B (Qwen-Image 2512 at lower resolution or quantised, Wan 2.2 5B for video); no discrete GPU is tier C with cloud for visuals. See <a href="../../en/studio/choose/">Choose your stack</a> and <a href="../../en/studio/stack/hardware/">Hardware</a>.</li>
+<li><strong>Base tools before big models</strong>: driver → FFmpeg → ComfyUI → image model → video model → voice and ASR → scripts. Use Qwen-Image 2512 for image; LTX-2.5 for this film or Wan 2.2 5B for zero restrictions. See <a href="../../en/studio/stack/install/">Install</a>.</li>
+<li><strong>Check licences before download</strong>: unrestricted free commercial (Apache-2.0 / MIT / CC0) first, limited terms recorded, non-commercial banned. See <a href="../../en/studio/stack/models/">Models</a> and <a href="../../en/studio/stack/licenses/">Licences</a>.</li>
+</ol>
+<h2 id="section-5">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>I can find the inputs, outputs and next step for each of the ten stations</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>I have chosen tier A/B/C and my VRAM and disk match it</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The sample specs are clear: 50 s, 1920×1080, 24 fps, 10 shots, five VO lines</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every model passes the licence gate; no non-commercial or research weights are in the pipeline</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The <a href="../../en/studio/run/">reference run page</a> shows the film, QC numbers and sample kit</span></label></li>
+</ul>
+<h2 id="section-6">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>I do not know which page to open</td><td>Jumping straight to station 04 or 06</td><td>Read <a href="../../en/studio/project/">the sample project</a> and <a href="../../en/studio/brief/">Brief</a></td><td>Walk 00→09 in order</td></tr>
+<tr><td>A downloaded model turns out to be unusable commercially</td><td>Looking at quality and not the model card</td><td>Check <a href="../../en/studio/stack/licenses/">Licences</a></td><td>Replace with an Apache-2.0 or in-limit model</td></tr>
+<tr><td>VRAM runs out on a 24GB card</td><td>Image and video workflows resident at once</td><td>Close idle image workflows in ComfyUI</td><td>Budget from <code>nvidia-smi</code> MiB and leave 1–2GB headroom</td></tr>
+<tr><td>The film does not match the page</td><td>Old template or old pack still open</td><td>Use the new pack from <a href="../../en/studio/downloads/">Downloads</a></td><td>Clear browser cache and reopen the project</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-7">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference value</th></tr>
+</thead>
+<tbody>
+<tr><td>Money</td><td>0 CNY local-only; optional cloud top-up capped at 50 CNY</td></tr>
+<tr><td>Total GPU-only compute</td><td>1,744.2 s ≈ 29.1 min (keyframes 157.8 + BGM 20.3 + LTX 1,566.1)</td></tr>
+<tr><td>Shared GPU queue (separate)</td><td>731.4 min (keyframes 366.6 + LTX 364.9)</td></tr>
+<tr><td>Final film</td><td>50.000 s, 1920×1080, 24 fps, −14.23 LUFS</td></tr>
+<tr><td>First install + hands-on practice</td><td>1–2 h + 6–10 h to walk all stations</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Sources and next step</h2>
+<ul>
+<li>LTX-Video official project: https://github.com/Lightricks/LTX-Video</li>
+<li>Qwen-Image official repository: https://github.com/QwenLM/Qwen-Image</li>
+<li>ACE-Step official repository: https://github.com/ace-step/ACE-Step</li>
+<li>Qwen3-TTS official repository: https://github.com/QwenLM/Qwen3-TTS</li>
+</ul>
+<p>Next: read <a href="../../en/studio/project/">the sample project</a> for the big picture, then start at <a href="../../en/studio/brief/">00 Brief</a>.</p>
+</article>
+
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/index.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Studio%3A%20the%20local%20AI%20filmmaking%20workflow%20hub%20(50%20s%20landscape%20main%20sample%2C%20The%20Ferry%20Lamp)" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

@@ -293,4 +293,144 @@
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>A short drama is not one file; it is a pile of shots, references, versions and licences. Without naming rules and backups, by day three you will be opening twenty files called &apos;final&apos;.</summary>
   </entry>
+  <entry>
+    <title>Studio: the local AI filmmaking workflow hub (50 s landscape main sample, The Ferry Lamp)</title>
+    <id>https://ai.tvcn.org/en/studio/</id>
+    <link href="https://ai.tvcn.org/en/studio/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio is the third AI Video track: one fixed project (The Ferry Lamp), ten stations and a local-first workflow. Pick a system and VRAM tier, install ComfyUI, build landscape keyframes with Qwen-Image 2512, shoot shots with LTX-2.5, add voice, score and effects, finish in FFmpeg and keep a licence ledger. Includes the 2026-12-27 ten-station reference-machine run, the 50 s landscape main sample The Ferry Lamp and a downloadable sample kit.</summary>
+  </entry>
+  <entry>
+    <title>The Ferry Lamp: the 50-second landscape main sample project</title>
+    <id>https://ai.tvcn.org/en/studio/project/</id>
+    <link href="https://ai.tvcn.org/en/studio/project/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio&apos;s main sample The Ferry Lamp: 50 s landscape 16:9, 1920×1080, 24 fps, 10 shots × 5 s, five narration lines and no dialogue; two leads (Lao Zhou, Ahai), one ferry dock, one brass storm lamp. Contains the three-act ten-beat story, ten-shot table, five narration lines, 00–10 folder tree and completion gates that all ten stations reuse.</summary>
+  </entry>
+  <entry>
+    <title>System and hardware selector: your local AI stack in five steps</title>
+    <id>https://ai.tvcn.org/en/studio/choose/</id>
+    <link href="https://ai.tvcn.org/en/studio/choose/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, Wan 2.2 5B as the unrestricted video option or LTX-2.5 as used in The Ferry Lamp under its limited terms, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 and faster-whisper. Includes licence order, tier rules, read-only checks and a private in-browser calculation with no login and no upload.</summary>
+  </entry>
+  <entry>
+    <title>Local hardware and systems: three tiers, three operating systems, one read-only check</title>
+    <id>https://ai.tvcn.org/en/studio/stack/hardware/</id>
+    <link href="https://ai.tvcn.org/en/studio/stack/hardware/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.</summary>
+  </entry>
+  <entry>
+    <title>Install and integration: eight checkpoints from bare machine to local AI studio</title>
+    <id>https://ai.tvcn.org/en/studio/stack/install/</id>
+    <link href="https://ai.tvcn.org/en/studio/stack/install/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.</summary>
+  </entry>
+  <entry>
+    <title>Local models and licences: pass the free-commercial gate first, then pick quality</title>
+    <id>https://ai.tvcn.org/en/studio/stack/models/</id>
+    <link href="https://ai.tvcn.org/en/studio/stack/models/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.</summary>
+  </entry>
+  <entry>
+    <title>Licensing and compliance: how to keep four ledgers for models, fonts, music and effects</title>
+    <id>https://ai.tvcn.org/en/studio/stack/licenses/</id>
+    <link href="https://ai.tvcn.org/en/studio/stack/licenses/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A practical licensing page for local AI filmmaking: pass the “unrestricted free commercial first” gate, then classify each item into four levels: unrestricted, capped, territory/attribution and non-commercial. Covers LTX-2.5&apos;s roughly US$10M revenue cap and no-direct-competition clause, MiniMax H3 kept local-only and absent from the film, and banned non-commercial or research licences such as FLUX.1 dev, FLUX.2 klein 9B and Qwen-Image 2.1. Includes The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.</summary>
+  </entry>
+  <entry>
+    <title>Local benchmarks: The Ferry Lamp 50-second landscape film end to end</title>
+    <id>https://ai.tvcn.org/en/studio/benchmarks/</id>
+    <link href="https://ai.tvcn.org/en/studio/benchmarks/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.</summary>
+  </entry>
+  <entry>
+    <title>Station 00 Brief: lock the brief, the hardware and the licence in 30 minutes</title>
+    <id>https://ai.tvcn.org/en/studio/brief/</id>
+    <link href="https://ai.tvcn.org/en/studio/brief/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware numbers; fill in license-ledger.csv before downloading models or recording voice. Finish these three documents before Station 01 Story and save half of the later rework.</summary>
+  </entry>
+  <entry>
+    <title>Station 01 Story: turn the brief into three acts, ten beats and five narration lines</title>
+    <id>https://ai.tvcn.org/en/studio/story/</id>
+    <link href="https://ai.tvcn.org/en/studio/story/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 1: build a 50-second story that actually holds: three acts, ten beats of 5 seconds each and five narration lines that push the plot. Includes the full The Ferry Lamp beat sheet, measured narration durations, copy-ready local LLM prompts for Qwen2.5 in Ollama (optional), and hard checks for timing and story logic. The sample story was written by hand; no LLM was called.</summary>
+  </entry>
+  <entry>
+    <title>Station 02 Script: turn ten beats into three shootable scenes, timecodes and subtitle cards</title>
+    <id>https://ai.tvcn.org/en/studio/script/</id>
+    <link href="https://ai.tvcn.org/en/studio/script/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 2: turn the beat sheet into a shootable script and narration table: three scenes (dusk ferry, storm night, dawn), five narration lines with measured in/out points, five subtitle cards and writing limits. Includes three copy-ready prompts, the full The Ferry Lamp script and an acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Station 03 Storyboard: a 10-row, 11-column shot list before any generation</title>
+    <id>https://ai.tvcn.org/en/studio/storyboard/</id>
+    <link href="https://ai.tvcn.org/en/studio/storyboard/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 3: turn the script into a 10-row, 11-column shotlist.csv and the single-source timeline.json: shot ID, start, end, duration, shot size, camera move, beat, keyframe, video take quota, key visual and narration. Includes column rules, splitting rules, a copy-ready checklist prompt, the full The Ferry Lamp shot list with 24 first-round takes plus one S03 rerun, and a ready-to-use CSV template.</summary>
+  </entry>
+  <entry>
+    <title>Station 04 Keyframes: lock boards first, then render ten landscape first frames</title>
+    <id>https://ai.tvcn.org/en/studio/keyframes/</id>
+    <link href="https://ai.tvcn.org/en/studio/keyframes/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 4: use the Qwen-Image 2512 ComfyUI workflow (Apache-2.0, 1280×720 landscape) to generate five reference boards (Lao Zhou ×2, Ahai, dusk dock, storm dock) and ten first frames; four shots (S03/S04/S05/S10) get a second q2 pass. Includes exact prompts, negatives, seeds, selection reasons, the 19-task reference-machine measurements and an acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Station 05 Voice and sound: narration, score, ambience and effects on four separate stems</title>
+    <id>https://ai.tvcn.org/en/studio/voice/</id>
+    <link href="https://ai.tvcn.org/en/studio/voice/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.</summary>
+  </entry>
+  <entry>
+    <title>Station 06 Shot generation: pass the licence gate first, then pick the best takes</title>
+    <id>https://ai.tvcn.org/en/studio/video/</id>
+    <link href="https://ai.tvcn.org/en/studio/video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.</summary>
+  </entry>
+  <entry>
+    <title>Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script</title>
+    <id>https://ai.tvcn.org/en/studio/edit/</id>
+    <link href="https://ai.tvcn.org/en/studio/edit/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 7: a command-line editing route. The single timeline source of truth, timeline.json, fixes ten 5-second shots and cut points 0/5/…/50. render-cut.mjs scales each good shot to fill 1920×1080, normalises to 24 fps, strips audio and hard-cuts a 50.000-second edit_v1.mp4, with a log. DaVinci Resolve / Kdenlive are optional for viewing only.</summary>
+  </entry>
+  <entry>
+    <title>Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md</title>
+    <id>https://ai.tvcn.org/en/studio/finish/</id>
+    <link href="https://ai.tvcn.org/en/studio/finish/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Station 09 Delivery and archive: six deliverables, a SHA-256 manifest and the licence ledger</title>
+    <id>https://ai.tvcn.org/en/studio/deliver/</id>
+    <link href="https://ai.tvcn.org/en/studio/deliver/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The last Studio station: pack The Ferry Lamp into a deliverable package that can be checked, reproduced and cleared for commercial use. Use the 00–09 folder structure; the six core deliverables are final.mp4, final.srt, cover.png, poster, timeline.json and the QC report. Every file gets bytes and SHA-256 hashes in manifest.json and SHA256SUMS.txt; licence-ledger.csv registers every model, font, score and effect. Measured zip sizes, verification commands and an acceptance checklist.</summary>
+  </entry>
+  <entry>
+    <title>Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09</title>
+    <id>https://ai.tvcn.org/en/studio/run/</id>
+    <link href="https://ai.tvcn.org/en/studio/run/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.</summary>
+  </entry>
+  <entry>
+    <title>Downloads: templates, scripts, workflows, benchmark data and The Ferry Lamp sample kit</title>
+    <id>https://ai.tvcn.org/en/studio/downloads/</id>
+    <link href="https://ai.tvcn.org/en/studio/downloads/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Studio downloads: local-ai-film-pack.zip (v2.2.0) holds 24 templates (12 per language), 2 read-only self-check scripts, 4 Node production scripts (run-comfy-workflow, render-cut, mix-audio, qc-report), 4 ComfyUI API workflows plus models.json, the 50-second The Ferry Lamp timeline.json, V2 end-to-end measurements and 38 original SVG diagrams. Includes ferry-lamp-sample-kit.zip (77 files / 30.16 MiB: 480p preview, 3 selected 5 s takes, 10 final first frames, 5 boards, audio stems and real logs). All templates, workflows, diagrams and benchmarks now use The Ferry Lamp ten-shot V2 spec; the old portrait example has been removed.</summary>
+  </entry>
 </feed>

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md · TVCN AI Video</title>
+<meta name="description" content="Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/finish/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md · TVCN AI Video">
+<meta property="og:description" content="Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/finish/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md","description":"Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/finish/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/finish/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../studio/finish/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../en/studio/">Hub</a><a href="../../../en/studio/project/">Project</a><a href="../../../en/studio/choose/">Chooser</a><a href="../../../en/studio/benchmarks/">Benchmarks</a><a href="../../../en/studio/run/">Run log</a><a href="../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">STATION 08 · SUBTITLES / MIX / EXPORT</p>
+  <h1>Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md</h1>
+  <p class="article-deck">Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>final.mp4 (1920×1080, 24 fps, 50 s, −14 LUFS), final.srt (five subtitles), qc.md and qc.json</b></div><div class="v5-ai-task-item"><span>time</span><b>About 25 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: copy FFmpeg/Node commands and read QC numbers</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone publishing without loudness correction or QC</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware：A/B/C all work; CPU can run whisper small and the export</span><span>Licence: check each item</span><span>~12 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC signs off</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable subtitle template (final.srt)</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC signs off</h2>
+<p>Station 08 turns the rough cut into a finished film in one pass: <strong>mix → two-pass loudnorm → grade + title + five subtitles → encode → poster frame → 7 QC checks</strong>. Every input comes from <code>timeline.json</code>; do not retype numbers by hand.</p>
+<ul>
+<li><strong>Five subtitles = five narration lines</strong>: in point matches VO; out point = VO out + 0.12 s. Use the open font <strong>LXGW WenKai Medium (OFL 1.1)</strong>, not a commercial system font.</li>
+<li><strong>Two-pass loudnorm</strong>: pass 1 measures input; pass 2 normalises from those measurements. If LRA exceeds target, fall back to dynamic; QC uses the final measured file.</li>
+<li><strong>qc-report.mjs</strong> checks 7 hard gates: resolution, frame rate, duration, video codec/bitrate, audio parameters, loudness/true peak, subtitle count and timecodes. Any failure blocks delivery.</li>
+</ul>
+<p><strong>Not for</strong>: skipping loudness correction, ignoring QC numbers, or asking the image model to “write subtitles” in the picture.</p>
+<h2 id="section-2">Inputs and pre-flight</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
+</thead>
+<tbody>
+<tr><td><code>07_edit/edit_v1.mp4</code></td><td><a href="../../../en/studio/edit/">Station 07</a></td><td>No picture to finish</td></tr>
+<tr><td><code>timeline.json</code></td><td>Project root</td><td>Sound, subtitles and QC have no source</td></tr>
+<tr><td><code>05_audio/</code> (5 VO + BGM + AMB + 10 SFX)</td><td><a href="../../../en/studio/voice/">Station 05</a></td><td>Missing stems and wrong loudness</td></tr>
+<tr><td><code>final.srt</code> five cards</td><td>Generated from <code>timeline.json</code></td><td>QC check 7 fails</td></tr>
+<tr><td>Font and disk</td><td>LXGW WenKai Medium; ≥5GB free</td><td>Blank Chinese glyphs or disk full</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Local route (main path)</h2>
+<ol>
+<li><strong>Write <code>final.srt</code></strong> from <code>timeline.json</code>: 0.600→4.227, 5.800→9.337, 15.500→19.505, 30.600→33.888, 45.400→48.820 seconds; UTF-8 without BOM.</li>
+<li><strong>Mix five stem types</strong>: <code>mix-audio.mjs</code> reads <code>voice</code>, <code>sfx</code> and <code>beds</code>, mixes to a 50-second 48kHz stereo <code>mix.wav</code>: VO, ten effects, BGM +3.0 dB (fade in 1.5 s / out 2.0 s) and ambience −8.0 dB (fade in 0.6 s).</li>
+<li><strong>Loudnorm twice</strong>: pass 1 measured −18.12 LUFS and TP +0.01 dBTP; pass 2 output −14.11 LUFS / TP −1.50 dBTP / LRA 6.20 (dynamic).</li>
+<li><strong>Final picture</strong>: cool-cyan shadows and warm-yellow highlights (eq contrast 1.07, saturation 1.06), unsharp 5:5:0.35, light grain <code>noise alls=5</code>, vignette PI/6; title “渡 口 的 灯 / THE FERRY LAMP” 0.8–4.0 s; five bottom subtitles at y=h-118; fade in and out.</li>
+<li><strong>Encode</strong>: H.264 High L4.2, 1920×1080, 24fps, 10–14 Mbps (measured 11,365 kbps), yuv420p; AAC 48kHz stereo 192k (measured 194 kbps); <code>final.mp4</code> 50.000 s.</li>
+<li><strong>Poster + QC + ASR check</strong>: extract the 32.4 s frame for poster and cover; run <code>qc-report.mjs</code>; transcribe the final film with faster-whisper to confirm all five lines.</li>
+</ol>
+<p><strong>Run it</strong></p>
+<pre class="v5-code"><code class="language-powershell">node scripts/mix-audio.mjs --timeline timeline.json --audio 05_audio --out 08_finish/mix.wav
+
+node scripts/qc-report.mjs `
+  --file 08_finish/final.mp4 `
+  --timeline timeline.json `
+  --srt 08_finish/final.srt `
+  --out 08_finish/qc.md</code></pre>
+<h2 id="section-4">Copyable subtitle template (<code>final.srt</code>)</h2>
+<pre class="v5-code"><code class="language-text">1
+00:00:00,600 --&gt; 00:00:04,227
+明天大桥通车，这个渡口就要撤了。
+
+2
+00:00:05,800 --&gt; 00:00:09,337
+三十年，我每晚都在这儿点一盏灯。
+
+3
+00:00:15,500 --&gt; 00:00:19,505
+可今晚最后一条船，还没回来。
+
+4
+00:00:30,600 --&gt; 00:00:33,888
+只要灯还亮着，就有人能找到岸。
+
+5
+00:00:45,400 --&gt; 00:00:48,820
+桥通了，这盏灯得有人接着点。</code></pre>
+<figure class="studio-figure" data-studio-figure="station-finish">
+<img src="../../../assets/studio/diagrams/station-finish-en.svg" alt="Station 8 export flow: rough cut plus multi-stem mix through two-pass loudnorm, grade, title and five subtitles, encode to 1920x1080 24fps H.264, seven QC checks, qc.md and poster frame" width="960" height="460" loading="lazy" decoding="async">
+<figcaption>Figure 1 · One pipeline: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC checks 7 items <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Measured / recorded</th></tr>
+</thead>
+<tbody>
+<tr><td>Final specs</td><td>50.000 s, 1920×1080, 24.00 fps, 1200 frames, H.264 High L4.2, 11,365 kbps, yuv420p</td></tr>
+<tr><td>Audio</td><td>AAC 48 kHz stereo, 194 kbps, 50.000 s</td></tr>
+<tr><td>Loudness (final)</td><td><strong>−14.23 LUFS, TP −1.29 dBTP, LRA 6.40</strong> (QC limits −14±1 LUFS, TP ≤ −1 dBTP)</td></tr>
+<tr><td>loudnorm record</td><td>pass1 input −18.12 LUFS / TP +0.01 dBTP; pass2 output −14.11 LUFS / TP −1.50 dBTP / LRA 6.20 (dynamic)</td></tr>
+<tr><td>Subtitles</td><td><code>final.srt</code> 394 bytes, 5 cards, matching VO in/out (±0.11 s)</td></tr>
+<tr><td>Font</td><td>LXGW WenKai Medium v1.530 (SIL OFL 1.1)</td></tr>
+<tr><td>Poster</td><td>frame 32.4 s (S07 storm, lamp blazing, boat turning); <code>final-poster.jpg</code> 193,659 B, <code>final-poster-web.jpg</code> 1280×720, <code>cover.png</code> 1920×1080</td></tr>
+<tr><td>QC</td><td><strong>7 / 7 pass</strong></td></tr>
+<tr><td>Timings</td><td>mix 0.45 s; loudnorm 0.93 + 0.90 s; final encode 22.09 s; poster ffprobe 0.57 s; QC 2.01 s</td></tr>
+<tr><td>ASR check</td><td>faster-whisper small: load 43.72 s, transcribe 3.41 s, language zh 1.0; all five VO lines present</td></tr>
+</tbody>
+</table></div>
+<p><strong>Fixes and known issues</strong>: FFmpeg <code>drawtext</code> rendered blank Chinese with <code>textfile=</code> on this machine; switching to inline <code>text=</code> and LXGW WenKai fixed it. Colloquial homophones in ASR (“找到岸” heard as “找到暗”, “桥通了” as “瞧通了”) are reported, not edited into the subtitles. The film has no human viewing test; QC is script checks plus frame inspection.</p>
+<figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/08-final-poster.jpg" alt="The Ferry Lamp poster frame at 32.4 seconds: stormy night ferry lit by a warm brass lamp, a small boat heading toward the light" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Frame at 32.4 s from the final film (downscaled from 1920×1080; grade and grain already applied). <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>final.mp4</code> is 50.000 s ±1 s, 1920×1080, 24 fps CFR, H.264 High, 10–14 Mbps, AAC 192k/48k stereo</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Five subtitle cards, text identical to the five VO lines, timing error ≤ 0.11 s</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Measured −14±1 LUFS, true peak ≤ −1 dBTP</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Title and five subtitles legible; no blank glyphs or overflow</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Inspect 12 frames: no black frames, broken faces or extra hands; S03 has no people</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>qc.md</code> / <code>qc.json</code>: 7/7 pass, numbers match the final file</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>ASR finds all five lines (homophones acceptable; missing words not)</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Font, music, effects and model licences logged; bytes and SHA-256 written to <code>manifest.json</code></span></label></li>
+</ul>
+<h2 id="section-7">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Loudness misses −14 LUFS or TP exceeds −1 dBTP</td><td>Only one loudnorm pass or forced linear</td><td>Run two passes and read pass1 measurements</td><td>If LRA exceeds target use dynamic, re-measure and report</td></tr>
+<tr><td>Chinese subtitles or title blank</td><td><code>textfile=</code> or wrong font path in FFmpeg</td><td>Use inline <code>text=</code> and point to the font file</td><td>Use LXGW WenKai Medium (OFL 1.1) everywhere</td></tr>
+<tr><td>Bitrate drops to 5 Mbps or spikes to 20</td><td>CRF or uncapped VBR</td><td>Set a 10–14 Mbps target range</td><td>Re-encode and trust <code>qc.json</code></td></tr>
+<tr><td>Subtitle vanishes early or late</td><td>Used planned duration instead of measured TTS</td><td>Use <code>timeline.json</code> subtitles</td><td>Regenerate <code>final.srt</code> and rerun QC check 7</td></tr>
+<tr><td>Frames show black or broken faces</td><td>Rough cut not inspected closely</td><td>Replace the take at Stations 07/06</td><td>Rerun the finish script; never patch the final file</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
+</thead>
+<tbody>
+<tr><td>Mix</td><td>0.45 s</td></tr>
+<tr><td>Two loudnorm passes</td><td>0.93 + 0.90 s</td></tr>
+<tr><td>Final encode</td><td>22.09 s</td></tr>
+<tr><td>Poster + QC</td><td>0.57 + 2.01 s</td></tr>
+<tr><td>ASR check (CPU)</td><td>load 43.72 s + transcribe 3.41 s</td></tr>
+<tr><td>Money</td><td>0 CNY</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">Sources and next step</h2>
+<ul>
+<li>FFmpeg loudnorm filter documentation: https://ffmpeg.org/ffmpeg-filters.html#loudnorm</li>
+<li>FFmpeg downloads and docs: https://ffmpeg.org/</li>
+<li>faster-whisper repository: https://github.com/SYSTRAN/faster-whisper</li>
+</ul>
+<p>Next: <a href="../../../en/studio/deliver/">Station 09 Delivery and archive</a> — pack the six deliverables, SHA-256 manifest and licence ledger.</p>
+</article>
+<nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/edit/"><small>← Previous · Station 07</small>Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script →</a><a class="is-next" href="../../../en/studio/deliver/"><small>Next · Station 09 →</small>Station 09 Delivery and archive: six deliverables, a SHA-256 manifest and the licence ledger →</a></nav>
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/finish.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Station%2008%20Subtitles%2C%20mix%20and%20export%3A%20one%20pipeline%20to%20final.mp4%2C%20final.srt%20and%20qc.md" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

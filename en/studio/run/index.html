@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09 · TVCN AI Video</title>
+<meta name="description" content="On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/run/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09 · TVCN AI Video">
+<meta property="og:description" content="On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/run/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09","description":"On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/run/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/run/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-run">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../studio/run/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../en/studio/">Hub</a><a href="../../../en/studio/project/">Project</a><a href="../../../en/studio/choose/">Chooser</a><a href="../../../en/studio/benchmarks/">Benchmarks</a><a href="../../../en/studio/run/" aria-current="page">Run log</a><a href="../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">Studio · reference-machine main sample</p>
+  <h1>Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09</h1>
+  <p class="article-deck">On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Deliverable</span><b>50 s 1920×1080 landscape film, final.srt, qc.md, ten-station run log and landscape sample kit</b></div><div class="v5-ai-task-item"><span>Time</span><b>about one working day on the reference machine (including shared-GPU queue wait)</b></div><div class="v5-ai-task-item"><span>Cost</span><b>zero local spend; electricity and hardware owned</b></div><div class="v5-ai-task-item"><span>Difficulty</span><b>follow the ten stations; copy commands and read tables</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>anyone expecting one-click output, native 1080p generation, or a universal quality promise</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware：A (24 GB)</span><span>Licence: check each item</span><span>~15 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Bottom line: 50 s landscape, a three-act story, ten stations re-run</a></li><li><a href="#section-2">Ten-station run log</a></li><li><a href="#section-3">Key numbers (all from local logs)</a></li><li><a href="#section-4">Known limits (stated plainly)</a></li><li><a href="#section-5">Sources</a></li><li><a href="#section-6">How to use this log</a></li><li><a href="#section-7">Reproduction and boundaries</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">Bottom line: 50 s landscape, a three-act story, ten stations re-run</h2>
+<p>This is the <strong>2026-12-27 V2 reference-machine main-sample run log</strong>: the fixed project The Ferry Lamp (50.000 s, 1920×1080, 24 fps, 10 shots × 5 s, 5 Chinese narration lines, no dialogue) was run end to end on an RTX 5090 Laptop 24 GB · Windows 11 · ComfyUI 0.50.0 · FFmpeg 9.0.1 machine from 00 to 09. Every time, VRAM reading, loudness value and master spec comes from raw local logs; the film, subtitles, keyframes, stems, logs and sample kit can be downloaded here.</p>
+<ul>
+<li><strong>AI-generated reference sample, not a universal quality promise.</strong> Changing GPU, model version or seed changes the result; rejected takes and failure notes are kept.</li>
+<li><strong>Story and pacing</strong>: a landscape three-act film — Keep (0–20 s) → Lamp (20–40 s) → Handover (40–50 s) — with 10 shots × 5 s and all 5 narration lines moving the plot; no dialogue.</li>
+<li><strong>Pipeline:</strong> Qwen-Image 2512 made 5 reference boards + 10 1280×720 shot first frames (15 first-round + 4 q2 retries) → LTX-2.5 (1280×704 native, 24 fps, 121 frames) made 2–3 takes per shot, 24 in total, plus 1 no-person S03 re-roll (25 total) → render-cut hard-cuts ten shots → mix-audio mixes five sound groups (narration, music, adaptive ambience, ten effects) → two-pass loudnorm → cool-teal/warm-amber grade + unsharp + light grain + vignette + opening title + 5 Chinese subtitles → 7 QC checks.</li>
+<li><strong>Licences:</strong> main video model LTX-2.5 (capped free commercial licence: entity annual revenue below about US$10M, check current official terms); Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 are Apache-2.0, faster-whisper is MIT. Title and subtitles use open-source <strong>LXGW WenKai Medium (SIL OFL 1.1)</strong> instead of proprietary system fonts; ambience and ten effects are procedural Python synthesis. <strong>MiniMax H3 was a local technical comparison only, neither in the film nor published; SeedVR2 was not integrated or used.</strong></li>
+<li><strong>Zero-restriction alternative:</strong> a new project that needs fully free commercial use with no limits should switch video to Wan 2.2 5B (Apache-2.0); it was not used in this film and is recorded only as a fallback.</li>
+</ul>
+<figure class="studio-figure" data-studio-figure="shot-map">
+<img src="../../../assets/studio/diagrams/shot-map-en.svg" alt="The Ferry Lamp ten-shot timeline and emotion curve: from 0 to 50 s, opening, routine, wind, obstacle, discovery, decision, turn, landing, handover, afterglow; five narration cues at 0.6, 5.8, 15.5, 30.6 and 45.4 s" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Ten-shot timeline, emotion curve and five narration positions <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h3>Main sample spec sheet</h3>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Aspect</th><th scope="col">The Ferry Lamp</th></tr>
+</thead>
+<tbody>
+<tr><td>Frame and length</td><td><strong>16:9 landscape 1920×1080 / 24 fps / 50.000 s / 1200 frames</strong></td></tr>
+<tr><td>Story</td><td><strong>Three acts, ten beats: closing ferry → last boat in the storm → relighting the dock lamp → passing the lamp to the next generation</strong>; 5 lines drive the plot</td></tr>
+<tr><td>Keyframes</td><td><strong>Landscape 1280×720, 5 boards + 10 final first frames; 15 first pass + 4 q2 retries = 19 jobs</strong></td></tr>
+<tr><td>Video</td><td><strong>10 shots: hero shots S01/S06/S07/S10 get 3 takes, the rest 2 = 24, plus 1 no-person S03 re-roll = 25; 1280×704 native at 24 fps</strong></td></tr>
+<tr><td>Sound</td><td><strong>5 VO lines (15 takes → 5) + 50 s custom BGM (2 → 1) + 50 s adaptive weather bed (dusk → wind → storm → easing → dawn) + 10 action effects</strong></td></tr>
+<tr><td>Finish</td><td><strong>cool-teal shadows + warm-amber highlights, unsharp, light grain, vignette, opening Chinese/English title (0.8–4.0 s), 5 Chinese subtitles, open font</strong></td></tr>
+<tr><td>Master spec</td><td><strong>H.264 High 11,365 kbps · AAC 194k · 72,282,965 B · −14.23 LUFS / TP −1.29 dBTP / LRA 6.40</strong></td></tr>
+</tbody>
+</table></div>
+<h2 id="section-2">Ten-station run log</h2>
+<section class="studio-widget studio-run-page" data-studio-run aria-label="Reference-machine run log">
+<div class="studio-run-hero">
+  <div class="studio-run-video">
+    <video controls preload="metadata" playsinline poster="../../../assets/studio/sample/final-poster.jpg"><source src="../../../assets/studio/sample/final.mp4" type="video/mp4">Your browser cannot play HTML5 video; download the film below.</video>
+    <p class="studio-run-disclaimer">Reference-machine main sample · AI-generated visuals, narration, music and synthesised effects · not live footage, not human voice acting, not a human blind review, not a commercial delivery.</p>
+  </div>
+  <div class="studio-run-summary">
+    <div class="studio-run-stats"><div class="studio-run-stat"><b>50.000 s</b><span>1920×1080 / 24fps · 10 shots · 5 VO lines</span></div><div class="studio-run-stat"><b>7 / 7</b><span>QC checks passed · -14.1 LUFS / -1.5 dBTP</span></div><div class="studio-run-stat"><b>~29.1 min</b><span>GPU inference total (keyframes+BGM+LTX; queue 731.4 min excluded)</span></div><div class="studio-run-stat"><b>23,936 MiB</b><span>Peak VRAM (whole-card sampling)</span></div><div class="studio-run-stat"><b>25 → 10</b><span>LTX-2.5 takes → selected shots (3 for hero shots, 2 otherwise)</span></div><div class="studio-run-stat"><b>106.25 MB</b><span>Site sample assets + kit (film 68.93 MB)</span></div></div>
+    <div class="studio-run-actions"><a class="studio-btn studio-btn-primary" href="../../../assets/studio/sample/final.mp4" download>⬇ Download final MP4</a>
+    <a class="studio-btn" href="../../../assets/studio/sample/final.srt" download>Subtitles final.srt</a>
+    <a class="studio-btn" href="../../../assets/studio/sample/qc.md">QC report</a>
+    <a class="studio-btn" href="../../../assets/studio/downloads/ferry-lamp-sample-kit.zip" download>⬇ Download sample kit</a>
+    <a class="studio-btn studio-btn-ghost" href="../../../assets/studio/sample/run-2026-12-27.json">run.json</a></div>
+    <p class="studio-widget-note studio-run-kitsha">Sample kit <code>ferry-lamp-sample-kit.zip</code> · SHA-256 <code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></p>
+    <p class="studio-widget-note">All numbers come from raw logs on the reference machine on 2026-12-27 (10_logs/ and sample/logs/). Stations 01–03 were finalised directly in the production pass without calling Ollama, stated plainly. LTX-2.5 ran at 1280×704 native and was upscaled to 1920×1080 in finishing; SeedVR2 was not used. MiniMax H3 was a local technical comparison only, not in the film and not published.</p>
+  </div>
+</div>
+<ol class="studio-run-timeline">
+<li class="studio-run-step" id="step-00">
+  <div class="studio-run-step-head"><span class="studio-run-num">00</span><div class="studio-run-step-title"><h3>Brief · widened to 50 s landscape <span class="studio-run-badge">Done</span></h3><p>Upgrade the earlier portrait mood piece into a 50 s landscape three-act short with goal, obstacle, choice and handover, keeping free commercial use as a hard gate.</p></div><span class="studio-run-time">Pre-production; not timed separately</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>Diagnosis of the old sample, two user constraints (16:9 landscape, stronger story, higher overall quality) and the model order: free commercial use (capped licences allowed) → best quality → fewest limits.</dd></div><div><dt>Result</dt><dd>Final brief for The Ferry Lamp: 50 s, 1920×1080 landscape, 24 fps, 10 shots × 5 s, 5 narration lines, no dialogue. Three acts: Keep (0–20 s) → Lamp (20–40 s) → Handover (40–50 s). Acceptance: 1920×1080 / 24fps / 50±1 s / H.264 High 10–14 Mbps / AAC 192k / −14±1 LUFS / TP ≤ −1 dBTP / 5 subtitles.</dd></div><div><dt>Pitfall and fix</dt><dd>The old piece had mood but no dramatic drive. This version first settles who wants what, what blocks it and what is handed over, before generating anything. Title and subtitles use open-source LXGW WenKai (OFL 1.1) instead of proprietary system fonts.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Hardware</td><td>Ultra 9 275HX · 63.4 GB RAM · RTX 5090 Laptop 24,463 MiB · driver 621.47</td></tr><tr><td>Software</td><td>ComfyUI 0.50.0 · FFmpeg 9.0.1 · Node v26.8.1 · Windows 11</td></tr><tr><td>Specs</td><td>50.000 s · 1920×1080 · 24 fps · 10 shots · 5 VO lines · 5 subtitles</td></tr><tr><td>Licence gate</td><td>LTX-2.5 (free commercial under revenue cap) first; Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 are Apache-2.0; H3 not in film</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>cat 00_brief/project-brief.md
+cat timeline.json</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>Outputs：</b><code>00_brief/project-brief.md</code> <code>timeline.json</code> <code>10_logs/environment.json</code></p>
+</li>
+<li class="studio-run-step" id="step-01">
+  <div class="studio-run-step-head"><span class="studio-run-num">01</span><div class="studio-run-step-title"><h3>Story · three acts, ten beats <span class="studio-run-badge">Done</span></h3><p>Turn the logline into ten beats with goal, obstacle, decision, turn and handover, plus 5 narration lines that move the plot.</p></div><span class="studio-run-time">Not timed separately (no LLM call this round)</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>00_brief/project-brief.md; the recommended premise The Ferry Lamp.</dd></div><div><dt>Result</dt><dd>Ten beats finalised: S01 opening (dusk dock, the crossing closes tomorrow) → S02 routine (thirty years of wiping the lamp) → S03 wind rises (flame bends) → S04 obstacle (empty boat in the storm) → S05 discovery (a boat lamp blinks three times) → S06 decision (shield the match, relight) → S07 turn (the dock lamp blazes, the boat turns) → S08 landing (Ahai steps onto the pier) → S09 handover (two generations pass the lamp ring) → S10 coda (bridge open, rain gone, lamp passed). Narration drives the plot instead of explaining the theme.</dd></div><div><dt>Pitfall and fix</dt><dd>Do not start from a thematic slogan and force pictures onto it; each narration line is tied to an action or information point (closing, thirty years, missing boat, lamp guides home, passing it on). The story was finalised directly by the producer; Ollama was not called this round, and we do not claim an LLM run.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Structure</td><td>Three acts Keep 0–20 s / Lamp 20–40 s / Handover 40–50 s → 10 shots × 5 s</td></tr><tr><td>Characters</td><td>Lao Zhou (a ferryman around 60) and Ahai (a young boatman around 22); two people and one lamp</td></tr><tr><td>Narration</td><td>5 lines, no dialogue; placed in S01 / S02 / S04 / S07 / S10</td></tr><tr><td>LLM</td><td>Not called this round (stated plainly); the benchmarks page keeps the earlier 4-model × 4-prompt experiment</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>cat 01_story/story-beats.md
+node -e &quot;import('./10_logs/content.mjs').then(m=&gt;console.log(m.VO))&quot;</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>Outputs：</b><code>01_story/story-beats.md</code></p>
+</li>
+<li class="studio-run-step" id="step-02">
+  <div class="studio-run-step-head"><span class="studio-run-num">02</span><div class="studio-run-step-title"><h3>Script · five lines and timecodes <span class="studio-run-badge">Done</span></h3><p>Write five narration lines that can be performed, aligned and written back into a single timeline.</p></div><span class="studio-run-time">Not timed separately</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>01_story/story-beats.md; first narration draft and the 5 s shot grid.</dd></div><div><dt>Result</dt><dd>Five narration lines finalised (112 Chinese characters, no dialogue), each anchored inside its shot: VO-1 at 0.6 s, VO-2 at 5.8 s, VO-3 at 15.5 s, VO-4 at 30.6 s, VO-5 at 45.4 s. After TTS at station 05, trimmed durations 3.507 / 3.417 / 3.885 / 3.168 / 3.300 s were written back to script.md, timeline.json and the subtitles (subtitle end = VO end + 0.12 s).</dd></div><div><dt>Pitfall and fix</dt><dd>An earlier draft kept planned windows in script.md, which drifts from the timeline; after measurement, timeline.json is the single source of truth and script.md follows the measured durations.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>VO-1</td><td>0.6–4.107 s · 3.507 s · take 3 · Tomorrow the new bridge opens. This ferry crossing closes.</td></tr><tr><td>VO-2</td><td>5.8–9.217 s · 3.417 s · take 3 · For thirty years, I have lit a lamp here every night.</td></tr><tr><td>VO-3</td><td>15.5–19.385 s · 3.885 s · take 3 · But tonight, the last boat still has not come back.</td></tr><tr><td>VO-4</td><td>30.6–33.768 s · 3.168 s · take 2 · While the lamp still burns, someone can find the shore.</td></tr><tr><td>VO-5</td><td>45.4–48.7 s · 3.300 s · take 3 · The bridge is open. Someone has to keep this lamp lit.</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>cat 02_script/script.md
+cat 10_logs/vo-prepare-log.json</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>Outputs：</b><code>02_script/script.md</code> <code>timeline.json</code></p>
+</li>
+<li class="studio-run-step" id="step-03">
+  <div class="studio-run-step-head"><span class="studio-run-num">03</span><div class="studio-run-step-title"><h3>Storyboard · 10 rows × 11 columns <span class="studio-run-badge">Done</span></h3><p>Turn the ten beats into a storyboard that links shot size, camera move, first frame and sound, feeding stations 04 and 06 directly.</p></div><span class="studio-run-time">Not timed separately</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>02_script/script.md; cut points and narration in timeline.json.</dd></div><div><dt>Result</dt><dd>shotlist.csv finalised: 10 rows × 11 columns (shot_id, start_s, end_s, duration_s, scale, move, beat, keyframe, video_takes, key_visual, voice_over), cut points 0/5/10/15/20/25/30/35/40/45/50 s. Hero shots S01/S06/S07/S10 get 3 takes each, the rest 2, total 24 takes.</dd></div><div><dt>Pitfall and fix</dt><dd>An earlier storyboard draft had inconsistent take counts; this version fixes every shot at 5 s, writes the exact take count into the sheet and matches batch-run.mjs. Each shot carries one action only, so LTX does not have to squeeze two beats into 5 s.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Sheet</td><td>10 rows × 11 columns; cut points 0–50 s, 5 s per shot</td></tr><tr><td>Take budget</td><td>S01/S06/S07/S10: 3 each; other 6 shots: 2 each; 24 total (S01 × 3, S02 × 2, S03 × 2, S04 × 2, S05 × 2, S06 × 3, S07 × 3, S08 × 2, S09 × 2, S10 × 3)</td></tr><tr><td>Sound cues</td><td>10 action cues: S01 hang, S02 wipe, S03 gale+thunder, S04 rope, S06 match+flame, S08 bump+steps, S09 lamp handle</td></tr><tr><td>Scale/move</td><td>4 extreme wides, 2 mediums, 1 wide, 3 close-ups; push-in / truck / pull-out on selected shots, rest locked or micro-move</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>cat 03_storyboard/shotlist.csv
+node 10_logs/batch-run.mjs ltx S01 1,2,3</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>Outputs：</b><code>03_storyboard/shotlist.csv</code></p>
+</li>
+<li class="studio-run-step" id="step-04">
+  <div class="studio-run-step-head"><span class="studio-run-num">04</span><div class="studio-run-step-title"><h3>Keyframes · Qwen-Image 2512 1280×720 landscape <span class="studio-run-badge">Done</span></h3><p>Fix the visual anchors for Lao Zhou, Ahai and the two dock states, then produce one 1280×720 first frame per shot for LTX image-to-video.</p></div><span class="studio-run-time">GPU execution 157.8 s across 19 jobs; queue wait 21993.8 s excluded</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>03_storyboard/shotlist.csv; BOARDS / SHOTS prompts and negatives in 10_logs/content.mjs; landscape workflow qwen-image-2512-t2i-1280x720.json.</dd></div><div><dt>Result</dt><dd>Qwen-Image 2512 ran 19/19 jobs through the landscape ComfyUI workflow: 5 character/scene boards (two Lao Zhou options, Ahai, dusk dock, storm dock) + 10 shot first frames at 1280×720. Per-job execution 6–20.2 s, peak VRAM 23,678 MiB. Selected: S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2. Frames feed LTX at 1280×704 native; no upscaling at this station.</dd></div><div><dt>Pitfall and fix</dt><dd>A landscape workflow is not just a size swap: latent and LTX node dimensions must change in pairs, and the KNOWN map in run-comfy-workflow.mjs must learn the new filenames. Prompts still avoid readable Chinese on wooden signs; character consistency comes from repeating the same appearance anchors, not a LoRA.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Jobs and pass rate</td><td>19/19 成功（boards + 逐镜 q1）</td></tr><tr><td>Execution time</td><td>Execution 6–20.2 s/job; 157.8 s total; queue 21993.8 s</td></tr><tr><td>Peak VRAM</td><td>23,678 MiB（nvidia-smi 整卡采样）</td></tr><tr><td>Selections</td><td>boards: K1_laozhou_t2, K2_ahai, K3_dock_dusk, K4_dock_storm; shots: S01 q1 / S02 q1 / S03 q2 / S04 q2 / S05 q2 / S06 q1 / S07 q1 / S08 q1 / S09 q1 / S10 q2</td></tr><tr><td>Output spec</td><td>1280×720 PNG; no readable signs; 10 first frames + 5 reference boards</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/batch-run.mjs qwen
+cat generator/studio-local/ferry-lamp-film/10_logs/keyframes.csv</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../../assets/studio/sample/evidence/04-boards.jpg" alt="Contact sheet of five character and scene boards: two Lao Zhou options, Ahai, dusk dock, storm dock" width="1560" height="590" loading="lazy" decoding="async"><figcaption>Station 04 output: character and scene boards generated by Qwen-Image 2512 (1280×720).</figcaption></figure>
+<figure class="studio-figure studio-run-figure"><img src="../../../assets/studio/sample/evidence/04-keyframes.jpg" alt="Five-by-two contact sheet of the ten final keyframes for The Ferry Lamp" width="1936" height="444" loading="lazy" decoding="async"><figcaption>Ten shot first frames (S01–S10, left to right, top to bottom) used by LTX-2.5 for 5 s image-to-video.</figcaption></figure>
+  <p class="studio-run-outputs"><b>Outputs：</b><code>04_keyframes/boards/</code> <code>04_keyframes/final/shot_s01_final.png … shot_s10_final.png</code> <code>10_logs/keyframes.csv</code> <code>10_logs/keyframes-log.jsonl</code></p>
+</li>
+<li class="studio-run-step" id="step-05">
+  <div class="studio-run-step-head"><span class="studio-run-num">05</span><div class="studio-run-step-title"><h3>Sound · narration / music / ambience / ten effects <span class="studio-run-badge">Done</span></h3><p>Build five narration lines, 50 s music, one story-driven ambience bed and ten action effects with commercially usable local models and self-made assets, then normalise levels.</p></div><span class="studio-run-time">TTS 15 takes 245.9 s (CPU) · BGM 2 takes 20.3 s (GPU) · ASR 27.3 s (CPU)</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>Five lines from 02_script/script.md; 05_audio/ output folder; music workflows ace15-bgm-take1/2.json; self-made audio script make_audio_assets.py.</dd></div><div><dt>Result</dt><dd>Narration: Qwen3-TTS 0.6B CustomVoice (Apache-2.0, speaker Uncle_Fu, CPU) made 15 takes, 3 per line; kept takes VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3, trimmed, converted to 48 kHz / 24-bit and normalised to RMS about −19 dBFS: VO-1 take 3 3.51s; VO-2 take 3 3.42s; VO-3 take 3 3.89s; VO-4 take 2 3.17s; VO-5 take 3 3.3s. Music: ACE-Step 1.5 turbo (Apache-2.0) made two 50 s instrumental beds; take 1 kept (-28.3–-24 LUFS raw, converted to 48 kHz / 24-bit, gain tuned after measurement). Ambience and effects: Python numpy/scipy synthesised a 50 s adaptive weather bed + 10 action effects (11 files, no third-party samples). ASR: faster-whisper small (CPU int8) listened back to 15 takes and the final mix (27.3 s).</dd></div><div><dt>Pitfall and fix</dt><dd>TTS vo_3 take 1 dropped a word, caught by ASR playback plus text comparison. BGM level was unknown, so it could not be mixed at a fixed gain: measure LUFS first, write the gain back into timeline.beds and re-run mix-audio. All effects are procedural synthesis and are labelled as such.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Narration TTS</td><td>Qwen3-TTS 15 takes / 245.9 s; load 2.6 s; peak 0.82</td></tr><tr><td>Final VO</td><td>VO-1..5 = 3.51 / 3.42 / 3.89 / 3.17 / 3.3 s</td></tr><tr><td>Music</td><td>ACE-Step 1.5 turbo 2 takes, take 1 15.4 s / take 2 4.9 s; kept take 1; film gain 3 dB</td></tr><tr><td>Ambience</td><td>amb_weather.wav 50 s stereo: dusk → wind → storm → easing → dawn (self-made)</td></tr><tr><td>Effects and ASR</td><td>10 action effects (self-made); faster-whisper small on 15 takes + final</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>D:/aigc/tts-venv/Scripts/python.exe 10_logs/tts_qwen3.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/asr_takes.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/prepare_vo.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/make_audio_assets.py
+D:/aigc/tts-venv/Scripts/python.exe 10_logs/asr_check.py 08_finish/final.mp4</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../../assets/studio/sample/evidence/05-audio-waveforms.jpg" alt="Four waveform strips from top to bottom: narration, music, adaptive ambience and final mix" width="1200" height="600" loading="lazy" decoding="async"><figcaption>Station 05 waveforms: narration (yellow), 50 s music (blue), adaptive ambience (green), final mix (red), top to bottom; all rendered from the real WAV files.</figcaption></figure>
+  <p class="studio-run-outputs"><b>Outputs：</b><code>05_audio/vo_1.wav … vo_5.wav</code> <code>05_audio/vo.wav</code> <code>05_audio/bgm.wav</code> <code>05_audio/amb_weather.wav</code> <code>05_audio/sfx_*.wav × 10</code> <code>10_logs/tts-log.json</code> <code>10_logs/bgm-log.json</code> <code>10_logs/asr-result.json</code> <code>10_logs/license-ledger.csv</code></p>
+</li>
+<li class="studio-run-step" id="step-06">
+  <div class="studio-run-step-head"><span class="studio-run-num">06</span><div class="studio-run-step-title"><h3>Video · LTX-2.5 1280×704 landscape, 5 s <span class="studio-run-badge">Done</span></h3><p>Use LTX-2.5 image-to-video to generate 2–3 five-second takes per shot at 24 fps and 1280×704 native, then select one take per shot and record why the others were rejected.</p></div><span class="studio-run-time">GPU execution 1566.1 s (~26.1 min); queue wait 21893.1 s</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>Ten first frames from 04_keyframes/final; ten motion prompts from shotlist.csv; landscape workflow ltx25-i2v-1280x704-5s.json; batch-run.mjs ltx.</dd></div><div><dt>Result</dt><dd>Official LTX-2.5 landscape workflow at 1280×704 / 121 frames / 24 fps: 25/25 takes succeeded (S01 × 3, S02 × 2, S03 × 2, S04 × 2, S05 × 2, S06 × 3, S07 × 3, S08 × 2, S09 × 2, S10 × 3), per-take execution 58.4–78.2 s, 1566.1 s total, peak VRAM 23,936 MiB. Picks: S01 take 3, S02 take 2, S03 take 3, S04 take 1, S05 take 1, S06 take 1, S07 take 2, S08 take 2, S09 take 2, S10 take 1; rejected takes (face or hand drift, framing shifts, over-bright flame) are kept in 06_takes/raw and the contact sheet. MiniMax H3 was a local technical comparison only, not in the film and not published; Wan 2.2 remains the unrestricted fallback.</dd></div><div><dt>Pitfall and fix</dt><dd>The shared GPU queue was interleaved with long jobs from another project, so a take could wait minutes before starting; batch-run.mjs submits all jobs once and polls them, logging real execution time (execution_start → execution_success) separately from queue_s. Five-second hard cuts remain a pacing limit, and 121 LTX frames are not native 1080p.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Pass and timing</td><td>25/25 ok; 58.4–78.2 s/take; 1566.1 s total (~26.1 min)</td></tr><tr><td>VRAM and queue</td><td>Execution peak 23,936 MiB; queue wait 21893.1 s total (shared queue)</td></tr><tr><td>Spec</td><td>1280×704 native · 24 fps · 121 frames = 5.04 s → trimmed to 5.000 s hard cuts</td></tr><tr><td>Picks</td><td>S01 take 3, S02 take 2, S03 take 3, S04 take 1, S05 take 1, S06 take 1, S07 take 2, S08 take 2, S09 take 2, S10 take 1</td></tr><tr><td>Reject notes</td><td>Per-shot reasons in shot-log.csv (face, hands, framing, flame brightness); all raw takes and the contact sheet are shown</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/batch-run.mjs ltx
+node generator/studio-local/ferry-lamp-film/10_logs/make-evidence-v2.mjs
+cat generator/studio-local/ferry-lamp-film/10_logs/shot-log.csv</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../../assets/studio/sample/evidence/06-takes-mid.jpg" alt="Contact sheet of mid-frames from all 24 LTX-2.5 takes, six columns in shot order" width="1940" height="1116" loading="lazy" decoding="async"><figcaption>Station 06 output: 2.6 s mid-frames of all 25 LTX-2.5 takes in shot/take order, including rejected versions.</figcaption></figure>
+  <p class="studio-run-outputs"><b>Outputs：</b><code>06_takes/raw/v2_s01_take1…v2_s10_take3.mp4 × 24</code> <code>06_takes/good/S01.mp4 … S10.mp4</code> <code>10_logs/shot-log.csv</code> <code>10_logs/takes-log.jsonl</code></p>
+</li>
+<li class="studio-run-step" id="step-07">
+  <div class="studio-run-step-head"><span class="studio-run-num">07</span><div class="studio-run-step-title"><h3>Edit · ten-shot hard-cut rough cut <span class="studio-run-badge">Done</span></h3><p>Hard-cut the ten selected takes into a 50 s rough cut without titles or grading, to check pacing and joins first.</p></div><span class="studio-run-time">14.4 s</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>06_takes/good/S01–S10.mp4; ten shot timings and grade settings in timeline.json.</dd></div><div><dt>Result</dt><dd>render-cut.mjs hard-cut the ten timeline segments (0–50 s), scaled and cropped to 1920×1080 / 24 fps at CRF 15 with no audio, writing 07_edit/edit_v1.mp4 in 14.4 s. Joins checked after the cut: S04→S05 from Lao Zhou's back to the over-shoulder river view; S06→S07 from match close-up to the blazing lamp; S09→S10 from hands to the misty bridge at dawn.</dd></div><div><dt>Pitfall and fix</dt><dd>render-cut.mjs used to hard-code 1080×1920 / 30 fps; landscape required reading timeline.grade. The shots folder expects S01.mp4…S10.mp4 names, and the selection step copies chosen raw takes to those canonical names.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Script</td><td>render-cut.mjs reads timeline.grade, 10 hard cuts, CRF 15, -an</td></tr><tr><td>Output</td><td>07_edit/edit_v1.mp4 · 1920×1080 · 24 fps · 50.000 s · no audio</td></tr><tr><td>Render time</td><td>14.4 s</td></tr><tr><td>Cut points</td><td>0 / 5 / 10 / 15 / 20 / 25 / 30 / 35 / 40 / 45 / 50 s</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>node content/video-production-course/ai/studio/assets/studio/scripts/render-cut.mjs --timeline timeline.json --shots 06_takes/good --out 07_edit/edit_v1.mp4 --crf 15</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../../assets/studio/sample/evidence/07-edit-timeline.jpg" alt="Five-by-two contact sheet of the ten final film shots at their 2.5 s midpoint" width="1936" height="444" loading="lazy" decoding="async"><figcaption>Station 07 check: mid-frames of the ten final shots at +2.5 s (S01–S10, left to right, top to bottom) to verify order, joins and picture before subtitles.</figcaption></figure>
+  <p class="studio-run-outputs"><b>Outputs：</b><code>07_edit/edit_v1.mp4</code> <code>10_logs/render-cut.log</code></p>
+</li>
+<li class="studio-run-step" id="step-08">
+  <div class="studio-run-step-head"><span class="studio-run-num">08</span><div class="studio-run-step-title"><h3>Finish · mix, grade, subtitles, encode, QC <span class="studio-run-badge">Done</span></h3><p>Combine the rough cut, five sound groups, cool-teal/warm-amber grade, opening title, five subtitles and light grain into a 1920×1080 master, then pass the seven automated QC checks.</p></div><span class="studio-run-time">Mix 0.5 s · loudnorm 1.8 s · final encode 22.1 s · poster/QC 2.6 s</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>07_edit/edit_v1.mp4; 05_audio/vo.wav, bgm.wav, amb_weather.wav, sfx_*.wav; timeline.json; 10_logs/fonts/LXGWWenKai-Medium.ttf.</dd></div><div><dt>Result</dt><dd>mix-audio.mjs places narration, music, adaptive ambience and ten action effects on the 50 s 48 kHz stereo timeline, then two-pass loudnorm targets −14 LUFS. final-encode applies the cool-teal/warm-amber grade, unsharp, light grain, vignette, opening Chinese/English title (fade 0.8–4.0 s), five bottom-centred Chinese subtitles and head/tail fades, then encodes H.264 High 10–14 Mbps + AAC 192k. Measured: 50.000 s / 1920×1080 / 24 fps / 11365 kbps / AAC 194k / 68.93 MB; loudness -14.1 LUFS / TP -1.5 dBTP / LRA 6.2; QC 7/7 passed.</dd></div><div><dt>Pitfall and fix</dt><dd>On this FFmpeg build drawtext textfile= rendered Chinese as blank; inline text='…' with the open-source LXGW WenKai font fixed it. Title positions were re-laid out for 1080p landscape, subtitles at y=h-118. Grade parameters were tuned by eye on real frames (cool-teal shadows, warm-amber highlights) without crushing the dusk river into black.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Master spec</td><td>50.000 s · 1920×1080 · 24 fps · h264 High 11365 kbps · 68.93 MB</td></tr><tr><td>Audio master</td><td>aac 194k · 48 kHz stereo · -14.1 LUFS · TP -1.5 dBTP · LRA 6.2</td></tr><tr><td>Visual finish</td><td>eq contrast 1.07 / saturation 1.06 / cool-teal shadows + warm-amber highlights; unsharp 5:5:0.35; noise alls=5; vignette PI/6</td></tr><tr><td>Title and subs</td><td>Opening title 渡口的灯 / THE FERRY LAMP 0.8–4.0 s; five bottom-centred Chinese subtitles in LXGW WenKai Medium (OFL 1.1)</td></tr><tr><td>QC and loudness</td><td>QC 7/7 passed; two-pass loudnorm → -14.1 LUFS / TP -1.5 dBTP (QC allows −14±1 / ≤−1)</td></tr><tr><td>ASR listen-back</td><td>faster-whisper on final: done (see asr-result.json); homophone variants accepted</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/finish-film.mjs
+ffprobe -v error -print_format json -show_format -show_streams 08_finish/final.mp4
+node content/video-production-course/ai/studio/assets/studio/scripts/qc-report.mjs --file 08_finish/final.mp4 --timeline timeline.json --srt 08_finish/final.srt --out 08_finish/qc.md --json 08_finish/qc.json</code></pre></details>
+  <figure class="studio-figure studio-run-figure"><img src="../../../assets/studio/sample/evidence/08-final-poster.jpg" alt="Poster frame at 32.4 s of The Ferry Lamp: a warm kerosene lamp on the stormy dock as a small boat turns toward it" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Frame at 32.4 s of the final film (1920×1080 master downscaled to 1280×720, grade and grain included).</figcaption></figure>
+  <p class="studio-run-outputs"><b>Outputs：</b><code>08_finish/final.mp4</code> <code>08_finish/final.srt</code> <code>08_finish/final-poster.jpg</code> <code>08_finish/qc.md</code> <code>08_finish/qc.json</code> <code>10_logs/ffprobe-final.json</code> <code>10_logs/loudnorm-pass1.json</code> <code>10_logs/loudnorm-pass2.json</code> <code>10_logs/asr-result.json</code></p>
+</li>
+<li class="studio-run-step" id="step-09">
+  <div class="studio-run-step-head"><span class="studio-run-num">09</span><div class="studio-run-step-title"><h3>Deliver · six-piece pack and sample kit <span class="studio-run-badge">Done</span></h3><p>Package the film, subtitles, cover, licence notes, licence ledger and cost/time log with per-file SHA-256; refresh the site sample and kit, archiving the old portrait film locally.</p></div><span class="studio-run-time">Packaging and hash checks; not timed separately</span></div>
+  <dl class="studio-run-facts"><div><dt>Input</dt><dd>08_finish/ master and QC; 10_logs/license-ledger.csv, cost-time-log.csv, shot-log.csv, keyframes.csv, environment.json and other logs.</dd></div><div><dt>Result</dt><dd>09_delivery/ holds the six-piece pack (final.mp4, final.srt, cover.png, LICENSE-NOTES.md, license-ledger.csv, cost-time-log.csv) + supporting files (final-poster.jpg, qc.md, qc-checklist.md) + manifest.json + sha256sums.txt, zipped locally. The site sample/ has 70 files / 76.09 MB; ferry-lamp-sample-kit.zip has 77 files / 30.16 MB; combined 106.25 MB. The download cards list only the landscape main-sample companion files.</dd></div><div><dt>Pitfall and fix</dt><dd>Hashes must be checked across the source folder, build output out/ and the value shown on the page. The old kit filename was hard-coded in studio.mjs and was switched to ferry-lamp-sample-kit.zip together with the main sample. The kit does not bundle font files, only the font name and OFL link; model licences are stated as verified on 2026-12-27 and must be rechecked against current official terms before commercial use.</dd></div></dl>
+  <div class="studio-table-wrap"><table class="studio-table studio-run-table"><thead><tr><th>Item</th><th>Measured / note</th></tr></thead><tbody><tr><td>Six-piece pack</td><td>final.mp4 · final.srt · cover.png · LICENSE-NOTES.md · license-ledger.csv · cost-time-log.csv</td></tr><tr><td>Sample kit</td><td>ferry-lamp-sample-kit.zip: 77 files / 30.16 MB; SHA-256 shown on the download card and .sha256 file (not frozen inside run.json to avoid a rebuild cycle with the kit)</td></tr><tr><td>Site sample assets</td><td>sample/ 70 files / 76.09 MB (1080p film 68.93 MB + 10 keyframes + 5 boards + audio previews + evidence + logs)</td></tr><tr><td>Total and budget</td><td>Site + kit = 106.25 MB; the 1080p master is kept because quality comes first; the old 80 MB budget is not used to squeeze it</td></tr><tr><td>Licence and scope</td><td>Per-item details in license-ledger.csv; local demo only, not uploaded or published; no human test, AI and script checks only</td></tr></tbody></table></div>
+  <details class="studio-run-cmd"><summary>Commands and key parameters</summary><pre><code>node generator/studio-local/ferry-lamp-film/10_logs/make-logs-v2.mjs
+node generator/studio-local/ferry-lamp-film/10_logs/package-v2.mjs
+Get-FileHash content/video-production-course/ai/studio/assets/studio/downloads/ferry-lamp-sample-kit.zip -Algorithm SHA256</code></pre></details>
+  
+  <p class="studio-run-outputs"><b>Outputs：</b><code>09_delivery/final.mp4</code> <code>09_delivery/final.srt</code> <code>09_delivery/cover.png</code> <code>09_delivery/LICENSE-NOTES.md</code> <code>09_delivery/license-ledger.csv</code> <code>09_delivery/cost-time-log.csv</code> <code>09_delivery/manifest.json</code> <code>09_delivery/sha256sums.txt</code> <code>downloads/ferry-lamp-sample-kit.zip</code></p>
+</li>
+</ol>
+</section>
+<h2 id="section-3">Key numbers (all from local logs)</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Stage</th><th scope="col">Model / tool</th><th scope="col">Measured</th><th scope="col">Output</th></tr>
+</thead>
+<tbody>
+<tr><td>00–03 text and storyboard</td><td>production pass finalised directly (no LLM call, stated plainly)</td><td>10 beats, 5 VO lines (112 Chinese characters), 10 × 11 storyboard, cuts 0–50 s</td><td>project-brief / story-beats / script / shotlist.csv / timeline.json</td></tr>
+<tr><td>04 keyframes</td><td>Qwen-Image 2512 (landscape workflow)</td><td>19/19 jobs succeeded (15 first pass + 4 q2 retries); 157.8 s GPU execution; peak 23,678 MiB</td><td>5 reference boards + 10 final 1280×720 first frames (plus 4 q2 alternates)</td></tr>
+<tr><td>05 sound</td><td>Qwen3-TTS 0.6B CustomVoice (CPU) + ACE-Step 1.5 turbo</td><td>15 TTS takes → 5 (245.9 s); two 50 s BGM takes → 1 (20.3 s); self-made 50 s ambience + 10 effects; ASR 15 takes + final (27.3 s)</td><td>vo.wav / bgm.wav / amb_weather.wav / sfx_*.wav × 10</td></tr>
+<tr><td>06 video</td><td>LTX-2.5 i2v 1280×704 5 s</td><td>25 takes 1,566.1 s (58.4–78.2 s each); peak 23,936 MiB; shared queue 21,893.1 s excluded</td><td>25 raw takes (incl. S03 re-roll) → 10 <code>06_takes/good/S01–S10.mp4</code></td></tr>
+<tr><td>07–08 edit and finish</td><td>render-cut → mix-audio → two-pass loudnorm → grade/title/subs → QC</td><td>render-cut 14.39s / mix-audio 0.45s / loudnorm-pass1 0.93s / loudnorm-pass2 0.9s / final-encode 22.09s / poster-ffprobe 0.57s / qc-report 2.01s</td><td>final.mp4 · final.srt · qc.md · final-poster.jpg</td></tr>
+<tr><td>09 delivery</td><td>sha256 + manifest + sample-kit</td><td>site sample 70 files / 76.09 MB; kit 77 files / 30.16 MB; total 106.25 MB</td><td>six-piece pack + manifest + ferry-lamp-sample-kit.zip</td></tr>
+</tbody>
+</table></div>
+<p><strong>Master measured:</strong> 50.000 s · 1920×1080 · 24 fps · 1200 frames · H.264 High 11,365 kbps · AAC 194k · 72,282,965 B; <strong>audio:</strong> −14.23 LUFS · TP −1.29 dBTP · LRA 6.40 · 5 subtitles aligned; <strong>QC:</strong> 7 / 7 passed. Full JSON and per-station details are on this page and under <code>assets/studio/sample/logs/</code>.</p>
+<h2 id="section-4">Known limits (stated plainly)</h2>
+<ul>
+<li><strong>1080p is a finishing upscale, not native 1080p:</strong> LTX-2.5 ran at 1280×704 native → Lanczos + unsharp to 1920×1080; SeedVR2 was not integrated. True 1080p detail would need a separate upscaler test.</li>
+<li><strong>Limited cross-shot character consistency:</strong> first frames and takes are generated shot by shot; Lao Zhou and Ahai still drift in face shape and hands between wide shots, profiles and close-ups. Selection can only choose the best take.</li>
+<li><strong>Every cut is a 5 s hard cut:</strong> no transitions or longer shots; that is the pacing limit of the 5 s LTX workflow.</li>
+<li><strong>No human blind review or human viewing test:</strong> QC is automated script checks plus AI/proxy frame review; the page does not claim human sign-off.</li>
+<li><strong>Shared GPU queue:</strong> keyframes, BGM and LTX shared the queue with another project; <code>queue_s</code> is reported separately and never mixed into GPU execution time.</li>
+<li><strong>H3 and Wan 2.2:</strong> H3 was tested locally for comparison only, not in the film and not published; Wan 2.2 is only an unrestricted fallback and was not used for the main sample.</li>
+</ul>
+<h2 id="section-5">Sources</h2>
+<ul>
+<li>ComfyUI licence (GPL-3.0): https://github.com/comfyanonymous/ComfyUI/blob/master/LICENSE</li>
+<li>Qwen-Image / Qwen3-TTS repositories: https://github.com/QwenLM</li>
+<li>ACE-Step repository: https://github.com/ace-step/ACE-Step</li>
+<li>faster-whisper repository (MIT): https://github.com/SYSTRAN/faster-whisper</li>
+<li>LXGW WenKai font (SIL OFL 1.1): https://github.com/lxgw/LxgwWenKai</li>
+</ul>
+<h2 id="section-6">How to use this log</h2>
+<ol>
+<li><strong>Watch the film first, then read numbers:</strong> check whether the 50 s cut, three-act pacing, five narration lines, opening title and subtitles are what you want.</li>
+<li><strong>Compare station by station:</strong> each station lists input → real result → pitfall and fix → measured table → outputs. Start at the station where you are stuck, then open the tutorial pages for <a href="../../../en/studio/keyframes/">station 04 keyframes</a>, <a href="../../../en/studio/voice/">station 05 sound</a> and <a href="../../../en/studio/video/">station 06 video</a>.</li>
+<li><strong>Download and reproduce:</strong> the top of the page offers the film, <code>final.srt</code>, QC report and sample kit; the full starter pack is on the <a href="../../../en/studio/downloads/">downloads page</a> (v2.2.0, with the four workflows and The Ferry Lamp 50-second timeline unified).</li>
+<li><strong>Check the boundary:</strong> this proves the path ran on the reference machine, not that macOS, AMD, 8–12 GB GPUs or CPU-only machines will match its speed or quality; those tiers remain advice, not tested here.</li>
+</ol>
+<h2 id="section-7">Reproduction and boundaries</h2>
+<ul>
+<li>Machine and software versions are on <a href="../../../en/studio/stack/hardware/">hardware</a> and <a href="../../../en/studio/stack/models/">model matrix</a>; all timings and VRAM are single-machine, single-day readings, not long-term averages.</li>
+<li>Stations 01–03 did not call Ollama this round; the <a href="../../../en/studio/benchmarks/">benchmarks page</a> lists only The Ferry Lamp V2 end-to-end measurements, with no mixed datasets.</li>
+<li>Only commercially usable models and assets (including capped free commercial licences) are used; the font is open-source LXGW WenKai (OFL 1.1); per-item evidence is on the <a href="../../../en/studio/stack/licenses/">licences page</a> and in <code>license-ledger.csv</code> inside the sample kit.</li>
+<li>Templates, diagrams, sample kits and all ten station lessons now follow The Ferry Lamp V2 specs; the site and download cards promote only this version.</li>
+</ul>
+</article>
+
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/run.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Reference%20run%20log%3A%20The%20Ferry%20Lamp%2C%20a%2050%20s%20landscape%20sample%20from%2000%20to%2009" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

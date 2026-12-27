@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Local benchmarks: The Ferry Lamp 50-second landscape film end to end · TVCN AI Video</title>
+<meta name="description" content="Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/benchmarks/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Local benchmarks: The Ferry Lamp 50-second landscape film end to end · TVCN AI Video">
+<meta property="og:description" content="Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/benchmarks/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Local benchmarks: The Ferry Lamp 50-second landscape film end to end","description":"Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/benchmarks/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/benchmarks/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-bench">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../studio/benchmarks/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../en/studio/">Hub</a><a href="../../../en/studio/project/">Project</a><a href="../../../en/studio/choose/">Chooser</a><a href="../../../en/studio/benchmarks/" aria-current="page">Benchmarks</a><a href="../../../en/studio/run/">Run log</a><a href="../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">BENCHMARKS</p>
+  <h1>Local benchmarks: The Ferry Lamp 50-second landscape film end to end</h1>
+  <p class="article-deck">Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>A clear reading of the benchmark tables plus a workflow to add your own machine's measurements to bench.jsonl</b></div><div class="v5-ai-task-item"><span>time</span><b>10 minutes to read; 30–60 minutes to rerun locally</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: run commands and read tables</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who reads only the total score or ignores scope and not-run items</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-03-27</span><span>Hardware：Reference machine: RTX 5090 Laptop 24GB / Ultra 9 275HX / 63.4 GB RAM / Windows 11</span><span>Licence: no risk item</span><span>~10 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: 29.1 minutes of GPU compute for a QC 7/7 film</a></li><li><a href="#section-2">Measured stages</a></li><li><a href="#section-3">Quality and delivery metrics</a></li><li><a href="#section-4">Fair comparison rules</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: 29.1 minutes of GPU compute for a QC 7/7 film</h2>
+<p>The reference machine ran all ten stations of <em>The Ferry Lamp</em> on 2026-12-27. Every number comes from real logs in <code>10_logs/</code> and <code>sample/logs/</code>, not marketing specs.</p>
+<ul>
+<li><strong>GPU-only compute: 1,744.2 s ≈ 29.1 minutes</strong>: keyframes 157.8 s + score 20.3 s + LTX-2.5 shots 1,566.1 s. Shared GPU queue wait is listed separately: 731.4 minutes (keyframes 366.6 + LTX 364.9).</li>
+<li><strong>Overall VRAM peak 23,936 MiB</strong> (LTX stage), Qwen-Image keyframes 23,678 MiB, score 14,600 MiB. A 24GB card works, but headroom is only 500–600 MiB.</li>
+<li><strong>Final film</strong>: 50.000 s, 1920×1080, 24 fps, H.264 High 11,365 kbps, AAC 194 kbps; measured <strong>−14.23 LUFS / TP −1.29 dBTP / LRA 6.40</strong>; QC <strong>7/7</strong>; faster-whisper ASR found all five narration lines.</li>
+<li><strong>Selection order</strong>: licence gate (unrestricted free commercial first, limited terms logged) → quality → fewest restrictions. The video model is LTX-2.5 under limited terms; image, voice and score are Apache-2.0. Zero-restriction video projects use Wan 2.2 5B.</li>
+</ul>
+<figure class="studio-figure" data-studio-figure="bench-scorecard">
+<img src="../../../assets/studio/diagrams/bench-scorecard-en.svg" alt="The Ferry Lamp benchmark scorecard: keyframes 157.8 s, score 20.3 s, LTX-2.5 1566.1 s, total GPU 1744.2 s, peak VRAM 23936 MiB, film 50 s 1080p24, loudness -14.23 LUFS, QC 7 of 7" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Benchmark scorecard: three GPU stages add up to 29.1 minutes of compute <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-2">Measured stages</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Stage</th><th scope="col">Model / tool</th><th scope="col">Tasks</th><th scope="col">Compute</th><th scope="col">Queue (separate)</th><th scope="col">Peak VRAM</th></tr>
+</thead>
+<tbody>
+<tr><td>04 Keyframes</td><td>Qwen-Image 2512 (Apache-2.0)</td><td>19 (5 boards + 10 first frames + 4 q2 reruns)</td><td>157.8 s (6.0–20.2 s each, mean 8.3 s)</td><td>21,993.8 s (366.6 min)</td><td>23,678 MiB</td></tr>
+<tr><td>05 Score</td><td>ACE-Step 1.5 turbo (Apache-2.0)</td><td>2 × 50 s, pick 1</td><td>20.3 s (15.4 + 4.9 s)</td><td>—</td><td>14,600 MiB</td></tr>
+<tr><td>05 Narration</td><td>Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU)</td><td>5 lines × 3 takes = 15</td><td>245.9 s (CPU)</td><td>—</td><td>—</td></tr>
+<tr><td>05 ASR check</td><td>faster-whisper small (MIT, CPU int8)</td><td>15 takes + final film</td><td>27.3 s (takes); final load 43.72 s + transcribe 3.41 s</td><td>—</td><td>—</td></tr>
+<tr><td>06 Shots</td><td>LTX-2.5 (limited free commercial)</td><td>25 (24 first round + 1 S03 rerun)</td><td>1,566.1 s (58.4–78.2 s each, mean 62.6 s)</td><td>21,893.1 s (364.9 min)</td><td>23,936 MiB</td></tr>
+<tr><td>07 Rough cut</td><td>FFmpeg <code>render-cut.mjs</code></td><td>10 shots → 50 s</td><td>14.4 s</td><td>—</td><td>—</td></tr>
+<tr><td>08 Mix</td><td>FFmpeg <code>mix-audio.mjs</code></td><td>5 VO + BGM + AMB + 10 SFX</td><td>0.45 s</td><td>—</td><td>—</td></tr>
+<tr><td>08 Loudness</td><td>FFmpeg two-pass loudnorm</td><td>50 s</td><td>0.93 + 0.90 s</td><td>—</td><td>—</td></tr>
+<tr><td>08 Encode</td><td>FFmpeg libx264 + AAC</td><td>50 s 1080p24</td><td>22.09 s</td><td>—</td><td>—</td></tr>
+<tr><td>08 QC / poster</td><td><code>qc-report.mjs</code> + ffprobe</td><td>7 checks + 1 frame</td><td>2.01 s + 0.57 s</td><td>—</td><td>—</td></tr>
+</tbody>
+</table></div>
+<p><strong>GPU total</strong> = 157.8 + 20.3 + 1,566.1 = <strong>1,744.2 s (29.1 min)</strong>, excluding CPU narration 245.9 s, ASR 27.3 s, finishing about 29 s and shared queue wait.</p>
+<h2 id="section-3">Quality and delivery metrics</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Metric</th><th scope="col">Gate</th><th scope="col">Measured</th><th scope="col">Result</th></tr>
+</thead>
+<tbody>
+<tr><td>Duration</td><td>50.000 s ±1 s</td><td>50.000 s, 1200 frames at 24 fps</td><td>Pass</td></tr>
+<tr><td>Resolution / codec</td><td>1920×1080, H.264 High, 10–14 Mbps</td><td>High L4.2, 11,365 kbps, yuv420p</td><td>Pass</td></tr>
+<tr><td>Audio</td><td>AAC 192k / 48kHz stereo</td><td>194 kbps / 48kHz / 50.000 s</td><td>Pass</td></tr>
+<tr><td>Integrated loudness</td><td>−14 ± 1 LUFS</td><td>−14.23 LUFS</td><td>Pass</td></tr>
+<tr><td>True peak</td><td>≤ −1 dBTP</td><td>−1.29 dBTP</td><td>Pass</td></tr>
+<tr><td>Loudness range</td><td>Reported, no hard gate</td><td>LRA 6.40 (dynamic pass2 6.20)</td><td>Recorded</td></tr>
+<tr><td>Subtitles</td><td>5 cards matching VO timing</td><td>5 cards, 394 bytes, error ≤ 0.11 s</td><td>Pass</td></tr>
+<tr><td>QC total</td><td>7 / 7</td><td>7 / 7</td><td>Pass</td></tr>
+<tr><td>ASR check</td><td>All five VO lines appear</td><td>5 / 5; two homophones (“找到岸→找到暗”, “桥通了→瞧通了”)</td><td>Pass, subtitles not changed</td></tr>
+</tbody>
+</table></div>
+<p><strong>Trade-offs</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Decision</th><th scope="col">Measured difference</th><th scope="col">Result</th></tr>
+</thead>
+<tbody>
+<tr><td>S03 t1/t2 grew a strange old man</td><td>Lamp close-up prompt lacked “no people”; negative lacked person terms</td><td>Synced source + <code>S03.vneg</code>, reran one take; t3 adopted (seed 20261561, 77.6 s, 23,280 MiB)</td></tr>
+<tr><td>First-frame q1 vs q2</td><td>S03 q1 glasses/beard drift; S04 q1 glasses + two lamps; S05 q1 moustache; S10 q1 Ahai became a child in blue</td><td>Four q2 reruns avoided four video reruns</td></tr>
+<tr><td>S08 background has extra decorative lamps</td><td>Minor deviation from “only one lamp”, story intact</td><td>Kept and recorded as a known minor flaw; same for a faint frame in S10's distance</td></tr>
+<tr><td>731-minute queue</td><td>Shared GPU long jobs</td><td>Execution and queue reported separately</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Fair comparison rules</h2>
+<ol>
+<li><strong>Same task set</strong>: I2V compares 5-second 1280×704 clips from a first frame; T2I compares one 1280×720 landscape frame; TTS compares the same 16-character Chinese line.</li>
+<li><strong>Same hardware and software</strong>: RTX 5090 Laptop 24GB, driver 621.47, ComfyUI 0.50.0, FFmpeg 9.0.1, Node v26.8.1.</li>
+<li><strong>Execution and queue separate</strong>: <code>elapsed_s</code> from execution_start to execution_success; <code>queue_s</code> logged separately.</li>
+<li><strong>Hard quality rules, not vibes</strong>: identity consistency (glasses, beard, clothes), composition constraints (one lamp, no people), face and hand stability, camera control, lamp exposure.</li>
+<li><strong>At least 2 takes before comparing</strong>: single draws are noisy; the sample had clear failures among 25 takes.</li>
+<li><strong>Licence and cost side by side</strong>: no non-commercial models; LTX-2.5 limited terms never mixed with Apache-2.0.</li>
+</ol>
+<p><strong>Add your own measurements</strong></p>
+<pre class="v5-code"><code class="language-powershell">'{&quot;stage&quot;:&quot;keyframes&quot;,&quot;model&quot;:&quot;qwen-image-2512&quot;,&quot;tasks&quot;:19,&quot;elapsed_s&quot;:157.8,&quot;queue_s&quot;:21993.8,&quot;peak_vram_mib&quot;:23678,&quot;hardware&quot;:&quot;RTX 5090 Laptop 24GB&quot;}' | Add-Content -Encoding utf8 .\bench.jsonl
+'{&quot;stage&quot;:&quot;video&quot;,&quot;model&quot;:&quot;ltx-2.5&quot;,&quot;tasks&quot;:25,&quot;elapsed_s&quot;:1566.1,&quot;queue_s&quot;:21893.1,&quot;peak_vram_mib&quot;:23936,&quot;hardware&quot;:&quot;RTX 5090 Laptop 24GB&quot;}' | Add-Content -Encoding utf8 .\bench.jsonl</code></pre>
+<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<ul>
+<li><strong>Project</strong>: 16:9, 50.000 s, 10 shots × 5 s, five narration lines, no dialogue; three acts Keep → Light → Handover.</li>
+<li><strong>Final keyframes</strong>: boards K1_laozhou_t2, K2, K3, K4; q1 for S01/S02/S06/S07/S08/S09; q2 for S03 (seed 20262248), S04 (20262255), S05 (20262262), S10 (20262297).</li>
+<li><strong>Chosen takes</strong>: S01 t3, S02 t2, S03 t3, S04 t1, S05 t1, S06 t1, S07 t2, S08 t2, S09 t2, S10 t1; native 1280×704, 121 frames, 24 fps, 5.04 s → hard cut 5.000 s.</li>
+<li><strong>Chosen voice</strong>: take 3/3/3/2/3; score take 1; ambience and ten effects self-made.</li>
+<li><strong>Final file</strong>: <code>final.mp4</code> 72,282,965 B, sha <code>02a944b9ce5acd397324a5ca24cc33295edb92850df6a016e52f8d3c48f34c03</code>; <code>final.srt</code> 394 B; <code>cover.png</code> 1,516,302 B.</li>
+<li><strong>Packs</strong>: delivery zip 75,133,118 B; sample kit 77 files, 31,626,359 B.</li>
+</ul>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every stage's <code>elapsed_s</code>, <code>queue_s</code> and <code>peak_vram_mib</code> comes from logs</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>GPU total equals the sum: 157.8 + 20.3 + 1,566.1 = 1,744.2 s</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Loudness, true peak, bitrate and duration measured from the final file or <code>qc.json</code></span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Comparisons align task set, resolution, hardware and software versions</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>At least 2 takes per shot, failures kept and reasons written</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Licence column distinguishes Apache-2.0 / MIT / OFL / self-made / limited terms</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Your own numbers written to <code>bench.jsonl</code> with hardware and date</span></label></li>
+</ul>
+<h2 id="section-7">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Thinking the whole film takes half an hour</td><td>Ignoring 731 min queue and 6–10 h human time</td><td>Separate compute, queue and human hours</td><td>Plan buffers in the schedule</td></tr>
+<tr><td>Keyframes fast, 25 video takes take six hours</td><td>Queue occupied by other long jobs</td><td>Read <code>queue_s</code> in <code>takes-log.jsonl</code></td><td>Run batches overnight or on an exclusive GPU</td></tr>
+<tr><td>Another model seems twice as fast</td><td>Different resolution, frames or take count</td><td>Align tasks and 121 frames at 1280×704</td><td>Rerun same prompt and seed</td></tr>
+<tr><td>Label says −14 LUFS but final measures lower</td><td>Confused target with measurement</td><td>Read <code>qc.json</code> and remeasure the final file</td><td>Rerun two-pass loudnorm with dynamic fallback</td></tr>
+<tr><td>Judging from one take</td><td>Single draw noise</td><td>2 takes per shot, 3 for heroes</td><td>Score against hard rules; keep rejection notes</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
+</thead>
+<tbody>
+<tr><td>19 keyframe tasks</td><td>157.8 s compute + 366.6 min queue, peak 23,678 MiB</td></tr>
+<tr><td>2 score takes</td><td>20.3 s compute, peak 14,600 MiB</td></tr>
+<tr><td>15 voice takes + ASR</td><td>245.9 s + 27.3 s (CPU)</td></tr>
+<tr><td>25 LTX-2.5 takes</td><td>1,566.1 s compute + 364.9 min queue, peak 23,936 MiB</td></tr>
+<tr><td>Finishing (cut, mix, loudnorm, encode, QC)</td><td>About 41 s</td></tr>
+<tr><td>Total GPU compute</td><td><strong>1,744.2 s ≈ 29.1 min</strong></td></tr>
+<tr><td>Money</td><td>0 CNY</td></tr>
+</tbody>
+</table></div>
+<div class="studio-bench" data-studio-bench>
+<div class="studio-callout">Source: one end-to-end run of The Ferry Lamp (50 s landscape main sample) on the reference machine on 2026-12-27; raw records live under <code>assets/studio/benchmarks/</code> and <code>assets/studio/sample/</code>. GPU execution time and shared-queue wait are reported separately; peak VRAM is whole-card polling including idle desktop use. Anything not run is listed as “to run” with no number; the AI review is <b>not a human viewing test or blind review</b>.</div>
+
+<h3>End-to-end run: The Ferry Lamp, 50 s landscape, one full pass</h3>
+<div class="studio-table-wrap"><table class="studio-table">
+<thead><tr><th>Item</th><th>Measured</th></tr></thead>
+<tbody>
+<tr><td>Final film</td><td>50.000 s · 1920×1080 · 24 fps · H.264 High 11365 kbps · AAC 194k · 68.93 MB</td></tr>
+<tr><td>GPU inference total</td><td>~29.1 min (19 keyframe jobs 157.8 s + 2 BGM takes 20.3 s + 25 LTX takes 1566.1 s; shared-queue wait 731.4 min excluded)</td></tr>
+<tr><td>Peak VRAM</td><td>23,936 MiB (whole-card sampling; keyframes 23,678 / LTX 23,936 / BGM 14,600)</td></tr>
+<tr><td>Audio measured</td><td>-14.1 LUFS · TP -1.5 dBTP · LRA 6.2 · 5 subtitles aligned</td></tr>
+<tr><td>QC</td><td>7 / 7 passed</td></tr>
+<tr><td>Rework and scope</td><td>Rebuilt portrait sample as 50 s landscape; blank drawtext textfile fixed with inline text + open font LXGW WenKai; render-cut/qc-report now read timeline.grade; BGM gain written back after measuring; SeedVR2 not integrated (1280×704 native upscaled in finishing)</td></tr>
+</tbody></table></div>
+<p class="studio-widget-note">Per-station commands, raw logs and downloads are on <a href="../../../en/studio/run/">/en/studio/run/</a>; raw files live under assets/studio/sample/.</p>
+
+<h3>Reference machine and licence gate</h3>
+<div class="studio-bench-grid"><div class="studio-stat"><span>Reference machine</span><b>Intel Core Ultra 9 275HX · NVIDIA GeForce RTX 5090 Laptop GPU · 24,463 MiB · 63.4 GB RAM · Windows 11</b></div><div class="studio-stat"><span>Software</span><b>ComfyUI 0.50.0 · Python 3.11.9 · FFmpeg 9.0.1 · Node v26.8.1 · driver 621.47</b></div><div class="studio-stat"><span>Frame and duration</span><b>Keyframes 1280×720 landscape · video native 1280×704 / 121 frames / 24 fps / 5.04 s → hard cut 5.000 s · final 1920×1080 / 24 fps / 50.000 s</b></div><div class="studio-stat"><span>Licence gate</span><b>Qwen-Image 2512 / Qwen3-TTS / ACE-Step are Apache-2.0; LTX-2.5 is capped free commercial (must be recorded); Wan 2.2 5B is the zero-limit fallback</b></div></div>
+
+<h3>Stage measurements: time, VRAM and queue</h3>
+<div class="studio-table-wrap"><table class="studio-table">
+<thead><tr><th>Stage</th><th>Model / tool</th><th>Licence</th><th>Runs</th><th>GPU total</th><th>Per run / device</th><th>Peak VRAM</th><th>Queue total</th></tr></thead>
+<tbody>
+<tr><td><b>04 Keyframes</b></td><td>Qwen-Image 2512</td><td>Apache-2.0 (unrestricted)</td><td>19 jobs</td><td class="num">157.8 s</td><td class="num">6.0–20.2 s</td><td class="num">23,678 MiB</td><td class="num">21,993.8 s</td></tr>
+<tr><td><b>05 Narration TTS</b></td><td>Qwen3-TTS 0.6B CustomVoice</td><td>Apache-2.0 (unrestricted)</td><td>15 take</td><td class="num">245.9 s</td><td class="num">CPU</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td><b>05 Music BGM</b></td><td>ACE-Step 1.5 turbo</td><td>Apache-2.0 (unrestricted)</td><td>2 take</td><td class="num">20.3 s</td><td class="num">take 1 selected</td><td class="num">14,600 MiB</td><td class="num">—</td></tr>
+<tr><td><b>05 ASR check</b></td><td>faster-whisper small (CPU int8)</td><td>MIT (unrestricted)</td><td>15 take</td><td class="num">27.3 s</td><td class="num">CPU int8</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td><b>06 Video takes</b></td><td>LTX-2.5 i2v 1280x704 5s</td><td>Capped free commercial (recorded)</td><td>25 take</td><td class="num">1,566.1 s</td><td class="num">58.4–78.2 s</td><td class="num">23,936 MiB</td><td class="num">21,893.1 s</td></tr>
+</tbody></table></div>
+<p class="studio-widget-note">19 keyframe jobs = 5 boards + 10 first frames + 4 q2 candidates; 25 video takes = 24 in round one + 1 S03 reroll with no people. TTS and ASR run on CPU and use no VRAM.</p>
+
+<h3>Final film spec and 7 QC checks (measured)</h3>
+<div class="studio-callout">Final: 50.000 s · 1920×1080 · 24 fps · 1,200 frames · H.264 High L4.2 / 11,365 kbps / yuv420p · AAC 48 kHz stereo 194 kbps · 72,282,965 bytes (SHA-256 <code>02a944b9…34c03</code>).</div>
+<div class="studio-table-wrap"><table class="studio-table">
+<thead><tr><th>#</th><th>Check</th><th>Expect</th><th>Measured</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td lang="zh-CN">分辨率</td><td lang="zh-CN">1920×1080</td><td lang="zh-CN">1920×1080</td><td>✅</td></tr>
+<tr><td class="num">2</td><td lang="zh-CN">帧率</td><td lang="zh-CN">24fps</td><td lang="zh-CN">24.00fps (24/1)</td><td>✅</td></tr>
+<tr><td class="num">3</td><td lang="zh-CN">时长</td><td lang="zh-CN">50±1s</td><td lang="zh-CN">50.000s</td><td>✅</td></tr>
+<tr><td class="num">4</td><td lang="zh-CN">视频编码/码率</td><td lang="zh-CN">H.264 High · 10–14 Mbps</td><td lang="zh-CN">h264 High · 11365 kbps</td><td>✅</td></tr>
+<tr><td class="num">5</td><td lang="zh-CN">音频编码/参数</td><td lang="zh-CN">AAC 192k · 48kHz · 立体声</td><td lang="zh-CN">aac 194 kbps · 48000Hz · 2ch</td><td>✅</td></tr>
+<tr><td class="num">6</td><td lang="zh-CN">响度与真峰值</td><td lang="zh-CN">−14±1 LUFS · TP ≤ −1 dBTP</td><td lang="zh-CN">-14.23 LUFS · -1.29 dBTP (LRA 6.40)</td><td>✅</td></tr>
+<tr><td class="num">7</td><td lang="zh-CN">字幕条数与时间码</td><td lang="zh-CN">5 条，与旁白入出点一致（±0.11s）</td><td lang="zh-CN">5 条 · 对齐</td><td>✅</td></tr>
+</tbody></table></div>
+
+<h4>Finish timing (FFmpeg / subtitles / report)</h4>
+<div class="studio-table-wrap"><table class="studio-table">
+<thead><tr><th>Step</th><th>Time</th></tr></thead>
+<tbody>
+<tr><td><code>render-cut</code></td><td class="num">14.39 s</td></tr>
+<tr><td><code>mix-audio</code></td><td class="num">0.45 s</td></tr>
+<tr><td><code>loudnorm-pass1</code></td><td class="num">0.93 s</td></tr>
+<tr><td><code>loudnorm-pass2</code></td><td class="num">0.90 s</td></tr>
+<tr><td><code>final-encode</code></td><td class="num">22.09 s</td></tr>
+<tr><td><code>poster-ffprobe</code></td><td class="num">0.57 s</td></tr>
+<tr><td><code>qc-report</code></td><td class="num">2.01 s</td></tr>
+</tbody></table></div>
+
+<h4>Two loudnorm passes and final loudness</h4>
+<div class="studio-bench-grid"><div class="studio-stat"><span>Pass 1 · measure</span><b lang="zh-CN">input_i -18.12 LUFS · input_tp 0.01 dBTP · input_lra 8.80 · output_i -14.39 LUFS · dynamic</b></div><div class="studio-stat"><span>Pass 2 · correct</span><b lang="zh-CN">input_i -18.12 LUFS · input_tp 0.01 dBTP · input_lra 8.80 · output_i -14.11 LUFS · dynamic</b></div><div class="studio-stat"><span>Final measured loudness</span><b lang="zh-CN">-14.23 LUFS · TP -1.29 dBTP · LRA 6.4</b></div></div>
+
+<h3>Still to run (not measured — no numbers)</h3>
+<div class="studio-pill-list"><span>◌ Human viewing test and blind review (currently scripted QC plus AI frame review only)</span><span>◌ Real-machine runs on macOS, AMD or 12–16 GB GPUs (this round used only the 24 GB RTX 5090 Laptop)</span><span>◌ Same-shot comparison with the Wan 2.2 5B zero-limit fallback (workflow included, not run this round)</span></div>
+
+<h3>Raw data files</h3>
+<ul class="studio-file-list">
+<li><a href="../../../assets/studio/benchmarks/README.md">README.md</a> <span>V2 benchmark scope, protocol and re-run notes</span></li>
+<li><a href="../../../assets/studio/benchmarks/v2-main-sample-2026-12-27.json">v2-main-sample-2026-12-27.json</a> <span>Summary: machine, stage time/VRAM, final spec, 7 QC checks, limits</span></li>
+<li><a href="../../../assets/studio/benchmarks/stage-summary-2026-12-27.csv">stage-summary-2026-12-27.csv</a> <span>Stage model, licence, takes, time and VRAM CSV</span></li>
+<li><a href="../../../assets/studio/benchmarks/keyframes-log-2026-12-27.jsonl">keyframes-log-2026-12-27.jsonl</a> <span>19 raw Qwen-Image 2512 job records</span></li>
+<li><a href="../../../assets/studio/benchmarks/takes-log-2026-12-27.jsonl">takes-log-2026-12-27.jsonl</a> <span>25 raw LTX-2.5 take records (including the S03 reroll)</span></li>
+<li><a href="../../../assets/studio/benchmarks/audio-logs-2026-12-27.json">audio-logs-2026-12-27.json</a> <span>Qwen3-TTS 15 takes, ACE-Step 2 takes, faster-whisper, custom SFX assets</span></li>
+<li><a href="../../../assets/studio/benchmarks/finish-logs-2026-12-27.json">finish-logs-2026-12-27.json</a> <span>Finish timing, two loudnorm passes, QC and ffprobe</span></li>
+<li><a href="../../../assets/studio/benchmarks/ai-review-2026-12-27.md">ai-review-2026-12-27.md</a> <span>QC and AI frame review (not a human viewing test or blind review)</span></li>
+</ul>
+</div>
+<h2 id="section-9">Sources and next step</h2>
+<ul>
+<li>LTX-Video: https://github.com/Lightricks/LTX-Video</li>
+<li>Qwen-Image: https://github.com/QwenLM/Qwen-Image</li>
+<li>FFmpeg loudnorm: https://ffmpeg.org/ffmpeg-filters.html#loudnorm</li>
+<li>Reference run: <a href="../../../en/studio/run/">Reference run</a></li>
+</ul>
+<p>Next: read <a href="../../../en/studio/voice/">Station 05 Voice</a> and <a href="../../../en/studio/video/">Station 06 Video</a>, or download the <a href="../../../en/studio/downloads/">starter pack</a> and rerun it yourself.</p>
+</article>
+
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/benchmarks.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Local%20benchmarks%3A%20The%20Ferry%20Lamp%2050-second%20landscape%20film%20end%20to%20end" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

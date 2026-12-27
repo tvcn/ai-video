@@ -1,0 +1,96 @@
+{
+  "delivery_id": "ferry-lamp-20261227",
+  "project": {
+    "zh": "渡口的灯",
+    "en": "The Ferry Lamp"
+  },
+  "date": "2026-12-27",
+  "film": {
+    "duration_s": 50,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "shots": 10,
+    "subtitles": 5,
+    "video_bytes": 72282965,
+    "video_codec": "h264",
+    "video_bitrate_kbps": 11365
+  },
+  "six_piece": [
+    "final.mp4",
+    "final.srt",
+    "cover.png",
+    "LICENSE-NOTES.md",
+    "license-ledger.csv",
+    "cost-time-log.csv"
+  ],
+  "supporting": [
+    "final-poster.jpg",
+    "qc.md",
+    "qc.json",
+    "qc-checklist.md"
+  ],
+  "files": [
+    {
+      "name": "final.mp4",
+      "role": "six-piece",
+      "bytes": 72282965,
+      "sha256": "02a944b9ce5acd397324a5ca24cc33295edb92850df6a016e52f8d3c48f34c03"
+    },
+    {
+      "name": "final.srt",
+      "role": "six-piece",
+      "bytes": 394,
+      "sha256": "f3851bbbee29b718096ec142db9e2bdeee344930aa5fb39c8912084c5e066d2a"
+    },
+    {
+      "name": "cover.png",
+      "role": "six-piece",
+      "bytes": 1516302,
+      "sha256": "a3a40497d6f4a32322bf2a3c1371faca2a5b3419866b2b2c43cc5a313225910c"
+    },
+    {
+      "name": "LICENSE-NOTES.md",
+      "role": "six-piece",
+      "bytes": 1433,
+      "sha256": "e4b8030119e5b7ab3ad88b95a3775e2ca532412ad88387acf5907eec0c081a14"
+    },
+    {
+      "name": "license-ledger.csv",
+      "role": "six-piece",
+      "bytes": 2749,
+      "sha256": "e68aa564e60696c6c3f413f0b200d41f647e93c5f4e6ff96fcf6522171057e40"
+    },
+    {
+      "name": "cost-time-log.csv",
+      "role": "six-piece",
+      "bytes": 2249,
+      "sha256": "34e1abb75de459b45cbb11b434b040444f592266b944b47086c5efe73919f0f3"
+    },
+    {
+      "name": "final-poster.jpg",
+      "role": "supporting",
+      "bytes": 193659,
+      "sha256": "b2d1baaff23f4aa96400b7a225482ab0b9bbfa2b6d5c994ce2c3343c1f7fff63"
+    },
+    {
+      "name": "qc.md",
+      "role": "supporting",
+      "bytes": 2209,
+      "sha256": "2074376ed464a8ae6a60eed568545905d95c923f2717adb53e9e15e3b88ea28a"
+    },
+    {
+      "name": "qc.json",
+      "role": "supporting",
+      "bytes": 5622,
+      "sha256": "092c2e53c0567c2354af3fabcae944bc35c33b31259ebb9801d8159147abb1f5"
+    },
+    {
+      "name": "qc-checklist.md",
+      "role": "supporting",
+      "bytes": 1700,
+      "sha256": "8b248573d753345423222a5622cdf240379fb50e96a03b6e4581ec56061f1d27"
+    }
+  ],
+  "disclaimer": "AI 生成样片 · 非真人拍摄、非真人配音、非商业成片交付；仅本地演示，不上传不发布。"
+}

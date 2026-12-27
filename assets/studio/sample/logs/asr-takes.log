@@ -1,0 +1,16 @@
+{"model": "faster-whisper small", "device": "cpu", "load_s": 43.4}
+{"file": "vo_1_take1.wav", "text": "明天大橋通車這個渡口就要撤了", "duration_s": 5.2, "elapsed_s": 1.75}
+{"file": "vo_1_take2.wav", "text": "明天大乔通车,这个渡口就要撤了。", "duration_s": 6.64, "elapsed_s": 1.68}
+{"file": "vo_1_take3.wav", "text": "明天大橋通車這個渡口就要撤了", "duration_s": 4.16, "elapsed_s": 1.61}
+{"file": "vo_2_take1.wav", "text": "三十年我每晚都在这点一盏灯", "duration_s": 5.44, "elapsed_s": 1.55}
+{"file": "vo_2_take2.wav", "text": "三十年我每晚都在这点一盏灯", "duration_s": 3.84, "elapsed_s": 1.8}
+{"file": "vo_2_take3.wav", "text": "三十年,我每晚都在这点一盏灯。", "duration_s": 3.84, "elapsed_s": 2.47}
+{"file": "vo_3_take1.wav", "text": "我今晚最后一条船还没回来", "duration_s": 4.96, "elapsed_s": 1.92}
+{"file": "vo_3_take2.wav", "text": "可今晚最后一条船还没回来", "duration_s": 3.52, "elapsed_s": 1.35}
+{"file": "vo_3_take3.wav", "text": "可今晚最后一条船还没回来", "duration_s": 4.32, "elapsed_s": 1.33}
+{"file": "vo_4_take1.wav", "text": "只要燈還亮著就有人能找到暗。", "duration_s": 5.6, "elapsed_s": 1.41}
+{"file": "vo_4_take2.wav", "text": "只要燈還亮著就有人能找到案", "duration_s": 3.52, "elapsed_s": 1.39}
+{"file": "vo_4_take3.wav", "text": "只要灯还亮着就有人能折磅暗", "duration_s": 4.8, "elapsed_s": 1.39}
+{"file": "vo_5_take1.wav", "text": "瞧通了這盞燈得有人接著點", "duration_s": 5.92, "elapsed_s": 1.38}
+{"file": "vo_5_take2.wav", "text": "瞧通了,這盞燈得有人接著點", "duration_s": 4.32, "elapsed_s": 1.39}
+{"file": "vo_5_take3.wav", "text": "瞧通了,這盞燈得有人接著點", "duration_s": 3.84, "elapsed_s": 1.43}

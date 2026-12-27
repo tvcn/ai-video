@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》） · TVCN AI 做视频</title>
+<meta name="description" content="实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》） · TVCN AI 做视频">
+<meta property="og:description" content="实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）","description":"实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/"}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/studio.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-hub">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../en/studio/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../studio/" aria-current="page">总入口</a><a href="../studio/project/">样板项目</a><a href="../studio/choose/">选择器</a><a href="../studio/benchmarks/">基准</a><a href="../studio/run/">实跑记录</a><a href="../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">实战片场 · STUDIO</p>
+  <h1>实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）</h1>
+  <p class="article-deck">实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>《渡口的灯》50 秒横屏成片 + 6 件交付包 + 许可台账</b></div><div class="v5-ai-task-item"><span>时间</span><b>6–10 小时（首次装环境另算 1–2 小时）</b></div><div class="v5-ai-task-item"><span>花费</span><b>纯本地 0 元；云补位可选，上限 50 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门到进阶：会复制命令、会看表格即可</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>只想一键出片、不记录耗时与许可的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A/B/C</span><span>许可：需逐项核对</span><span>约 12 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：用一条 50 秒的横屏片子，把本地 AI 出片整个流程走通</a></li><li><a href="#section-2">10 个工位总览</a></li><li><a href="#section-3">完整代入例：《渡口的灯》</a></li><li><a href="#section-4">三条使用规则</a></li><li><a href="#section-5">验收清单</a></li><li><a href="#section-6">常见失败与修复</a></li><li><a href="#section-7">成本与耗时</a></li><li><a href="#section-8">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：用一条 50 秒的横屏片子，把本地 AI 出片整个流程走通</h2>
+<p>实战片场 Studio 是 AI 做视频的第三套内容，和「基础知识」「系统课程」分工不同：这里只做一件事——跟着固定样板项目《渡口的灯》，从 00 立项走到 09 交付。每个工位都有明确的输入、输出、工具、参数和验收清单，<strong>过门再走下一步</strong>。</p>
+<ul>
+<li><strong>主样片就是教材</strong>：全站 10 个工位、模板、图解、样例包和测试统一用《渡口的灯》<strong>50.000 秒 / 1920×1080 / 24fps / 10 镜 × 5 秒 / 5 句旁白 / 零对白</strong>，不再混用任何旧教学例。</li>
+<li><strong>本地优先</strong>：能本地做完全部分工的，全部给本地方案（Ollama、ComfyUI、FFmpeg + 开源权重）；云端只在显卡不够或某个模型确实需要时补位，一屏讲清，不抢主线。</li>
+<li><strong>许可先过门槛</strong>：新项目只选<strong>完全免费商用、无使用限制</strong>的模型（优先 Apache-2.0 / MIT），非商用或研究许可（FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1 等）禁用；《渡口的灯》成片用的 LTX-2.5 属“年营收约 &lt;US$10M 限额免费商用”，已如实登记，要求零限制的换 Wan 2.2 5B（Apache-2.0）兜底。</li>
+<li><strong>不编数字</strong>：参考机（RTX 5090 Laptop 24GB）2026-12-27 跑完 10 站；GPU 纯执行合计 1,744.2 秒（约 29.1 分钟），成片实测 −14.23 LUFS / TP −1.29 dBTP / LRA 6.40，QC 7/7，ASR 回核 5 句旁白全部出现。</li>
+</ul>
+<p><strong>不适合谁</strong>：只想一键出片、不记录耗时与许可的人；想直接做 3 分钟多角色剧情片的人，先用这条 50 秒走通再扩。</p>
+<section class="studio-widget studio-progress" data-studio-progress data-lang="zh" data-strings="{&quot;saved&quot;:&quot;已保存到本机（%t）&quot;,&quot;failed&quot;:&quot;浏览器禁用了本地存储，进度无法保存&quot;,&quot;count&quot;:&quot;%d / %t 已完成&quot;,&quot;doing&quot;:&quot;%n 进行中&quot;,&quot;resetConfirm&quot;:&quot;确定把 10 个工位进度全部清零吗？此操作不可撤销。&quot;,&quot;resetDone&quot;:&quot;已清零&quot;,&quot;exported&quot;:&quot;已导出 JSON 文件&quot;,&quot;exportName&quot;:&quot;studio-progress&quot;}" aria-label="进度看板">
+<div class="studio-progress-head">
+  <div><strong>我的 10 工位进度</strong><span class="studio-progress-count" data-progress-count>0 / 10</span></div>
+  <div class="studio-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-label="已完成工位比例"><span data-progress-bar></span></div>
+</div>
+<ol class="studio-progress-list">
+<li data-station="00" data-active="todo"><span><a href="../studio/brief/">00 立项</a><span class="studio-min">15 分钟</span></span><div class="studio-tri" role="group" aria-label="00 立项 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="01" data-active="todo"><span><a href="../studio/story/">01 故事</a><span class="studio-min">12 分钟</span></span><div class="studio-tri" role="group" aria-label="01 故事 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="02" data-active="todo"><span><a href="../studio/script/">02 剧本</a><span class="studio-min">8 分钟</span></span><div class="studio-tri" role="group" aria-label="02 剧本 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="03" data-active="todo"><span><a href="../studio/storyboard/">03 分镜</a><span class="studio-min">15 分钟</span></span><div class="studio-tri" role="group" aria-label="03 分镜 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="04" data-active="todo"><span><a href="../studio/keyframes/">04 定妆与关键帧</a><span class="studio-min">40 分钟</span></span><div class="studio-tri" role="group" aria-label="04 定妆与关键帧 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="05" data-active="todo"><span><a href="../studio/voice/">05 声音</a><span class="studio-min">20 分钟</span></span><div class="studio-tri" role="group" aria-label="05 声音 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="06" data-active="todo"><span><a href="../studio/video/">06 镜头生成</a><span class="studio-min">60–150 分钟</span></span><div class="studio-tri" role="group" aria-label="06 镜头生成 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="07" data-active="todo"><span><a href="../studio/edit/">07 剪辑</a><span class="studio-min">60 分钟</span></span><div class="studio-tri" role="group" aria-label="07 剪辑 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="08" data-active="todo"><span><a href="../studio/finish/">08 字幕混音导出</a><span class="studio-min">25 分钟</span></span><div class="studio-tri" role="group" aria-label="08 字幕混音导出 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+<li data-station="09" data-active="todo"><span><a href="../studio/deliver/">09 交付与归档</a><span class="studio-min">15 分钟</span></span><div class="studio-tri" role="group" aria-label="09 交付与归档 状态"><button type="button" data-state="todo" aria-pressed="true">未开始</button><button type="button" data-state="doing" aria-pressed="false">进行中</button><button type="button" data-state="done" aria-pressed="false">已完成</button></div></li>
+</ol>
+<div class="studio-progress-actions">
+  <button type="button" class="studio-btn" data-progress-export>⬇ 导出 JSON</button>
+  <button type="button" class="studio-btn studio-btn-ghost" data-progress-reset>重置</button>
+  <span class="studio-saved" data-progress-saved role="status" aria-live="polite"></span>
+</div>
+<p class="studio-widget-note">只保存在本机浏览器（<code>tvcn.studio.progress.v1</code>），不登录、不上传；换设备或清缓存会归零，可随时导出 JSON 留档。</p>
+<noscript><p class="studio-widget-note">进度看板需要 JavaScript 才能保存；不开脚本也不影响你按正文走完 10 个工位。</p></noscript>
+</section>
+<h2 id="section-2">10 个工位总览</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">工位</th><th scope="col">做什么</th><th scope="col">工具 / 模型（本片实跑）</th><th scope="col">产物</th><th scope="col">参考机实测</th></tr>
+</thead>
+<tbody>
+<tr><td>00 <a href="../studio/brief/">立项</a></td><td>一句话、三张纸、规格与许可门槛</td><td>人工 + 模板</td><td><code>00_brief/project-brief.md</code></td><td>30 分钟</td></tr>
+<tr><td>01 <a href="../studio/story/">故事</a></td><td>三幕十拍、5 句旁白、阻力与交接</td><td>Qwen2.5 仅备选；主样片人工定稿未调 LLM</td><td><code>01_story/story-beats.md</code></td><td>30 分钟</td></tr>
+<tr><td>02 <a href="../studio/script/">剧本</a></td><td>三场分镜、旁白表、提示词初稿</td><td>文本模板</td><td><code>02_script/script.md</code></td><td>20 分钟</td></tr>
+<tr><td>03 <a href="../studio/storyboard/">分镜</a></td><td>10 镜 × 5 秒、10 个切点、take 配额</td><td><code>timeline.json</code> 单一真源</td><td><code>03_storyboard/shotlist.csv</code></td><td>20 分钟</td></tr>
+<tr><td>04 <a href="../studio/keyframes/">定妆与关键帧</a></td><td>5 张板 + 10 张首帧（S03/S04/S05/S10 二选一重出）</td><td>ComfyUI + Qwen-Image 2512（Apache-2.0）</td><td><code>04_keyframes/final/</code> 10 张</td><td>19 任务 · 执行 157.8 秒 · 峰值 23,678 MiB</td></tr>
+<tr><td>05 <a href="../studio/voice/">声音</a></td><td>5 句旁白、50 秒配乐、动态环境、10 个音效</td><td>Qwen3-TTS 0.6B CustomVoice（CPU）+ ACE-Step 1.5 turbo + numpy/scipy 自制 + faster-whisper</td><td><code>05_audio/</code> 分轨</td><td>TTS 15 条 245.9 秒 · BGM 2 条 20.3 秒</td></tr>
+<tr><td>06 <a href="../studio/video/">镜头生成</a></td><td>10 镜 × 2–3 条 take，逐镜抽帧选优</td><td>ComfyUI + LTX-2.5（限额免费商用）；Wan 2.2 5B 兜底；H3 仅本地对照</td><td><code>06_takes/good/S01–S10.mp4</code></td><td>25 条 take · 1,566.1 秒 · 峰值 23,936 MiB</td></tr>
+<tr><td>07 <a href="../studio/edit/">剪辑</a></td><td>10 条 good 按切点硬切 50 秒粗剪</td><td>Node + FFmpeg <code>render-cut.mjs</code></td><td><code>07_edit/edit_v1.mp4</code></td><td>14.4 秒</td></tr>
+<tr><td>08 <a href="../studio/finish/">字幕 / 混音 / 导出</a></td><td>5 条字幕、两遍 loudnorm、调色标题、QC 7 项</td><td>FFmpeg + LXGW WenKai（OFL 1.1）</td><td><code>final.mp4</code>、<code>final.srt</code>、<code>qc.md</code></td><td>混音 0.45 秒 + 终版编码 22.09 秒</td></tr>
+<tr><td>09 <a href="../studio/deliver/">交付与归档</a></td><td>6 件交付物、SHA-256 清单、许可台账</td><td>PowerShell / sha256sum</td><td><code>09_delivery/ferry-lamp-delivery-20261227.zip</code></td><td>75,133,118 B</td></tr>
+</tbody>
+</table></div>
+<figure class="studio-figure" data-studio-figure="studio-map">
+<img src="../assets/studio/diagrams/studio-map.svg" alt="实战片场 Studio 十站路线图：从 00 立项、01 故事、02 剧本、03 分镜，到 04 关键帧、05 声音、06 镜头生成、07 剪辑、08 导出和 09 交付，主样片《渡口的灯》贯穿全程" width="960" height="480" loading="lazy" decoding="async">
+<figcaption>图 1 · 10 个工位一条线：从三张纸到 50 秒横屏成片与交付包 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-3">完整代入例：《渡口的灯》</h2>
+<ul>
+<li><strong>一句话</strong>：大桥通车前夜，摆渡人老周最后一次在渡口点灯；暴雨中他等到赶来接灯的年轻人阿海，把灯交到他手里。</li>
+<li><strong>规格</strong>：16:9 横屏 · 1920×1080 · 24fps · 50.000 秒 · 10 镜 × 5 秒 · 5 句旁白 · 零对白。</li>
+<li><strong>三幕</strong>：守（0–20s：S01–S04）→ 灯（20–40s：S05–S08）→ 交（40–50s：S09–S10）。</li>
+<li><strong>角色</strong>：老周（约 60 岁，灰白短发，深藏青粗布外套，脖搭灰白毛巾）；阿海（约 22 岁，短黑发，深橄榄绿旧雨披，深灰粗布衣）。</li>
+</ul>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">工位</th><th scope="col">产物</th><th scope="col">核心耗时</th></tr>
+</thead>
+<tbody>
+<tr><td>00 立项</td><td>三张纸 + 规格 + 许可门槛</td><td>人工约 30 分钟</td></tr>
+<tr><td>01 故事</td><td>三幕十拍 + 5 句旁白</td><td>人工约 30 分钟（主样片未调用 LLM）</td></tr>
+<tr><td>02 剧本</td><td>三场（黄昏渡口 / 暴雨夜 / 清晨）</td><td>人工约 20 分钟</td></tr>
+<tr><td>03 分镜</td><td>10 行 shotlist，首轮 24 条 + S03 重跑 1 条 take 配额</td><td>约 20 分钟</td></tr>
+<tr><td>04 关键帧</td><td>19 个 Qwen-Image 2512 任务（5 板 + 10 首帧 + 4 重跑）</td><td>执行 157.8 秒 · 排队 21,993.8 秒 · 峰值 23,678 MiB</td></tr>
+<tr><td>05 声音</td><td>Qwen3-TTS 15 条 + ACE-Step 2 条 + 10 音效 + 动态环境床</td><td>TTS 245.9 秒 + BGM 20.3 秒 + ASR 27.3 秒</td></tr>
+<tr><td>06 镜头</td><td>LTX-2.5 25 条 take（首轮 24 + S03 重跑 1）</td><td>执行 1,566.1 秒 · 排队 21,893.1 秒 · 峰值 23,936 MiB</td></tr>
+<tr><td>07 剪辑</td><td>10 镜硬切 50.000 秒粗剪</td><td>14.4 秒</td></tr>
+<tr><td>08 导出</td><td>final.mp4 / final.srt / qc.md / 封面海报</td><td>混音 0.45 秒 + 终版编码 22.09 秒 + QC 2.01 秒</td></tr>
+<tr><td>09 交付</td><td>75,133,118 B 交付 zip + SHA-256 + 许可台账</td><td>约 20 分钟</td></tr>
+</tbody>
+</table></div>
+<p><strong>成片实测</strong>：<code>final.mp4</code> 72,282,965 B · H.264 High L4.2 11,365 kbps · AAC 48kHz stereo 194 kbps · 实测 <strong>−14.23 LUFS / TP −1.29 dBTP / LRA 6.40</strong>；QC <strong>7/7</strong> 通过。逐站命令、日志、踩坑与下载见<a href="../studio/run/">参考机实跑记录</a>。</p>
+<figure class="studio-figure"><img src="../assets/studio/sample/evidence/08-final-poster.jpg" alt="《渡口的灯》成片 32.4 秒海报帧：暴雨夜渡口亮着暖黄煤油灯，老周背影站在码头，远处江心一艘小船朝灯驶来" width="1280" height="720" loading="lazy" decoding="async"><figcaption>《渡口的灯》成片 32.4 秒海报帧（AI 生成 · 参考机实跑主样片） <span class="media-credit">AI 生成</span></figcaption></figure>
+<h2 id="section-4">三条使用规则</h2>
+<ol>
+<li><strong>先选档位再开工</strong>：24GB 显存取 A 档；12–16GB 走 B 档（图像可用 Qwen-Image 2512 或量化图，视频用 Wan 2.2 5B）；没有独显走 C 档云补位。见<a href="../studio/choose/">10 分钟选你的本地 AI 栈</a>与<a href="../studio/stack/hardware/">硬件档位与显存预算</a>。</li>
+<li><strong>先装基础再下模型</strong>：驱动 → FFmpeg →（可选 Ollama）→ ComfyUI → 图像模型 → 视频模型 → 声音与 ASR → 脚本联调；图像用 Qwen-Image 2512（Apache-2.0）主线，视频本片用 LTX-2.5，零限制新项目换 Wan 2.2 5B。见<a href="../studio/stack/install/">本地安装</a>。</li>
+<li><strong>模型与许可先查后下</strong>：完全免费商用无限制优先（Apache-2.0 / MIT / CC0），限额免费商用需登记，非商用/研究许可直接排除。见<a href="../studio/stack/models/">本地模型与量化矩阵</a>与<a href="../studio/stack/licenses/">许可与合规</a>。</li>
+</ol>
+<h2 id="section-5">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>能在 10 站里找到当前工位的输入、输出与下一步</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已选定 A/B/C 档位，显存与磁盘对得上</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>主样片规格明确：50 秒 / 1920×1080 / 24fps / 10 镜 / 5 句旁白</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>选用的模型已过许可门槛（非商用/研究许可未进管线）</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>打开<a href="../studio/run/">参考机实跑记录</a>能看到成片、QC 数字与样例包</span></label></li>
+</ul>
+<h2 id="section-6">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>不知道从哪一页开始</td><td>直接跳进工位 04 或 06</td><td>先读<a href="../studio/project/">样板项目</a>与<a href="../studio/brief/">立项</a></td><td>按 00→09 顺序过门</td></tr>
+<tr><td>模型下了发现许可不能用</td><td>只看画质不看模型卡</td><td>查<a href="../studio/stack/licenses/">许可与合规</a></td><td>换 Apache-2.0 或限额内可商用模型</td></tr>
+<tr><td>24GB 显存跑视频显存不足</td><td>图像与视频模型同时驻留</td><td>关掉 ComfyUI 里闲置的图像工作流</td><td>以 <code>nvidia-smi</code> 实测峰值为准，留 1–2GB 余量</td></tr>
+<tr><td>成片和页面示例对不上</td><td>打开了旧模板或旧包</td><td>用<a href="../studio/downloads/">资料包下载</a>的新包</td><td>清掉浏览器缓存并重开项目</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-7">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>唯一称得上的花费</td><td>纯本地 0 元（云补位可选，上限 50 元）</td></tr>
+<tr><td>GPU 纯执行合计</td><td>1,744.2 秒 ≈ 29.1 分钟（关键帧 157.8 + BGM 20.3 + LTX 1,566.1）</td></tr>
+<tr><td>共享 GPU 排队（另计）</td><td>731.4 分钟（关键帧 366.6 + LTX 364.9）</td></tr>
+<tr><td>成片</td><td>50.000 秒 · 1920×1080 · 24fps · −14.23 LUFS</td></tr>
+<tr><td>首次装环境 + 人工操练</td><td>1–2 小时 + 6–10 小时（走通全部工位）</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">参考来源与下一步</h2>
+<ul>
+<li>LTX-2.5 官方项目：https://github.com/Lightricks/LTX-Video</li>
+<li>Qwen-Image 官方仓库：https://github.com/QwenLM/Qwen-Image</li>
+<li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
+<li>Qwen3-TTS 官方仓库：https://github.com/QwenLM/Qwen3-TTS</li>
+</ul>
+<p>下一步：<a href="../studio/project/">看样板项目</a> 建立整体印象，再按顺序从<a href="../studio/brief/">00 立项</a>开工。</p>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../studio/project/">《渡口的灯》：50 秒横屏主样片项目拆解 →</a> <a href="../studio/choose/">系统与硬件选择器：5 步拿到你的本地 AI 推荐栈 →</a> <a href="../studio/stack/install/">安装与联调：8 个检查点，从零装好本地 AI 出片环境 →</a> <a href="../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/index.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%20Studio%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E5%87%BA%E7%89%87%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%80%BB%E5%85%A5%E5%8F%A3%EF%BC%8850%20%E7%A7%92%E6%A8%AA%E5%B1%8F%E4%B8%BB%E6%A0%B7%E7%89%87%E3%80%8A%E6%B8%A1%E5%8F%A3%E7%9A%84%E7%81%AF%E3%80%8B%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../assets/v5.js" defer></script>
+<script src="../assets/studio.js" defer></script>
+</body>
+</html>

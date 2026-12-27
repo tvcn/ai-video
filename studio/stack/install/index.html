@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>安装与联调：8 个检查点，从零装好本地 AI 出片环境 · TVCN AI 做视频</title>
+<meta name="description" content="本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/stack/install/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="安装与联调：8 个检查点，从零装好本地 AI 出片环境 · TVCN AI 做视频">
+<meta property="og:description" content="本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/stack/install/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"安装与联调：8 个检查点，从零装好本地 AI 出片环境","description":"本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/stack/install/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/stack/install/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-stack">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../en/studio/stack/install/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../../studio/">总入口</a><a href="../../../studio/project/">样板项目</a><a href="../../../studio/choose/">选择器</a><a href="../../../studio/benchmarks/">基准</a><a href="../../../studio/run/">实跑记录</a><a href="../../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">本地栈 · INSTALL</p>
+  <h1>安装与联调：8 个检查点，从零装好本地 AI 出片环境</h1>
+  <p class="article-deck">本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一个通过 8 个检查点的本地环境 + 目录规范 + hardware-log.md 的联调记录</b></div><div class="v5-ai-task-item"><span>时间</span><b>A 档 1–2 小时；B / C 档 40–90 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元（只花带宽与磁盘）</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门到进阶：复制命令、看报错、按表处理</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>完全没有命令行经验、也不愿看报错的用户（建议先走云端补位）</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-03-27</span><span>硬件：A/B/C</span><span>许可：无风险项</span><span>约 12 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：按顺序装，一次只验证一样</a></li><li><a href="#section-2">8 个检查点（Windows 主线）</a></li><li><a href="#section-3">可复制命令（最小联调）</a></li><li><a href="#section-4">参考机读数（2026-12-27）</a></li><li><a href="#section-5">完整代入例：《渡口的灯》环境怎么配</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">常见失败与修复</a></li><li><a href="#section-8">成本与耗时</a></li><li><a href="#section-9">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：按顺序装，一次只验证一样</h2>
+<p>安装最容易翻车的地方，是“一口气装完再排查”。正确节奏是<strong>装一样、测一样、记一行读数</strong>；任何一步没通过，不进入下一步。</p>
+<ol>
+<li><strong>先装基础</strong>：显卡驱动 → FFmpeg → Node.js（≥ 22，参考机 v26.8.1）→ Python（3.10+）。</li>
+<li><strong>再装引擎</strong>：ComfyUI 0.50.0（端口 8188，<code>/system_stats</code> 能访问）；Ollama 可选，只有想用 LLM 写草稿才装（参考机未装，主样片人工定稿）。</li>
+<li><strong>先验证链路再下大模型</strong>：图像先跑通 <strong>Qwen-Image 2512</strong>（Apache-2.0）1280×720；视频优先验证 <strong>Wan 2.2 5B</strong>（Apache-2.0 无限制）720p；要复现《渡口的灯》再下 LTX-2.5（限额免费商用，约 17.4GB + 文本编码器 14.3GB，已登记）。</li>
+<li><strong>声音最后装</strong>：Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU 也能跑）+ faster-whisper small（MIT）。</li>
+<li><strong>用资料包脚本联调</strong>：<code>check-local-ai.ps1</code> 只读自检；<code>run-comfy-workflow.mjs</code>、<code>render-cut.mjs</code>、<code>mix-audio.mjs</code>、<code>qc-report.mjs</code> 四个生产脚本跑一次最小闭环。</li>
+</ol>
+<figure class="studio-figure" data-studio-figure="install-order">
+<img src="../../../assets/studio/diagrams/install-order.svg" alt="8 步安装顺序：显卡驱动、FFmpeg、Node 与 Python、ComfyUI、Qwen-Image 2512 图像模型、Wan 2.2 5B 或 LTX-2.5 视频模型、Qwen3-TTS 与 faster-whisper、剪辑混音 QC 脚本；每一步先验证再进入下一步" width="960" height="460" loading="lazy" decoding="async">
+<figcaption>图 1 · 安装顺序：基础 → 引擎 → 图像 → 视频 → 声音 → 脚本联调 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-2">8 个检查点（Windows 主线）</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">#</th><th scope="col">装什么</th><th scope="col">怎么装 / 命令</th><th scope="col">通过标准</th><th scope="col">失败先查</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>显卡驱动</td><td>官网装 NVIDIA Game Ready / Studio 驱动（参考机 621.47）</td><td><code>nvidia-smi</code> 能看到显卡与显存</td><td>是否核显输出、驱动是否装成旧版</td></tr>
+<tr><td>2</td><td>FFmpeg</td><td>下载完整构建解压并把 <code>bin</code> 加进 PATH（参考机 9.0.1）</td><td><code>ffmpeg -version</code>、<code>ffprobe -version</code> 都有输出，含 libx264 / aac / loudnorm</td><td>PATH 顺序、是否只装了缩水版</td></tr>
+<tr><td>3</td><td>Node / Python</td><td>Node ≥ 22（参考机 v26.8.1）；Python 3.10+ 并建虚拟环境</td><td><code>node -v</code>、<code>python --version</code> 正常</td><td>多版本冲突，固定一个终端窗口</td></tr>
+<tr><td>4</td><td>ComfyUI</td><td>按官方 Windows 安装包或手动部署，监听 <code>127.0.0.1:8188</code></td><td>浏览器打开或 <code>curl http://127.0.0.1:8188/system_stats</code> 返回 JSON；参考机 0.50.0</td><td>端口被占、模型目录未配置</td></tr>
+<tr><td>5</td><td>图像模型</td><td>放 Qwen-Image 2512 权重；提交 <code>workflows/qwen-image-2512-t2i-1280x720.json</code></td><td>1280×720 横图 1 分钟内出、无黑图；记峰值显存（参考机 23,678 MiB）</td><td>显存不足→关其他程序/换低比特版/降分辨率</td></tr>
+<tr><td>6</td><td>视频模型</td><td>无限制先测 <code>workflows/wan22-ti2v-5b-i2v-720p-5s.json</code>；复现主片用 <code>workflows/ltx25-i2v-1280x704-5s.json</code></td><td>单条 5 秒视频能播、帧数正确；LTX 单条参考 58.4–78.2 秒、峰值 23,936 MiB</td><td>显存不足→B 档改 Wan 5B 576p；首次加载慢看日志</td></tr>
+<tr><td>7</td><td>旁白与字幕</td><td>Qwen3-TTS 0.6B CustomVoice（CPU 可跑）+ faster-whisper small</td><td>生成 1 句 48 kHz WAV；ASR 能转写出这行字</td><td>缺少 ffmpeg 在 PATH、模型下载不完整</td></tr>
+<tr><td>8</td><td>脚本联调</td><td>跑 <code>check-local-ai.ps1</code>；用 <code>scripts/render-cut.mjs</code> 等跑最小测试</td><td>产出粗剪 mp4、mix.wav、qc.md；<code>qc-report.mjs</code> 能读出 7 项</td><td>路径含空格、Node 版本过低、工作目录不对</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">可复制命令（最小联调）</h2>
+<pre class="v5-code"><code class="language-powershell"># 0) 只读自检（资料包 scripts 目录）
+pwsh .\scripts\check-local-ai.ps1
+
+# 1) 图像：Qwen-Image 2512 横屏 1280×720（在 assets/studio 目录下）
+node scripts/run-comfy-workflow.mjs workflows/qwen-image-2512-t2i-1280x720.json `
+  --prompt &quot;黄昏的江南渡口，青灰色木桩上挂着一只黄铜煤油防风灯，暖黄灯光与冷青河面，远山薄雾，无人物，无文字，写实电影感，16:9，横屏。&quot; `
+  --seed 20261231 --out out/keyframes
+
+# 2) 视频：LTX-2.5 横屏 5 秒（无限制项目改为 wan22-ti2v-5b-i2v-720p-5s.json）
+node scripts/run-comfy-workflow.mjs workflows/ltx25-i2v-1280x704-5s.json `
+  --image out/keyframes/v2_k3_dusk_00001_.png `
+  --prompt &quot;首帧定稿；镜头极缓慢推近，黄昏渡口，老周背对镜头把煤油灯挂上木桩，动作克制自然，镜头平稳，写实电影感，16:9。&quot; `
+  --seed 20261535 --length 121 --out out/takes
+
+# 3) 剪辑 / 混音 / QC 脚本帮助
+node scripts/render-cut.mjs --help
+node scripts/mix-audio.mjs --help
+node scripts/qc-report.mjs --help</code></pre>
+<h2 id="section-4">参考机读数（2026-12-27）</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">读数</th></tr>
+</thead>
+<tbody>
+<tr><td>硬件</td><td>Ultra 9 275HX · RTX 5090 Laptop 24,463 MiB · 63.4GB 内存 · Windows 11</td></tr>
+<tr><td>软件</td><td>驱动 621.47 · ComfyUI 0.50.0 · FFmpeg 9.0.1 · Node v26.8.1 · Ollama 未装</td></tr>
+<tr><td>模型（本片实际用）</td><td>Qwen-Image 2512、LTX-2.5、Qwen3-TTS 0.6B CustomVoice、ACE-Step 1.5 turbo、faster-whisper small</td></tr>
+<tr><td>模型（备选/对照）</td><td>Wan 2.2 5B 未启用；MiniMax H3 仅本地对照、不入片</td></tr>
+<tr><td>实测峰值</td><td>Qwen-Image 23,678 MiB · LTX-2.5 23,936 MiB · ACE-Step 14,600 MiB</td></tr>
+<tr><td>实测耗时</td><td>Qwen-Image 19 任务 157.8 秒；LTX 25 条 1,566.1 秒；Qwen3-TTS 15 条 245.9 秒（CPU）</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-5">完整代入例：《渡口的灯》环境怎么配</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">检查点</th><th scope="col">本片实际配置</th><th scope="col">产物 / 证据</th></tr>
+</thead>
+<tbody>
+<tr><td>1 驱动</td><td>621.47，24,463 MiB 显存</td><td><code>10_logs/environment.json</code></td></tr>
+<tr><td>2 FFmpeg</td><td>9.0.1，libx264 + AAC + loudnorm</td><td><code>qc.json</code>、<code>ffprobe-final.json</code></td></tr>
+<tr><td>3 Node</td><td>v26.8.1</td><td>脚本运行日志</td></tr>
+<tr><td>4 ComfyUI</td><td>0.50.0，API 工作流提交</td><td><code>keyframes-log.jsonl</code>、<code>takes-log.jsonl</code></td></tr>
+<tr><td>5 图像</td><td>Qwen-Image 2512，19 任务出 5 板 + 10 首帧 + 4 张 q2</td><td><code>04_keyframes/final/</code>、<code>keyframes.csv</code></td></tr>
+<tr><td>6 视频</td><td>LTX-2.5 1280×704，25 条 take</td><td><code>06_takes/good/S01–S10.mp4</code>、<code>take-selection.json</code></td></tr>
+<tr><td>7 声音</td><td>Qwen3-TTS 15 条 + faster-whisper 回听 + ACE-Step 2 条 + 自制 11 个音频</td><td><code>05_audio/</code>、<code>tts-log.json</code>、<code>bgm-log.json</code></td></tr>
+<tr><td>8 脚本</td><td><code>render-cut.mjs</code> 14.4 秒 / <code>mix-audio.mjs</code> 0.45 秒 / <code>qc-report.mjs</code> 2.01 秒</td><td><code>07_edit/</code>、<code>08_finish/qc.md</code></td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>8 个检查点全部通过，并把版本与读数写进 <code>hardware-log.md</code></span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>nvidia-smi</code> 显存读数与档位匹配（A 档 24GB / B 档 12–16GB / C 档云补位）</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>ComfyUI <code>/system_stats</code> 可访问，端口与本机一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>图像工作流能出 1280×720 横图，视频工作流能出 5 秒横屏</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>旁白能出 48kHz WAV，ASR 能回听</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>4 个生产脚本能跑通，<code>qc-report.mjs</code> 能读出 7 项</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已确认模型许可，非商用/研究许可模型没有进环境说明与项目目录</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>先测的是 Wan 2.2 5B 或 Qwen-Image 2512 这类 Apache-2.0 模型；LTX-2.5 限额条款已知晓并登记</span></label></li>
+</ul>
+<h2 id="section-7">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td><code>nvidia-smi</code> 不是内部命令</td><td>NVIDIA 驱动没装或 PATH 异常</td><td>重装官方驱动并重启</td><td>确认不是只用核显输出</td></tr>
+<tr><td><code>ffmpeg -version</code> 找不到 loudnorm</td><td>装了精简版构建</td><td>换完整构建（含 libx264/aac/loudnorm）</td><td>重新加进 PATH 并在新终端验证</td></tr>
+<tr><td>ComfyUI 提交工作流 400/500</td><td>模型文件不在工作流指定目录或节点缺失</td><td>看 ComfyUI 控制台第一条报错</td><td>对照 <code>workflows/README.md</code> 核对模型名与路径</td></tr>
+<tr><td>24GB 显存还是 OOM</td><td>图像/视频工作流同时驻留或桌面占显存</td><td>重启 ComfyUI，一次只开一个工作流</td><td>用 <code>nvidia-smi</code> 看占用，必要时降分辨率或换 Wan 2.2 5B</td></tr>
+<tr><td>TTS 出不了声</td><td>依赖没装或模型路径不对</td><td>看 Qwen3-TTS 安装日志</td><td>先用 CPU 跑通 1 句再调</td></tr>
+<tr><td>脚本报 Node 版本错误</td><td>Node &lt; 22 或全局包缺失</td><td>升级 Node 到 22+</td><td>在 <code>assets/studio</code> 目录下按脚本说明装依赖</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">档位</th><th scope="col">安装 + 联调</th><th scope="col">模型磁盘</th><th scope="col">主要组合</th></tr>
+</thead>
+<tbody>
+<tr><td>A（24GB）</td><td>1–2 小时</td><td>约 120–160GB（主用 + 对照全下）</td><td>Qwen-Image 2512 + LTX-2.5 或 Wan 2.2 5B + Qwen3-TTS + ACE-Step 1.5</td></tr>
+<tr><td>B（12–16GB）</td><td>约 1 小时</td><td>约 35–40GB</td><td>Qwen2.5 7B + Wan 2.2 5B 576p/720p + Qwen3-TTS（CPU）+ faster-whisper</td></tr>
+<tr><td>C（无独显）</td><td>40–90 分钟</td><td>仅声音与脚本 &lt; 10GB</td><td>本地做文本/声音/字幕/剪辑，视频走云补位</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">参考来源与下一步</h2>
+<ul>
+<li>ComfyUI 官方文档：https://docs.comfy.org/</li>
+<li>ComfyUI 官方仓库：https://github.com/comfyanonymous/ComfyUI</li>
+<li>Wan 2.2 官方仓库：https://github.com/Wan-Video/Wan2.2</li>
+<li>Qwen3-TTS 官方仓库：https://github.com/QwenLM/Qwen3-TTS</li>
+<li>FFmpeg 官方下载：https://ffmpeg.org/download.html</li>
+</ul>
+<p>下一步：装完先跑<a href="../../../studio/keyframes/">工位 04 关键帧</a>，或回<a href="../../../studio/stack/models/">本地模型矩阵</a>确认下载清单。</p>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../../studio/stack/hardware/">本地硬件与系统：三档配置、三系统差异与只读检测 →</a> <a href="../../../studio/stack/models/">本地模型与许可矩阵：先过免费商用门槛，再按质量选 →</a> <a href="../../../studio/stack/licenses/">许可与合规：模型、字体、音乐、音效四本台账怎么记 →</a> <a href="../../../studio/choose/">系统与硬件选择器：5 步拿到你的本地 AI 推荐栈 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/install.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%AE%89%E8%A3%85%E4%B8%8E%E8%81%94%E8%B0%83%EF%BC%9A8%20%E4%B8%AA%E6%A3%80%E6%9F%A5%E7%82%B9%EF%BC%8C%E4%BB%8E%E9%9B%B6%E8%A3%85%E5%A5%BD%E6%9C%AC%E5%9C%B0%20AI%20%E5%87%BA%E7%89%87%E7%8E%AF%E5%A2%83" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

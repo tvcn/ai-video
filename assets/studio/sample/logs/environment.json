@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "timezone": "UTC+8",
+  "computer": {
+    "os": "Windows 11",
+    "shell": "PowerShell 7.6.4",
+    "cpu": "Intel Core Ultra 9 275HX",
+    "ram_gb": 63.4,
+    "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "vram_mib": 24463,
+    "driver": "621.47"
+  },
+  "software": {
+    "comfyui": "0.50.0",
+    "python": "3.11.9",
+    "node": "v26.8.1",
+    "ffmpeg": "9.0.1"
+  },
+  "models": {
+    "image": "Qwen-Image 2512 (ComfyUI, Apache-2.0)",
+    "video": "LTX-2.5 i2v 1280x704 5s (capped free commercial licence; H3 comparison only, not in film)",
+    "tts": "Qwen3-TTS-12Hz-0.6B-CustomVoice (CPU float32, Apache-2.0)",
+    "bgm": "ACE-Step 1.5 turbo (Apache-2.0)",
+    "asr": "faster-whisper small (CPU int8, MIT)",
+    "font": "LXGW WenKai Medium v1.530 (SIL OFL 1.1)"
+  },
+  "notes": "共享 GPU 队列；本轮 LTX/关键帧/BGM 的 elapsed_s 为 ComfyUI execution_start→execution_success，queue_s 为提交到开跑的排队时间；整卡显存由 nvidia-smi 轮询采样。"
+}

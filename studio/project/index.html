@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>《渡口的灯》：50 秒横屏主样片项目拆解 · TVCN AI 做视频</title>
+<meta name="description" content="实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/project/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="《渡口的灯》：50 秒横屏主样片项目拆解 · TVCN AI 做视频">
+<meta property="og:description" content="实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/project/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"《渡口的灯》：50 秒横屏主样片项目拆解","description":"实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/project/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/project/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-project">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/project/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/" aria-current="page">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">样板项目 · PROJECT</p>
+  <h1>《渡口的灯》：50 秒横屏主样片项目拆解</h1>
+  <p class="article-deck">实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一份能被 10 个工位直接复用的项目设定：分镜表、旁白、文件树、完成标准</b></div><div class="v5-ai-task-item"><span>时间</span><b>通读 10 分钟；抄成自己的项目 30 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门：只需要会读表格</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想换项目的人——建议先照这个走完一遍再换</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A/B/C</span><span>许可：需逐项核对</span><span>约 10 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：一条“故意做小、但故事站得住”的 50 秒横屏片</a></li><li><a href="#section-2">项目规格与角色</a></li><li><a href="#section-3">十拍故事与十镜分镜</a></li><li><a href="#section-4">5 句旁白（实测时长）</a></li><li><a href="#section-5">工程目录（00–10）</a></li><li><a href="#section-6">完整代入例：《渡口的灯》实跑结果</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">常见失败与修复</a></li><li><a href="#section-9">成本与耗时</a></li><li><a href="#section-10">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：一条“故意做小、但故事站得住”的 50 秒横屏片</h2>
+<p>《渡口的灯》（The Ferry Lamp）是给所有工位共用的固定样板项目。它只有 <strong>2 个角色、1 个渡口码头、1 盏灯、10 个镜头、50 秒</strong>，小到一台 24GB 显存笔记本能走完全流程；同时每个工位都留了必须动脑的地方：故事要立住、角色要一致、镜头要能接、声音要分轨、许可要可查。</p>
+<ul>
+<li><strong>一句话</strong>：大桥通车前夜，摆渡人老周最后一次在渡口点灯；暴雨中他等到赶来接灯的年轻人阿海，把灯交到他手里。</li>
+<li><strong>三幕</strong>：守（0–20s）→ 灯（20–40s）→ 交（40–50s）；5 句旁白全部推动情节，全片零对白。</li>
+<li><strong>三张纸</strong>：角色板 2 张（老周、阿海）、场景板 2 张（黄昏渡口、暴雨夜渡口）、道具板 1 张（黄铜煤油防风灯）；<strong>主角是老周</strong>。</li>
+<li><strong>制作路线</strong>：本地部署本地出片——Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏 1280×704 镜头、Qwen3-TTS 0.6B 旁白、ACE-Step 1.5 配乐、numpy/scipy 自制环境声与音效、FFmpeg 剪辑导出。</li>
+</ul>
+<p><strong>不适合谁</strong>：想直接做 3 分钟多角色剧情片的人。先把这条 50 秒走通，再看<a href="../../drama/">短剧总览</a>的更长结构会轻松很多。</p>
+<h2 id="section-2">项目规格与角色</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项目</th><th scope="col">规格</th><th scope="col">备注</th></tr>
+</thead>
+<tbody>
+<tr><td>片名</td><td>渡口的灯 / The Ferry Lamp</td><td>片头中文“渡 口 的 灯” 0.8–4.0s，49.7s 淡出</td></tr>
+<tr><td>画幅与分辨率</td><td>16:9 横屏 · 1920×1080</td><td>生成端 1280×720 首帧、1280×704 镜头，后期 1080p</td></tr>
+<tr><td>帧率与时长</td><td>24 fps · 50.000 秒 · 1200 帧</td><td>10 镜 × 5 秒，硬切</td></tr>
+<tr><td>声音</td><td>5 句旁白、零对白；−14.23 LUFS / TP −1.29 dBTP / LRA 6.40</td><td>旁白、配乐、动态环境、10 个音效分轨</td></tr>
+<tr><td>角色 1</td><td>老周：约 60 岁，清瘦黝黑、短灰白发、<strong>不戴眼镜、不留胡须</strong>；深藏青粗布对襟外套、袖口卷起、脖搭灰白毛巾</td><td>12 镜板与终选首帧保持一致</td></tr>
+<tr><td>角色 2</td><td>阿海：约 22 岁，短黑发、肤色偏深；深橄榄绿旧雨披（帽兜放下）、深灰粗布衣、裤脚湿透</td><td>出现在 S08–S10</td></tr>
+<tr><td>场景与道具</td><td>2 张场景板：黄昏渡口、暴雨夜渡口；1 盏黄铜煤油防风灯（全片核心道具）</td><td>“只有一盏灯”是 S04 的硬规则</td></tr>
+<tr><td>目录名</td><td><code>ferry-lamp-film/</code></td><td>00–10 同构目录，见下文</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">十拍故事与十镜分镜</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">镜号</th><th scope="col">起止</th><th scope="col">景别 / 运镜</th><th scope="col">节拍</th><th scope="col">画面内容要点</th><th scope="col">旁白</th></tr>
+</thead>
+<tbody>
+<tr><td>S01</td><td>0–5s</td><td>大远景 / 缓慢推近</td><td>开场</td><td>黄昏渡口，老周背对镜头把灯挂上木桩</td><td>VO-1</td></tr>
+<tr><td>S02</td><td>5–10s</td><td>中景 / 固定微移</td><td>日常</td><td>老周低头擦灯罩，毛巾搭肩</td><td>VO-2</td></tr>
+<tr><td>S03</td><td>10–15s</td><td>特写 / 固定</td><td>起风</td><td>木桩马灯火苗被风吹斜，首阵雨点溅落；<strong>无人物入画</strong></td><td>—</td></tr>
+<tr><td>S04</td><td>15–20s</td><td>全景 / 固定</td><td>阻碍</td><td>暴雨夜，老周背影望江，白浪、空缆绳摇晃，仅一盏灯</td><td>VO-3</td></tr>
+<tr><td>S05</td><td>20–25s</td><td>过肩中近景 / 缓慢推近</td><td>发现</td><td>江心小木船船灯闪三下；老周背影不露脸</td><td>—</td></tr>
+<tr><td>S06</td><td>25–30s</td><td>特写 / 固定</td><td>决定</td><td>双手挡风护火，火柴点亮灯芯</td><td>—</td></tr>
+<tr><td>S07</td><td>30–35s</td><td>大远景 / 缓慢横移</td><td>转折</td><td>码头灯大亮，小木船转向灯光驶来（海报帧 32.4s）</td><td>VO-4</td></tr>
+<tr><td>S08</td><td>35–40s</td><td>中全景 / 固定</td><td>靠岸</td><td>阿海跨上码头，抬手抹雨望灯</td><td>—</td></tr>
+<tr><td>S09</td><td>40–45s</td><td>特写 / 固定</td><td>交接</td><td>老手递灯提环，年轻手接住握紧</td><td>—</td></tr>
+<tr><td>S10</td><td>45–50s</td><td>大远景 / 缓慢拉远</td><td>余韵</td><td>清晨雾中斜拉桥，一老一少背影，木桩余灯，渡船驶过</td><td>VO-5</td></tr>
+</tbody>
+</table></div>
+<figure class="studio-figure" data-studio-figure="shot-map">
+<img src="../../assets/studio/diagrams/shot-map.svg" alt="《渡口的灯》十镜时间轴：S01 到 S10 各 5 秒共 50 秒，三幕守 0–20 秒、灯 20–40 秒、交 40–50 秒，五句旁白分别在 0.6、5.8、15.5、30.6、45.4 秒进入" width="960" height="400" loading="lazy" decoding="async">
+<figcaption>图 1 · 《渡口的灯》十镜时间轴、三幕与五句旁白的位置 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-4">5 句旁白（实测时长）</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">序号</th><th scope="col">镜号</th><th scope="col">入点–出点</th><th scope="col">时长</th><th scope="col">文字</th></tr>
+</thead>
+<tbody>
+<tr><td>VO-1</td><td>S01</td><td>0.6–4.107s</td><td>3.507s</td><td>明天大桥通车，这个渡口就要撤了。</td></tr>
+<tr><td>VO-2</td><td>S02</td><td>5.8–9.217s</td><td>3.417s</td><td>三十年，我每晚都在这儿点一盏灯。</td></tr>
+<tr><td>VO-3</td><td>S04</td><td>15.5–19.385s</td><td>3.885s</td><td>可今晚最后一条船，还没回来。</td></tr>
+<tr><td>VO-4</td><td>S07</td><td>30.6–33.768s</td><td>3.168s</td><td>只要灯还亮着，就有人能找到岸。</td></tr>
+<tr><td>VO-5</td><td>S10</td><td>45.4–48.7s</td><td>3.300s</td><td>桥通了，这盏灯得有人接着点。</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-5">工程目录（00–10）</h2>
+<pre class="v5-code"><code class="language-text">ferry-lamp-film/
+├─ 00_brief/        # 项目简报、规格、许可门槛、checklist
+├─ 01_story/        # 三幕十拍 story-beats.md
+├─ 02_script/       # 三场剧本、旁白表、提示词初稿
+├─ 03_storyboard/   # shotlist.csv（10 行 × 11 列）
+├─ 04_keyframes/    # 5 张板 + 10 张终选首帧 + q1/q2 候选
+├─ 05_audio/        # vo_1..5.wav、vo.wav、bgm.wav、amb_weather.wav、10 个 sfx
+├─ 06_takes/        # raw 25 条 take + good/S01–S10.mp4
+├─ 07_edit/         # edit_v1.mp4、render-cut.log、edit-notes.md
+├─ 08_finish/       # final.mp4、final.srt、cover.png、海报、qc.md、qc.json
+├─ 09_delivery/     # ferry-lamp-delivery-20261227.zip、manifest.json、SHA256SUMS.txt、evidence/
+├─ 10_logs/         # content.mjs、shot-log.csv、takes-log.jsonl、keyframes-log.jsonl 等
+└─ timeline.json    # 唯一时间线真源（10 镜、5 VO、10 SFX、5 字幕）</code></pre>
+<h2 id="section-6">完整代入例：《渡口的灯》实跑结果</h2>
+<p>2026-12-27 在参考机（RTX 5090 Laptop 24GB · Ultra 9 275HX · 63.4GB RAM · ComfyUI 0.50.0 · FFmpeg 9.0.1）按 00–09 走通，成片 <strong>50.000 秒 / 1920×1080 / 24fps / H.264 High 11,365 kbps / AAC 194 kbps / 72,282,965 B</strong>，实测 −14.23 LUFS / TP −1.29 dBTP / LRA 6.40，QC 7/7，ASR 回核 5 句旁白全部出现。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">阶段</th><th scope="col">实测 / 记录</th></tr>
+</thead>
+<tbody>
+<tr><td>04 关键帧</td><td>19 个 Qwen-Image 2512 任务（5 板 + 10 首帧 + 4 张 q2 重跑），执行合计 157.8 秒，峰值 23,678 MiB；终选 S03/S04/S05/S10 用 q2</td></tr>
+<tr><td>05 声音</td><td>Qwen3-TTS 15 条 take 合计 245.9 秒（CPU）；ACE-Step 1.5 两条 50 秒 BGM 合计 20.3 秒（峰值 14,600 MiB）；自制动态环境床 + 10 个动作音效；ASR 15 条 take 合计 27.3 秒</td></tr>
+<tr><td>06 镜头</td><td>LTX-2.5 首轮 24 条 + S03 无人物重跑 1 条 = 25 条，执行 1,566.1 秒、排队 21,893.1 秒、峰值 23,936 MiB；单条 58.4–78.2 秒</td></tr>
+<tr><td>07 剪辑</td><td>10 镜硬切 50 秒粗剪，14.4 秒</td></tr>
+<tr><td>08 导出</td><td>混音 0.45 秒、loudnorm 0.93+0.90 秒、终版编码 22.09 秒、QC 2.01 秒；5 条字幕 394 字节</td></tr>
+<tr><td>09 交付</td><td>交付 zip 75,133,118 B（sha <code>15584dd2…</code>）；样板包 <code>ferry-lamp-sample-kit.zip</code> 77 文件 31,626,359 B（sha <code>220e297f…</code>）</td></tr>
+</tbody>
+</table></div>
+<p><strong>许可口径</strong>：Qwen-Image 2512、Qwen3-TTS 0.6B CustomVoice、ACE-Step 1.5 turbo 均为 Apache-2.0；faster-whisper small 为 MIT；字幕字体 LXGW WenKai Medium 为 OFL 1.1；环境声与 10 个音效为自制；LTX-2.5 为限额免费商用（约年营收 &lt; US$10M、不得直接竞争），已如实登记。新项目要求完全无限制时，视频换 Wan 2.2 5B（Apache-2.0）兜底。</p>
+<h2 id="section-7">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>能背出三幕划分：守 0–20s / 灯 20–40s / 交 40–50s</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>10 个镜头齐全，顺序与分镜表一致，总时长 50.000 秒 ±1 秒</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>老周 10 镜造型一致（不戴眼镜、不留胡须、深藏青外套、灰白毛巾）；阿海造型前后一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>S03 无人物入画、S04 仅一盏灯、S05 背影不露脸</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>5 句旁白全部出现且落在各自镜头内</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>timeline.json</code>、shotlist、音频摆位、字幕时间码四处一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>license-ledger.csv</code> 每项都有许可/自制说明</span></label></li>
+</ul>
+<h2 id="section-8">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>老周某镜戴了眼镜或长了胡须</td><td>首帧用了未选定的 q1 或提示词没写“不戴眼镜不留胡须”</td><td>回 04 换成终选 q2 首帧</td><td>06 只重跑这一镜 1 条 take</td></tr>
+<tr><td>S03 灯特写里长出陌生老人</td><td>内容源没写“无人物”，负向词缺人物项</td><td>同步提示词 + 加 <code>S03.vneg</code></td><td>重跑 1 条并抽帧确认</td></tr>
+<tr><td>S04 画面里出现两盏灯</td><td>首帧构图带入多余光源</td><td>回 04 重出首帧，明确“仅一盏挂灯”</td><td>06 重出该镜</td></tr>
+<tr><td>阿海看起来像小孩或换了外套</td><td>远景人物描述不完整</td><td>补“约 22 岁、深橄榄绿旧雨披、深灰粗布衣”</td><td>用近景/中景替代，保留背影</td></tr>
+<tr><td>成片比 50 秒短或长了一截</td><td>没有按 <code>timeline.json</code> 的 10 镜切点剪</td><td>回 <code>timeline.json</code> 用 10 镜切点</td><td>重跑 <code>render-cut.mjs</code> 并复核总长</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">阶段</th><th scope="col">参考机耗时</th></tr>
+</thead>
+<tbody>
+<tr><td>04 关键帧（19 任务）</td><td>157.8 秒（另排队 366.6 分钟）</td></tr>
+<tr><td>05 旁白 + 配乐 + ASR</td><td>245.9 + 20.3 + 27.3 秒</td></tr>
+<tr><td>06 镜头（25 条 LTX-2.5）</td><td>1,566.1 秒（另排队 364.9 分钟）</td></tr>
+<tr><td>07 粗剪</td><td>14.4 秒</td></tr>
+<tr><td>08 混音 + 编码 + QC</td><td>约 29 秒</td></tr>
+<tr><td>GPU 纯执行合计</td><td>1,744.2 秒 ≈ 29.1 分钟（不含共享排队 731.4 分钟）</td></tr>
+<tr><td>整体显存峰值</td><td>23,936 MiB（LTX 阶段）</td></tr>
+<tr><td>花费</td><td>0 元（全本地 + 自制）</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-10">参考来源与下一步</h2>
+<ul>
+<li>参考机实跑完整记录：<a href="../../studio/run/">参考机实跑记录</a></li>
+<li>Qwen-Image 官方仓库：https://github.com/QwenLM/Qwen-Image</li>
+<li>LTX-Video 官方仓库：https://github.com/Lightricks/LTX-Video</li>
+<li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
+</ul>
+<p>下一步：按顺序从<a href="../../studio/brief/">00 立项</a>开始，把《渡口的灯》抄成自己的项目。</p>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/brief/">工位 00 立项：30 分钟把 Brief、硬件与授权钉死 →</a> <a href="../../studio/story/">工位 01 故事：用十拍和三幕把 50 秒立住 →</a> <a href="../../studio/storyboard/">工位 03 分镜：10 行 × 11 列的分镜表，别边生成边想 →</a> <a href="../../studio/downloads/">下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/project.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E3%80%8A%E6%B8%A1%E5%8F%A3%E7%9A%84%E7%81%AF%E3%80%8B%EF%BC%9A50%20%E7%A7%92%E6%A8%AA%E5%B1%8F%E4%B8%BB%E6%A0%B7%E7%89%87%E9%A1%B9%E7%9B%AE%E6%8B%86%E8%A7%A3" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

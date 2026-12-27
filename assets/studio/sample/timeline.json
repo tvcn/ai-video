@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "project": "ferry-lamp",
+  "title": {
+    "zh": "《渡口的灯》",
+    "en": "The Ferry Lamp"
+  },
+  "duration_s": 50,
+  "grade": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "video_codec": "h264_high",
+    "video_bitrate_mbps": [
+      10,
+      14
+    ],
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_bitrate_kbps": 192,
+    "loudness_lufs": -14,
+    "true_peak_dbtp": -1
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_s": 0,
+      "end_s": 5,
+      "duration_s": 5,
+      "scale": "大远景",
+      "scale_en": "Wide",
+      "move": "缓慢推近",
+      "move_en": "slow push-in",
+      "beat": "开场",
+      "beat_en": "Opening",
+      "mood": 214,
+      "scene": 2,
+      "color": "blue"
+    },
+    {
+      "id": "S02",
+      "start_s": 5,
+      "end_s": 10,
+      "duration_s": 5,
+      "scale": "中景",
+      "scale_en": "Medium",
+      "move": "固定微移",
+      "move_en": "locked with drift",
+      "beat": "日常",
+      "beat_en": "Routine",
+      "mood": 226,
+      "scene": 1,
+      "color": "amber"
+    },
+    {
+      "id": "S03",
+      "start_s": 10,
+      "end_s": 15,
+      "duration_s": 5,
+      "scale": "特写",
+      "scale_en": "Close-up",
+      "move": "固定",
+      "move_en": "locked",
+      "beat": "起风",
+      "beat_en": "Wind rises",
+      "mood": 238,
+      "scene": 1,
+      "color": "film"
+    },
+    {
+      "id": "S04",
+      "start_s": 15,
+      "end_s": 20,
+      "duration_s": 5,
+      "scale": "全景",
+      "scale_en": "Wide",
+      "move": "固定",
+      "move_en": "locked",
+      "beat": "阻碍",
+      "beat_en": "Obstacle",
+      "mood": 204,
+      "scene": 2,
+      "color": "blue"
+    },
+    {
+      "id": "S05",
+      "start_s": 20,
+      "end_s": 25,
+      "duration_s": 5,
+      "scale": "过肩中近景",
+      "scale_en": "Over-shoulder MCU",
+      "move": "缓慢推近",
+      "move_en": "slow push-in",
+      "beat": "发现",
+      "beat_en": "Discovery",
+      "mood": 244,
+      "scene": 1,
+      "color": "mint"
+    },
+    {
+      "id": "S06",
+      "start_s": 25,
+      "end_s": 30,
+      "duration_s": 5,
+      "scale": "特写",
+      "scale_en": "Close-up",
+      "move": "固定",
+      "move_en": "locked",
+      "beat": "决定",
+      "beat_en": "Decision",
+      "mood": 252,
+      "scene": 1,
+      "color": "coral"
+    },
+    {
+      "id": "S07",
+      "start_s": 30,
+      "end_s": 35,
+      "duration_s": 5,
+      "scale": "大远景",
+      "scale_en": "Extreme wide",
+      "move": "缓慢横移",
+      "move_en": "slow lateral drift",
+      "beat": "转折",
+      "beat_en": "Turn",
+      "mood": 266,
+      "scene": 2,
+      "color": "yellow"
+    },
+    {
+      "id": "S08",
+      "start_s": 35,
+      "end_s": 40,
+      "duration_s": 5,
+      "scale": "中全景",
+      "scale_en": "Medium wide",
+      "move": "固定",
+      "move_en": "locked",
+      "beat": "靠岸",
+      "beat_en": "Arrival",
+      "mood": 254,
+      "scene": 1,
+      "color": "mint"
+    },
+    {
+      "id": "S09",
+      "start_s": 40,
+      "end_s": 45,
+      "duration_s": 5,
+      "scale": "特写",
+      "scale_en": "Close-up",
+      "move": "固定",
+      "move_en": "locked",
+      "beat": "交接",
+      "beat_en": "Passing the lamp",
+      "mood": 262,
+      "scene": 1,
+      "color": "amber"
+    },
+    {
+      "id": "S10",
+      "start_s": 45,
+      "end_s": 50,
+      "duration_s": 5,
+      "scale": "大远景",
+      "scale_en": "Wide",
+      "move": "缓慢拉远",
+      "move_en": "slow pull-back",
+      "beat": "余韵",
+      "beat_en": "Afterglow",
+      "mood": 232,
+      "scene": 2,
+      "color": "pink"
+    }
+  ],
+  "voice": [
+    {
+      "id": "VO-1",
+      "shot": "S01",
+      "start_s": 0.6,
+      "end_s": 4.107,
+      "duration_s": 3.507,
+      "chars": 16,
+      "take": 3,
+      "text_zh": "明天大桥通车，这个渡口就要撤了。",
+      "text_en": "Tomorrow the new bridge opens. This ferry crossing closes."
+    },
+    {
+      "id": "VO-2",
+      "shot": "S02",
+      "start_s": 5.8,
+      "end_s": 9.217,
+      "duration_s": 3.417,
+      "chars": 16,
+      "take": 3,
+      "text_zh": "三十年，我每晚都在这儿点一盏灯。",
+      "text_en": "For thirty years, I have lit a lamp here every night."
+    },
+    {
+      "id": "VO-3",
+      "shot": "S04",
+      "start_s": 15.5,
+      "end_s": 19.385,
+      "duration_s": 3.885,
+      "chars": 14,
+      "take": 3,
+      "text_zh": "可今晚最后一条船，还没回来。",
+      "text_en": "But tonight, the last boat still has not come back."
+    },
+    {
+      "id": "VO-4",
+      "shot": "S07",
+      "start_s": 30.6,
+      "end_s": 33.768,
+      "duration_s": 3.168,
+      "chars": 15,
+      "take": 2,
+      "text_zh": "只要灯还亮着，就有人能找到岸。",
+      "text_en": "While the lamp still burns, someone can find the shore."
+    },
+    {
+      "id": "VO-5",
+      "shot": "S10",
+      "start_s": 45.4,
+      "end_s": 48.7,
+      "duration_s": 3.3,
+      "chars": 14,
+      "take": 3,
+      "text_zh": "桥通了，这盏灯得有人接着点。",
+      "text_en": "The bridge is open. Someone has to keep this lamp lit."
+    }
+  ],
+  "sfx": [
+    {
+      "id": "SFX-1",
+      "file": "sfx_lamp_hang.wav",
+      "shot": "S01",
+      "start_s": 2.15,
+      "duration_s": 1.4,
+      "gain_db": -8,
+      "action_at_s": 2.2,
+      "note_zh": "挂灯轻响，对齐 S01 老周把灯挂上木桩",
+      "note_en": "lamp hook clink as Lao Zhou hangs the lamp in S01"
+    },
+    {
+      "id": "SFX-2",
+      "file": "sfx_wipe.wav",
+      "shot": "S02",
+      "start_s": 5.8,
+      "duration_s": 2.2,
+      "gain_db": -12,
+      "action_at_s": 5.9,
+      "note_zh": "旧布擦灯罩，对齐 S02 擦拭动作",
+      "note_en": "cloth wiping the glass, aligned with S02"
+    },
+    {
+      "id": "SFX-3",
+      "file": "sfx_gale.wav",
+      "shot": "S03",
+      "start_s": 10.1,
+      "duration_s": 2.8,
+      "gain_db": -9,
+      "action_at_s": 10.3,
+      "note_zh": "一阵横风，对齐 S03 火苗倾斜",
+      "note_en": "wind gust as the flame leans in S03"
+    },
+    {
+      "id": "SFX-4",
+      "file": "sfx_thunder.wav",
+      "shot": "S03",
+      "start_s": 11.4,
+      "duration_s": 4.2,
+      "gain_db": -10,
+      "action_at_s": 11.6,
+      "note_zh": "远处闷雷，压向暴雨段",
+      "note_en": "distant thunder rolling into the storm"
+    },
+    {
+      "id": "SFX-5",
+      "file": "sfx_rope.wav",
+      "shot": "S04",
+      "start_s": 15.8,
+      "duration_s": 2.4,
+      "gain_db": -10,
+      "action_at_s": 16,
+      "note_zh": "空缆绳在风里摩擦摇晃",
+      "note_en": "empty mooring rope creaking in the wind"
+    },
+    {
+      "id": "SFX-6",
+      "file": "sfx_match.wav",
+      "shot": "S06",
+      "start_s": 25.55,
+      "duration_s": 1.8,
+      "gain_db": -7,
+      "action_at_s": 25.65,
+      "note_zh": "火柴划燃，对齐 S06 护火点灯",
+      "note_en": "match strike as the lamp is relit in S06"
+    },
+    {
+      "id": "SFX-7",
+      "file": "sfx_flame.wav",
+      "shot": "S06",
+      "start_s": 26.35,
+      "duration_s": 2.6,
+      "gain_db": -8,
+      "action_at_s": 26.5,
+      "note_zh": "灯焰重新燃起",
+      "note_en": "flame catching and settling"
+    },
+    {
+      "id": "SFX-8",
+      "file": "sfx_boat_bump.wav",
+      "shot": "S08",
+      "start_s": 35.2,
+      "duration_s": 2.8,
+      "gain_db": -7,
+      "action_at_s": 35.3,
+      "note_zh": "木船靠岸轻碰码头",
+      "note_en": "wooden boat bumping the pier in S08"
+    },
+    {
+      "id": "SFX-9",
+      "file": "sfx_steps.wav",
+      "shot": "S08",
+      "start_s": 36.35,
+      "duration_s": 2.8,
+      "gain_db": -9,
+      "action_at_s": 36.45,
+      "note_zh": "阿海踩上湿木码头的脚步",
+      "note_en": "A Hai stepping onto the wet planks"
+    },
+    {
+      "id": "SFX-10",
+      "file": "sfx_lamp_handle.wav",
+      "shot": "S09",
+      "start_s": 41.45,
+      "duration_s": 1.6,
+      "gain_db": -6,
+      "action_at_s": 41.55,
+      "note_zh": "灯环交接的金属轻响",
+      "note_en": "metal lamp handle passing between hands"
+    }
+  ],
+  "beds": [
+    {
+      "id": "BGM",
+      "file": "bgm.wav",
+      "start_s": 0,
+      "end_s": 50,
+      "gain_db": 3,
+      "fade_in_s": 1.5,
+      "fade_out_s": 2,
+      "note_zh": "原创定制配乐（ACE-Step 1.5 take1，原始 -24.0 LUFS，+3 dB 铺垫；1.85 s 自然弱起）：孤寂黄昏→暴雨紧张→天亮释然，首尾淡入淡出",
+      "note_en": "original score (ACE-Step 1.5 take1, raw -24.0 LUFS, +3 dB bed; natural 1.85 s quiet intro): lonely dusk -> tense storm -> hopeful dawn, with fades"
+    },
+    {
+      "id": "AMB",
+      "file": "amb_weather.wav",
+      "start_s": 0,
+      "end_s": 50,
+      "gain_db": -8,
+      "fade_in_s": 0.6,
+      "fade_out_s": 0,
+      "note_zh": "自制 50 秒动态环境声：黄昏河面→风起雨落→暴雨→雨歇清晨（-17.2 LUFS 原始，-8 dB 铺底）",
+      "note_en": "self-made 50 s dynamic ambience: dusk river -> wind and first rain -> storm -> clearing dawn (raw -17.2 LUFS, -8 dB bed)"
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "SUB-1",
+      "index": 1,
+      "shot": "S01",
+      "start_s": 0.6,
+      "end_s": 4.227,
+      "text_zh": "明天大桥通车，这个渡口就要撤了。",
+      "text_en": "Tomorrow the new bridge opens. This ferry crossing closes."
+    },
+    {
+      "id": "SUB-2",
+      "index": 2,
+      "shot": "S02",
+      "start_s": 5.8,
+      "end_s": 9.337,
+      "text_zh": "三十年，我每晚都在这儿点一盏灯。",
+      "text_en": "For thirty years, I have lit a lamp here every night."
+    },
+    {
+      "id": "SUB-3",
+      "index": 3,
+      "shot": "S04",
+      "start_s": 15.5,
+      "end_s": 19.505,
+      "text_zh": "可今晚最后一条船，还没回来。",
+      "text_en": "But tonight, the last boat still has not come back."
+    },
+    {
+      "id": "SUB-4",
+      "index": 4,
+      "shot": "S07",
+      "start_s": 30.6,
+      "end_s": 33.888,
+      "text_zh": "只要灯还亮着，就有人能找到岸。",
+      "text_en": "While the lamp still burns, someone can find the shore."
+    },
+    {
+      "id": "SUB-5",
+      "index": 5,
+      "shot": "S10",
+      "start_s": 45.4,
+      "end_s": 48.82,
+      "text_zh": "桥通了，这盏灯得有人接着点。",
+      "text_en": "The bridge is open. Someone has to keep this lamp lit."
+    }
+  ],
+  "cut_points_s": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "tracks": [
+    {
+      "track": "V1",
+      "content": "10 个横屏镜头顺剪，1920×1080 / 24fps，统一调色与轻颗粒",
+      "content_en": "ten landscape shots, 1920×1080 / 24fps, unified grade and fine grain"
+    },
+    {
+      "track": "A1",
+      "content": "vo_1–vo_5.wav：五句旁白（48 kHz / 24 bit 单声道，统一电平）",
+      "content_en": "vo_1–vo_5.wav: five narration lines (48 kHz / 24-bit mono, levelled)"
+    },
+    {
+      "track": "A2",
+      "content": "bgm.wav：50 秒定制配乐，首尾淡入淡出",
+      "content_en": "bgm.wav: 50 s custom score with fades"
+    },
+    {
+      "track": "A3",
+      "content": "amb_weather.wav：50 秒动态环境声（河面/风/雨/清晨）",
+      "content_en": "amb_weather.wav: 50 s dynamic ambience (river, wind, rain, dawn)"
+    },
+    {
+      "track": "A4",
+      "content": "10 处音效点：挂灯、擦灯、风、雷、缆绳、火柴、灯焰、靠岸、脚步、灯环",
+      "content_en": "ten effect cues: hang, wipe, wind, thunder, rope, match, flame, docking, steps, handle"
+    }
+  ]
+}

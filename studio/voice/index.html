@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 · TVCN AI 做视频</title>
+<meta name="description" content="实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/voice/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 · TVCN AI 做视频">
+<meta property="og:description" content="实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/voice/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效","description":"实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/voice/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/voice/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/voice/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">工位 05 · 声音</p>
+  <h1>工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效</h1>
+  <p class="article-deck">实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>vo.wav（5 句）、bgm.wav（50s）、amb_weather.wav（50s）、10 个 sfx wav 与 audio-cue.md</b></div><div class="v5-ai-task-item"><span>时间</span><b>30–45 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元（全本地生成 + 自制合成）</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：要处理音色授权、分轨与电平</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想克隆明星或主播声音的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：旁白与 ASR 纯 CPU 可跑；配乐生成需要 14GB 级显存（参考机峰值 14,600 MiB）</span><span>许可：需逐项核对</span><span>约 10 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：四条轨分开存，旁白单独一轨</a></li><li><a href="#section-2">输入与前置检查</a></li><li><a href="#section-3">本地路线（主栏）</a></li><li><a href="#section-4">完整代入例：《渡口的灯》</a></li><li><a href="#section-5">验收清单</a></li><li><a href="#section-6">常见失败与修复</a></li><li><a href="#section-7">成本与耗时</a></li><li><a href="#section-8">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：四条轨分开存，旁白单独一轨</h2>
+<p>声音不是最后“配个乐”，它决定剪辑节奏。05 工位一次做齐四条轨：<strong>旁白（5 句）、配乐（50s）、环境声（50s 动态）、动作音效（10 个）</strong>，全部 48 kHz / 24-bit WAV 分轨保存，再按 <code>timeline.json</code> 摆位。</p>
+<ul>
+<li>旁白：<strong>Qwen3-TTS 0.6B CustomVoice（Apache-2.0）</strong>，5 句各出 3 条 take（共 15 条），逐条 ASR 回听选优；选片 <code>VO-1:3 / VO-2:3 / VO-3:3 / VO-4:2 / VO-5:3</code>，裁首尾静音、RMS 统一约 −19 dBFS。</li>
+<li>配乐：<strong>ACE-Step 1.5 turbo（Apache-2.0）</strong>出 2 条 50 秒纯音乐，选 take 1；先测 LUFS 再决定混音增益，不拍脑袋写 −14 dB。</li>
+<li>环境声与 10 个动作音效：<strong>numpy + scipy 程序化自制</strong>，无第三方采样，台账写“自制”；不冒充录音棚素材。</li>
+<li>音色授权：只用明确授权的合成音色或本人录音；不使用未经授权的他人声音，台账单独记一行。</li>
+</ul>
+<p><strong>不适合谁</strong>：想克隆明星/主播声音、或不标来源直接把网上音效混进成片的人。</p>
+<h2 id="section-2">输入与前置检查</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">输入</th><th scope="col">从哪里来</th><th scope="col">没有会怎样</th></tr>
+</thead>
+<tbody>
+<tr><td>5 句旁白与入点</td><td><code>02_script/script.md</code></td><td>不知道每句何时进、何时出</td></tr>
+<tr><td>画面动作时间</td><td><code>03_storyboard/shotlist.csv</code>、<code>timeline.json</code></td><td>音效对不上动作，混音后还要返工</td></tr>
+<tr><td>音色与许可口径</td><td>音色授权说明、模型许可页</td><td>台账缺项，交付时不能商用</td></tr>
+<tr><td>输出目录</td><td><code>05_audio/</code>、<code>10_logs/</code></td><td>分轨与日志混在一起，后期找不到版本</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">本地路线（主栏）</h2>
+<ol>
+<li><strong>生成旁白 take</strong>：用 Qwen3-TTS 0.6B CustomVoice（<code>speaker=Uncle_Fu</code>，CPU），5 句各生成 3 条 take，文件名 <code>vo_1_take1.wav … vo_5_take3.wav</code>，全部 48 kHz / 24-bit 单声道。</li>
+<li><strong>ASR 回听选片</strong>：用 faster-whisper small（CPU int8）逐条转写，核对是否漏字/改字；选片后裁掉首尾静音，统一 RMS 约 −19 dBFS，写进 <code>10_logs/vo-selection.json</code>。</li>
+<li><strong>生成配乐</strong>：ACE-Step 1.5 turbo 生成 2 条 50 秒 instrumental（66 bpm、D minor，无鼓无人声），测 LUFS 后选 take 1，进 <code>timeline.json</code> 的 <code>beds</code>：增益 +3.0 dB、淡入 1.5s / 淡出 2.0s。</li>
+<li><strong>自制环境声与音效</strong>：用 numpy/scipy 合成 50 秒动态天气床 <code>amb_weather.wav</code>（黄昏河面→风起雨落→暴雨→雨歇清晨，原始 −17.2 LUFS，混音 −8 dB、淡入 0.6s）；合成 10 个动作音效，按表摆位。</li>
+<li><strong>按 <code>timeline.json</code> 摆位</strong>：旁白 5 句起点分别是 0.6 / 5.8 / 15.5 / 30.6 / 45.4 秒；10 个音效起点落在动作前摇 ≤ 0.25 秒内，衰减尾音允许溢出切点 ≤ 1 秒。</li>
+<li><strong>混成一轨 <code>vo.wav</code> 与 <code>audio-cue.md</code></strong>：记录每个文件的来源、许可、时长、增益与时间码；06 剪辑与 08 混音都以 <code>timeline.json</code> 为准。</li>
+</ol>
+<p><strong>可复制：TTS 旁白提示（每句单独生成，不一次念完整段）</strong></p>
+<pre class="v5-code"><code class="language-text">语气克制、平静，像在讲一件旧事；语速偏慢，句尾不要上扬：
+明天大桥通车，这个渡口就要撤了。</code></pre>
+<pre class="v5-code"><code class="language-text">语气平稳，带一点疲惫的坚持；在“三十年”后略停：
+三十年，我每晚都在这儿点一盏灯。</code></pre>
+<p><strong>可复制：BGM 提示词</strong></p>
+<pre class="v5-code"><code class="language-text">cinematic ambient folk score, solo cello, soft felt piano, distant warm strings, slow emotional build from lonely dusk through tense rain to hopeful release, instrumental, no vocals, no drums, 66 bpm, D minor, 50 seconds</code></pre>
+<h2 id="section-4">完整代入例：《渡口的灯》</h2>
+<p><strong>旁白成品（5 句）</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">序号</th><th scope="col">镜号</th><th scope="col">入点–出点</th><th scope="col">时长</th><th scope="col">选中 take</th><th scope="col">文字</th></tr>
+</thead>
+<tbody>
+<tr><td>VO-1</td><td>S01</td><td>0.6–4.107s</td><td>3.507s</td><td>take 3</td><td>明天大桥通车，这个渡口就要撤了。</td></tr>
+<tr><td>VO-2</td><td>S02</td><td>5.8–9.217s</td><td>3.417s</td><td>take 3</td><td>三十年，我每晚都在这儿点一盏灯。</td></tr>
+<tr><td>VO-3</td><td>S04</td><td>15.5–19.385s</td><td>3.885s</td><td>take 3</td><td>可今晚最后一条船，还没回来。</td></tr>
+<tr><td>VO-4</td><td>S07</td><td>30.6–33.768s</td><td>3.168s</td><td>take 2</td><td>只要灯还亮着，就有人能找到岸。</td></tr>
+<tr><td>VO-5</td><td>S10</td><td>45.4–48.7s</td><td>3.300s</td><td>take 3</td><td>桥通了，这盏灯得有人接着点。</td></tr>
+</tbody>
+</table></div>
+<p><strong>配乐与环境床</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">轨</th><th scope="col">文件</th><th scope="col">来源 / 许可</th><th scope="col">成片摆位</th></tr>
+</thead>
+<tbody>
+<tr><td>BGM</td><td><code>bgm.wav</code></td><td>ACE-Step 1.5 turbo（Apache-2.0），2 选 1，take 1，50 秒</td><td>+3.0 dB；淡入 1.5s / 淡出 2.0s</td></tr>
+<tr><td>AMB</td><td><code>amb_weather.wav</code></td><td>numpy/scipy 自制，50 秒动态天气床</td><td>−8.0 dB；淡入 0.6s</td></tr>
+</tbody>
+</table></div>
+<p><strong>10 个动作音效（全部自制合成）</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">编号</th><th scope="col">文件</th><th scope="col">镜号</th><th scope="col">起点</th><th scope="col">时长</th><th scope="col">动作点</th><th scope="col">增益</th></tr>
+</thead>
+<tbody>
+<tr><td>SFX-1</td><td>sfx_lamp_hang.wav</td><td>S01</td><td>2.15s</td><td>1.4s</td><td>2.20s 挂灯</td><td>−8 dB</td></tr>
+<tr><td>SFX-2</td><td>sfx_wipe.wav</td><td>S02</td><td>5.80s</td><td>2.2s</td><td>5.90s 擦布</td><td>−12 dB</td></tr>
+<tr><td>SFX-3</td><td>sfx_gale.wav</td><td>S03</td><td>10.10s</td><td>2.8s</td><td>10.30s 风起</td><td>−9 dB</td></tr>
+<tr><td>SFX-4</td><td>sfx_thunder.wav</td><td>S03</td><td>11.40s</td><td>4.2s</td><td>11.60s 闷雷</td><td>−10 dB</td></tr>
+<tr><td>SFX-5</td><td>sfx_rope.wav</td><td>S04</td><td>15.80s</td><td>2.4s</td><td>16.00s 缆绳</td><td>−10 dB</td></tr>
+<tr><td>SFX-6</td><td>sfx_match.wav</td><td>S06</td><td>25.55s</td><td>1.8s</td><td>25.65s 划火柴</td><td>−7 dB</td></tr>
+<tr><td>SFX-7</td><td>sfx_flame.wav</td><td>S06</td><td>26.35s</td><td>2.6s</td><td>26.50s 火苗重燃</td><td>−8 dB</td></tr>
+<tr><td>SFX-8</td><td>sfx_boat_bump.wav</td><td>S08</td><td>35.20s</td><td>2.8s</td><td>35.30s 船碰码头</td><td>−7 dB</td></tr>
+<tr><td>SFX-9</td><td>sfx_steps.wav</td><td>S08</td><td>36.35s</td><td>2.8s</td><td>36.45s 跨码头脚步</td><td>−9 dB</td></tr>
+<tr><td>SFX-10</td><td>sfx_lamp_handle.wav</td><td>S09</td><td>41.45s</td><td>1.6s</td><td>41.55s 递灯提环</td><td>−6 dB</td></tr>
+</tbody>
+</table></div>
+<figure class="studio-figure" data-studio-figure="station-voice">
+<img src="../../assets/studio/diagrams/station-voice.svg" alt="工位 05 声音四轨结构：旁白轨五句落在 0.6–4.107 秒、5.8–9.217 秒、15.5–19.385 秒、30.6–33.768 秒、45.4–48.7 秒；音乐轨 0 到 50 秒淡入淡出；环境轨动态天气床铺底；音效轨十个动作点对齐画面" width="960" height="400" loading="lazy" decoding="async">
+<figcaption>图 1 · 五条声音轨：旁白、配乐、动态环境、10 个动作音效，全部按 50 秒时间线摆位 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<p><strong>参考机实测</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项目</th><th scope="col">实测 / 记录</th></tr>
+</thead>
+<tbody>
+<tr><td>旁白 TTS</td><td>Qwen3-TTS 0.6B CustomVoice，15 条 take / 245.9 秒（CPU）；5 句各选 1 条</td></tr>
+<tr><td>配乐 BGM</td><td>ACE-Step 1.5 turbo，2 条合计 20.3 秒（GPU）；选 take 1，成片增益 +3 dB</td></tr>
+<tr><td>环境与音效</td><td>自制 50 秒 <code>amb_weather.wav</code> + 10 个 <code>sfx_*.wav</code>（numpy/scipy，无第三方采样）</td></tr>
+<tr><td>ASR 回听</td><td>faster-whisper small CPU int8：15 条 take 与成片各回听，合计 27.3 秒</td></tr>
+</tbody>
+</table></div>
+<p><strong>踩坑与修复</strong>：TTS 的 <code>vo_3_take1</code> 漏了“可”字，靠逐条 ASR 回听才发现并弃用；BGM 初版只写“−14 dB”没测 LUFS，后来改成先测原始电平再回写 <code>beds</code> 增益并重跑混音。</p>
+<figure class="studio-figure"><img src="../../assets/studio/sample/evidence/05-audio-waveforms.jpg" alt="四条音频波形自上而下：旁白整轨、配乐、动态环境声、成片混音" width="1200" height="600" loading="lazy" decoding="async"><figcaption>05 工位波形：旁白整轨（黄）、50 秒配乐（蓝）、动态环境声（绿）、成片混音（红），取自真实 WAV。 <span class="media-credit">AI 生成 · 参考机实跑主样片</span></figcaption></figure>
+<h2 id="section-5">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>旁白、配乐、环境声、音效分轨保存，全部 48 kHz / 24-bit WAV</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>5 句旁白每句 ≤ 5 秒、互不重叠，起点落在各自镜头内</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每句旁白至少 2 条 take，经 ASR 回听无漏字/改字</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>10 个音效起点在动作前摇 ≤ 0.25 秒内；尾音溢出切点 ≤ 1 秒</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>BGM 与 AMB 的增益来自实测 LUFS，不是拍脑袋写的</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>所有声音素材登记进 <code>license-ledger.csv</code>（含自制声明或 CC0 来源）</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>人声授权可追溯，不使用未经授权的他人声音</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>audio-cue.md</code> 与 <code>timeline.json</code> 的时间码一致</span></label></li>
+</ul>
+<h2 id="section-6">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>旁白听不清、被 BGM 盖住</td><td>BGM 增益凭感觉写，没测原始 LUFS</td><td>先测 BGM 与旁白 RMS/LUFS</td><td>回写 <code>timeline.json</code> 的 <code>beds</code> 增益并重跑 <code>mix-audio.mjs</code></td></tr>
+<tr><td>一句 TTS 漏字或读错</td><td>只看波形没回听文本</td><td>用 faster-whisper 逐条转写比对原文</td><td>换同句另一条 take，或调整标点重生成</td></tr>
+<tr><td>音效比动作早半秒或晚半秒</td><td>按镜头起点摆位，没看动作点</td><td>把 <code>start_s</code> 对准 <code>action_at_s</code> 前 0.1–0.2 秒</td><td>回写 <code>timeline.json</code> 的 <code>sfx</code> 并重跑混音</td></tr>
+<tr><td>环境声从头到尾一个音量</td><td>静态噪声循环，没有随剧情起伏</td><td>按“黄昏→风起→暴雨→清晨”做动态包络</td><td>分段合成后拼接，混音里用 −8 dB 铺底</td></tr>
+<tr><td>想直接下“免费音效包”</td><td>没核对许可与署名</td><td>先用 res.tvcn.org 的 CC0 条目并留证据</td><td>取不到就自制合成，台账写“自制”</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-7">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>旁白 TTS（15 条，CPU）</td><td>245.9 秒</td></tr>
+<tr><td>BGM（2 条，GPU）</td><td>20.3 秒，显存峰值 14,600 MiB</td></tr>
+<tr><td>ASR 回听（15 条 + 成片，CPU）</td><td>27.3 秒</td></tr>
+<tr><td>环境声 + 10 音效自制</td><td>随脚本生成（未单独计时）</td></tr>
+<tr><td>花费</td><td>0 元（全本地 + 自制）</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">参考来源与下一步</h2>
+<ul>
+<li>Qwen3-TTS 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen3-TTS</li>
+<li>ACE-Step 官方仓库（Apache-2.0）：https://github.com/ace-step/ACE-Step</li>
+<li>faster-whisper 官方仓库（MIT）：https://github.com/SYSTRAN/faster-whisper</li>
+<li>免费可商用素材库：<a href="https://res.tvcn.org/">res.tvcn.org</a></li>
+</ul>
+<p>下一步：<a href="../../studio/video/">工位 06 镜头生成</a>，用 10 张首帧和 5 句旁白时长去生成 10 镜 × 2–3 条 take。</p>
+</article>
+<nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/keyframes/"><small>← 上一站 · 工位 04</small>工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧 →</a><a class="is-next" href="../../studio/video/"><small>下一站 · 工位 06 →</small>工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片 →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/keyframes/">工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧 →</a> <a href="../../studio/edit/">工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪 →</a> <a href="../../studio/finish/">工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md →</a> <a href="../../studio/stack/licenses/">许可与合规：模型、字体、音乐、音效四本台账怎么记 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/voice.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%B7%A5%E4%BD%8D%2005%20%E5%A3%B0%E9%9F%B3%EF%BC%9A5%20%E5%8F%A5%E6%97%81%E7%99%BD%E3%80%8150%20%E7%A7%92%E9%85%8D%E4%B9%90%E3%80%81%E5%8A%A8%E6%80%81%E7%8E%AF%E5%A2%83%E5%A3%B0%E4%B8%8E%2010%20%E4%B8%AA%E5%8A%A8%E4%BD%9C%E9%9F%B3%E6%95%88" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

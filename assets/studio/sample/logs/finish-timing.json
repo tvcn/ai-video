@@ -1,0 +1,56 @@
+{
+  "timing": [
+    {
+      "step": "render-cut",
+      "elapsed_s": 14.39
+    },
+    {
+      "step": "mix-audio",
+      "elapsed_s": 0.45
+    },
+    {
+      "step": "loudnorm-pass1",
+      "elapsed_s": 0.93
+    },
+    {
+      "step": "loudnorm-pass2",
+      "elapsed_s": 0.9
+    },
+    {
+      "step": "final-encode",
+      "elapsed_s": 22.09
+    },
+    {
+      "step": "poster-ffprobe",
+      "elapsed_s": 0.57
+    },
+    {
+      "step": "qc-report",
+      "elapsed_s": 2.01
+    }
+  ],
+  "loudnorm_pass1": {
+    "input_i": "-18.12",
+    "input_tp": "0.01",
+    "input_lra": "8.80",
+    "input_thresh": "-28.53",
+    "output_i": "-14.39",
+    "output_tp": "-1.50",
+    "output_lra": "6.30",
+    "output_thresh": "-24.69",
+    "normalization_type": "dynamic",
+    "target_offset": "0.39"
+  },
+  "loudnorm_pass2": {
+    "input_i": "-18.12",
+    "input_tp": "0.01",
+    "input_lra": "8.80",
+    "input_thresh": "-28.53",
+    "output_i": "-14.11",
+    "output_tp": "-1.50",
+    "output_lra": "6.20",
+    "output_thresh": "-24.41",
+    "normalization_type": "dynamic",
+    "target_offset": "0.11"
+  }
+}

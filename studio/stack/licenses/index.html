@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>许可与合规：模型、字体、音乐、音效四本台账怎么记 · TVCN AI 做视频</title>
+<meta name="description" content="本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 &lt;US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/stack/licenses/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="许可与合规：模型、字体、音乐、音效四本台账怎么记 · TVCN AI 做视频">
+<meta property="og:description" content="本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 &lt;US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/stack/licenses/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"许可与合规：模型、字体、音乐、音效四本台账怎么记","description":"本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 <US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/stack/licenses/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/stack/licenses/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-stack">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../en/studio/stack/licenses/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../../studio/">总入口</a><a href="../../../studio/project/">样板项目</a><a href="../../../studio/choose/">选择器</a><a href="../../../studio/benchmarks/">基准</a><a href="../../../studio/run/">实跑记录</a><a href="../../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">本地栈 · LICENSES</p>
+  <h1>许可与合规：模型、字体、音乐、音效四本台账怎么记</h1>
+  <p class="article-deck">本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 &lt;US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一份填好的 license-ledger.csv：每个软件、权重、素材、声音都有许可名称、证据文件与风险等级</b></div><div class="v5-ai-task-item"><span>时间</span><b>首次建台账 30 分钟；之后每加一项 2 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：要会读 LICENSE 原文与模型卡</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想跳过这一步直接商用发布的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-03-27</span><span>硬件：A/B/C</span><span>许可：需逐项核对</span><span>约 11 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：先过免费商用门槛，再看限制类型</a></li><li><a href="#section-2">四类许可分级</a></li><li><a href="#section-3">《渡口的灯》逐项许可台账（已写入 license-ledger.csv）</a></li><li><a href="#section-4">可复制模板：license-ledger.csv</a></li><li><a href="#section-5">发布前复核清单（按顺序做）</a></li><li><a href="#section-6">常见失败与修复</a></li><li><a href="#section-7">成本与耗时</a></li><li><a href="#section-8">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：先过免费商用门槛，再看限制类型</h2>
+<p>许可不是交付前补的一张表，而是<strong>下载模型前就要过的第一关</strong>。顺序固定：完全免费商用、无使用限制 → 过门槛后质量优先 → 同质量选限制更少。能免费商用但限额/限地域的，只在明确接受时使用并逐条登记；非商用/研究许可直接排除。</p>
+<ul>
+<li><strong>首选（① 无限制）</strong>：Apache-2.0 / MIT / CC0——保留版权与许可声明即可，无营收、地域、署名门槛。</li>
+<li><strong>次选（② 限额 / ③ 地域排除）</strong>：LTX-2.5（约年营收 &lt;US$10M 免费商用、不得直接竞争；《渡口的灯》已如实登记）、MiniMax H3（仅本地对照，不公开输出、不入成片）。</li>
+<li><strong>禁用（④ 非商用 / 研究许可）</strong>：FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS / ChatTTS、MusicGen；商用项目不用，已生成的替换重做。</li>
+<li><strong>另一个坑是声音和字体</strong>：只用明确授权的合成音色或本人录音；字幕字体用开源 OFL 字体（本片 LXGW WenKai Medium，OFL 1.1），不用版权不明的商业字体。</li>
+</ul>
+<figure class="studio-figure" data-studio-figure="license-flow">
+<img src="../../../assets/studio/diagrams/license-flow.svg" alt="许可四步判定流程：能不能免费商用，是否无营收地域门槛，是否可接受限额条款，非商用或研究许可直接禁用；通过后登记到 license-ledger.csv" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>图 1 · 许可判定四步：先排除非商用，再区分无限制与限额 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span>
+</figure>
+<h2 id="section-2">四类许可分级</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">分级</th><th scope="col">判定</th><th scope="col">典型许可 / 模型</th><th scope="col">商用口径</th></tr>
+</thead>
+<tbody>
+<tr><td>① 无限制</td><td>Apache-2.0 / MIT / CC0，无营收、地域、署名门槛</td><td>Qwen-Image 2512、Wan 2.2、Qwen3-TTS、ACE-Step 1.5、Qwen2.5、faster-whisper、numpy/scipy 自制</td><td>保留版权与许可声明即可，优先选</td></tr>
+<tr><td>② 限额免费商用</td><td>免费但带年营收/规模门槛或竞争限制</td><td>LTX-2.5（约年营收 &lt;US$10M；不得做直接竞争产品）</td><td>登记主体营收判断依据、许可链接、核验日期；超限需付费</td></tr>
+<tr><td>③ 地域 / 署名 / 披露</td><td>排除部分地域，或要求界面署名、AI 披露</td><td>MiniMax H3（排除欧盟/英/韩/美等，带 $20M 与披露条件——以官方最新条款为准）</td><td>本片不公开输出、不入成片；如需公开须逐条核对</td></tr>
+<tr><td>④ 非商用 / 研究许可</td><td>只能学习、研究或非商用</td><td>FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS、ChatTTS、MusicGen</td><td>商用项目直接不用；已生成的替换重做</td></tr>
+</tbody>
+</table></div>
+<p><strong>容易混淆的两点</strong>：FLUX.2 klein 4B 与 9B 不是一个许可（4B 是 Apache-2.0，9B 是 FLUX NCL 非商用），但《渡口的灯》完全不用它；H3 不是“免费无限制”，即使本地跑也不能把输出公开商用。</p>
+<h2 id="section-3">《渡口的灯》逐项许可台账（已写入 <code>license-ledger.csv</code>）</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">资产角色</th><th scope="col">资产 / 模型</th><th scope="col">版本 / 文件</th><th scope="col">许可</th><th scope="col">商用口径</th></tr>
+</thead>
+<tbody>
+<tr><td>成片·视觉生成</td><td>LTX-2.5 i2v</td><td><code>ltx25-i2v-1280x704-5s.json</code> · 1280×704 / 24fps / 121 帧 / 5s</td><td>LTX-2.5 许可（有限制免费商用）</td><td>实体年营收约 &lt;US$10M 可免费商用；以官方最新条款为准；不得直接竞争；本片已登记</td></tr>
+<tr><td>关键帧与板</td><td>Qwen-Image 2512</td><td><code>qwen-image-2512-t2i-1280x720.json</code></td><td>Apache-2.0</td><td>免费商用，保留许可声明；输出为 AI 生成</td></tr>
+<tr><td>旁白</td><td>Qwen3-TTS 0.6B CustomVoice</td><td>speaker Uncle_Fu · CPU</td><td>Apache-2.0</td><td>免费商用；合成音，不是真人配音；未克隆真人声线</td></tr>
+<tr><td>配乐</td><td>ACE-Step 1.5 turbo</td><td><code>bgm.wav</code>（take1） · 50s · D minor 66bpm</td><td>Apache-2.0</td><td>免费商用；prompt 指定 instrumental / no vocals</td></tr>
+<tr><td>环境声 + 10 音效</td><td>自制程序化音频</td><td><code>amb_weather.wav</code> + <code>sfx_*.wav</code> × 10</td><td>项目原创</td><td>可商用；numpy/scipy 合成，无第三方采样</td></tr>
+<tr><td>回听 ASR</td><td>faster-whisper small</td><td>CPU int8</td><td>MIT</td><td>仅听写自检，不进入成片</td></tr>
+<tr><td>片头 / 字幕字体</td><td>LXGW WenKai Medium</td><td>v1.530</td><td>SIL OFL 1.1</td><td>免费商用、可嵌入/渲染；再分发字体文件保留 OFL 文本</td></tr>
+<tr><td>文本（故事/剧本/分镜）</td><td>《渡口的灯》原创</td><td><code>00_brief/… 03_storyboard/…</code></td><td>项目原创</td><td>人物场景虚构，未用第三方小说/剧本</td></tr>
+<tr><td>工具</td><td>ComfyUI / FFmpeg / Node.js</td><td>0.50.0 / 9.0.1 / v26.8.1</td><td>GPL-3.0 / LGPL-GPL / MIT</td><td>工具许可不主张成片版权；分发工具本体须遵守各自许可</td></tr>
+<tr><td>对照模型（未入片）</td><td>MiniMax H3 / Wan 2.2</td><td>仅本地对照</td><td>按各模型条款</td><td>H3 输出未公开、未入片；Wan 2.2（Apache-2.0）为无限制兜底</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">可复制模板：<code>license-ledger.csv</code></h2>
+<pre class="v5-code"><code class="language-csv">asset_role,asset_or_model,version_or_file,license,commercial_use,limits_or_notes,evidence
+成片·视觉生成,LTX-2.5 i2v,ltx25-i2v-1280x704-5s.json,LTX-2.5 许可（有限制免费商用）,实体年营收约 &lt;US$10M 可免费商用,以官方最新条款为准；不得直接竞争；已登记,workflows/ltx25-i2v-1280x704-5s.json
+关键帧/角色与场景板,Qwen-Image 2512,qwen-image-2512-t2i-1280x720.json,Apache-2.0,免费商用,保留许可与版权声明；输出为 AI 生成,workflows/qwen-image-2512-t2i-1280x720.json
+旁白 TTS,Qwen3-TTS 0.6B CustomVoice,Qwen3-TTS-12Hz-0.6B-CustomVoice · Uncle_Fu · CPU,Apache-2.0,免费商用,合成音；未克隆真人声线,10_logs/tts-log.json
+配乐 BGM,ACE-Step 1.5 turbo,bgm.wav · take1 · 50s,Apache-2.0,免费商用,instrumental no vocals,10_logs/bgm-log.json
+环境声与音效,自制程序化音频,amb_weather.wav + sfx_*.wav × 10,项目原创,可商用,numpy/scipy 合成，无第三方采样,10_logs/make_audio_assets.py
+回听 ASR,faster-whisper small,CPU int8,MIT,免费商用,仅听写自检，不入成片,10_logs/asr-result.json
+字幕字体,LXGW WenKai Medium,v1.530,SIL OFL 1.1,免费商用、可嵌入,再分发保留 OFL 文本,10_logs/fonts/LXGWWenKai-Medium.ttf</code></pre>
+<h2 id="section-5">发布前复核清单（按顺序做）</h2>
+<ol>
+<li><strong>列出成片实际用到的每一个模型/素材</strong>：只列进了成片和交付包的；对照模型单独一栏写“未入片”。</li>
+<li><strong>打开上游许可原文</strong>：不只看模型卡摘要；记录许可名、链接、读取日期、版本/文件名。</li>
+<li><strong>写清主体与用途</strong>：LTX-2.5 要写“实体年营收判断依据 + 不得直接竞争”；若超门槛或不能接受限制，换 Wan 2.2 5B 重出视频。</li>
+<li><strong>核对字体与音色</strong>：字幕/标题字体是 OFL 或已授权；TTS 用明确授权的说话人或自己的声音，不克隆他人。</li>
+<li><strong>保存证据</strong>：<code>license-ledger.csv</code> 的 <code>evidence</code> 列写文件路径或 URL；原始许可文本放进 <code>10_logs/licenses/</code>。</li>
+<li><strong>成片元数据与披露</strong>：按发布平台要求标注 AI 生成；LTX-2.5 与 Apache-2.0 的版权声明保留在交付文档里。</li>
+</ol>
+<h2 id="section-6">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>成片用了非商用权重被下架</td><td>下载时没读模型卡</td><td>打开许可原文确认是否 NC/研究许可</td><td>换 Apache-2.0 模型重出该工位，旧输出删除不入包</td></tr>
+<tr><td>以为 LTX-2.5 完全无限制</td><td>只记住“&lt;$10M 免费商用”</td><td>补读“不得直接竞争”和最新条款</td><td>台账补齐；要求零限制或超营收门槛改 Wan 2.2 5B</td></tr>
+<tr><td>交付包里带着 H3 对照输出</td><td>把“本地对照”当“可公开”</td><td>从交付包和站点撤下 H3 输出</td><td>台账标“未公开、未入片”，只留文字记录</td></tr>
+<tr><td>字幕字体侵权</td><td>用了系统商业字体或网上下的字体</td><td>换 LXGW WenKai / 思源黑体（OFL）</td><td>重新烧录字幕并重跑 QC</td></tr>
+<tr><td>音效来自不明“免费包”</td><td>来源页没写 CC0/CC-BY</td><td>找原始许可页留证</td><td>找不到就删掉，用 numpy/scipy 自制替代</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-7">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>首次建台账</td><td>约 30 分钟</td></tr>
+<tr><td>每新增一项模型/素材</td><td>约 2 分钟</td></tr>
+<tr><td>本片许可费用</td><td>0 元（LTX-2.5 限额内；其余 Apache-2.0 / MIT / OFL / 自制）</td></tr>
+<tr><td>违规代价</td><td>下架重做 + 失去商用授权，远高于登记时间</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">参考来源与下一步</h2>
+<ul>
+<li>Apache License 2.0：https://www.apache.org/licenses/LICENSE-2.0</li>
+<li>SIL Open Font License 1.1：https://openfontlicense.org/</li>
+<li>Wan 2.2 官方仓库（Apache-2.0）：https://github.com/Wan-Video/Wan2.2</li>
+<li>Qwen-Image 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen-Image</li>
+<li>LXGW WenKai 官方仓库（OFL 1.1）：https://github.com/lxgw/LxgwWenKai</li>
+</ul>
+<p>下一步：把台账带进<a href="../../../studio/deliver/">工位 09 交付与归档</a>，或回看<a href="../../../studio/stack/models/">本地模型矩阵</a>。</p>
+</article>
+
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../../studio/stack/models/">本地模型与许可矩阵：先过免费商用门槛，再按质量选 →</a> <a href="../../../studio/deliver/">工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账 →</a> <a href="../../../studio/downloads/">下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全 →</a> <a href="../../../studio/stack/install/">安装与联调：8 个检查点，从零装好本地 AI 出片环境 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/licenses.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E8%AE%B8%E5%8F%AF%E4%B8%8E%E5%90%88%E8%A7%84%EF%BC%9A%E6%A8%A1%E5%9E%8B%E3%80%81%E5%AD%97%E4%BD%93%E3%80%81%E9%9F%B3%E4%B9%90%E3%80%81%E9%9F%B3%E6%95%88%E5%9B%9B%E6%9C%AC%E5%8F%B0%E8%B4%A6%E6%80%8E%E4%B9%88%E8%AE%B0" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

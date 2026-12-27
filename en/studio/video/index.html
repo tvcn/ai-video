@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Station 06 Shot generation: pass the licence gate first, then pick the best takes · TVCN AI Video</title>
+<meta name="description" content="Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/video/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Station 06 Shot generation: pass the licence gate first, then pick the best takes · TVCN AI Video">
+<meta property="og:description" content="Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/video/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 06 Shot generation: pass the licence gate first, then pick the best takes","description":"Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/video/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/video/"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/studio.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../studio/video/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/studio/">← Studio</a>
+  <span class="v5-tag">Track 3 · Studio</span>
+  <span class="v5-small v5-muted">Fixed project The Ferry Lamp · 10 stations</span>
+</div>
+<nav class="studio-crumb" aria-label="Studio navigation"><a href="../../../en/studio/">Hub</a><a href="../../../en/studio/project/">Project</a><a href="../../../en/studio/choose/">Chooser</a><a href="../../../en/studio/benchmarks/">Benchmarks</a><a href="../../../en/studio/run/">Run log</a><a href="../../../en/studio/downloads/">Downloads</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">STATION 06 · SHOT GENERATION</p>
+  <h1>Station 06 Shot generation: pass the licence gate first, then pick the best takes</h1>
+  <p class="article-deck">Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>Ten chosen clips, 25 candidate takes and shot-log.csv / takes-log.jsonl</b></div><div class="v5-ai-task-item"><span>time</span><b>60–90 minutes (about 26 min pure LTX compute for 25 takes plus selection)</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY (ignore local electricity)</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: run the workflow, inspect frames, read logs</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who expects one take per shot or refuses to compare takes</b></div></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware：Tier A 24GB runs LTX-2.5; tier B 12–16GB runs Wan 2.2 5B; tier C cloud top-up</span><span>Licence: check each item</span><span>~13 min read</span></div>
+</header>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: licence gate first, quality second</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable prompts</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">The short version: licence gate first, quality second</h2>
+<p>Video generation is the most expensive and most licence-sensitive step. The selection order cannot be reversed: <strong>first the licence gate</strong> (unrestricted free commercial first; limited free commercial only if written down), <strong>then quality</strong>, <strong>then fewer restrictions at equal quality</strong>.</p>
+<ul>
+<li><strong>LTX-2.5</strong> ran <em>The Ferry Lamp</em>: landscape image-to-video at 1280×704, 121 frames, 24 fps, 5.04 s natively then hard-cut to 5.000 s. Its community licence is free commercial for entities below roughly US$10M annual revenue, with a no-direct-competition clause; that is recorded in the ledger. It is <strong>not</strong> unlimited.</li>
+<li><strong>Zero-restriction projects</strong>: use <strong>Wan 2.2 5B (Apache-2.0)</strong> or another Apache-2.0/MIT video model. <strong>MiniMax H3</strong> stays as local comparison only: never published, never in the film. Non-commercial or research weights are banned.</li>
+<li><strong>2–3 takes per shot</strong>: hero shots S01/S06/S07/S10 get 3 takes; the other six get 2. Inspect 3–5 frames per take and write down why each rejected take lost.</li>
+</ul>
+<p><strong>Not for</strong>: people who expect the first take to be final, or who skip the licence and publish outputs of a non-commercial model.</p>
+<h2 id="section-2">Inputs and pre-flight</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
+</thead>
+<tbody>
+<tr><td>Ten first frames</td><td><a href="../../../en/studio/keyframes/">Station 04</a></td><td>No starting image for I2V</td></tr>
+<tr><td>Ten-row shot list and quota</td><td><a href="../../../en/studio/storyboard/">Station 03</a></td><td>Unknown takes or actions</td></tr>
+<tr><td>Five narration durations</td><td><a href="../../../en/studio/voice/">Station 05</a></td><td>Pacing mismatches</td></tr>
+<tr><td>Output folders</td><td><code>06_takes/raw</code>, <code>06_takes/good</code>, <code>10_logs</code></td><td>Candidates and finals mix up</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Local route (main path)</h2>
+<ol>
+<li><strong>Confirm workflow and model</strong>: <code>workflows/ltx25-i2v-1280x704-5s.json</code> (1280×704, 121 frames, 24 fps); check licence and VRAM (reference peak 23,936 MiB).</li>
+<li><strong>Run the first round of 24 takes</strong>: 3 each for S01/S06/S07/S10, 2 each for the other six. Log seed, <code>elapsed_s</code>, <code>queue_s</code> and <code>peak_vram_mib</code> for every take in <code>takes-log.jsonl</code>.</li>
+<li><strong>Inspect 3–5 frames per take</strong> (for example 0.5 s, 2.5 s, 4.6 s): check face and hand drift, composition, lamp exposure, unwanted people.</li>
+<li><strong>Fix the source before a rerun</strong>: in S03, both t1 and t2 grew a strange old man in a headscarf inside the lamp close-up. The content source still lacked the no-people rule and the shot-specific negative. Sync the prompt, add <code>S03.vneg</code>, and rerun <strong>only S03</strong> once (t3).</li>
+<li><strong>Copy the chosen clips</strong> into <code>06_takes/good/S01.mp4 … S10.mp4</code>; keep all raw takes.</li>
+<li><strong>Self-check and hand off</strong>: ten good clips total 50 s at 24 fps, 1280×704; write <code>take-selection.json</code> and move to Station 07.</li>
+</ol>
+<p><strong>Standard single-take command</strong></p>
+<pre class="v5-code"><code class="language-powershell">node scripts/run-comfy-workflow.mjs workflows/ltx25-i2v-1280x704-5s.json `
+  --image out/keyframes/v2_kf_s01_q1_00001_.png `
+  --prompt &quot;首帧定稿；镜头极缓慢推近渡口与码头尽头的煤油灯，黄昏微风轻晃灯身，河面薄雾缓慢流动，老周背影抬手把灯挂稳后放下手，动作克制自然，镜头平稳，写实电影感，16:9。&quot; `
+  --seed 20261535 --length 121 --prefix studio/v2_s01_take3 --out out/takes</code></pre>
+<h2 id="section-4">Copyable prompts</h2>
+<pre class="v5-code"><code class="language-text">[Shot motion prompt template]
+Keep the first frame unchanged; {camera: static / very slow push-in / slow truck / slow pull-back}; {one main action};
+{environment motion: rain / wind / mist / lamp flame}; {constraints: only one lamp / no people / back view only};
+steady camera, realistic cinematic look, 16:9.</code></pre>
+<pre class="v5-code"><code class="language-text">[General negative]
+readable text, subtitles, watermark, logo, deformed face, drifting features, extra fingers, bad hands, static rain, flicker, jump cut, camera shake, cartoon, overexposure</code></pre>
+<pre class="v5-code"><code class="language-text">[S03 shot-specific negative · no strangers appearing in a lamp close-up]
+person, human figure, face, old man, man, headscarf, shawl, hands, glasses, beard, extra lamp, readable text, subtitles, watermark, logo, cartoon, overexposure, flicker, camera shake</code></pre>
+<figure class="studio-figure" data-studio-figure="station-video">
+<img src="../../../assets/studio/diagrams/station-video-en.svg" alt="Station 6 video generation flow: ten first frames enter the LTX-2.5 landscape workflow, 2 to 3 takes per shot, ten selected by frame inspection; H3 local comparison only, Wan 2.2 fallback" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>Figure 1 · Licence first, multiple takes second: 25 raw takes yield 10 selected shots <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Measurement</th></tr>
+</thead>
+<tbody>
+<tr><td>Model / workflow</td><td>LTX-2.5 I2V, <code>ltx25-i2v-1280x704-5s.json</code>, 1280×704, 24 fps, 121 frames = 5.04 s → hard cut 5.000 s</td></tr>
+<tr><td>Take count</td><td>First round 24 (S01/S06/S07/S10 ×3, others ×2) + one S03 rerun = <strong>25</strong>, <code>takes-log.jsonl</code> 25/25 ok</td></tr>
+<tr><td>Compute / VRAM</td><td>Single take 58.4–78.2 s; 25 takes 1,566.1 s (about 26.1 min); peak 23,936 MiB; shared queue 21,893.1 s separately</td></tr>
+<tr><td>Chosen takes</td><td>S01 t3, S02 t2, S03 t3, S04 t1, S05 t1, S06 t1, S07 t2, S08 t2, S09 t2, S10 t1</td></tr>
+<tr><td>Other models</td><td>MiniMax H3 local comparison only, not published; Wan 2.2 5B (Apache-2.0) fallback, not used</td></tr>
+</tbody>
+</table></div>
+<p><strong>Why each take won</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Shot</th><th scope="col">Pick</th><th scope="col">Why</th><th scope="col">Main reason rejected takes lost</th></tr>
+</thead>
+<tbody>
+<tr><td>S01</td><td>t3</td><td>Slow push-in and turn to camera steadiest; hanging action natural</td><td>t2 ends with heavier beard and open jacket</td></tr>
+<tr><td>S02</td><td>t2</td><td>Same quality as t1, slightly steadier cloth and grip</td><td>t1 slightly weaker</td></tr>
+<tr><td>S03</td><td>t3</td><td>After rerun, only the brass lamp on the post; bent flame, sparks and rain; no person</td><td>t1/t2 grew a strange old person in headscarf or shawl</td></tr>
+<tr><td>S04</td><td>t1</td><td>Back centred, white waves clear, only one lamp</td><td>t2 towel lifts but figure turned sideways</td></tr>
+<tr><td>S05</td><td>t1</td><td>Over-shoulder profile warmed by boat lamp; back of head only, no face</td><td>t2 boat lamp blocked by face</td></tr>
+<tr><td>S06</td><td>t1</td><td>Two hands shield the flame, match reaches wick, relight clear</td><td>t2 hands drop, t3 match too low</td></tr>
+<tr><td>S07</td><td>t2</td><td>Lamp on the left, boat on the right; lamp stays left after push-in</td><td>Other takes drift in composition</td></tr>
+<tr><td>S08</td><td>t2</td><td>Ahai steps onto dock and wipes rain; face stable</td><td>t1 eye and mouth distort mid-clip</td></tr>
+<tr><td>S09</td><td>t2</td><td>Old hand offers handle to open young palm, then closes</td><td>t1 both pinch opposite ends; no handover</td></tr>
+<tr><td>S10</td><td>t1</td><td>Dawn fog, cable bridge, two backs, remaining lamp, ferry passes</td><td>t2 boat too large, t3 no boat</td></tr>
+</tbody>
+</table></div>
+<p><strong>Known fixes</strong>: shared GPU queue waits were listed separately from execution time. The two S03 failures and the one rerun are kept in the log, not deleted. Native 1280×704 is upscaled later, not called native 1080p.</p>
+<figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/06-takes-mid.jpg" alt="Contact sheet of all 25 LTX-2.5 takes at 2.6 seconds, in shot and take order, including the S03 no-people rerun and failed takes" width="1940" height="1116" loading="lazy" decoding="async"><figcaption>Station 06 output: 25 LTX-2.5 takes at the 2.6 s midpoint, including rejected versions and the failed S03 takes. <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>takes-log.jsonl</code> logs model, seed, elapsed, queue, peak VRAM and status for every take</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>First-round quota matches the shot list (3/2/2/2/2/3/3/2/2/3); S03 rerun has its own entry</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>At least 3 frames inspected per take; selection and rejection reasons written</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>06_takes/good/S01.mp4 … S10.mp4</code> complete and named by shot ID</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>No face or hand drift; lamp not blown out; S03 has no people, S04 has one lamp</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All 25 raw takes kept for traceability</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Video model licence logged; no non-commercial or research model; H3 outputs not public</span></label></li>
+</ul>
+<h2 id="section-7">Common failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>A lamp close-up grows a strange old man</td><td>Prompt says close-up but not “no people”; negative lacks person terms</td><td>Sync the source prompt to “only the brass lamp on the post, no people”</td><td>Add shot-specific negatives and rerun that one shot once</td></tr>
+<tr><td>A face looks like two different people</td><td>Unstable first frame or a bad take</td><td>Replace the keyframe with a steadier back or side view</td><td>Generate one more take for that shot</td></tr>
+<tr><td>Actions feel rushed in 5 s</td><td>Two actions packed into one shot</td><td>Remove secondary action in the shot list</td><td>Rewrite motion prompt to one main action</td></tr>
+<tr><td>One take takes minutes to finish</td><td>Shared queue wait counted as model speed</td><td>Log <code>queue_s</code> separately from <code>elapsed_s</code></td><td>Schedule batches away from long jobs</td></tr>
+<tr><td>A better-looking model is non-commercial</td><td>Looking only at quality</td><td>Read the model card and licence</td><td>Use Wan 2.2 or another in-gate model</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Cost and time</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
+</thead>
+<tbody>
+<tr><td>25 LTX-2.5 takes</td><td>1,566.1 s (about 26.1 min) compute</td></tr>
+<tr><td>Single take</td><td>58.4–78.2 s</td></tr>
+<tr><td>Shared queue (separate)</td><td>21,893.1 s</td></tr>
+<tr><td>Peak VRAM</td><td>23,936 MiB</td></tr>
+<tr><td>Selection by hand</td><td>About 30–40 min (not separately timed)</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">Sources and next step</h2>
+<ul>
+<li>Wan 2.2 (Apache-2.0 fallback): https://github.com/Wan-Video/Wan2.2</li>
+<li>ComfyUI documentation: https://docs.comfy.org/</li>
+<li>ComfyUI repository: https://github.com/comfyanonymous/ComfyUI</li>
+</ul>
+<p>Next: <a href="../../../en/studio/edit/">Station 07 Edit</a> — hard-cut the ten good shots into a 50-second rough cut.</p>
+</article>
+<nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/voice/"><small>← Previous · Station 05</small>Station 05 Voice and sound: narration, score, ambience and effects on four separate stems →</a><a class="is-next" href="../../../en/studio/edit/"><small>Next · Station 07 →</small>Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script →</a></nav>
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/en/video.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Station%2006%20Shot%20generation%3A%20pass%20the%20licence%20gate%20first%2C%20then%20pick%20the%20best%20takes" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/studio/">Studio hub →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<script src="../../../assets/studio.js" defer></script>
+</body>
+</html>

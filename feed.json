@@ -291,6 +291,146 @@
       "title": "小团队审片与版本命名：30 分钟改完一轮",
       "summary": "审片最怕“我觉得差点意思”。给每轮审片设 3 个固定问题、时间码批注和唯一版本号，让修改意见能落到具体镜头，而不是重新讨论一遍方向。",
       "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/",
+      "url": "https://ai.tvcn.org/studio/",
+      "title": "实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）",
+      "summary": "实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/project/",
+      "url": "https://ai.tvcn.org/studio/project/",
+      "title": "《渡口的灯》：50 秒横屏主样片项目拆解",
+      "summary": "实战片场主样片《渡口的灯》：50 秒横屏 16:9、1920×1080、24fps、10 镜 × 5 秒、5 句旁白、零对白，2 个主要角色（老周、阿海）、1 个渡口码头、1 盏黄铜煤油防风灯；含三幕十拍故事、十镜分镜表、5 句旁白、目录结构与完成标准，10 个工位围着它转。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/choose/",
+      "url": "https://ai.tvcn.org/studio/choose/",
+      "title": "系统与硬件选择器：5 步拿到你的本地 AI 推荐栈",
+      "summary": "按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/stack/hardware/",
+      "url": "https://ai.tvcn.org/studio/stack/hardware/",
+      "title": "本地硬件与系统：三档配置、三系统差异与只读检测",
+      "summary": "本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为无限制兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/stack/install/",
+      "url": "https://ai.tvcn.org/studio/stack/install/",
+      "title": "安装与联调：8 个检查点，从零装好本地 AI 出片环境",
+      "summary": "本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/stack/models/",
+      "url": "https://ai.tvcn.org/studio/stack/models/",
+      "title": "本地模型与许可矩阵：先过免费商用门槛，再按质量选",
+      "summary": "本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/stack/licenses/",
+      "url": "https://ai.tvcn.org/studio/stack/licenses/",
+      "title": "许可与合规：模型、字体、音乐、音效四本台账怎么记",
+      "summary": "本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 <US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/benchmarks/",
+      "url": "https://ai.tvcn.org/studio/benchmarks/",
+      "title": "本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测",
+      "summary": "实战片场基准页：2026-12-27 在 RTX 5090 Laptop 24GB 参考机上实测 50 秒横屏主样片《渡口的灯》全流程——Qwen-Image 2512 跑 19 个任务（157.8 秒，峰值 23,678 MiB）、Qwen3-TTS 15 条 take（245.9 秒）+ ACE-Step 1.5 两条 BGM（20.3 秒）、LTX-2.5 跑 25 条 1280×704 take（1,566.1 秒，峰值 23,936 MiB）、FFmpeg 剪辑 14.4 秒 / 终版编码 22.09 秒 / loudnorm 两遍、成片 −14.23 LUFS / TP −1.29 dBTP / LRA 6.40、QC 7/7。附逐阶段实测表、同类对比口径与把数据写回 bench.jsonl 的方法。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/brief/",
+      "url": "https://ai.tvcn.org/studio/brief/",
+      "title": "工位 00 立项：30 分钟把 Brief、硬件与授权钉死",
+      "summary": "实战片场第 0 站：用一页 Brief 固定交付规格、范围红线、验收口径与预算，用只读自检脚本拿到硬件读数，用 license-ledger.csv 先登记软件、权重与声音。2026-12-27 主样片《渡口的灯》就是从这里立项：50 秒横屏、10 镜 × 5 秒、2 个角色、1 盏煤油灯；先把三张纸写清，后面 9 个工位少一半返工。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/story/",
+      "url": "https://ai.tvcn.org/studio/story/",
+      "title": "工位 01 故事：用十拍和三幕把 50 秒立住",
+      "summary": "实战片场第 1 站：先用一页 Brief 定好“谁、要什么、挡着什么、最后交出去什么”，再把 50 秒拆成十拍与 5 句旁白。含可直接复制的本地 LLM 故事提示词、参数（温度 0.6、记录 seed）、好坏产出对照，以及主样片《渡口的灯》的完整代入例：三幕「守 → 灯 → 交」、10 拍 × 5 秒、5 句旁白。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/script/",
+      "url": "https://ai.tvcn.org/studio/script/",
+      "title": "工位 02 剧本：把十拍写成三场、5 句旁白时间码与 5 张字幕卡",
+      "summary": "实战片场第 2 站：把十拍故事落成可拍的剧本与旁白表——三场戏（黄昏渡口 / 暴雨夜 / 清晨）、5 句旁白实测时间码、5 张后期字幕卡、零对白与写作红线。可用本地 Qwen2.5 出初稿再人工定稿；含 3 条可复制提示词、完整代入例《渡口的灯》和验收清单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/storyboard/",
+      "url": "https://ai.tvcn.org/studio/storyboard/",
+      "title": "工位 03 分镜：10 行 × 11 列的分镜表，别边生成边想",
+      "summary": "实战片场第 3 站：把三场剧本落成 10 行 × 11 列的 shotlist.csv（镜号、起止秒、景别、运镜、拍点、首帧、take 配额、关键画面、旁白）。每镜固定 5 秒、切点 0/5/…/50；首轮 24 条 take 外加 S03 重跑 1 条，合计 25 条。含列定义、拆镜规则、可复制提示词、完整代入例《渡口的灯》和一个能直接用的 CSV 模板。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/keyframes/",
+      "url": "https://ai.tvcn.org/studio/keyframes/",
+      "title": "工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧",
+      "summary": "实战片场第 4 站：用 ComfyUI + Qwen-Image 2512（Apache-2.0）先出 5 张角色/场景板——老周三视图两版、阿海三视图、黄昏渡口、暴雨渡口——再逐镜生成 10 张 1280×720 首帧，身份或构图不稳的 S03/S04/S05/S10 二选一重出。含提示词、负面词、锚点一致性核对、19 个任务参考机实测与验收清单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/voice/",
+      "url": "https://ai.tvcn.org/studio/voice/",
+      "title": "工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效",
+      "summary": "实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/video/",
+      "url": "https://ai.tvcn.org/studio/video/",
+      "title": "工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片",
+      "summary": "实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/edit/",
+      "url": "https://ai.tvcn.org/studio/edit/",
+      "title": "工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪",
+      "summary": "实战片场第 7 站：纯命令行剪辑路线。单一时间线真源 timeline.json 定好 10 镜 × 5 秒的切点（0/5/…/50），render-cut.mjs 自动把 10 条 good 镜头等比铺满 1920×1080、统一 24fps、逐镜静音并硬切成 50.000 秒粗剪 edit_v1.mp4，同时输出日志。DaVinci Resolve / Kdenlive 只作可选。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/finish/",
+      "url": "https://ai.tvcn.org/studio/finish/",
+      "title": "工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md",
+      "summary": "实战片场第 8 站：mix-audio.mjs 按 timeline.json 把 5 句旁白、BGM、动态环境声与 10 个动作音效摆位混成 50 秒 48kHz/24bit 立体声；FFmpeg loudnorm 两遍校到 −14 LUFS、真峰值 ≤ −1 dBTP；再按 1920×1080 / 24fps、H.264 High 10–14 Mbps、AAC 192k/48k 导出 final.mp4，做冷青暖黄调色、片头标题与 5 条字幕；qc-report.mjs 一次跑完 7 项 QC。含实测数据与验收清单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/deliver/",
+      "url": "https://ai.tvcn.org/studio/deliver/",
+      "title": "工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账",
+      "summary": "实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/run/",
+      "url": "https://ai.tvcn.org/studio/run/",
+      "title": "参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09",
+      "summary": "RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/studio/downloads/",
+      "url": "https://ai.tvcn.org/studio/downloads/",
+      "title": "下载与资料包：模板、脚本、工作流、基准数据与《渡口的灯》样例一次拿全",
+      "summary": "实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。",
+      "date_published": "2026-12-18T00:00:00+08:00"
     }
   ]
 }

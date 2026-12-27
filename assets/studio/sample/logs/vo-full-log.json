@@ -1,0 +1,9 @@
+{
+  "file": "05_audio/vo.wav",
+  "sample_rate": 48000,
+  "channels": 1,
+  "seconds": 50.0,
+  "peak": 0.89,
+  "cue_count": 5,
+  "source": "assembled from 05_audio/vo_1..5.wav per timeline.json"
+}

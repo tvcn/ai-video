@@ -1,0 +1,48 @@
+{
+  "04-boards.jpg": {
+    "bytes": 203918
+  },
+  "04-keyframes.jpg": {
+    "bytes": 267274
+  },
+  "05-audio-waveforms.jpg": {
+    "bytes": 86785
+  },
+  "06-takes-mid.jpg": {
+    "bytes": 346795
+  },
+  "07-edit-timeline.jpg": {
+    "bytes": 175553
+  },
+  "08-final-poster.jpg": {
+    "bytes": 69522
+  },
+  "takes_count": 25,
+  "takes_order": [
+    "v2_s01_take1_00001_.mp4",
+    "v2_s01_take2_00001_.mp4",
+    "v2_s01_take3_00001_.mp4",
+    "v2_s02_take1_00001_.mp4",
+    "v2_s02_take2_00001_.mp4",
+    "v2_s03_take1_00001_.mp4",
+    "v2_s03_take2_00001_.mp4",
+    "v2_s03_take3_00001_.mp4",
+    "v2_s04_take1_00001_.mp4",
+    "v2_s04_take2_00001_.mp4",
+    "v2_s05_take1_00001_.mp4",
+    "v2_s05_take2_00001_.mp4",
+    "v2_s06_take1_00001_.mp4",
+    "v2_s06_take2_00001_.mp4",
+    "v2_s06_take3_00001_.mp4",
+    "v2_s07_take1_00001_.mp4",
+    "v2_s07_take2_00001_.mp4",
+    "v2_s07_take3_00001_.mp4",
+    "v2_s08_take1_00001_.mp4",
+    "v2_s08_take2_00001_.mp4",
+    "v2_s09_take1_00001_.mp4",
+    "v2_s09_take2_00001_.mp4",
+    "v2_s10_take1_00001_.mp4",
+    "v2_s10_take2_00001_.mp4",
+    "v2_s10_take3_00001_.mp4"
+  ]
+}

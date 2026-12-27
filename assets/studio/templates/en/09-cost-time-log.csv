@@ -1,0 +1,12 @@
+date,station,tool_or_model,gpu_minutes,wall_minutes,electricity_cny,cloud_cost_cny,notes
+2026-12-27,00 brief,—,0,10,0,0,Fill brief and hardware check
+2026-12-27,01 story,by hand (no LLM call),0,20,0,0,Three acts ten beats + five narration lines
+2026-12-27,02 script,by hand,0,15,0,0,Three scenes; narration and subtitle timecodes
+2026-12-27,03 storyboard,—,0,20,0,0,10 shots × 11 columns
+2026-12-27,04 boards and keyframes,Qwen-Image 2512,2.63,40,0,0,19 jobs total 157.8 s (366.6 min shared queue excluded)
+2026-12-27,05 sound,Qwen3-TTS 0.6B CustomVoice / ACE-Step 1.5 turbo,0.34,35,0,0,15 TTS takes + 2 BGM takes + self-made ambience and 10 effects + ASR
+2026-12-27,06 video,LTX-2.5,26.10,120,0,0,25 takes total 1566.1 s (364.9 min shared queue excluded)
+2026-12-27,07 edit,render-cut.mjs / FFmpeg,0,25,0,0,Rough cut 14.39 s; hard cuts locked to 50 s
+2026-12-27,08 subtitles mix export,FFmpeg / faster-whisper / LXGW WenKai,0,40,0,0,Two-pass loudnorm; exported −14.23 LUFS; QC 7/7
+2026-12-27,09 delivery,—,0,15,0,0,Six deliverables; manifest and SHA-256
+2026-12-27,total,main sample end to end,about 29.1,about 340,0,0,GPU 1744.2 s; shared queue 731.4 min excluded

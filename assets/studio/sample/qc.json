@@ -1,0 +1,209 @@
+{
+  "file": "C:\\Users\\chenhua\\Desktop\\tvcn\\generator\\studio-local\\ferry-lamp-film\\08_finish\\final.mp4",
+  "checks": [
+    {
+      "id": 1,
+      "name": "分辨率",
+      "expect": "1920×1080",
+      "actual": "1920×1080",
+      "pass": true
+    },
+    {
+      "id": 2,
+      "name": "帧率",
+      "expect": "24fps",
+      "actual": "24.00fps (24/1)",
+      "pass": true
+    },
+    {
+      "id": 3,
+      "name": "时长",
+      "expect": "50±1s",
+      "actual": "50.000s",
+      "pass": true
+    },
+    {
+      "id": 4,
+      "name": "视频编码/码率",
+      "expect": "H.264 High · 10–14 Mbps",
+      "actual": "h264 High · 11365 kbps",
+      "pass": true
+    },
+    {
+      "id": 5,
+      "name": "音频编码/参数",
+      "expect": "AAC 192k · 48kHz · 立体声",
+      "actual": "aac 194 kbps · 48000Hz · 2ch",
+      "pass": true
+    },
+    {
+      "id": 6,
+      "name": "响度与真峰值",
+      "expect": "−14±1 LUFS · TP ≤ −1 dBTP",
+      "actual": "-14.23 LUFS · -1.29 dBTP (LRA 6.40)",
+      "pass": true
+    },
+    {
+      "id": 7,
+      "name": "字幕条数与时间码",
+      "expect": "5 条，与旁白入出点一致（±0.11s）",
+      "actual": "5 条 · 对齐",
+      "pass": true
+    }
+  ],
+  "passed": 7,
+  "total": 7,
+  "all_pass": true,
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64002a",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "level": 42,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 614400,
+        "duration": "50.000000",
+        "bit_rate": "11365313",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1200",
+        "extradata_size": 50,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2400000,
+        "duration": "50.000000",
+        "bit_rate": "194093",
+        "nb_frames": "2345",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "C:\\Users\\chenhua\\Desktop\\tvcn\\generator\\studio-local\\ferry-lamp-film\\08_finish\\final.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "50.000000",
+      "size": "72282965",
+      "bit_rate": "11565274",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.101"
+      }
+    }
+  },
+  "loudnorm": {
+    "input_i": "-14.23",
+    "input_tp": "-1.29",
+    "input_lra": "6.40",
+    "input_thresh": "-24.62",
+    "output_i": "-14.01",
+    "output_tp": "-1.00",
+    "output_lra": "5.90",
+    "output_thresh": "-24.32",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  }
+}

@@ -1,0 +1,28 @@
+track,clip,source_file,in_s,out_s,timeline_start_s,duration_s,gain_db,transform,note
+V1,S01,S01.mp4,0,5,0,5,0,scale to 1920×1080,opening; hanging the lamp (take3)
+V1,S02,S02.mp4,0,5,5,5,0,scale to 1920×1080,routine; wiping the lamp (take2)
+V1,S03,S03.mp4,0,5,10,5,0,scale to 1920×1080,wind rises; flame bends (no people) (take3)
+V1,S04,S04.mp4,0,5,15,5,0,scale to 1920×1080,obstacle; watching the storm (take1)
+V1,S05,S05.mp4,0,5,20,5,0,scale to 1920×1080,discovery; boat lamp flashes (take1)
+V1,S06,S06.mp4,0,5,25,5,0,scale to 1920×1080,decision; relighting the wick (take1)
+V1,S07,S07.mp4,0,5,30,5,0,scale to 1920×1080,turn; lamp guides the boat (take2)
+V1,S08,S08.mp4,0,5,35,5,0,scale to 1920×1080,arrival; A Hai looks up (take2)
+V1,S09,S09.mp4,0,5,40,5,0,scale to 1920×1080,handover; grip closes (take2)
+V1,S10,S10.mp4,0,5,45,5,0,scale to 1920×1080,afterglow; dawn ferry (take1)
+A1,VO-1,vo_1.wav,0,3.507,0.6,3.507,0,levelled,narration
+A1,VO-2,vo_2.wav,0,3.417,5.8,3.417,0,levelled,narration
+A1,VO-3,vo_3.wav,0,3.885,15.5,3.885,0,levelled,narration
+A1,VO-4,vo_4.wav,0,3.168,30.6,3.168,0,levelled,narration
+A1,VO-5,vo_5.wav,0,3.3,45.4,3.3,0,levelled,narration
+A2,BGM,bgm.wav,0,50,0,50,3,fade in 1.5 s / out 2 s,"original score (ACE-Step 1.5 take1, raw -24.0 LUFS, +3 dB bed; natural 1.85 s quiet intro): lonely dusk -> tense storm -> hopeful dawn, with fades"
+A3,AMB,amb_weather.wav,0,50,0,50,-8,fade in 0.6 s,"self-made 50 s dynamic ambience: dusk river -> wind and first rain -> storm -> clearing dawn (raw -17.2 LUFS, -8 dB bed)"
+A4,SFX-1,sfx_lamp_hang.wav,0,1.4,2.15,1.4,-8,none,lamp hook clink as Lao Zhou hangs the lamp in S01
+A4,SFX-2,sfx_wipe.wav,0,2.2,5.8,2.2,-12,none,"cloth wiping the glass, aligned with S02"
+A4,SFX-3,sfx_gale.wav,0,2.8,10.1,2.8,-9,none,wind gust as the flame leans in S03
+A4,SFX-4,sfx_thunder.wav,0,4.2,11.4,4.2,-10,none,distant thunder rolling into the storm
+A4,SFX-5,sfx_rope.wav,0,2.4,15.8,2.4,-10,none,empty mooring rope creaking in the wind
+A4,SFX-6,sfx_match.wav,0,1.8,25.55,1.8,-7,none,match strike as the lamp is relit in S06
+A4,SFX-7,sfx_flame.wav,0,2.6,26.35,2.6,-8,none,flame catching and settling
+A4,SFX-8,sfx_boat_bump.wav,0,2.8,35.2,2.8,-7,none,wooden boat bumping the pier in S08
+A4,SFX-9,sfx_steps.wav,0,2.8,36.35,2.8,-9,none,A Hai stepping onto the wet planks
+A4,SFX-10,sfx_lamp_handle.wav,0,1.6,41.45,1.6,-6,none,metal lamp handle passing between hands

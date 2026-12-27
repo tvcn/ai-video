@@ -1,0 +1,28 @@
+[
+  {
+    "take": 1,
+    "prompt_id": "54353921-8ed4-4371-adeb-fea8a957cc7c",
+    "ok": true,
+    "elapsed_s": 15.4,
+    "queue_s": 1320.6,
+    "peak_vram_mib": 14464,
+    "peak_util_pct": 100,
+    "files": [
+      "C:\\Users\\chenhua\\Desktop\\tvcn\\generator\\studio-local\\ferry-lamp-film\\05_audio\\bgm\\v2_bgm_take1_00001.flac"
+    ],
+    "bytes": 2010507
+  },
+  {
+    "take": 2,
+    "prompt_id": "7cfd4851-16aa-4806-8b6c-8d38b9fcc77a",
+    "ok": true,
+    "elapsed_s": 4.9,
+    "queue_s": 1336,
+    "peak_vram_mib": 14600,
+    "peak_util_pct": 89,
+    "files": [
+      "C:\\Users\\chenhua\\Desktop\\tvcn\\generator\\studio-local\\ferry-lamp-film\\05_audio\\bgm\\v2_bgm_take2_00001.flac"
+    ],
+    "bytes": 1860268
+  }
+]

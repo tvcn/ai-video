@@ -1,0 +1,15 @@
+﻿station,step,tool_or_model,elapsed_s,queue_wait_s,peak_vram_mib,cost_cny,measured_or_note,evidence
+00,brief / environment,check-local-ai + manual brief,,,,0,内容准备，未单独计时,00_brief/project-brief.md; 10_logs/environment.json
+01,story beats,human + content.mjs (no LLM call this round),,,,0,未调用 LLM；故事由人工与既有素材定稿，未计时,01_story/story-beats.md
+02,script / VO table,human + timeline.json,,,,0,未单独计时,02_script/script.md; timeline.json
+03,storyboard,human + shotlist.csv,,,,0,未单独计时,03_storyboard/shotlist.csv
+04,keyframes (boards + 10 shots),Qwen-Image 2512 via ComfyUI,157.8,21993.8,23678,0,19/19 jobs ok; execution 合计 157.8s，排队 21993.8s,10_logs/keyframes-log.jsonl; keyframes.csv
+05,"narration (15 takes, Qwen3-TTS 0.6B CustomVoice, CPU)",Qwen3-TTS,245.9,,,0,load 2.6s + 15 takes；total_s 248.5s,10_logs/tts-log.json
+05,narration trim/normalise + vo.wav,Python soundfile/numpy,,,,0,裁静音、48k/24bit、RMS 统一；未单独计时,10_logs/vo-prepare-log.json; vo-full-log.json
+05,"BGM (50 s, 2 takes)",ACE-Step 1.5 turbo via ComfyUI,20.3,2656.6,14600,0,2 take(s),10_logs/bgm-log.json; bgm-raw-log.json
+05,ambience + 10 SFX synthesis,Python numpy/scipy (self-made),,,,0,程序化合成，无第三方素材；见 audio-assets-log.json,10_logs/audio-assets-log.json
+05,ASR check (15 takes + final),faster-whisper small CPU int8,27.3,,,0,15 takes 23.9s + final 3.4s,10_logs/asr-takes.json; asr-result.json
+06,LTX-2.5 takes (10 shots: 24 + 1 S03 re-roll = 25),LTX-2.5 i2v 1280×704 5s via ComfyUI,1566.1,21893.1,23936,0,25/25 takes ok（S03 t1/t2 陌生人物入画弃用；同步 q2 无人物提示词与 vneg 后重跑 t3 采用）; execution 合计 1566.1s，排队 21893.1s,10_logs/takes-log.jsonl; shot-log.csv
+07,rough cut,render-cut.mjs,14.4,,,0,hard cut to timeline; CRF 15,10_logs/render-cut.log; finish-timing.json
+08,mix + loudnorm 2-pass + final encode + qc,mix-audio.mjs + FFmpeg 9.0.1 + qc-report.mjs,27,,,0,mix/loudnorm/final-encode/poster/qc steps measured,10_logs/finish-timing.json
+09,delivery + package,make-logs-v2 / package-v2,,,,0,本机打包与哈希校验；未单独计时,09_delivery/manifest.json; 10_logs/package-log.json

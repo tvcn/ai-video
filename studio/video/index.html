@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片 · TVCN AI 做视频</title>
+<meta name="description" content="实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/studio/video/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片 · TVCN AI 做视频">
+<meta property="og:description" content="实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。">
+<meta property="og:url" content="https://ai.tvcn.org/studio/video/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片","description":"实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/video/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/video/"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/studio.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-phase-station">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/studio/video/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../studio/">← 实战片场 Studio</a>
+  <span class="v5-tag">第三套 · 实战片场</span>
+  <span class="v5-small v5-muted">固定项目《渡口的灯》· 10 个工位</span>
+</div>
+<nav class="studio-crumb" aria-label="实战片场导航"><a href="../../studio/">总入口</a><a href="../../studio/project/">样板项目</a><a href="../../studio/choose/">选择器</a><a href="../../studio/benchmarks/">基准</a><a href="../../studio/run/">实跑记录</a><a href="../../studio/downloads/">下载</a></nav>
+<header class="article-hero">
+  <p class="eyebrow">工位 06 · 镜头生成</p>
+  <h1>工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片</h1>
+  <p class="article-deck">实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>10 条选中镜头（good/S01–S10.mp4）+ 25 条候选 take + shot-log.csv</b></div><div class="v5-ai-task-item"><span>时间</span><b>60–90 分钟（LTX 25 条约 26 分钟纯执行 + 选片）</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元（本地电费忽略不计）</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：会看日志、会抽帧选片</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想一镜一抽就过、不愿多出 take 对比的人</b></div></div>
+  <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A 档 24GB 跑 LTX-2.5；B 档 12–16GB 跑 Wan 2.2 5B；C 档云补位</span><span>许可：需逐项核对</span><span>约 13 分钟</span></div>
+</header>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：先过许可门槛，再谈质量</a></li><li><a href="#section-2">输入与前置检查</a></li><li><a href="#section-3">本地路线（主栏）</a></li><li><a href="#section-4">可复制提示词 / 模板</a></li><li><a href="#section-5">完整代入例：《渡口的灯》</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">常见失败与修复</a></li><li><a href="#section-8">成本与耗时</a></li><li><a href="#section-9">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：先过许可门槛，再谈质量</h2>
+<p>视频模型是整条管线最贵的一步，也是许可最容易踩坑的一步。选型顺序不能反：<strong>第一关是许可</strong>（完全免费商用、无使用限制优先，至少允许免费商用且限额写清）；<strong>过门槛后质量优先</strong>；<strong>同质量选限制更少</strong>。</p>
+<ul>
+<li>本片实际用 <strong>LTX-2.5</strong> 横屏 i2v 工作流（1280×704、121 帧、24 fps）：年营收约低于 US$10M 可免费商用，已在台账如实登记；它带限额与“不得做直接竞争产品”条款，<strong>不满足“完全无限制”门槛</strong>。</li>
+<li>新项目若要求零限制：优先选 <strong>Wan 2.2 5B（Apache-2.0）</strong> 等宽松许可模型；<strong>MiniMax H3</strong> 仅保留为本地对照，不公开输出、不进入成片；FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1 等非商用/研究许可模型直接禁用。</li>
+<li>每镜出 2–3 条 take：英雄镜（S01/S06/S07/S10）各 3 条，其余各 2 条；逐镜抽 3–5 帧看，再决定用哪条，<strong>淘汰理由必须写下来</strong>。</li>
+</ul>
+<p><strong>不适合谁</strong>：想一镜一抽就过、不愿多出 take 做对比的人；以及不看许可原文就把模型输出拿去商用的人。</p>
+<h2 id="section-2">输入与前置检查</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">输入</th><th scope="col">从哪里来</th><th scope="col">没有会怎样</th></tr>
+</thead>
+<tbody>
+<tr><td>10 张首帧</td><td><code>04_keyframes/final/shot_s01_final.png …</code></td><td>图生视频没有起点</td></tr>
+<tr><td>10 行分镜与 take 配额</td><td><code>03_storyboard/shotlist.csv</code></td><td>不知道每镜要几条、拍什么动作</td></tr>
+<tr><td>5 句旁白时长</td><td><code>05_audio/vo_1.wav …</code></td><td>镜头节奏和旁白对不上</td></tr>
+<tr><td>输出目录</td><td><code>06_takes/raw/</code>、<code>06_takes/good/</code>、<code>10_logs/</code></td><td>候选与选中混在一起，返工时找不到原始 take</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">本地路线（主栏）</h2>
+<ol>
+<li><strong>确认工作流与模型</strong>：<code>workflows/ltx25-i2v-1280x704-5s.json</code>（1280×704 / 121 帧 / 24 fps）；先确认模型许可与显存（参考机峰值 23,936 MiB）。</li>
+<li><strong>批量出首轮 24 条</strong>：S01/S06/S07/S10 各 3 条，其余 6 镜各 2 条；每条记录 seed、<code>elapsed_s</code>、<code>queue_s</code>、<code>peak_vram_mib</code> 到 <code>takes-log.jsonl</code>。</li>
+<li><strong>逐镜抽 3–5 帧</strong>（0.5s / 2.5s / 4.6s 等）：先看有没有人物脸/手漂移、构图偏移、灯焰过曝；把“为什么选它/为什么弃它”写进 <code>shot-log.csv</code>。</li>
+<li><strong>问题镜先修内容源再重跑</strong>：S03 首轮 t1/t2 都在灯特写里凭空生出陌生老人；确认是内容源提示词仍旧、负向词没写“无人物”后，先同步提示词并加专项负向词，再只重跑 S03 一条 t3。</li>
+<li><strong>复制选中 take</strong>：把 10 条定选复制为 <code>06_takes/good/S01.mp4 … S10.mp4</code>，其余 raw take 全部保留不删。</li>
+<li><strong>自检与交接</strong>：10 条 good 总时长 50 秒、24 fps、1280×704；把选片结果写进 <code>take-selection.json</code>，进入工位 07 剪辑。</li>
+</ol>
+<p><strong>直接跑：单条 take 标准命令</strong></p>
+<pre class="v5-code"><code class="language-powershell"># 在 assets/studio 目录下，先确保 ComfyUI 已启动
+node scripts/run-comfy-workflow.mjs workflows/ltx25-i2v-1280x704-5s.json `
+  --image out/keyframes/v2_kf_s01_q1_00001_.png `
+  --prompt &quot;首帧定稿；镜头极缓慢推近渡口与码头尽头的煤油灯，黄昏微风轻晃灯身，河面薄雾缓慢流动，老周背影抬手把灯挂稳后放下手，动作克制自然，镜头平稳，写实电影感，16:9。&quot; `
+  --seed 20261535 --length 121 --prefix studio/v2_s01_take3 --out out/takes
+
+# 无限制兜底（新项目零限制门槛时）：换成 Wan 2.2 5B 工作流
+# node scripts/run-comfy-workflow.mjs workflows/wan22-ti2v-5b-i2v-720p-5s.json --image &lt;首帧&gt; --prompt &quot;&lt;镜头提示词&gt;&quot; --seed &lt;seed&gt; --out out/takes</code></pre>
+<h2 id="section-4">可复制提示词 / 模板</h2>
+<pre class="v5-code"><code class="language-text">[镜头视频提示词模板]
+首帧定稿；{运镜：固定 / 极缓慢推近 / 缓慢横移 / 缓慢拉远}；{主体动作，一镜只做一件事}；
+{环境微动：雨丝 / 风 / 薄雾 / 灯火}；{画面限制：仅一盏灯 / 无人物入画 / 背影不露脸}；
+镜头平稳，写实电影感，16:9。</code></pre>
+<pre class="v5-code"><code class="language-text">[负向词 · 通用]
+可读文字，字幕，水印，Logo，人物脸变形，五官漂移，多余手指，手部畸形，雨丝静止，画面闪烁，跳切，镜头抖动，卡通，过曝。</code></pre>
+<pre class="v5-code"><code class="language-text">[S03 专项负向词 · 防止凭空生成陌生人]
+人物，人影，人脸，老人，男人，头巾，披肩，手，手指，眼镜，胡须，多余灯，可读文字，字幕，水印，Logo，卡通，过曝，画面闪烁，镜头抖动。</code></pre>
+<figure class="studio-figure" data-studio-figure="station-video">
+<img src="../../assets/studio/diagrams/station-video.svg" alt="工位 06 镜头生成流程：10 张首帧进 LTX-2.5 横屏工作流，每镜出 2–3 条 take，逐镜抽帧选 10 条进入剪辑，H3 仅本地对照、Wan 2.2 兜底" width="960" height="420" loading="lazy" decoding="async">
+<figcaption>图 1 · 先合规、再多 take、再抽帧选片：25 条 raw take 里只取 10 条 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+</figure>
+<h2 id="section-5">完整代入例：《渡口的灯》</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项目</th><th scope="col">实测 / 记录</th></tr>
+</thead>
+<tbody>
+<tr><td>模型与工作流</td><td>LTX-2.5 图生视频 · <code>ltx25-i2v-1280x704-5s.json</code> · 1280×704 · 24 fps · 121 帧 = 5.04 秒 → 硬切到 5.000 秒</td></tr>
+<tr><td>take 数量</td><td>首轮 24 条（S01/S06/S07/S10 各 3，其余各 2）+ S03 重跑 1 条 = <strong>25 条</strong>，<code>takes-log.jsonl</code> 25/25 成功</td></tr>
+<tr><td>耗时与显存</td><td>单条执行 58.4–78.2 秒；25 条合计 1,566.1 秒（约 26.1 分钟）；执行峰值 23,936 MiB；共享队列等待 21,893.1 秒单列</td></tr>
+<tr><td>终选 10 条</td><td>S01 t3、S02 t2、S03 t3、S04 t1、S05 t1、S06 t1、S07 t2、S08 t2、S09 t2、S10 t1</td></tr>
+<tr><td>其他模型</td><td>MiniMax H3 仅本地同题对照，不公开输出、不入成片；Wan 2.2 5B（Apache-2.0）为无限制兜底，本片未启用</td></tr>
+</tbody>
+</table></div>
+<p><strong>逐镜选片理由（摘自已写入的 <code>take-selection.json</code>）</strong></p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">镜号</th><th scope="col">定选</th><th scope="col">为什么选它</th><th scope="col">弃用 take 的主要原因</th></tr>
+</thead>
+<tbody>
+<tr><td>S01</td><td>t3</td><td>缓慢推近 + 转向镜头最稳，挂灯背影动作自然</td><td>t2 结尾正面胡须偏重、外套敞开</td></tr>
+<tr><td>S02</td><td>t2</td><td>与 t1 同质，擦灯布与抓握略稳</td><td>t1 略逊</td></tr>
+<tr><td>S03</td><td>t3</td><td>重跑后全程仅木桩马灯，风斜火苗、火星雨点、无人物入画</td><td>t1/t2 凭空生成戴头巾/披肩陌生老人（身份漂移）</td></tr>
+<tr><td>S04</td><td>t1</td><td>背影居中、白浪清楚、仅一盏灯</td><td>t2 毛巾飞起但人偏侧</td></tr>
+<tr><td>S05</td><td>t1</td><td>回眸侧脸受船灯暖光更立体，全程背影不露脸</td><td>t2 结尾船灯被脸挡住</td></tr>
+<tr><td>S06</td><td>t1</td><td>双手护火、火柴凑近灯芯，火苗重燃清楚</td><td>t2 手垂下、t3 火柴偏低</td></tr>
+<tr><td>S07</td><td>t2</td><td>灯左船右，推近后马灯仍在画左</td><td>其他 take 构图偏移</td></tr>
+<tr><td>S08</td><td>t2</td><td>阿海跨上码头 + 抬手抹雨，人脸稳定</td><td>t1 中段眼口扭曲</td></tr>
+<tr><td>S09</td><td>t2</td><td>老手把提环递到张开的年轻手掌，末段握紧</td><td>t1 全程各捏一端，无递送</td></tr>
+<tr><td>S10</td><td>t1</td><td>晨雾斜拉桥 + 两人背影 + 余灯 + 渡船驶过</td><td>t2 船体偏大、t3 无船</td></tr>
+</tbody>
+</table></div>
+<p><strong>踩坑与修复</strong>：共享 GPU 队列被其他项目长任务穿插，单条开跑前可能等数分钟；<code>batch-run.mjs</code> 把 <code>elapsed_s</code> 记为 execution_start→execution_success 的真实执行耗时，<code>queue_s</code> 单列，不混写成“生成很快”。5 秒 hard cut 仍是节奏限制，不把 LTX 的 121 帧当 1080p 原生画质。</p>
+<figure class="studio-figure"><img src="../../assets/studio/sample/evidence/06-takes-mid.jpg" alt="LTX-2.5 全部 25 条 take 的 2.6 秒中间帧联系表，按镜头与 take 顺序排列，含 S03 无人物重跑与失败版本" width="1940" height="1116" loading="lazy" decoding="async"><figcaption>06 工位产物：25 条 LTX-2.5 take 的 2.6 秒中间帧，包含未选中的版本与 S03 失败 take。 <span class="media-credit">AI 生成 · 参考机实跑主样片</span></figcaption></figure>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>takes-log.jsonl</code> 每条都有模型、seed、耗时、排队、峰值显存与状态</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>首轮 24 条配额与分镜表一致（3/2/2/2/2/3/3/2/2/3）；S03 重跑单独有 1 条记录</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每镜至少抽看 3 帧，选片理由与淘汰原因写进 <code>shot-log.csv</code> / <code>take-selection.json</code></span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>06_takes/good/S01.mp4 … S10.mp4</code> 10 条齐全，命名与镜号一致</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>人物脸/手无漂移、灯焰不过曝、S03 无人物入画</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>25 条 raw take 全部保留可追溯，不删除失败版本</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>视频模型许可已登记；非商用/研究许可模型未进管线；H3 输出未公开、未入成片</span></label></li>
+</ul>
+<h2 id="section-7">常见失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>不该有人的镜头长出陌生老人</td><td>提示词写“特写”但没说无人物，且负向词没加人物专项</td><td>把内容源同步成“仅木桩马灯、无人物”</td><td>加专项负向词，只重跑这一镜 1 条 take</td></tr>
+<tr><td>人脸像两个人 / 眼口扭曲</td><td>首帧人物不稳或某条 take 抽卡失败</td><td>回 04 换更稳的首帧（背影/侧脸）</td><td>该镜多出 1 条 take 再选</td></tr>
+<tr><td>5 秒里动作像赶火车</td><td>一镜塞了两个动作</td><td>回分镜把次要动作删掉</td><td>重写视频提示词，只保留一个主动作</td></tr>
+<tr><td>单条等很久，以为生成慢</td><td>把共享队列等待算进执行耗时</td><td>日志分开记 <code>queue_s</code> 与 <code>elapsed_s</code></td><td>排任务时避开长任务高峰</td></tr>
+<tr><td>想用非商用模型出更好的镜头</td><td>只看画质不看许可</td><td>查模型卡原文，非商用/研究许可直接排除</td><td>改用 Apache-2.0 的 Wan 2.2 或符合门槛的模型</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-8">成本与耗时</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">项</th><th scope="col">参考值</th></tr>
+</thead>
+<tbody>
+<tr><td>LTX-2.5 首轮 24 条 + S03 重跑 1 条</td><td>1,566.1 秒（约 26.1 分钟）纯执行</td></tr>
+<tr><td>单条执行</td><td>58.4–78.2 秒</td></tr>
+<tr><td>共享队列等待（另计）</td><td>21,893.1 秒</td></tr>
+<tr><td>显存峰值</td><td>23,936 MiB</td></tr>
+<tr><td>选片人工</td><td>约 30–40 分钟（未单独计时）</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-9">参考来源与下一步</h2>
+<ul>
+<li>Wan 2.2 官方仓库（Apache-2.0，无限制兜底）：https://github.com/Wan-Video/Wan2.2</li>
+<li>ComfyUI 官方文档：https://docs.comfy.org/</li>
+<li>ComfyUI 官方仓库：https://github.com/comfyanonymous/ComfyUI</li>
+</ul>
+<p>下一步：<a href="../../studio/edit/">工位 07 剪辑</a>，把 10 条 good 镜头按 50 秒时间线硬切拼成粗剪。</p>
+</article>
+<nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/voice/"><small>← 上一站 · 工位 05</small>工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 →</a><a class="is-next" href="../../studio/edit/"><small>下一站 · 工位 07 →</small>工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪 →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/keyframes/">工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧 →</a> <a href="../../studio/edit/">工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪 →</a> <a href="../../studio/stack/models/">本地模型与许可矩阵：先过免费商用门槛，再按质量选 →</a> <a href="../../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/blob/main/ai/studio/zh/video.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/video-production-course/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%B7%A5%E4%BD%8D%2006%20%E9%95%9C%E5%A4%B4%E7%94%9F%E6%88%90%EF%BC%9A10%20%E9%95%9C%20%C3%97%202%E2%80%933%20%E6%9D%A1%20take%EF%BC%8C%E5%85%88%E5%90%88%E8%A7%84%E5%86%8D%E9%80%89%E7%89%87" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/video-production-course/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<script src="../../assets/studio.js" defer></script>
+</body>
+</html>

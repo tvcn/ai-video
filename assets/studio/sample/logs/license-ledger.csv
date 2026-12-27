@@ -1,0 +1,11 @@
+﻿asset_role,asset_or_model,version_or_file,license,commercial_use,limits_or_notes,evidence
+成片·视觉生成,LTX-2.5 i2v,ltx25-i2v-1280x704-5s.json · 1280×704 / 24fps / 121帧 / 5s,LTX-2.5 许可（有限制免费商用）,实体年营收未超官方门槛（约 US$10M）时可免费商用,以官方最新条款为准；本样片仅作本地演示；H3 未进入成片；成片经 1920×1080 Lanczos 放大与后期,workflows/ltx25-i2v-1280x704-5s.json; sample/logs/takes-log.jsonl
+关键帧/角色与场景板,Qwen-Image 2512,qwen-image-2512-t2i-1280x720.json,Apache-2.0,免费商用,保留许可与版权声明；输出为 AI 生成,workflows/qwen-image-2512-t2i-1280x720.json; keyframes.csv
+旁白 TTS,Qwen3-TTS 0.6B CustomVoice,Qwen3-TTS-12Hz-0.6B-CustomVoice · speaker Uncle_Fu · CPU,Apache-2.0,免费商用,保留许可声明；声音为合成，不是真人配音；未克隆真人声线,10_logs/tts-log.json; 05_audio/vo_takes/
+配乐 BGM,ACE-Step 1.5 turbo,ace15-bgm-take1.json / take2.json · 50s · D minor 66bpm,Apache-2.0,免费商用,保留许可声明；生成 prompt 指定 instrumental no vocals,10_logs/bgm-log.json; 05_audio/bgm.wav
+环境声与动作音效,自制程序化音频,amb_weather.wav + 10 个 sfx_*.wav,项目原创（可随项目交付）,可商用,Python numpy/scipy 合成，无第三方采样；不是录音棚实拍音效,10_logs/make_audio_assets.py; audio-assets-log.json
+旁白/成片回听 ASR,faster-whisper small,Systran/faster-whisper-small · CPU int8,MIT（模型：Whisper MIT）,免费商用,仅作听写自检，不进入成片,10_logs/asr-takes.json; asr-result.json
+片头/字幕字体,LXGW WenKai Medium,LXGWWenKai-Medium.ttf · v1.530,SIL Open Font License 1.1,免费商用，可嵌入/渲染,已替换为开源字体，不再使用系统宋体/微软雅黑；再分发字体文件须保留 OFL 文本,10_logs/fonts/LXGWWenKai-Medium.ttf; https://github.com/lxgw/LxgwWenKai
+故事·剧本·分镜·提示词,《渡口的灯》原创文本,00_brief/… 03_storyboard/… content.mjs,项目原创,可商用（项目自有）,未使用第三方小说/剧本；人物与场景为虚构,00_brief/project-brief.md; 02_script/script.md
+工具（不改变成片许可）,ComfyUI 0.50.0 / FFmpeg 9.0.1 / Node.js,本地运行,GPL-3.0 / LGPL-GPL（随构建） / MIT,工具许可，不主张成片版权,仅调用工具；分发工具本体时须遵守各自许可,10_logs/environment.json
+对照模型（未进入成片）,MiniMax H3 / Wan 2.2,仅基准页已有技术对照数据,按各模型条款,H3 输出未公开、未入片,D6 口径不变：H3 仅本地同题对照；Wan 2.2 为无限制兜底候选,docs/AI分站实战片场…; benchmarks/image-video-compare-2026-12-27.json
