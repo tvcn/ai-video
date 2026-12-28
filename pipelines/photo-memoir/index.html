@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>照片叙事 / 纪念相册：本地 AI 视频管线（P11） · TVCN AI 做视频</title>
+<meta name="description" content="原图优先、绝不重画人脸：用原照片、SeedVR2 轻度修复、2.5D 相册运镜、克制旁白与授权音乐做成 2–6 分钟婚礼/家庭/成长纪念片。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/pipelines/photo-memoir/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="照片叙事 / 纪念相册：本地 AI 视频管线（P11） · TVCN AI 做视频">
+<meta property="og:description" content="原图优先、绝不重画人脸：用原照片、SeedVR2 轻度修复、2.5D 相册运镜、克制旁白与授权音乐做成 2–6 分钟婚礼/家庭/成长纪念片。">
+<meta property="og:url" content="https://ai.tvcn.org/pipelines/photo-memoir/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"照片叙事 / 纪念相册：本地 AI 视频管线（P11）","description":"原图优先、绝不重画人脸：用原照片、SeedVR2 轻度修复、2.5D 相册运镜、克制旁白与授权音乐做成 2–6 分钟婚礼/家庭/成长纪念片。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/photo-memoir/","datePublished":"2026-12-28","dateModified":"2026-12-28","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/photo-memoir/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/pipelines/photo-memoir/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../pipelines/">← 视频管线</a>
+  <span class="v5-tag">P11 · 叙事与纪录</span>
+  <span class="v5-small v5-muted">10 工位逐站选型 · 许可第一门槛：可免费商用</span>
+</div>
+<nav class="pl-crumb" aria-label="管线导航">
+  <a href="../../pipelines/">全部管线</a>
+  <a href="../../pipelines/#selector">选型器</a>
+  <a href="../../studio/">Studio</a>
+  <a href="../../models/">模型与许可</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">管线 P11 · 照片叙事 / 纪念相册</p>
+  <h1>照片叙事 / 纪念相册：本地 AI 视频管线（P11）</h1>
+  <p class="article-deck">原图优先、绝不重画人脸：用原照片、SeedVR2 轻度修复、2.5D 相册运镜、克制旁白与授权音乐做成 2–6 分钟婚礼/家庭/成长纪念片。</p>
+  <div class="article-meta"><span class="pl-meta-id">P11</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-28</span><span>复核 2027-06-28</span><span>约 14 分钟</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
+  <span class="pl-station-strip-label">配套 Studio 通用教材</span>
+  <div><a href="../../studio/brief/"><b>00</b>立项</a><a href="../../studio/story/"><b>01</b>故事</a><a href="../../studio/script/"><b>02</b>剧本</a><a href="../../studio/storyboard/"><b>03</b>分镜</a><a href="../../studio/keyframes/"><b>04</b>定妆与关键帧</a><a href="../../studio/voice/"><b>05</b>声音</a><a href="../../studio/video/"><b>06</b>镜头生成</a><a href="../../studio/edit/"><b>07</b>剪辑</a><a href="../../studio/finish/"><b>08</b>字幕混音导出</a><a href="../../studio/deliver/"><b>09</b>交付与归档</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P11">
+  <div class="pl-section-head"><div><p class="eyebrow">实跑证据 · EVIDENCE</p><h2 id="pl-evidence-title-P11">先看样片与分支，再看每站为什么这样选</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>2026-12-28 口径更新</b>：
+  运营主体位于亚洲（中国上海），不触发 MiniMax H3 的美欧英韩地域排除；MiniMax H3 与 LTX-2.5 并列为质量第一梯队双旗舰，按工位适配度与同场景 A/B 取舍。四步选型器与许可登记表均按此口径编写。</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">实跑样片</span></span>
+    <span>LTX-2.5</span>
+    <span>1920×1080 · 24fps</span>
+    <span>16.8s</span>
+    <span>10/10 工位选型已解构</span>
+    <span>全站许可登记 54 个模型 + 6 个工具</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main.mp4">
+      你的浏览器不支持内嵌视频，请下载样片 MP4。
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>《外婆的夏天》</b> · 一张虚构的 1990 年代家庭旧照：外婆、孙女、西瓜与树影。</p>
+      <p class="pl-small">AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。</p>
+      <p class="pl-small"><b>许可与署名</b>：LTX-2.5（&lt;US$10M、非竞争、AI 披露）；人物与照片均为 AI 原创虚构，不使用真实家庭照片。</p>
+    </div>
+  </div>
+  <p class="pl-small">逐工位结构化数据：已解构 10/10 个工位；完整候选差异、主选与落选原因见本页下方 10 工位表与 <a href="../../pipelines/flows/P11-photo-memoir.json">flows JSON</a>。</p>
+  <h3>同一项目的多分支版本</h3>
+  <p>同一条管线不只给一个答案：主样片之外还有 5 个真实分支（双旗舰切换、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>主样片（中文字幕/旁白）</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main.mp4"></video>
+      </div>
+      <p>按本管线主选栈制作的 16.8 秒实跑样片：Qwen-Image 2512 锚点 + 双旗舰 5 秒镜头 + 锚点静帧 + 原创配乐与旁白。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="main-en">
+      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main-en.mp4"></video>
+      </div>
+      <p>独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main-en.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="alt-model">
+      <div class="pl-branch-head"><b>双旗舰对照分支</b><span>MiniMax H3</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--branch-alt.mp4"></video>
+      </div>
+      <p>同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--branch-alt.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="vertical">
+      <div class="pl-branch-head"><b>竖屏 9:16 分支</b><span>LTX-2.5 + FFmpeg 竖屏重构</span></div>
+      <div class="pl-branch-media is-vertical">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--branch-vertical.mp4"></video>
+      </div>
+      <p>对同一 16.8 秒实跑画面做竖屏重构：主体画幅居中、模糊背景填充、竖屏字幕安全区与头尾卡重排。</p>
+      <p class="pl-small">9:16 · 1080×1920 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--branch-vertical.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="zero-condition">
+      <div class="pl-branch-head"><b>零条件栈分支</b><span>Qwen-Image 2512 / ACE-Step 1.5 XL / Qwen3-TTS / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--branch-zero.mp4"></video>
+      </div>
+      <p>不依赖任何附条件模型的 12 秒降级路线：Qwen-Image 锚点静帧 + FFmpeg 2.5D Ken Burns 动效 + ACE-Step 配乐 + Qwen3-TTS 旁白，无视频扩散模型。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--branch-zero.mp4" download>下载 MP4</a></p>
+    </article></div>
+  <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
+  <p>视频对照只做代表性锚点镜头（5 秒），不整片翻倍重跑；分支样片另按完整清单制作。图像对照已就绪的列出真实样图，缺权重的明确标注，不用替代模型冒名。</p>
+  <div class="pl-ab-grid">
+        <figure><figcaption><b>LTX-2.5</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--ltx.mp4"></video></figure>
+        <figure><figcaption><b>MiniMax H3</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--h3.mp4"></video></figure>
+      </div>
+  <div class="pl-img-grid"><figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--qwen-image-2512.png" alt="Qwen-Image 2512 同 brief 分镜对照" loading="lazy" width="640" height="360">
+      <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--z-image-turbo.png" alt="Z-Image Turbo 同 brief 分镜对照" loading="lazy" width="640" height="360">
+      <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--moss-image.png" alt="MOSS-Image 同 brief 分镜对照" loading="lazy" width="640" height="360">
+      <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · 权重未就绪<br><span class="pl-small">附条件可商用；本机未安装 21GB DiT / 1.2GB 图像 VAE 权重，列为待补，不伪造样图。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · 权重未就绪<br><span class="pl-small">附条件可商用（&lt;US$5M）；本机未安装权重且 HF 仓库受限，列为待补。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>Z-Image Base</b> · 权重未就绪<br><span class="pl-small">Apache-2.0；本机安装的是 Z-Image Turbo，Base 权重未安装，单列不混用。</span></figcaption>
+    </figure></div>
+  <p class="pl-small">本管线视频对照：已就绪 · 图像对照就绪 3/6（缺权重：MiniMax H3-Image、FLUX 3 Klein、Z-Image Base）。 <a href="../../pipelines/compare/#P11-photo-memoir">打开全站对照中心 →</a></p>
+</section>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：照片叙事 / 纪念相册怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例：怎样判断这条管线做对了</a></li><li><a href="#section-5">常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：照片叙事 / 纪念相册怎么从立项走到交付</h2>
+<p>家庭纪念片的第一底线是“像本人”，第二底线是“家人看了不掉泪也不尴尬”。照片本身已经是主角，任何生成人脸都会把真实感变成恐怖谷。最稳的本地路线是 FFmpeg/Ken Burns 2.5D 运镜与轻度修复，Wan/LTX 只做背景和非人物环境动效。</p>
+<ul>
+<li><strong>A 档主选（满足条件）</strong>：原照片 + SeedVR2 轻度修复 + SeedVR2 放大 + BiRefNet 抠图 + FFmpeg 2.5D 运镜 + Qwen3-TTS 0.6B 轻旁白 + ACE-Step 1.5 定制配乐。</li>
+<li><strong>零条件降级</strong>：FFmpeg 2.5D 运镜 + SeedVR2 + BiRefNet + Qwen3-TTS 0.6B + ACE-Step 1.5；Wan 2.2 5B 仅做窗帘/树叶/光尘等背景微动。</li>
+<li><strong>B / C 档路线</strong>：B 档：SeedVR2 + SeedVR2 CPU/轻量 + FFmpeg；C 档：手机/电脑照片幻灯 + 2D 平移动效 + 授权音乐，零生成。</li>
+<li><strong>许可与市场提醒</strong>：SeedVR2（Apache-2.0）、SeedVR2（BSD-3）、BiRefNet（MIT）、ACE-Step 1.5（MIT）可商用；音乐要原创或授权；DeepSeek/Qwen3-TTS 只用已授权音色或本人声音；LTX 若用于背景需 &lt;US$10M 与 AI 披露。</li>
+</ul>
+<p><strong>适合</strong>：婚礼回放、家庭周年、成长记录、毕业/退休纪念、逝者追思短片。<strong>不适合</strong>：把模糊旧照“AI 换脸修复”成陌生人；用朋友照片制作未授权纪念片；公众人物或客户隐私照片。<strong>前提</strong>：先确认每张照片涉及人物的授权与隐私，儿童照片尤其谨慎；原图永不覆盖。</p>
+<h2 id="section-2">开工顺序：5 步走到第一条可审片</h2>
+<ol>
+<li>先确认人物关系与时间线，列照片授权/隐私检查：照片里是谁、是否同意使用、儿童与已故者如何处理。</li>
+<li>选 10–20 张关键照片，按“起点→3–5 个人生节点→现在回望→致未来”排顺序，每张写清为什么在这里。</li>
+<li>写克制旁白或只打字幕；人名/日期/地点逐字核对；音乐先定授权，或明确由 ACE-Step 1.5 原创。</li>
+<li>原图只读备份；SeedVR2 轻度修复、SeedVR2 放大、BiRefNet 抠图做拼版；照片只用 2.5D 平移/缩放，不生成人脸。</li>
+<li>每张照片停留 2.5–5 秒，重点照片更久；统一 1080p/4K 与响度，交付原图、修复版、成片三套并让家人复核。</li>
+</ol>
+<h2 id="section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</h2>
+<blockquote class="v5-quote"><p>读法：主选前提默认是发布主体年营收与分发市场满足该模型的附条件许可；不满足就直接走备选/降级，不要先出片再补授权。每个工位结束后，用最后一列写清“什么算过关”再进入下一站。</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">工位</th><th scope="col">候选短名单</th><th scope="col">本管线主选</th><th scope="col">备选 / 降级</th><th scope="col">理由与验收</th></tr>
+</thead>
+<tbody>
+<tr><td>00 立项</td><td>手工模板；Qwen3；照片/音乐/肖像授权表；许可表</td><td>手工：人物关系/时间线 + 照片授权/隐私检查</td><td>Qwen3 8B 查漏</td><td>先确认照片中每人的授权/是否已故/是否公开；婚礼/家庭/儿童照片尤其注意隐私；音乐先定授权</td></tr>
+<tr><td>01 故事</td><td>人工时间线/情感线；Qwen3 14B/8B；Qwen2.5</td><td>人工：起点→3–5 个人生节点→现在回望→致未来/某人</td><td>Qwen3 14B 备选文案</td><td>少即是多：选 10–20 张关键照片，不堆图；每张照片有“为什么在这里”</td></tr>
+<tr><td>02 剧本</td><td>旁白/字幕文案；Qwen3；Qwen3-TTS 试读</td><td>人工旁白/字幕稿 + TTS 试读</td><td>Qwen3 8B 润色；CosyVoice 3 英文</td><td>私人叙事克制，不要假煽情；人名/日期/地点逐字核对；可只配字幕无旁白</td></tr>
+<tr><td>03 分镜</td><td>时间线照片节点表；Qwen3；Qwen2.5</td><td>手工照片节点表：照片选择、顺序、景别（全图/局部）、动效类型</td><td>Qwen3 8B 补文案</td><td>照片顺序=时间/情绪线；先做“全图—细节—合影”节奏；给音乐段落留白</td></tr>
+<tr><td>04 关键帧</td><td>原照片；SeedVR2；SeedVR2；BiRefNet；Qwen-Image 2512（仅背景/氛围示意）</td><td><strong>原图优先</strong>：SeedVR2 轻度修复 + SeedVR2 放大 + BiRefNet 抠图做相册拼版</td><td>Qwen-Image 2512 生成纸张/桌面/虚化背景（不生成人物）</td><td><strong>真人相似度第一：绝不重画人脸</strong>；只做去噪/修复/轻度上色（若客户同意并标注）、放大、抠图；保留原图与修复版对照</td></tr>
+<tr><td>05 声音</td><td>Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5/XL；Stable Audio 3（&lt;$1M）；MOSS-SoundEffect；faster-whisper</td><td>Qwen3-TTS 0.6B（本人授权音色更佳）；ACE-Step 1.5 定制配乐；MOSS 环境声</td><td>VoxCPM2；CosyVoice 3 英文；Stable Audio 3（&lt;$1M 且注册）；授权歌曲</td><td>音乐服务情绪但不盖照片叙事；旁白轻；老照片翻页/风声音效克制；音乐授权先于剪辑</td></tr>
+<tr><td>06 镜头生成</td><td>FFmpeg 2.5D 视差/Ken Burns；Wan 2.2 5B（极轻动效）；LTX-2.5（背景氛围）；Kandinsky 6.0（不首选）</td><td><strong>FFmpeg 2.5D 相册运镜为主</strong>（100% 保真）；Wan 2.2 5B 只做背景/极轻环境动效</td><td>LTX-2.5（A 背景空镜）；不使用人脸生成/换脸</td><td>家庭纪念片第一底线是“像本人”；Wan/LTX 只用于背景或非人物物件（窗帘/树叶/光尘），人像用真实像素</td></tr>
+<tr><td>07 剪辑</td><td>FFmpeg；Kdenlive/Shotcut；Blender（相册 3D 翻页可选）</td><td>FFmpeg/Kdenlive 相册时间线 + 音乐卡点</td><td>Blender 相册 3D 翻页</td><td>每张照片停留 2.5–5 秒，重点照片更久；不频繁缩放；文字/日期简洁</td></tr>
+<tr><td>08 导出</td><td>faster-whisper；FFmpeg loudnorm；Inkscape 标题/日期；OFL 字体</td><td>FFmpeg 字幕/日期 + 响度；1080p/4K 可选</td><td>SeedVR2 单张修复；多版本</td><td>照片不拉伸不变形；人物名字/结婚日期等零错；老照片标修复说明；音乐授权入账</td></tr>
+<tr><td>09 交付</td><td>归档脚本；原图/修复版/成片三套；许可台账；decision-log</td><td>六件套 + 原图只读备份 + 修复版 + 照片授权表 + 工程文件</td><td>印刷版/竖屏分享版</td><td>原图永不覆盖；修复只生成新文件；交付前家人复核人名/顺序；删除/隐私撤回可执行</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">真实样例：怎样判断这条管线做对了</h2>
+<p>比如一条 4 分钟的 30 年家庭相册：从 1988 年一张黑白合影开始，经过毕业、婚礼、孩子出生、搬家 4 个节点，最后回到现在的全家福；选 18 张照片，每张平均 4 秒；老照片只做去噪、去划痕与 2 倍放大；旁白 9 句由女儿本人录音；ACE-Step 1.5 生成 1 条钢琴配乐并做淡入淡出；交付原图 18 张、修复版 6 张与成片 MP4。</p>
+<h2 id="section-5">常见失败、错误与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>亲人说“这不是我/不像妈妈”</td><td>用生成模型重画人脸或过度美颜</td><td>撤回生成版，回到原图 + 轻度修复</td><td>只用 2.5D 运镜，保留原图像素</td></tr>
+<tr><td>照片被拉伸变形或顺序讲不通</td><td>统一套 16:9 裁切，没有按时间线审片</td><td>按原比例做背景留白或拼版</td><td>家人逐页核对顺序、人名和日期</td></tr>
+<tr><td>音乐煽情过度或版权不明</td><td>直接用了来路不明的“催泪神曲”</td><td>换 ACE-Step 1.5 原创或已授权音乐</td><td>音乐降 3–6 dB，让照片自己说话</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>原图只读备份，修复版另存，原图未被覆盖</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>所有人像均保真，无 AI 重画/换脸</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>人名、日期、地点、顺序经家人复核</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每张照片比例不变形，修复有前后对照</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>音乐与声音授权明确，旁白无假煽情</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>交付原图、修复版、成片与照片授权表</span></label></li>
+</ul>
+<h2 id="section-7">参考来源与下一步</h2>
+<ul>
+<li>SeedVR2 项目页：https://github.com/ByteDance-Seed/SeedVR</li>
+<li>SeedVR2 官方仓库：https://github.com/xinntao/SeedVR2</li>
+<li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
+<li>Qwen3-TTS 官方仓库：https://github.com/QwenLM/Qwen3-TTS</li>
+<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">15 条管线与选型器</a></li>
+</ul>
+<blockquote class="v5-quote"><p>状态说明：本页是逐站选型规范稿，候选、主选、降级与验收门槛已确定，但整片基线尚未实跑；页面不把规范稿冒充实测，实跑完成后会补日志与数字并更新状态。</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/documentary-archive/"><small>← 上一条管线 P10</small>人文纪录 / 历史档案：本地 AI 视频管线（P10） →</a><a class="is-next" href="../../pipelines/motion-graphics-loop/"><small>下一条管线 P12 →</small>动态图形 / 抽象概念 / LOOP：本地 AI 视频管线（P12） →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/documentary-archive/">人文纪录 / 历史档案：本地 AI 视频管线（P10） →</a> <a href="../../pipelines/motion-graphics-loop/">动态图形 / 抽象概念 / LOOP：本地 AI 视频管线（P12） →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/photo-memoir.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P11%20%E7%85%A7%E7%89%87%E5%8F%99%E4%BA%8B%20%2F%20%E7%BA%AA%E5%BF%B5%E7%9B%B8%E5%86%8C%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P11%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../pipelines/">回管线总入口与选型器 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 学视频课程</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI 做视频（本地实战片场）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 看视频指南与直播/短剧数据</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频素材与许可</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-28 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../assets/pipelines.js?v=0ea3033a" defer></script>
+</body>
+</html>

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
 <title>工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 · TVCN AI 做视频</title>
-<meta name="description" content="实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。">
+<meta name="description" content="实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 · TVCN AI 做视频">
-<meta property="og:description" content="实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。">
+<meta property="og:description" content="实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。">
 <meta property="og:url" content="https://ai.tvcn.org/studio/voice/">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效","description":"实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/voice/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/voice/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效","description":"实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/voice/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/voice/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -56,7 +56,7 @@
 <header class="article-hero">
   <p class="eyebrow">工位 05 · 声音</p>
   <h1>工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效</h1>
-  <p class="article-deck">实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。</p>
+  <p class="article-deck">实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>vo.wav（5 句）、bgm.wav（50s）、amb_weather.wav（50s）、10 个 sfx wav 与 audio-cue.md</b></div><div class="v5-ai-task-item"><span>时间</span><b>30–45 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元（全本地生成 + 自制合成）</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：要处理音色授权、分轨与电平</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想克隆明星或主播声音的人</b></div></div>
   <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：旁白与 ASR 纯 CPU 可跑；配乐生成需要 14GB 级显存（参考机峰值 14,600 MiB）</span><span>许可：需逐项核对</span><span>约 10 分钟</span></div>
 </header>
@@ -66,7 +66,7 @@
 <p>声音不是最后“配个乐”，它决定剪辑节奏。05 工位一次做齐四条轨：<strong>旁白（5 句）、配乐（50s）、环境声（50s 动态）、动作音效（10 个）</strong>，全部 48 kHz / 24-bit WAV 分轨保存，再按 <code>timeline.json</code> 摆位。</p>
 <ul>
 <li>旁白：<strong>Qwen3-TTS 0.6B CustomVoice（Apache-2.0）</strong>，5 句各出 3 条 take（共 15 条），逐条 ASR 回听选优；选片 <code>VO-1:3 / VO-2:3 / VO-3:3 / VO-4:2 / VO-5:3</code>，裁首尾静音、RMS 统一约 −19 dBFS。</li>
-<li>配乐：<strong>ACE-Step 1.5 turbo（Apache-2.0）</strong>出 2 条 50 秒纯音乐，选 take 1；先测 LUFS 再决定混音增益，不拍脑袋写 −14 dB。</li>
+<li>配乐：<strong>ACE-Step 1.5 turbo（MIT）</strong>出 2 条 50 秒纯音乐，选 take 1；先测 LUFS 再决定混音增益，不拍脑袋写 −14 dB。</li>
 <li>环境声与 10 个动作音效：<strong>numpy + scipy 程序化自制</strong>，无第三方采样，台账写“自制”；不冒充录音棚素材。</li>
 <li>音色授权：只用明确授权的合成音色或本人录音；不使用未经授权的他人声音，台账单独记一行。</li>
 </ul>
@@ -119,7 +119,7 @@
 <tr><th scope="col">轨</th><th scope="col">文件</th><th scope="col">来源 / 许可</th><th scope="col">成片摆位</th></tr>
 </thead>
 <tbody>
-<tr><td>BGM</td><td><code>bgm.wav</code></td><td>ACE-Step 1.5 turbo（Apache-2.0），2 选 1，take 1，50 秒</td><td>+3.0 dB；淡入 1.5s / 淡出 2.0s</td></tr>
+<tr><td>BGM</td><td><code>bgm.wav</code></td><td>ACE-Step 1.5 turbo（MIT），2 选 1，take 1，50 秒</td><td>+3.0 dB；淡入 1.5s / 淡出 2.0s</td></tr>
 <tr><td>AMB</td><td><code>amb_weather.wav</code></td><td>numpy/scipy 自制，50 秒动态天气床</td><td>−8.0 dB；淡入 0.6s</td></tr>
 </tbody>
 </table></div>
@@ -199,7 +199,7 @@
 <h2 id="section-8">参考来源与下一步</h2>
 <ul>
 <li>Qwen3-TTS 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen3-TTS</li>
-<li>ACE-Step 官方仓库（Apache-2.0）：https://github.com/ace-step/ACE-Step</li>
+<li>ACE-Step 官方仓库（MIT）：https://github.com/ace-step/ACE-Step</li>
 <li>faster-whisper 官方仓库（MIT）：https://github.com/SYSTRAN/faster-whisper</li>
 <li>免费可商用素材库：<a href="https://res.tvcn.org/">res.tvcn.org</a></li>
 </ul>
@@ -257,6 +257,6 @@
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

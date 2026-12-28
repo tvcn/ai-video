@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P9",
+  "slug": "explainer-tutorial",
+  "titleZh": "知识讲解 / 教程 / 科普：本地 AI 视频管线（P9）",
+  "titleEn": "Explainer, Tutorial & Science: Local AI Video Pipeline (P9)",
+  "sourceZh": "pipelines/zh/explainer-tutorial.md",
+  "sourceEn": "pipelines/en/explainer-tutorial.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；来源/事实/日期清单；许可表",
+      "primary": "手工：学习目标 + 受众基础 + 权威来源 + 免责声明",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先写“看完能做什么”；列来源/版本日期；医疗/法律/金融等需免责声明与专业审核"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工问题链；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：问题钩子→先给结论/地图→3–5 步拆解→常见错误→总结",
+      "fallback": "Qwen3 14B 备选大纲",
+      "rationale": "先给结构再讲细节；每一步只解决一个问题；避免术语堆砌"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "讲稿模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工口语讲稿 + Qwen3-TTS 试读",
+      "fallback": "Qwen3 14B 润色；VoxCPM2 多语言",
+      "rationale": "口语化短句；数字/公式/代码/专名逐项核；每步配一句“为什么”"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "录屏/图表/口播/AI 插图镜头表；Qwen3；Qwen2.5",
+      "primary": "手工：一步一画面，录屏+SVG 图表为主，AI 只做插图/B-roll",
+      "fallback": "Qwen3 8B 补图例",
+      "rationale": "先写“画面证据”（录屏/图表）再决定哪镜用 AI；公式/代码/UI 必须真实录屏或矢量"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Inkscape/SVG 图表；Qwen-Image 2512；Z-Image Turbo；MOSS-Image；Qwen-Image 2512（信息图/设计）",
+      "primary": "SVG/Inkscape 做图表/流程/公式；Qwen-Image 2512/Z-Image Turbo 做概念插图",
+      "fallback": "MOSS-Image/Qwen-Image 2512 做信息图/透明素材；不用 AI 生成最终文字",
+      "rationale": "AI 不擅长精确公式/代码/数字/UI；矢量重绘最可靠；如用 AI 插图，后期加标注"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3（英文）；ACE-Step 1.5；MOSS-SoundEffect；faster-whisper",
+      "primary": "Qwen3-TTS 0.6B（中文）/CosyVoice 3（英文）；ACE-Step 1.5 轻配乐；MOSS 轻音效",
+      "fallback": "0.6B CPU；VoxCPM2 多语言；faster-whisper 字幕",
+      "rationale": "讲解要清晰平稳、语速适中；配乐轻、不抢人声；术语发音试听"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "真实屏幕录制；Wan 2.2 5B；LTX-2.5；Kandinsky 6.0（可选）；H3（对白/口播备选，本片不需要）",
+      "primary": "真实录屏/实拍 + Wan 2.2 5B/LTX-2.5 少量 B-roll 与转场",
+      "fallback": "Kandinsky 6.0（MIT 音画）；纯 SVG/Blender 动画",
+      "rationale": "知识片的主角是信息，不是生成画面；AI 只补无法拍摄的比喻镜头；不需要 H3 对白"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Screen recording tool; Blender 可选",
+      "primary": "FFmpeg 一步一屏切分 + Kdenlive 精剪",
+      "fallback": "录屏软件 + Shotcut",
+      "rationale": "每个步骤画面停留可读；关键结论加字卡；不堆转场；章节清晰"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper/Qwen3-ASR；FFmpeg loudnorm；Inkscape 术语/引用角标；OFL 字体",
+      "primary": "字幕 + 术语表 + 引用/来源角标 + 版本日期；1080p",
+      "fallback": "多语言字幕",
+      "rationale": "字幕与口播一致；公式/代码/数字逐项复核；引用可点击/可查；更新版本号"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；来源与引用清单；事实核查表；许可台账；decision-log",
+      "primary": "六件套 + 讲稿/引用清单/图表源文件 + 录制原素材",
+      "fallback": "课程包/切片版",
+      "rationale": "事实核查签核；引用来源与日期；免责声明；保留工程文件可更新"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; source, fact and date checklist; licence table",
+      "primary": "Manual brief: learning goal + audience level + authoritative sources + disclaimer",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Write what the viewer can do afterwards first. List sources and version dates; regulated topics need a disclaimer and qualified review before scripting."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human question chain; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human chain: question hook, answer or map, three to five steps, common errors, summary",
+      "fallback": "Qwen3 14B alternative outline",
+      "rationale": "Give structure before detail. Each step solves one question and avoids piling up jargon without explanation."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Lesson script template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human spoken-style script + Qwen3-TTS test read",
+      "fallback": "Qwen3 14B polish; VoxCPM2 multilingual",
+      "rationale": "Use short spoken sentences and check every number, formula, code token and proper noun. Every step explains why it matters."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Screen capture, diagram, presenter and illustration shot table; Qwen3; Qwen2.5",
+      "primary": "Manual one-step-one-screen board: screen capture and SVG diagrams lead; AI only for illustration and B-roll",
+      "fallback": "Qwen3 8B adds diagram notes",
+      "rationale": "Choose visual evidence before deciding where AI helps. Formulas, code and UI must be real capture or vectors so the viewer sees the exact operation."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Inkscape/SVG diagrams; Qwen-Image 2512; Z-Image Turbo; MOSS-Image; Qwen-Image 2512 infographics",
+      "primary": "SVG/Inkscape for charts, flows and formulas; Qwen-Image 2512 or Z-Image Turbo for concept art",
+      "fallback": "MOSS-Image or Qwen-Image 2512 for infographic drafts; final text hand-set",
+      "rationale": "AI cannot reliably render exact formulas, code or numbers. Vector redraw is safer; when AI illustration is used, label it as illustration and add annotations later."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; faster-whisper",
+      "primary": "Qwen3-TTS 0.6B for Chinese or CosyVoice 3 for English; light ACE-Step 1.5 score; soft MOSS effects",
+      "fallback": "0.6B CPU; VoxCPM2 multilingual; faster-whisper subtitles",
+      "rationale": "Teaching needs a steady, clear voice at a moderate pace. Keep music light under the voice and test pronunciation of domain terms."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "Real screen recording; Wan 2.2 5B; LTX-2.5; Kandinsky 6.0 optional; MiniMax H3 unnecessary",
+      "primary": "Real screen capture or live shots + a few Wan 2.2 5B or LTX-2.5 B-roll and transitions",
+      "fallback": "Kandinsky 6.0 MIT audio-video; pure SVG/Blender animation",
+      "rationale": "Information is the star. AI only adds metaphors that cannot be filmed; this pipeline does not need H3 dialogue at all."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; screen recording tool; Blender optional",
+      "primary": "FFmpeg one-step-per-screen cuts + Kdenlive fine trim",
+      "fallback": "Screen recorder + Shotcut",
+      "rationale": "Hold each step on screen long enough to follow. Add a card for key conclusions and keep chapters clear without decorative transitions."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper/Qwen3-ASR; FFmpeg loudnorm; Inkscape term and citation markers; OFL fonts",
+      "primary": "Subtitles + glossary + citation markers + version date; 1080p",
+      "fallback": "Multilingual subtitles",
+      "rationale": "Subtitles match narration and formulas, code and numbers are rechecked. Every citation can be reached or looked up, and the version number is updated when the tool changes."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; source and citation list; fact-check sheet; licence ledger; decision-log",
+      "primary": "Six deliverables + script, citation list, diagram sources and recording masters",
+      "fallback": "Course pack or clips",
+      "rationale": "Keep signed fact-check records, sources with dates, disclaimers and project files so the lesson can be revised rather than rebuilt from scratch."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

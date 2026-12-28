@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P3",
+  "slug": "product-ecommerce",
+  "status": "ready",
+  "titleZh": "《渡口冷萃茶》",
+  "titleEn": "Ferry Cold Brew Tea",
+  "loglineZh": "原创概念产品：一瓶没有标签的冷萃茶，放在清晨潮湿的旧码头上。",
+  "loglineEn": "An invented product: unlabeled cold brew tea on a wet wooden dock at first light.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "产品片需要瓶身材质稳定与微距水珠，LTX-2.5 主跑；H3 作为动态水珠与反光对照。",
+  "compareNoteEn": "Product films need stable glass texture and macro droplets: LTX-2.5 primary, H3 as motion/reflection comparison.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；产品与包装为原创概念，不冒充真实商品。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); product and packaging are original concepts.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main.mp4",
+    "bytes": 6626797
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main-en.mp4",
+    "bytes": 6671679
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--poster.jpg",
+    "bytes": 88371
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--anchor.png",
+    "bytes": 1138236
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P3-product-ecommerce/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

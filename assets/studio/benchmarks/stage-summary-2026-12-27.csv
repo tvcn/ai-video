@@ -1,7 +1,7 @@
 stage,model_or_tool,license,unit,jobs_or_takes,elapsed_s_total,elapsed_s_min,elapsed_s_max,peak_vram_mib,queue_s_total,notes
 04 keyframes,Qwen-Image 2512,Apache-2.0,job,19,157.8,6,20.2,23678,21993.8,5 boards + 10 first frames + 4 q2
 05 narration,Qwen3-TTS 0.6B CustomVoice,Apache-2.0,take,15,245.9,,,,,CPU; 5 lines selected
-05 music,ACE-Step 1.5 turbo,Apache-2.0,take,2,20.3,,,14600,,select take1
+05 music,ACE-Step 1.5 turbo,MIT,take,2,20.3,,,14600,,select take1
 05 asr,faster-whisper small,MIT,take,15,27.3,,,,,CPU int8
-06 video,LTX-2.5 i2v,capped free commercial,take,25,1566.1,58.4,78.2,23936,21893.1,24 first round + 1 S03 no-person reroll
+06 video,LTX-2.5 i2v,conditional free commercial,take,25,1566.1,58.4,78.2,23936,21893.1,24 first round + 1 S03 no-person reroll,logged
 07-08 finish,FFmpeg / faster-whisper / LXGW WenKai,varies,step,7,41.34,,,,,render-cut 14.39 / mix 0.45 / loudnorm 0.93+0.90 / encode 22.09 / poster 0.57 / qc 2.01

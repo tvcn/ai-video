@@ -6,7 +6,7 @@
   "attribution": "TVCN 实战片场 · https://ai.tvcn.org/studio/",
   "note": "media-manifest.json 自身不列入 files[] 哈希；zip 的 SHA-256 见同目录 local-ai-film-pack.zip.sha256 与下载页。",
   "total_files": 85,
-  "total_bytes": 702207,
+  "total_bytes": 703911,
   "by_category": {
     "benchmarks": 8,
     "diagrams": 38,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "benchmarks/ai-review-2026-12-27.md",
-      "bytes": 2083,
-      "sha256": "7d8d9f66090bdb818f70533ce9466f924addea7d6e8df027305fd607e1c617d6",
+      "bytes": 2149,
+      "sha256": "61d51098578e4cbee94aa20eef3def5b3dc6005cf38fb074c00a7b2073c2338c",
       "category": "benchmarks"
     },
     {
@@ -42,14 +42,14 @@
     },
     {
       "path": "benchmarks/README.md",
-      "bytes": 2468,
-      "sha256": "fa37f6f1e715a636046deaa9c6f450165a3c0f45fbea999f7994f081686efa49",
+      "bytes": 2575,
+      "sha256": "e9dce1ccee88a985c5f190ab0d4882f1cb1164c4dd60af9f6c80a732e6d60906",
       "category": "benchmarks"
     },
     {
       "path": "benchmarks/stage-summary-2026-12-27.csv",
-      "bytes": 741,
-      "sha256": "aeb8d292d277a96ea621bcaabb0e877f8e6539a138f6f57ba5c954168e7df846",
+      "bytes": 746,
+      "sha256": "84b7ad3b4aa72c0c9b5df10863a13a078767f3a9a48c103c77ce7ff718c182d3",
       "category": "benchmarks"
     },
     {
@@ -60,8 +60,8 @@
     },
     {
       "path": "benchmarks/v2-main-sample-2026-12-27.json",
-      "bytes": 6147,
-      "sha256": "91fd546ddb10df6831abd03396d99695910b397314a0be6de4af7cea4f5c34c0",
+      "bytes": 6352,
+      "sha256": "a0bc9bd55363dcbed819cc8122ff4f27c57b98d5739a6888dc1f18a3a0bd42fd",
       "category": "benchmarks"
     },
     {
@@ -102,14 +102,14 @@
     },
     {
       "path": "diagrams/hardware-tiers-en.svg",
-      "bytes": 8941,
-      "sha256": "a7bcb59f31798e0a46d66fbcdda14c900ae5eab3cb75c6c30f7ede66ef2e2c18",
+      "bytes": 8956,
+      "sha256": "ec3c73aae62530bb1544de1d1da9d8990dd36b4efdffe3e753773195ecb015af",
       "category": "diagrams"
     },
     {
       "path": "diagrams/hardware-tiers.svg",
-      "bytes": 8963,
-      "sha256": "f7be91d23f39f79357e65c06960c30069badfd9cd44efca00cc9b03094fb8c35",
+      "bytes": 8975,
+      "sha256": "e05a7c9f0ecd6874e6b96460fa61e372ca13399123948ab7350aa9af063b93b2",
       "category": "diagrams"
     },
     {
@@ -126,26 +126,26 @@
     },
     {
       "path": "diagrams/license-flow-en.svg",
-      "bytes": 9599,
-      "sha256": "b7ad19b5acaa7f349663983663be0478cc344e7a580f5c8406384395fa89fdd0",
+      "bytes": 9675,
+      "sha256": "3353420e4e1308774be9f8f614f51b5f98bdd23a146a1bccd48336607f5f0858",
       "category": "diagrams"
     },
     {
       "path": "diagrams/license-flow.svg",
-      "bytes": 9566,
-      "sha256": "61d20f51e63c2a49efda344433b2ac5585f85c379682685e1279a737116fbc4c",
+      "bytes": 9587,
+      "sha256": "efa37ce78f5d98890e5966133b83348e19f793c384db345df4d4b1d869faa044",
       "category": "diagrams"
     },
     {
       "path": "diagrams/model-matrix-en.svg",
-      "bytes": 12962,
-      "sha256": "e4943f1aae830b063d765ac3338e464150f96e35876093efe610b146f61d660d",
+      "bytes": 12987,
+      "sha256": "56cd0fdfab60a3dabd53ba73e5724536a710dce37158c02055aa4b7e16f081c3",
       "category": "diagrams"
     },
     {
       "path": "diagrams/model-matrix.svg",
-      "bytes": 12991,
-      "sha256": "0566688d71672d2b9dc023a11c31db94e6223309550f3b4a4153be5560ed4baa",
+      "bytes": 13014,
+      "sha256": "8ac865c2532c92b33d0c865a53977054979b1266a72f26fb7e80a9645520d8a5",
       "category": "diagrams"
     },
     {
@@ -162,14 +162,14 @@
     },
     {
       "path": "diagrams/station-brief-en.svg",
-      "bytes": 6109,
-      "sha256": "5bc57d7d60b093fa504c8eb6d57cbaf22d4286645b2ac616f93f540dea1b404f",
+      "bytes": 6117,
+      "sha256": "5cabeeb045f15243813c53d600958af3a2c14c51c2140744537d0d61a64d0b3e",
       "category": "diagrams"
     },
     {
       "path": "diagrams/station-brief.svg",
-      "bytes": 6070,
-      "sha256": "8be80f9f69873814691b563a321de099b2696d69cf808ddf6535496e059f5d58",
+      "bytes": 6073,
+      "sha256": "7fbc1d79f2ff86af97ba19b5e7e9faaf3af31ea31089f1704b225cd8f2901557",
       "category": "diagrams"
     },
     {
@@ -223,25 +223,25 @@
     {
       "path": "diagrams/station-script-en.svg",
       "bytes": 12111,
-      "sha256": "6c537926e5696b4bc0805cc5cfa1a858842ac1bce813e27e90c93efc00a35e7e",
+      "sha256": "1964654d2b56f9d65a7894d9c93828908be384826468350a745fa25d4bbd633c",
       "category": "diagrams"
     },
     {
       "path": "diagrams/station-script.svg",
       "bytes": 12114,
-      "sha256": "71865d13348a23097ef97408e5f0eeaa9fdc1801f7186b0a6915b3fc5d805577",
+      "sha256": "f2b27213f947c63465210b72652211e6437d8801e4700563b3334b09cb5f1a7d",
       "category": "diagrams"
     },
     {
       "path": "diagrams/station-story-en.svg",
       "bytes": 11880,
-      "sha256": "9d7e892620ed838ae8a8bea09d185f49070ec3ecffb74cebe653705d165e49f6",
+      "sha256": "79e62350d747b351f6c928a4db4fea5f0aa9fa0025b9277deb46d3a4da770825",
       "category": "diagrams"
     },
     {
       "path": "diagrams/station-story.svg",
       "bytes": 11840,
-      "sha256": "5f1fa043b9610a392c66fee10a07c6670130ae96bf3a33534d93b7251c299f0f",
+      "sha256": "7ec0da983a63b2049b7653a10e972bc1ccfce537805f09497e5bc57e3c77ca31",
       "category": "diagrams"
     },
     {
@@ -258,14 +258,14 @@
     },
     {
       "path": "diagrams/station-video-en.svg",
-      "bytes": 8346,
-      "sha256": "6811b570802210e5a0d78ebaf768a8df4871c3b7bcff083c07928273e27e925c",
+      "bytes": 8436,
+      "sha256": "c4a76d0075178139a68c5b2c1fe7d366f3972aac191462e98b5f2b2a51fe3686",
       "category": "diagrams"
     },
     {
       "path": "diagrams/station-video.svg",
-      "bytes": 8383,
-      "sha256": "818cc109bc4b363a5e4e8656f008d894d5eebfc2d054b163e3a2c5dc431d7047",
+      "bytes": 8437,
+      "sha256": "ac2b7374a3c63fd46f24d616f16d7c3a06ec8d2a5e9437a8dd0b158d950d21a9",
       "category": "diagrams"
     },
     {
@@ -295,7 +295,7 @@
     {
       "path": "README.md",
       "bytes": 2895,
-      "sha256": "3b5cb028095a543bb9b4f84dff0e9b32821abf7f302e8e7896114249fd2f72fa",
+      "sha256": "b3a9eda06e225ee883f63ba01608fb41c8313f2d760f42cd4179cf4cae11f7fe",
       "category": "root"
     },
     {
@@ -336,8 +336,8 @@
     },
     {
       "path": "templates/en/00-project-brief.md",
-      "bytes": 3642,
-      "sha256": "7c37bcda9efdbddb95dd8f310925ca94b2de119144c6e25b39b393c687dbe6aa",
+      "bytes": 3781,
+      "sha256": "ba06b8d734c7dd67d956a0782933f854941f9c5e4c84a6be9795d317adea8027",
       "category": "templates",
       "lang": "en"
     },
@@ -371,15 +371,15 @@
     },
     {
       "path": "templates/en/05-audio-cue.md",
-      "bytes": 2920,
-      "sha256": "81f7c57fec95a020e8f440a1f5ae5e414b229dd8f75cac7d3708008f60056e1a",
+      "bytes": 2913,
+      "sha256": "337efe65481aad1ef0772a6fbb7dedcaf83dde75ab39af60f7259888e7769b0f",
       "category": "templates",
       "lang": "en"
     },
     {
       "path": "templates/en/06-prompt-pack.md",
-      "bytes": 17522,
-      "sha256": "fa74abf47d4a5fd4562e0073de912f7a64a88ff9c6ad2ed36e74a7e02b82a9d3",
+      "bytes": 17587,
+      "sha256": "719596c4cb74593bb9203c5d827ebb9579429c1776006c18dc31a3d040765e78",
       "category": "templates",
       "lang": "en"
     },
@@ -406,8 +406,8 @@
     },
     {
       "path": "templates/en/10-license-ledger.csv",
-      "bytes": 2117,
-      "sha256": "704583c58b9cc6d7f22215e12502915f37e71c910a0bd25aad5257193375fbaa",
+      "bytes": 2135,
+      "sha256": "03384da6b0dcf7c53f39d92893377ecaf3fabfae7316351a028b0bc84563e525",
       "category": "templates",
       "lang": "en"
     },
@@ -420,8 +420,8 @@
     },
     {
       "path": "templates/zh/00-project-brief.md",
-      "bytes": 3604,
-      "sha256": "382145e33b420a0ba353b0d29f5465945bd85c38261674259b9bf4ba6f31ed65",
+      "bytes": 3707,
+      "sha256": "a4925c6fe19b406e1776e44c8142c2adb02106388fdc33b60a0384b1ce75903a",
       "category": "templates",
       "lang": "zh"
     },
@@ -441,8 +441,8 @@
     },
     {
       "path": "templates/zh/03-shotlist.csv",
-      "bytes": 4493,
-      "sha256": "df2985a250d145b56a355ad52084153198caceea47dfcd0d8ca9d9a3a402fd5e",
+      "bytes": 4511,
+      "sha256": "68df013900f31139da21eb158a7a19f9c9c5c422117f1c92b026b25c845c72d2",
       "category": "templates",
       "lang": "zh"
     },
@@ -455,15 +455,15 @@
     },
     {
       "path": "templates/zh/05-audio-cue.md",
-      "bytes": 2982,
-      "sha256": "22cebf0ce386143170b77b1271a6ae594aa2969f1e061ef4020476d8d9dea404",
+      "bytes": 2975,
+      "sha256": "53f87982e229ee1830db0c1404d01b8914b2356422d7e42c3d84de97db359e2d",
       "category": "templates",
       "lang": "zh"
     },
     {
       "path": "templates/zh/06-prompt-pack.md",
-      "bytes": 17506,
-      "sha256": "3de84ce4e81dacc53706b7da48d353a6da1d9679b5584c60a6ab12ba26837a2a",
+      "bytes": 17600,
+      "sha256": "ca1cd5e977fd2febc7de426efbd9fc8d4fed65d8fc7d5c712ee57cf00de57772",
       "category": "templates",
       "lang": "zh"
     },
@@ -490,8 +490,8 @@
     },
     {
       "path": "templates/zh/10-license-ledger.csv",
-      "bytes": 2066,
-      "sha256": "ae0969f2a8b0f5b80a31b8433d0893b4000c1dcd65a87ddb0d6c8842e8a8ee7b",
+      "bytes": 2209,
+      "sha256": "c0d8d7be1347bcb3b53d0aba5f1e0f44e38c1720008b4b8d0cd4c5402d575574",
       "category": "templates",
       "lang": "zh"
     },
@@ -516,8 +516,8 @@
     },
     {
       "path": "workflows/models.json",
-      "bytes": 6323,
-      "sha256": "fc947536afbbeffeb2317745db45e65baee5789e1ec4f1cb46c7ed6e319dedde",
+      "bytes": 6599,
+      "sha256": "8f8086005e820516a0b2093444872b72cc9d3948f6a057e030a4f69b12f13802",
       "category": "workflows"
     },
     {
@@ -528,8 +528,8 @@
     },
     {
       "path": "workflows/README.md",
-      "bytes": 5783,
-      "sha256": "fb9f2097d8708c1d9dee0f69659710242ae2ec5dd007b0062052b1b106a3dff6",
+      "bytes": 5935,
+      "sha256": "21ba45a94eaaadfe30b9b66e5888cfce8a57aab4eaab9dede93526c7c043f305",
       "category": "workflows"
     },
     {
@@ -547,8 +547,8 @@
   ],
   "zip": {
     "file": "local-ai-film-pack.zip",
-    "bytes": 168488,
-    "sha256": "75bbd008e44f60d438885697e510b5baa27f9904df5c55e071f082531f0125db",
+    "bytes": 169510,
+    "sha256": "b8ff0ceba613a9e06da87731089c359d7740a3935c35c48c657d7ae3e80a65ee",
     "sha256_file": "local-ai-film-pack.zip.sha256"
   },
   "sha256_file": "local-ai-film-pack.zip.sha256"

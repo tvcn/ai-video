@@ -3,9 +3,9 @@
   "note": "《渡口的灯》V2 模型栈清单。许可初判依据官方模型卡/仓库许可原文；不随资料包分发任何权重。local=true 表示参考机已核对存在。",
   "rules": {
     "order": [
-      "free commercial use (capped licences allowed and recorded) first",
-      "highest quality within that gate",
-      "fewer limits at equal quality",
+      "free commercial use (conditions allowed, logged and checked clause by clause) first",
+      "quality and output within that gate",
+      "pipeline fit, community reputation and fewer conditions at equal quality",
       "runs on 24 GB VRAM"
     ],
     "banned": [
@@ -16,7 +16,7 @@
       "Z-Image old portrait route",
       "Qwen-Image 2.1"
     ],
-    "video_note": "LTX-2.5 is the film route (capped free commercial licence recorded in 10-license-ledger); Wan 2.2 5B is the zero-limit Apache-2.0 fallback (not used in this film); MiniMax H3 is a local comparison only and is not shipped in this pack."
+    "video_note": "LTX-2.5 is the film route (conditional free commercial licence: under US$10M revenue, no direct competition, AI disclosure, recorded in 10-license-ledger); Wan 2.2 5B is the zero-condition Apache-2.0 fallback (not used in this film); MiniMax H3 is not used in this film (its free terms exclude US/EU/UK/Korea releases, cap revenue at US$20M and require credit) and is not shipped in this pack."
   },
   "models": [
     {
@@ -27,7 +27,7 @@
       "folder": "diffusion_models",
       "size_gb": 19.03,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "无营收/地域限制；保留许可声明",
       "local": true
@@ -40,7 +40,7 @@
       "folder": "text_encoders",
       "size_gb": 8.74,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "同上",
       "local": true
@@ -53,7 +53,7 @@
       "folder": "vae",
       "size_gb": 0.24,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "同上",
       "local": true
@@ -66,7 +66,7 @@
       "folder": "loras",
       "size_gb": 1.58,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "随官方模型卡",
       "local": true
@@ -79,9 +79,9 @@
       "folder": "diffusion_models",
       "size_gb": 17.44,
       "license": "LTX-2.x Community License",
-      "license_type": "revenue_cap",
+      "license_type": "conditional",
       "commercial": true,
-      "limits": "整个实体年营收 < US$10M 全球免费商用；≥ US$10M 需付费；不得做直接竞争产品；本项目按限额免费商用登记",
+      "limits": "合并实体年营收 < US$10M 全球免费商用；≥ US$10M 需付费；不得做直接竞争产品；按要求 AI 披露；本项目按附条件免费商用登记",
       "local": true
     },
     {
@@ -92,7 +92,7 @@
       "folder": "text_encoders",
       "size_gb": 14.32,
       "license": "LTX-2.x Community License",
-      "license_type": "revenue_cap",
+      "license_type": "conditional",
       "commercial": true,
       "limits": "随 LTX-2.5 许可",
       "local": true
@@ -105,7 +105,7 @@
       "folder": "vae",
       "size_gb": 1.37,
       "license": "LTX-2.x Community License",
-      "license_type": "revenue_cap",
+      "license_type": "conditional",
       "commercial": true,
       "limits": "随 LTX-2.5 许可",
       "local": true
@@ -118,7 +118,7 @@
       "folder": "vae",
       "size_gb": 0.34,
       "license": "LTX-2.x Community License",
-      "license_type": "revenue_cap",
+      "license_type": "conditional",
       "commercial": true,
       "limits": "随 LTX-2.5 许可",
       "local": true
@@ -131,9 +131,9 @@
       "folder": "diffusion_models",
       "size_gb": 9.31,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
-      "limits": "无营收/地域门槛；零限制兜底与 12–16GB 档（本轮未启用）",
+      "limits": "无营收/地域/署名门槛；零条件兜底与 12–16GB 档（本轮未启用）",
       "local": true
     },
     {
@@ -144,7 +144,7 @@
       "folder": "vae",
       "size_gb": 1.31,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "同上",
       "local": true
@@ -157,7 +157,7 @@
       "folder": "text_encoders",
       "size_gb": 6.27,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "同上",
       "local": true
@@ -170,7 +170,7 @@
       "folder": "D:\\aigc\\models",
       "size_gb": null,
       "license": "Apache-2.0",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "参考机 CPU float32 实跑；speaker Uncle_Fu",
       "local": true
@@ -183,7 +183,7 @@
       "folder": "diffusion_models",
       "size_gb": 4.46,
       "license": "MIT",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "代码与权重均可商用",
       "local": true
@@ -196,7 +196,7 @@
       "folder": "Python 环境",
       "size_gb": null,
       "license": "MIT",
-      "license_type": "unrestricted",
+      "license_type": "zero_condition",
       "commercial": true,
       "limits": "代码 MIT + Whisper 权重 MIT；15 take 与成片回核",
       "local": true

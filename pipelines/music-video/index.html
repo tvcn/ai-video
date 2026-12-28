@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>MV / 音乐视觉：本地 AI 视频管线（P8） · TVCN AI 做视频</title>
+<meta name="description" content="音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、&lt;US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/pipelines/music-video/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MV / 音乐视觉：本地 AI 视频管线（P8） · TVCN AI 做视频">
+<meta property="og:description" content="音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、&lt;US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。">
+<meta property="og:url" content="https://ai.tvcn.org/pipelines/music-video/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"MV / 音乐视觉：本地 AI 视频管线（P8）","description":"音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、<US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/music-video/","datePublished":"2026-12-28","dateModified":"2026-12-28","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/music-video/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/pipelines/music-video/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../pipelines/">← 视频管线</a>
+  <span class="v5-tag">P8 · 音乐与知识</span>
+  <span class="v5-small v5-muted">10 工位逐站选型 · 许可第一门槛：可免费商用</span>
+</div>
+<nav class="pl-crumb" aria-label="管线导航">
+  <a href="../../pipelines/">全部管线</a>
+  <a href="../../pipelines/#selector">选型器</a>
+  <a href="../../studio/">Studio</a>
+  <a href="../../models/">模型与许可</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">管线 P8 · MV / 音乐视觉</p>
+  <h1>MV / 音乐视觉：本地 AI 视频管线（P8）</h1>
+  <p class="article-deck">音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、&lt;US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。</p>
+  <div class="article-meta"><span class="pl-meta-id">P8</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-28</span><span>复核 2027-06-28</span><span>约 14 分钟</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
+  <span class="pl-station-strip-label">配套 Studio 通用教材</span>
+  <div><a href="../../studio/brief/"><b>00</b>立项</a><a href="../../studio/story/"><b>01</b>故事</a><a href="../../studio/script/"><b>02</b>剧本</a><a href="../../studio/storyboard/"><b>03</b>分镜</a><a href="../../studio/keyframes/"><b>04</b>定妆与关键帧</a><a href="../../studio/voice/"><b>05</b>声音</a><a href="../../studio/video/"><b>06</b>镜头生成</a><a href="../../studio/edit/"><b>07</b>剪辑</a><a href="../../studio/finish/"><b>08</b>字幕混音导出</a><a href="../../studio/deliver/"><b>09</b>交付与归档</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P8">
+  <div class="pl-section-head"><div><p class="eyebrow">实跑证据 · EVIDENCE</p><h2 id="pl-evidence-title-P8">先看样片与分支，再看每站为什么这样选</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>2026-12-28 口径更新</b>：
+  运营主体位于亚洲（中国上海），不触发 MiniMax H3 的美欧英韩地域排除；MiniMax H3 与 LTX-2.5 并列为质量第一梯队双旗舰，按工位适配度与同场景 A/B 取舍。四步选型器与许可登记表均按此口径编写。</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">实跑样片</span></span>
+    <span>LTX-2.5</span>
+    <span>1920×1080 · 24fps</span>
+    <span>16.8s</span>
+    <span>10/10 工位选型已解构</span>
+    <span>全站许可登记 54 个模型 + 6 个工具</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main.mp4">
+      你的浏览器不支持内嵌视频，请下载样片 MP4。
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>《末班电车》</b> · 雨夜末班电车，原创 dream-pop 歌曲与城市微光；词曲、人声、画面全部本地生成。</p>
+      <p class="pl-small">AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。</p>
+      <p class="pl-small"><b>许可与署名</b>：LTX-2.5（&lt;US$10M、非竞争、AI 披露）+ MiniMax H3（&lt;US$20M、署名）+ ACE-Step 1.5（MIT）+ Qwen-Image 2512 / Qwen3-TTS / Qwen3-ForcedAligner（Apache-2.0）。</p>
+    </div>
+  </div>
+  <p class="pl-small">逐工位结构化数据：已解构 10/10 个工位；完整候选差异、主选与落选原因见本页下方 10 工位表与 <a href="../../pipelines/flows/P8-music-video.json">flows JSON</a>。</p>
+  <h3>同一项目的多分支版本</h3>
+  <p>同一条管线不只给一个答案：主样片之外还有 5 个真实分支（双旗舰切换、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>主样片（中文字幕/旁白）</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main.mp4"></video>
+      </div>
+      <p>按本管线主选栈制作的 16.8 秒实跑样片：Qwen-Image 2512 锚点 + 双旗舰 5 秒镜头 + 锚点静帧 + 原创配乐与旁白。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="main-en">
+      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main-en.mp4"></video>
+      </div>
+      <p>独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main-en.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="alt-model">
+      <div class="pl-branch-head"><b>双旗舰对照分支</b><span>MiniMax H3</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--branch-alt.mp4"></video>
+      </div>
+      <p>同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--branch-alt.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="vertical">
+      <div class="pl-branch-head"><b>竖屏 9:16 分支</b><span>LTX-2.5 + FFmpeg 竖屏重构</span></div>
+      <div class="pl-branch-media is-vertical">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--branch-vertical.mp4"></video>
+      </div>
+      <p>对同一 16.8 秒实跑画面做竖屏重构：主体画幅居中、模糊背景填充、竖屏字幕安全区与头尾卡重排。</p>
+      <p class="pl-small">9:16 · 1080×1920 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--branch-vertical.mp4" download>下载 MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="zero-condition">
+      <div class="pl-branch-head"><b>零条件栈分支</b><span>Qwen-Image 2512 / ACE-Step 1.5 XL / Qwen3-TTS / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--branch-zero.mp4"></video>
+      </div>
+      <p>不依赖任何附条件模型的 12 秒降级路线：Qwen-Image 锚点静帧 + FFmpeg 2.5D Ken Burns 动效 + ACE-Step 配乐 + Qwen3-TTS 旁白，无视频扩散模型。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--branch-zero.mp4" download>下载 MP4</a></p>
+    </article></div>
+  <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
+  <p>视频对照只做代表性锚点镜头（5 秒），不整片翻倍重跑；分支样片另按完整清单制作。图像对照已就绪的列出真实样图，缺权重的明确标注，不用替代模型冒名。</p>
+  <div class="pl-ab-grid">
+        <figure><figcaption><b>LTX-2.5</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--ltx.mp4"></video></figure>
+        <figure><figcaption><b>MiniMax H3</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--h3.mp4"></video></figure>
+      </div>
+  <div class="pl-img-grid"><figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--qwen-image-2512.png" alt="Qwen-Image 2512 同 brief 分镜对照" loading="lazy" width="640" height="360">
+      <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--z-image-turbo.png" alt="Z-Image Turbo 同 brief 分镜对照" loading="lazy" width="640" height="360">
+      <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--moss-image.png" alt="MOSS-Image 同 brief 分镜对照" loading="lazy" width="640" height="360">
+      <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · 权重未就绪<br><span class="pl-small">附条件可商用；本机未安装 21GB DiT / 1.2GB 图像 VAE 权重，列为待补，不伪造样图。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · 权重未就绪<br><span class="pl-small">附条件可商用（&lt;US$5M）；本机未安装权重且 HF 仓库受限，列为待补。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>Z-Image Base</b> · 权重未就绪<br><span class="pl-small">Apache-2.0；本机安装的是 Z-Image Turbo，Base 权重未安装，单列不混用。</span></figcaption>
+    </figure></div>
+  <p class="pl-small">本管线视频对照：已就绪 · 图像对照就绪 3/6（缺权重：MiniMax H3-Image、FLUX 3 Klein、Z-Image Base）。 <a href="../../pipelines/compare/#P8-music-video">打开全站对照中心 →</a></p>
+</section>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：MV / 音乐视觉怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例：怎样判断这条管线做对了</a></li><li><a href="#section-5">常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：MV / 音乐视觉怎么从立项走到交付</h2>
+<p>MV 不是给歌随便配空镜，而是自己写歌、自己生成画面，用画面重述歌曲结构：主歌铺陈、预副歌蓄力、副歌给记忆点。先拆 BPM 与段落，再决定视觉母题；从歌词、曲风、编曲、演唱到镜头、剪辑、字幕、混音全链路本地完成，不接入现成 MV，也不使用来路不明的外部音轨。</p>
+<ul>
+<li><strong>A 档主选（满足条件）</strong>：ACE-Step 1.5 XL（MIT 原创歌曲）+ Qwen3-TTS 0.6B 歌词试读 + Qwen3-ForcedAligner 时间码规划（本机未装，样片以 ACE-Step 自带节拍/人工卡点替代）+ Qwen-Image 2512 + LTX-2.5（氛围/概念主选，&lt;US$10M）+ MiniMax H3（表演/同步 A/B，亚洲主体默认可用，&lt;US$20M、署名）+ FFmpeg 卡点；零条件降级 Wan 2.2 5B。</li>
+<li><strong>零条件降级</strong>：Wan 2.2 5B + Kandinsky 6.0（MIT 音画/口型）+ Qwen-Image 2512 + ACE-Step 1.5/XL + Qwen3-ForcedAligner，零地域与营收条件。</li>
+<li><strong>B / C 档路线</strong>：B 档：Wan 2.2 5B 720p + Kandinsky 6.0 + ACE-Step 1.5 生成的原创歌曲对齐；C 档：歌词排版动画 + Qwen-Image 静态主视觉 + FFmpeg 卡点，完全不用视频扩散。</li>
+<li><strong>许可与市场提醒</strong>：成片词曲、编曲、人声均由本地模型生成：ACE-Step 1.5 为 MIT，HeartMuLa 3B 为 Apache-2.0，Qwen3-ForcedAligner/Qwen-Image/Qwen3-TTS 为 Apache-2.0；MiniMax Music 3 需 &lt;US$20M 并显著显示 “MiniMax-Music3” 与 AI 标识；H3 对亚洲运营主体（上海）默认可用，需 &lt;US$20M 与显著署名；LTX 需 &lt;US$10M 与非竞争；双旗舰按工位取舍（氛围/概念用 LTX-2.5，表演/同步用 H3），逐项写入许可台账。</li>
+</ul>
+<p><strong>适合</strong>：原创歌曲 MV、歌词视觉、纯音乐概念片、演奏/对唱表演视觉（表演用本地生成角色，不克隆真人）。<strong>不适合</strong>：未确认词曲/录音/演唱授权的翻唱、采样或商用曲库歌曲；精确复刻某支现成 MV。<strong>前提</strong>：词曲/编曲/人声均由本地模型生成并有生成记录；H3 表演镜头在亚洲主体默认路线（不向美欧英韩定向发行）、&lt;US$20M、署名时使用；双旗舰按工位取舍：氛围/概念用 LTX-2.5，表演/对口型用 H3（&lt;US$20M、署名）；定向美欧英韩时改用 LTX-2.5 或零条件栈。</p>
+<h2 id="section-2">开工顺序：5 步走到第一条可审片</h2>
+<ol>
+<li>先定原创歌曲与视觉概念：写主题、曲风、歌词、BPM 与自然时长/画幅；列出本地生成模型和许可台账，不找现成 MV 或外部歌曲。</li>
+<li>用 ACE-Step 1.5/XL 在本地生成原创歌曲（或先出纯音乐再生成人声），保存分轨/提示词/随机种子；用 Qwen3-ForcedAligner 出词级时间码并人工校歌词。</li>
+<li>听歌拆段并写视觉母题：intro、verse、pre-chorus、chorus、bridge、outro，各段一个画面升级点；分镜标 BPM 与拍点，主歌 2–4 秒/镜、副歌 1–3 秒/镜。</li>
+<li>先用 Qwen-Image 2512/Edit 2511 做 5 张主视觉与 6–10 张角色/歌手参考；氛围/剧情向用 LTX-2.5，表演/对口型用 H3（亚洲主体默认可用，&lt;US$20M、署名）；零条件路线用 Kandinsky/Wan。</li>
+<li>FFmpeg 按拍点切片并混音，副歌前留一拍呼吸；歌词零错字、时间码误差目标 ≤0.2 秒；输出横屏 master、竖屏 9:16 与中英歌词版，归档生成记录与许可台账。</li>
+</ol>
+<h2 id="section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</h2>
+<blockquote class="v5-quote"><p>读法：主选前提默认是发布主体年营收与分发市场满足该模型的附条件许可；不满足就直接走备选/降级，不要先出片再补授权。每个工位结束后，用最后一列写清“什么算过关”再进入下一站。</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">工位</th><th scope="col">候选短名单</th><th scope="col">本管线主选</th><th scope="col">备选 / 降级</th><th scope="col">理由与验收</th></tr>
+</thead>
+<tbody>
+<tr><td>00 立项</td><td>手工模板；Qwen3；原创歌曲设定表；生成记录/许可表；逐段听歌拆解表</td><td>手工：主题/曲风/歌词方向/自然时长/画幅 + 目标市场 + 本地模型清单</td><td>Qwen3 8B 查漏</td><td>从原创歌曲开始，不找现成 MV 或外部歌曲；先核对各模型许可条件（营收/地域/署名/AI 披露）；确认是否同时出竖版/中英歌词版</td></tr>
+<tr><td>01 故事</td><td>人工听歌拆段；Qwen3 14B/8B；Qwen2.5</td><td>人工：intro→verse→pre-chorus→chorus→bridge→outro + 每段视觉母题</td><td>Qwen3 8B 生成 3 套概念</td><td>先听副歌定记忆点，再写主歌推进；不是“配画面”而是“用画面重述自己写的歌”</td></tr>
+<tr><td>02 剧本</td><td>歌词/概念脚本模板；ACE-Step 1.5/XL 生成原创歌曲；Qwen3；Qwen3-ForcedAligner</td><td>原创歌词 + ACE-Step 1.5 XL（MIT）本地生成整首歌/分轨 + 人工视觉脚本 + Qwen3-ForcedAligner 词级时间码</td><td>HeartMuLa 3B；MiniMax Music 3（&lt;$20M 且署名）；Qwen3 8B 润色</td><td>歌词按拍点写，歌曲与分轨本地生成并保存提示词/种子/生成记录；时间码误差≤0.2 秒目标；不使用外部词曲/音轨</td></tr>
+<tr><td>03 分镜</td><td>卡拍 shotlist；Qwen3；Qwen2.5</td><td>手工：主歌 2–4 秒/镜、副歌 1–3 秒/镜、间奏风格化蒙太奇</td><td>Qwen3 8B 润色</td><td>标记 BPM/拍点/切点；副歌镜头规模/光影升级；同一角色/服装/色调编号</td></tr>
+<tr><td>04 关键帧</td><td>Qwen-Image 2512；Qwen-Image-Edit 2511；FLUX 3 Klein（&lt;$5M）；MiniMax-H3-Image（亚洲主体默认可用地区）；Z-Image Turbo；MOSS-Image</td><td>Qwen-Image 2512 主视觉/角色板 + Qwen-Image-Edit 2511 统一形象</td><td>FLUX 3 Klein（&lt;$5M，多参考）；H3-Image（亚洲主体默认可用地区/高配）；Z-Image Turbo 草图</td><td>视觉统一优先；先做 5 张主视觉+歌手/角色 6–10 张参考；不抄袭现成 MV 镜头/明星肖像</td></tr>
+<tr><td>05 声音</td><td>ACE-Step 1.5/XL；HeartMuLa 3B；MiniMax Music 3（&lt;$20M）；Stable Audio 3（&lt;$1M）；MOSS-SoundEffect；Qwen3-ASR/ForcedAligner；Qwen3-TTS（少量念白）</td><td><strong>全原创</strong>：ACE-Step 1.5 XL（MIT）生成本地原创歌曲与分轨；音效 MOSS/自制；Qwen3-ForcedAligner 对齐</td><td>HeartMuLa 3B（Apache-2.0）；MiniMax Music 3（满足条件且要整歌）；Qwen3-TTS 少量念白</td><td>不要外部授权歌曲；歌曲、人声、伴奏全部本地生成并留存提示词/种子/分轨；若需整歌人声且 &lt;$20M + 署名，可考虑 Music 3；必须留生成记录与许可台账</td></tr>
+<tr><td>06 镜头生成</td><td>LTX-2.5；MiniMax H3；Kandinsky 6.0；Wan 2.2 5B；LongCat-Video；Ovi；Wan 2.2 S2V（表演对口型）</td><td><strong>氛围/概念向主选</strong>：LTX-2.5（A，&lt;$10M，全球无地域排除）；<strong>表演/对口型主选</strong>：MiniMax H3（&lt;$20M、亚洲主体默认可用、署名）</td><td>Kandinsky 6.0（MIT 音画/口型）；Wan 2.2 5B（零条件/B）；LongCat-Video（MIT 长镜高配）；Ovi（Apache 音画备选）</td><td>双旗舰按工位取舍：氛围/概念用 LTX-2.5，人物对唱/口型表演用 H3（&lt;US$20M、署名）；定向美欧英韩发行时改用 LTX-2.5 或零条件栈；无对白表演镜头不要硬上口型模型；全片画面本地生成，不混用现成 MV 镜头</td></tr>
+<tr><td>07 剪辑</td><td>FFmpeg；DaVinci Resolve 可选（调色，非默认）；Kdenlive/Shotcut；Blender（可选）</td><td>FFmpeg 按拍点切片 + 本地生成原创歌曲/分轨对齐混音</td><td>Resolve 调色（可选）；Kdenlive 精剪</td><td>镜头切点落在拍点/重音；副歌前留一拍呼吸；全片色板统一；不遮人声；只使用本地生成音乐</td></tr>
+<tr><td>08 导出</td><td>Qwen3-ForcedAligner 歌词时间码；faster-whisper；FFmpeg loudnorm；SeedVR2/SeedVR2；OFL 字体</td><td>FFmpeg 中英歌词字幕 + 调色 + 响度；出 master 横屏 + 竖屏 9:16 + 歌词版</td><td>Qwen3-ASR 歌词核对；SeedVR2 清晰化</td><td>歌词零错字/时间码准确；竖屏重构而非直接裁切；封面用主视觉；标注 AI 生成音乐与画面</td></tr>
+<tr><td>09 交付</td><td>归档脚本；生成记录/分轨/提示词/种子；许可台账；decision-log</td><td>六件套 + 原创歌曲分轨 + 生成记录 + 歌词时间码 + 主视觉/角色板 + 中英多版本</td><td>多语言字幕版</td><td><strong>不使用/不处理外部现成 MV</strong>；按本表逐工位回填“实选/落选/原因/实测”，归档歌曲与画面的生成记录、许可条件和 AI 披露</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">真实样例：怎样判断这条管线做对了</h2>
+<p>本管线已实跑原创 dream-pop 样例《末班电车》：ACE-Step 1.5 XL 用本地原创词曲（雨夜末班电车与城市微光）生成 34 秒整首歌（MIT），Qwen-Image 2512 生成 1280×720 雨夜车窗锚点；LTX-2.5（雨夜氛围主选）与 MiniMax H3（人物表演 A/B、亚洲主体默认可用并署名）在同一锚点与同一 brief 下各出 5 秒镜头。当前上线的标准样片为 16.8 秒证据剪辑（标题 2.4s + 双旗舰 4.8s×2 + 锚点静帧 2.6s + 片尾 2.2s，中英旁白/字幕与原创歌曲节选），另有 English cut、双旗舰交换、竖屏 9:16 与零条件栈四个分支；完整 36–40 秒、12–16 个按拍点镜头的长版 MV 是下一步扩展目标，不以未产出的长片冒充实跑。Qwen3-ForcedAligner 词级时间码为规划项（本机未安装），本轮按 ACE-Step 节拍与人工卡点对齐。全部音乐、画面与字幕均为本地生成，不使用现成 MV、外部歌曲或第三方影像素材。</p>
+<h2 id="section-5">常见失败、错误与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>歌词字幕和歌手口型/拍点对不上</td><td>只靠 ASR 估时间或没做词级对齐</td><td>用 Qwen3-ForcedAligner 重出词级时间码并人工校</td><td>按拍点重切片，目标误差 ≤0.2 秒</td></tr>
+<tr><td>成片被指音乐侵权</td><td>混入未授权外部歌曲、采样或素材</td><td>立即下架并替换为本地生成的 ACE-Step/HeartMuLa 原创曲与画面</td><td>核对生成记录/提示词/分轨，补齐许可台账与 AI 标识</td></tr>
+<tr><td>副歌不如主歌有记忆点</td><td>视觉母题没有随歌曲结构升级</td><td>给副歌单独设计更强主视觉、光影与运镜</td><td>重新分配镜头密度与色板对比</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>词曲/编曲/人声均由本地模型生成并留存提示词、种子、分轨与生成记录</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>歌词零错字，词级时间码误差目标 ≤0.2 秒</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>主歌/副歌/间奏镜头密度与色板服务歌曲结构</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>主要切点落在拍点或重音，副歌前有呼吸</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>音乐与混音完整清晰，无外部未授权音轨/采样</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>输出横屏、9:16 与中英歌词版并标注 AI 生成</span></label></li>
+</ul>
+<h2 id="section-7">参考来源与下一步</h2>
+<ul>
+<li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
+<li>HeartMuLa / heartlib 官方仓库：https://github.com/HeartMuLa/heartlib</li>
+<li>MiniMax Music 3 教程：https://docs.comfy.org/tutorials/audio/minimax/minimax-music-3</li>
+<li>LTX-2.5 许可说明：https://ltx.io/model/license</li>
+<li>Qwen-Image 官方仓库：https://github.com/QwenLM/Qwen-Image</li>
+<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">15 条管线与选型器</a></li>
+</ul>
+<blockquote class="v5-quote"><p>状态说明：本页是逐站选型规范稿，候选、主选、降级与验收门槛已确定，但整片基线尚未实跑；页面不把规范稿冒充实测，实跑完成后会补日志与数字并更新状态。</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/animation-comic/"><small>← 上一条管线 P7</small>动画短片 / 动态漫画：本地 AI 视频管线（P7） →</a><a class="is-next" href="../../pipelines/explainer-tutorial/"><small>下一条管线 P9 →</small>知识讲解 / 教程 / 科普：本地 AI 视频管线（P9） →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/animation-comic/">动画短片 / 动态漫画：本地 AI 视频管线（P7） →</a> <a href="../../pipelines/explainer-tutorial/">知识讲解 / 教程 / 科普：本地 AI 视频管线（P9） →</a></div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/music-video.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P8%20MV%20%2F%20%E9%9F%B3%E4%B9%90%E8%A7%86%E8%A7%89%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P8%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../pipelines/">回管线总入口与选型器 →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 学视频课程</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI 做视频（本地实战片场）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 看视频指南与直播/短剧数据</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频素材与许可</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-28 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../assets/pipelines.js?v=0ea3033a" defer></script>
+</body>
+</html>

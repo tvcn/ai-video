@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P12",
+  "slug": "motion-graphics-loop",
+  "status": "ready",
+  "titleZh": "《潮汐信号》",
+  "titleEn": "Tidal Signal",
+  "loglineZh": "奶油白、青蓝与珊瑚橙的几何波浪，把潮汐变成可循环的视觉信号。",
+  "loglineEn": "Geometric waves in cream, cyan and coral turn the tide into a looping visual signal.",
+  "primaryVideoModel": "FFmpeg + SVG",
+  "compareNoteZh": "动态图形主路是代码/矢量/FFmpeg，不依赖视频扩散；LTX/H3 只用于风格概念对照。",
+  "compareNoteEn": "Motion graphics run on code/vector/FFmpeg, not video diffusion; LTX/H3 are style-concept comparisons only.",
+  "licenseNoteZh": "FFmpeg / Inkscape / Blender 为工具许可；无视频扩散模型依赖。",
+  "licenseNoteEn": "FFmpeg / Inkscape / Blender are tool licences; no video diffusion dependency.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main.mp4",
+    "bytes": 15102000
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main-en.mp4",
+    "bytes": 15109095
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--poster.jpg",
+    "bytes": 163002
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--anchor.png",
+    "bytes": 1476301
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P12-motion-graphics-loop/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

@@ -147,7 +147,7 @@ Negative: 可读文字，字幕，水印，Logo，人物脸变形，五官漂移
 - Every prompt carries positive and negative text; negatives must include text, watermark, logo and extra fingers
 - Mute the model's audio; narration, music, ambience and effects are made separately at station 05
 - Log model, quantisation, seed, time and VRAM for every job in `10_logs/shot-log.csv`
-- Licence gate first: Wan 2.2 5B (Apache-2.0) for zero restriction; LTX-2.5 used in this sample is capped free commercial and must be logged (see `/en/studio/stack/models/` and `/en/studio/stack/licenses/`)
+- Licence gate first: Wan 2.2 5B (Apache-2.0) for zero conditions; LTX-2.5 used in this sample is conditional free commercial (under US$10M revenue, no direct competition, AI disclosure) and must be logged (see `/en/studio/stack/models/` and `/en/studio/stack/licenses/`)
 
 ## Checklist
 

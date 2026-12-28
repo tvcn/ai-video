@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
 <title>Local hardware and systems: three tiers, three operating systems, one read-only check · TVCN AI Video</title>
-<meta name="description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.">
+<meta name="description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Local hardware and systems: three tiers, three operating systems, one read-only check · TVCN AI Video">
-<meta property="og:description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.">
+<meta property="og:description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/stack/hardware/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Local hardware and systems: three tiers, three operating systems, one read-only check","description":"The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/stack/hardware/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/stack/hardware/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Local hardware and systems: three tiers, three operating systems, one read-only check","description":"The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/stack/hardware/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/stack/hardware/"}</script>
 <link rel="stylesheet" href="../../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -56,7 +56,7 @@
 <header class="article-hero">
   <p class="eyebrow">LOCAL STACK · HARDWARE</p>
   <h1>Local hardware and systems: three tiers, three operating systems, one read-only check</h1>
-  <p class="article-deck">The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.</p>
+  <p class="article-deck">The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>A filled-in hardware-log.md: tier, GPU, VRAM, RAM, disk and tool versions</b></div><div class="v5-ai-task-item"><span>time</span><b>5–10 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner: copy a command, paste the output</b></div><div class="v5-ai-task-item"><span>not_for</span><b>People who have already decided to stay in the cloud</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-03-27</span><span>Hardware：A/B/C</span><span>Licence: no risk item</span><span>~9 min read</span></div>
 </header>
@@ -65,7 +65,7 @@
 <h2 id="section-1">The short version: 24GB VRAM is the line for a full 50-second landscape film</h2>
 <p><em>The Ferry Lamp</em> ran fully locally on an RTX 5090 Laptop 24GB: Qwen-Image 2512 peaked at 23,678 MiB, LTX-2.5 at 23,936 MiB and ACE-Step 1.5 at 14,600 MiB. That is right against the 24GB ceiling, so <strong>budget from measured MiB, not the nominal 24GB</strong>.</p>
 <ul>
-<li><strong>Tier A (24GB VRAM)</strong>: full local stack. Qwen-Image 2512; LTX-2.5 under limited terms (or Wan 2.2 5B, Apache-2.0, for zero restriction); Qwen3-TTS 0.6B CustomVoice on CPU; ACE-Step 1.5 (Apache-2.0); faster-whisper small (MIT).</li>
+<li><strong>Tier A (24GB VRAM)</strong>: full local stack. Qwen-Image 2512; LTX-2.5 under logged conditional free-commercial terms (or Wan 2.2 5B, Apache-2.0, for zero conditions); Qwen3-TTS 0.6B CustomVoice on CPU; ACE-Step 1.5 (MIT); faster-whisper small (MIT).</li>
 <li><strong>Tier B (12–16GB)</strong>: 16GB can try Qwen-Image 2512 at lower resolution/quantised; 12GB uses cloud for images; video uses Wan 2.2 5B at 576p/720p; voice and ASR run on CPU; editing and export unaffected.</li>
 <li><strong>Tier C (8GB, integrated GPU, no dGPU)</strong>: local text, narration, ASR, subtitles, editing and QC; image and video via cloud top-up.</li>
 <li><strong>Never run image and video workflows together</strong>: LTX leaves only about 500 MiB free on the reference card.</li>
@@ -80,7 +80,7 @@
 <tr><th scope="col">Tier</th><th scope="col">Hardware reference</th><th scope="col">Text</th><th scope="col">Image</th><th scope="col">Video</th><th scope="col">Voice and subtitles</th><th scope="col">Disk</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>A</strong></td><td>Windows/Linux + NVIDIA 24GB (RTX 3090/4090/5090 Laptop), 64GB RAM</td><td>Qwen2.5 14B Q4_K_M (optional)</td><td>Qwen-Image 2512 (peak 23,678 MiB)</td><td>Sample: LTX-2.5 (limited terms); zero restriction: Wan 2.2 5B (Apache-2.0)</td><td>Qwen3-TTS (CPU) + ACE-Step 1.5 + faster-whisper</td><td>About 120–160GB</td></tr>
+<tr><td><strong>A</strong></td><td>Windows/Linux + NVIDIA 24GB (RTX 3090/4090/5090 Laptop), 64GB RAM</td><td>Qwen2.5 14B Q4_K_M (optional)</td><td>Qwen-Image 2512 (peak 23,678 MiB)</td><td>Sample: LTX-2.5 (conditional free commercial, logged); zero conditions: Wan 2.2 5B (Apache-2.0)</td><td>Qwen3-TTS (CPU) + ACE-Step 1.5 (MIT) + faster-whisper</td><td>About 120–160GB</td></tr>
 <tr><td><strong>B</strong></td><td>NVIDIA 12–16GB; Apple silicon 32GB unified or more (B-ish)</td><td>Qwen2.5 7B Q4_K_M (14B tight on 16GB)</td><td>16GB try Qwen-Image 2512 lower-res/quantised; 12GB cloud</td><td>Wan 2.2 5B at 576p/720p; do not treat LTX-2.5 as stable</td><td>Qwen3-TTS (CPU) + faster-whisper; ACE-Step if VRAM allows</td><td>About 35–40GB</td></tr>
 <tr><td><strong>C</strong></td><td>8GB VRAM, integrated GPU, no dGPU or Apple 16GB</td><td>Local Qwen2.5 3B/7B drafts</td><td>Cloud</td><td>Cloud</td><td>Qwen3-TTS (CPU) + faster-whisper + FFmpeg locally</td><td>Under 10GB (sound and scripts)</td></tr>
 </tbody>
@@ -228,6 +228,6 @@ df -h / &amp;&amp; ffmpeg -version | head -n 1 &amp;&amp; node -v</code></pre>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
 <script src="../../../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

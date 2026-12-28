@@ -40,9 +40,9 @@
 
 ## 6. 许可门槛（新项目第一关）
 
-- 第一关：视频模型可免费商用——完全免费商用、无使用限制的优先（如 Wan 2.2 5B，Apache-2.0）；有营收限额的（如本样片使用的 LTX-2.5，约年营收 < US$10M 免费商用、不得直接竞争）必须在台账登记并复核官方条款；非商用 / 仅研究许可的模型一律禁用。
+- 第一关：视频模型可免费商用——允许年营收、地域、署名、AI 标识等附条件，但必须逐项登记核对；Apache-2.0 / MIT 模型（如 Wan 2.2 5B）留作零条件降级；本样片使用的 LTX-2.5 为附条件免费商用（合并年营收 < US$10M、不得直接竞争、按要求 AI 披露），必须在台账登记并复核官方条款；非商用 / 仅研究许可的模型一律禁用。
 - 第二关：在可免费商用的模型里选质量最高的；同质量时选限制更少的。
-- 本样片实跑栈：Qwen-Image 2512（图，Apache-2.0）、LTX-2.5（视频，限额登记）、Qwen3-TTS 0.6B CustomVoice（旁白，Apache-2.0）、ACE-Step 1.5 turbo（配乐，Apache-2.0）、faster-whisper small（ASR，MIT）、LXGW WenKai Medium v1.530（字体，OFL 1.1）。
+- 本样片实跑栈：Qwen-Image 2512（图，Apache-2.0）、LTX-2.5（视频，附条件免费商用已登记）、Qwen3-TTS 0.6B CustomVoice（旁白，Apache-2.0）、ACE-Step 1.5 turbo（配乐，MIT）、faster-whisper small（ASR，MIT）、LXGW WenKai Medium v1.530（字体，OFL 1.1）。
 
 ## 7. 本机与预算
 

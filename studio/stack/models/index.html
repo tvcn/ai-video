@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
 <title>本地模型与许可矩阵：先过免费商用门槛，再按质量选 · TVCN AI 做视频</title>
-<meta name="description" content="本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。">
+<meta name="description" content="本地 AI 出片选型矩阵（2026-12-28 口径）：第一门槛是“可免费商用”——允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对；在此范围内按画质/效果优先，同档看管线适配度、社区口碑与限制更少，Apache-2.0 / MIT 作零条件降级；非商用/研究许可禁用。视频 LTX-2.5（本片主选、附条件）与 Wan 2.2 5B（零条件兜底），允许市场可用 MiniMax H3；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5（MIT）；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="本地模型与许可矩阵：先过免费商用门槛，再按质量选 · TVCN AI 做视频">
-<meta property="og:description" content="本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。">
+<meta property="og:description" content="本地 AI 出片选型矩阵（2026-12-28 口径）：第一门槛是“可免费商用”——允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对；在此范围内按画质/效果优先，同档看管线适配度、社区口碑与限制更少，Apache-2.0 / MIT 作零条件降级；非商用/研究许可禁用。视频 LTX-2.5（本片主选、附条件）与 Wan 2.2 5B（零条件兜底），允许市场可用 MiniMax H3；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5（MIT）；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。">
 <meta property="og:url" content="https://ai.tvcn.org/studio/stack/models/">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"本地模型与许可矩阵：先过免费商用门槛，再按质量选","description":"本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/stack/models/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/stack/models/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"本地模型与许可矩阵：先过免费商用门槛，再按质量选","description":"本地 AI 出片选型矩阵（2026-12-28 口径）：第一门槛是“可免费商用”——允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对；在此范围内按画质/效果优先，同档看管线适配度、社区口碑与限制更少，Apache-2.0 / MIT 作零条件降级；非商用/研究许可禁用。视频 LTX-2.5（本片主选、附条件）与 Wan 2.2 5B（零条件兜底），允许市场可用 MiniMax H3；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5（MIT）；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/stack/models/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/stack/models/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -56,23 +56,23 @@
 <header class="article-hero">
   <p class="eyebrow">本地栈 · MODELS</p>
   <h1>本地模型与许可矩阵：先过免费商用门槛，再按质量选</h1>
-  <p class="article-deck">本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。</p>
+  <p class="article-deck">本地 AI 出片选型矩阵（2026-12-28 口径）：第一门槛是“可免费商用”——允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对；在此范围内按画质/效果优先，同档看管线适配度、社区口碑与限制更少，Apache-2.0 / MIT 作零条件降级；非商用/研究许可禁用。视频 LTX-2.5（本片主选、附条件）与 Wan 2.2 5B（零条件兜底），允许市场可用 MiniMax H3；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5（MIT）；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一张属于你的下载清单：每类模型选 1 个主用 + 1 个备选，标注量化、磁盘、显存与许可</b></div><div class="v5-ai-task-item"><span>时间</span><b>选型 10 分钟；下载 30–120 分钟（看带宽）</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元；只花磁盘与电费</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：要看得懂参数量、量化和许可名</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>不愿意核对许可就想商用的用户</b></div></div>
   <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-03-27</span><span>硬件：A/B/C</span><span>许可：需逐项核对</span><span>约 12 分钟</span></div>
 </header>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：许可一票否决，质量只在过门槛的模型里排</a></li><li><a href="#section-2">分类模型矩阵</a></li><li><a href="#section-3">量化与显存口径</a></li><li><a href="#section-4">完整代入例：《渡口的灯》用了什么、没用什么</a></li><li><a href="#section-5">验收清单</a></li><li><a href="#section-6">常见失败与修复</a></li><li><a href="#section-7">成本与耗时</a></li><li><a href="#section-8">参考来源与下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="section-1">先看结论：许可一票否决，质量只在过门槛的模型里排</h2>
-<p>本地 AI 出片选型最容易犯的错，是只看画质不看许可，或者把“限额免费商用”当成“随便商用”。正确顺序只有一条：</p>
+<p>本地 AI 出片选型最容易犯的错，是只看画质不看许可，或者把“附条件免费商用”当成“无条件的随便商用”。正确顺序只有一条：</p>
 <ol>
-<li><strong>第一关·许可</strong>：只选完全免费商用、无使用限制的模型，优先 <strong>Apache-2.0 / MIT / CC0</strong>；非商用/研究许可（FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS / ChatTTS、MusicGen）直接禁用。</li>
+<li><strong>第一关·许可</strong>：只选<strong>可免费商用</strong>的模型（允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对）；过门槛后在范围内按画质/效果优先，同档看管线适配度与社区口碑，<strong>Apache-2.0 / MIT / CC0</strong> 作零条件降级；非商用/研究许可（FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS / ChatTTS、MusicGen）直接禁用。</li>
 <li><strong>第二关·质量</strong>：过门槛后选画质、稳定性、可控性最好的；同质量选限制更少、显存更低的。</li>
-<li><strong>第三关·限额条款</strong>：年营收限额、地域排除、UI 署名等“有限制免费商用”只在明确接受时使用，并在 <code>license-ledger.csv</code> 逐项写清条款、链接、核验日期与适用主体。</li>
+<li><strong>第三关·附条件条款</strong>：营收门槛、地域排除、UI 署名、AI 披露等附条件免费商用条款，逐项核对、确认适用主体并明确接受后使用，在 <code>license-ledger.csv</code> 写清条款、链接、核验日期与证据。</li>
 </ol>
-<p><strong>《渡口的灯》实跑组合</strong>（已如实登记）：图像 Qwen-Image 2512（Apache-2.0）· 视频 LTX-2.5（约年营收 &lt;US$10M 免费商用、不得直接竞争，限额条款）· 旁白 Qwen3-TTS 0.6B CustomVoice（Apache-2.0）· 配乐 ACE-Step 1.5 turbo（Apache-2.0）· 环境声/音效 numpy/scipy 自制 · ASR faster-whisper small（MIT）· 字体 LXGW WenKai Medium（OFL 1.1）。<strong>要求完全无限制的新项目：视频改用 Wan 2.2 5B（Apache-2.0）。</strong></p>
+<p><strong>《渡口的灯》实跑组合</strong>（已如实登记）：图像 Qwen-Image 2512（Apache-2.0）· 视频 LTX-2.5（合并年营收 &lt;US$10M、不得直接竞争、按要求 AI 披露，附条件免费商用）· 旁白 Qwen3-TTS 0.6B CustomVoice（Apache-2.0）· 配乐 ACE-Step 1.5 turbo（MIT）· 环境声/音效 numpy/scipy 自制 · ASR faster-whisper small（MIT）· 字体 LXGW WenKai Medium（OFL 1.1）。<strong>要求零条件的新项目：视频改用 Wan 2.2 5B（Apache-2.0）；非美欧英韩发布且年营收 &lt;US$20M 的原生对白项目可把 MiniMax H3 列为附条件候选（需署名 “Powered by MiniMax H3”）。</strong></p>
 <figure class="studio-figure" data-studio-figure="model-matrix">
 <img src="../../../assets/studio/diagrams/model-matrix.svg" alt="本地模型矩阵：图像 Qwen-Image 2512、视频 LTX-2.5 与 Wan 2.2 5B、旁白 Qwen3-TTS、配乐 ACE-Step 1.5、ASR faster-whisper，以及非商用模型禁用名单" width="960" height="460" loading="lazy" decoding="async">
-<figcaption>图 1 · 按工位选模型：绿色为已过门槛，橙/红为限额或禁用 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
+<figcaption>图 1 · 按工位选模型：绿色为已过门槛，橙/红为附条件或禁用 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
 </figure>
 <h2 id="section-2">分类模型矩阵</h2>
 <div class="table-scroll"><table class="data-table">
@@ -80,16 +80,16 @@
 <tr><th scope="col">工位</th><th scope="col">主用（参考机实跑）</th><th scope="col">许可</th><th scope="col">参考机实测</th><th scope="col">备选 / 兜底</th><th scope="col">不选 / 禁用</th></tr>
 </thead>
 <tbody>
-<tr><td>04 关键帧</td><td><strong>Qwen-Image 2512</strong>（文生图，横屏 1280×720）</td><td>Apache-2.0（无限制）</td><td>19 任务 157.8 秒（单任务 6.0–20.2 秒），峰值 23,678 MiB</td><td>显存不足走 B/C 档降分辨率或云补位</td><td>FLUX.1 dev（非商用）、FLUX.2 klein 9B（FLUX NCL）、Qwen-Image 2.1（研究许可）</td></tr>
-<tr><td>06 镜头（本片）</td><td><strong>LTX-2.5</strong>（图生视频 1280×704 / 121 帧 / 24fps）</td><td>LTX-2.x 社区许可：实体年营收约 &lt;US$10M 免费商用；不得直接竞争</td><td>25 条 take 执行 1,566.1 秒（单条 58.4–78.2 秒），峰值 23,936 MiB</td><td>零限制改 Wan 2.2 5B</td><td>任何非商用/研究许可的视频权重</td></tr>
-<tr><td>06 镜头（无限制）</td><td><strong>Wan 2.2 5B</strong>（图生视频，Apache-2.0）</td><td>Apache-2.0（无限制）</td><td>本片未启用（选它时需自己实测）</td><td>12–16GB 显存档的 B 档首选，576p / 720p 起步</td><td>—</td></tr>
-<tr><td>06 对照</td><td>MiniMax H3</td><td>限额/地域/披露条款多</td><td>仅本地同题对照，不公开输出、不入成片、不进交付包</td><td>不上传、不商用</td><td>不把 H3 输出用于公开成片</td></tr>
-<tr><td>01 故事（可选）</td><td>Qwen2.5 14B Q4_K_M / 7B Q4_K_M（Ollama）</td><td>Apache-2.0（无限制）</td><td>主样片《渡口的灯》人工定稿，<strong>未调用 LLM</strong></td><td>7B 省显存，14B 更稳</td><td>任何非商用文本权重</td></tr>
-<tr><td>05 旁白</td><td><strong>Qwen3-TTS 0.6B CustomVoice</strong>（speaker=Uncle_Fu，CPU）</td><td>Apache-2.0（无限制）</td><td>15 条 take 245.9 秒（CPU）</td><td>CPU 可跑，无独显也能用</td><td>F5-TTS / ChatTTS（NC）；未经授权的他人音色</td></tr>
-<tr><td>05 配乐</td><td><strong>ACE-Step 1.5 turbo</strong>（50 秒纯音乐，2 选 1）</td><td>Apache-2.0（无限制）</td><td>2 条 20.3 秒，峰值 14,600 MiB</td><td>不配乐，只留环境声也可</td><td>MusicGen（权重非商用）</td></tr>
+<tr><td>04 关键帧</td><td><strong>Qwen-Image 2512</strong>（文生图，横屏 1280×720）</td><td>Apache-2.0（零条件）</td><td>19 任务 157.8 秒（单任务 6.0–20.2 秒），峰值 23,678 MiB</td><td>显存不足走 B/C 档降分辨率或云补位；多参考且营收 &lt;US$5M 可评估 FLUX 3 Klein（附条件）</td><td>FLUX.1 dev（非商用）、FLUX.2 klein 9B（FLUX NCL）、Qwen-Image 2.1（研究许可）</td></tr>
+<tr><td>06 镜头（本片）</td><td><strong>LTX-2.5</strong>（图生视频 1280×704 / 121 帧 / 24fps）</td><td>LTX 开放模型许可（附条件免费商用）：合并年营收 &lt;US$10M；不得直接竞争；按要求 AI 披露</td><td>25 条 take 执行 1,566.1 秒（单条 58.4–78.2 秒），峰值 23,936 MiB</td><td>零条件改 Wan 2.2 5B</td><td>任何非商用/研究许可的视频权重</td></tr>
+<tr><td>06 镜头（零条件）</td><td><strong>Wan 2.2 5B</strong>（图生视频，Apache-2.0）</td><td>Apache-2.0（零条件）</td><td>本片未启用（选它时需自己实测）</td><td>12–16GB 显存档的 B 档首选，576p / 720p 起步</td><td>—</td></tr>
+<tr><td>06 对白/口型（允许市场）</td><td>MiniMax H3（仅在非美欧英韩、营收 &lt;US$20M）</td><td>MiniMax H3 社区许可（附条件）：排除美国/欧盟/英国/韩国；须署名 “Powered by MiniMax H3”</td><td>本片无对白、面向全球，未使用；按管线需要另测</td><td>零条件替代 Wan 2.2 S2V-14B / Kandinsky 6.0</td><td>面向美欧英韩发布时禁用 H3 免费条款</td></tr>
+<tr><td>01 故事（可选）</td><td>Qwen2.5 14B Q4_K_M / 7B Q4_K_M（Ollama）</td><td>Apache-2.0（零条件）</td><td>主样片《渡口的灯》人工定稿，<strong>未调用 LLM</strong></td><td>7B 省显存，14B 更稳</td><td>任何非商用文本权重</td></tr>
+<tr><td>05 旁白</td><td><strong>Qwen3-TTS 0.6B CustomVoice</strong>（speaker=Uncle_Fu，CPU）</td><td>Apache-2.0（零条件）</td><td>15 条 take 245.9 秒（CPU）</td><td>CPU 可跑，无独显也能用</td><td>F5-TTS / ChatTTS（NC）；未经授权的他人音色</td></tr>
+<tr><td>05 配乐</td><td><strong>ACE-Step 1.5 turbo</strong>（50 秒纯音乐，2 选 1）</td><td>MIT（零条件）</td><td>2 条 20.3 秒，峰值 14,600 MiB</td><td>不配乐，只留环境声也可</td><td>MusicGen（权重非商用）</td></tr>
 <tr><td>05 环境/音效</td><td>numpy + scipy 自制</td><td>自制（项目原创）</td><td>50 秒动态天气床 + 10 个动作音效</td><td>res.tvcn.org 的 CC0 素材并留证</td><td>来源不明的“免费音效包”</td></tr>
-<tr><td>05/08 回听</td><td>faster-whisper small（CPU int8）</td><td>MIT（无限制）</td><td>15 条 take 27.3 秒；成片转写 3.41 秒</td><td>仅回听核对，不入成片</td><td>商用不明 ASR 权重</td></tr>
-<tr><td>08 字幕字体</td><td>LXGW WenKai Medium v1.530</td><td>SIL OFL 1.1（无限制）</td><td>5 条字幕 + 片头标题渲染正常</td><td>思源黑体（OFL）</td><td>版权不明的商业字体</td></tr>
+<tr><td>05/08 回听</td><td>faster-whisper small（CPU int8）</td><td>MIT（零条件）</td><td>15 条 take 27.3 秒；成片转写 3.41 秒</td><td>仅回听核对，不入成片</td><td>商用不明 ASR 权重</td></tr>
+<tr><td>08 字幕字体</td><td>LXGW WenKai Medium v1.530</td><td>SIL OFL 1.1（零条件）</td><td>5 条字幕 + 片头标题渲染正常</td><td>思源黑体（OFL）</td><td>版权不明的商业字体</td></tr>
 </tbody>
 </table></div>
 <h2 id="section-3">量化与显存口径</h2>
@@ -115,7 +115,7 @@
 <tr><td>Qwen-Image 2512</td><td>5 张角色/场景/道具板 + 10 张终选首帧 + 4 张 q2 重跑（19 任务）</td><td>Apache-2.0</td><td>是（10 张首帧）</td></tr>
 <tr><td>LTX-2.5</td><td>10 镜 × 2–3 条 = 25 条 1280×704 take，选 10 条</td><td>社区许可：年营收约 &lt;US$10M 免费商用、不得直接竞争；台账已登记</td><td>是（10 条镜头）</td></tr>
 <tr><td>Qwen3-TTS 0.6B CustomVoice</td><td>5 句旁白 × 3 take = 15 条，选 5 条</td><td>Apache-2.0</td><td>是（5 句旁白）</td></tr>
-<tr><td>ACE-Step 1.5 turbo</td><td>2 条 50 秒配乐，选 take1</td><td>Apache-2.0</td><td>是（bgm.wav）</td></tr>
+<tr><td>ACE-Step 1.5 turbo</td><td>2 条 50 秒配乐，选 take1</td><td>MIT</td><td>是（bgm.wav）</td></tr>
 <tr><td>numpy / scipy 自制</td><td>50 秒动态天气床 + 10 个动作音效</td><td>自制</td><td>是（amb + sfx）</td></tr>
 <tr><td>faster-whisper small</td><td>逐条 take 与成片 ASR 回核</td><td>MIT</td><td>否（只做质检）</td></tr>
 <tr><td>LXGW WenKai Medium</td><td>片头标题与 5 条字幕</td><td>SIL OFL 1.1</td><td>是（烧录字幕）</td></tr>
@@ -128,8 +128,8 @@
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每类模型只留 1 个主用 + 1 个备选，写清模型名、版本、许可名与链接</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>商用项目里没有 FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1、F5-TTS、ChatTTS、MusicGen</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>完全免费商用无限制的模型优先；限额/地域/署名条款模型已登记到台账</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 的年营收限额与“不得直接竞争”已如实写明；要求零限制的项目已换 Wan 2.2 5B</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>可免费商用的模型过门槛；零条件与附条件分开，营收/地域/署名/AI 披露条款已逐项登记到台账</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 的合并年营收 &lt;US$10M、“不得直接竞争”与 AI 披露已如实写明；要求零条件的项目已换 Wan 2.2 5B</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>音色来源有授权说明，不克隆未经授权的他人声音</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>已记录至少 1 条本机实测（耗时、峰值显存），不是只抄参考机数字</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>显存预算来自 <code>nvidia-smi</code> 实测 MiB，留有 1GB 左右余量</span></label></li>
@@ -141,7 +141,7 @@
 </thead>
 <tbody>
 <tr><td>商用成片用了非商用模型</td><td>下载时只看画质，没看模型卡</td><td>按<a href="../../../studio/stack/licenses/">许可与合规</a>逐项核对</td><td>换 Apache-2.0 模型重出该工位，旧输出不入交付</td></tr>
-<tr><td>把 LTX-2.5 当无限制模型</td><td>只看“免费商用”标题，没读限额条款</td><td>补记年营收门槛与“不得直接竞争”</td><td>超过门槛或要零限制就换 Wan 2.2 5B</td></tr>
+<tr><td>把 LTX-2.5 当零条件模型</td><td>只看“免费商用”标题，没读附条件条款</td><td>补记年营收门槛、“不得直接竞争”与 AI 披露</td><td>超过门槛或要零条件就换 Wan 2.2 5B</td></tr>
 <tr><td>24GB 显存 OOM</td><td>图像与视频模型同时驻留</td><td>关掉闲置工作流，重启 ComfyUI</td><td>降分辨率或换低比特量化版本，记 <code>peak_vram_mib</code></td></tr>
 <tr><td>旁白声音像某位名人</td><td>用了未经授权的参考音频</td><td>立刻停用并删除该 take</td><td>改用授权的 CustomVoice 说话人或自己录音</td></tr>
 <tr><td>关键帧单张能出，批量就失败</td><td>忽略显存峰值与任务间隔</td><td>单任务排队，避免并发</td><td>用批处理脚本记每次耗时与峰值显存</td></tr>
@@ -155,7 +155,7 @@
 <tbody>
 <tr><td>A 档模型全集下载</td><td>约 120–160GB 磁盘（主用 + 对照；按实际模型卡为准）</td></tr>
 <tr><td>B 档模型下载</td><td>约 35–40GB 磁盘（Qwen 7B + Wan 2.2 5B + 声音）</td></tr>
-<tr><td>《渡口的灯》模型许可费用</td><td>0 元（LTX-2.5 限额内免费商用；其余 Apache-2.0 / MIT / OFL / 自制）</td></tr>
+<tr><td>《渡口的灯》模型许可费用</td><td>0 元（LTX-2.5 满足附条件条款可免费商用，已登记；其余 Apache-2.0 / MIT / OFL / 自制）</td></tr>
 <tr><td>GPU 纯执行合计</td><td>1,744.2 秒 ≈ 29.1 分钟</td></tr>
 </tbody>
 </table></div>
@@ -164,7 +164,7 @@
 <li>Wan 2.2 官方仓库（Apache-2.0）：https://github.com/Wan-Video/Wan2.2</li>
 <li>Qwen-Image 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen-Image</li>
 <li>Qwen3-TTS 官方仓库（Apache-2.0）：https://github.com/QwenLM/Qwen3-TTS</li>
-<li>ACE-Step 官方仓库（Apache-2.0）：https://github.com/ace-step/ACE-Step</li>
+<li>ACE-Step 官方仓库（MIT）：https://github.com/ace-step/ACE-Step</li>
 <li>LTX-Video 官方仓库：https://github.com/Lightricks/LTX-Video</li>
 </ul>
 <p>下一步：<a href="../../../studio/stack/licenses/">许可与合规</a> 逐条核对条款，或回<a href="../../../studio/keyframes/">工位 04 关键帧</a>开始下载。</p>
@@ -221,6 +221,6 @@
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

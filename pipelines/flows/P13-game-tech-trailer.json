@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P13",
+  "slug": "game-tech-trailer",
+  "titleZh": "游戏 / App / 科技概念预告：本地 AI 视频管线（P13）",
+  "titleEn": "Game, App & Tech Concept Trailer: Local AI Video Pipeline (P13)",
+  "sourceZh": "pipelines/zh/game-tech-trailer.md",
+  "sourceEn": "pipelines/en/game-tech-trailer.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；项目事实/实机素材/UI/商标清单；许可表",
+      "primary": "手工：产品事实 + 实机录屏计划 + 概念演示标注规则",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先列“哪些是实机/真实功能/真实参数”，哪些只是概念；概念画面必须标“概念演示”；确认商标/音乐授权"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工世界观/卖点钩子；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：世界观/痛点钩子→3 个卖点→高潮演示→上线信息",
+      "fallback": "Qwen3 14B 备选结构",
+      "rationale": "先给一个记忆点（世界观/角色/一句卖点）；功能卖点排优先级；不虚构性能"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "预告片脚本模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工快节奏脚本 + 镜头旁白/字幕",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "30–90 秒；前 5 秒给世界观钩子；每 10–15 秒一个新信息；字幕短促"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "实机录屏/UI/AI 概念镜头/图形卖点镜头表；Qwen3；Qwen2.5",
+      "primary": "手工四类标记：实机/UI/概念镜头/图形数据；每镜标“概念演示”",
+      "fallback": "Qwen3 8B 补镜",
+      "rationale": "实机 UI 用真实采集；概念镜头只做无法实拍的场景；卖点图标准确；不把概念当实机"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；FLUX 3 Klein（<$5M）；Qwen-Image 2512（设计/UI 概念，MIT）；MOSS-Image；Z-Image Turbo；Qwen-Image-Edit 2511",
+      "primary": "概念场景/角色用 Qwen-Image 2512 + Edit 2511；图标/UI 概念板用 Qwen-Image 2512/MOSS-Image",
+      "fallback": "FLUX 3 Klein（<$5M）；Z-Image Turbo 草图",
+      "rationale": "概念设定可夸张但内部自洽；UI 图标/品牌字后期矢量重绘；不用生成模型直接出最终 UI/参数"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；CosyVoice 3（英文）；ACE-Step 1.5；MOSS-SoundEffect；faster-whisper",
+      "primary": "Qwen3-TTS 0.6B 旁白/角色音（授权）；ACE-Step 1.5 史诗/电子配乐；MOSS 音效",
+      "fallback": "CosyVoice 3 英文；Qwen3-TTS 0.6B；MOSS 音效合成",
+      "rationale": "预告片音效驱动节奏（riser/hit/impact）；BGM 与人声分层；不使用未授权游戏原声"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "MiniMax H3（原生音频/强运动概念镜）；LTX-2.5（氛围 A/B）；Wan 2.2 5B；Wan 2.2 Animate-2-14B（角色）；Kandinsky 6.0",
+      "primary": "概念镜头：MiniMax H3（亚洲主体默认可用，<US$20M、署名）；氛围 A/B：LTX-2.5（A，<$10M）；角色动作：Wan Animate-2-14B（A 高配）；B 档：Wan 2.2 5B；定向美欧英韩时改 LTX-2.5 主选",
+      "fallback": "Kandinsky 6.0（MIT）；不使用闭源游戏 CG 片段",
+      "rationale": "实机录屏为主角，AI 概念镜头只做“世界观/氛围/角色”；双旗舰按工位取舍：高能量概念镜与原生音效用 H3，克制氛围镜用 LTX-2.5；概念镜头和实机分色标注；不伪造实机画面"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender（图形/动效）",
+      "primary": "FFmpeg 快剪 + Blender 图形动效",
+      "fallback": "Kdenlive 精剪",
+      "rationale": "快节奏但每个卖点可读；UI 操作/按钮提示准确；卡点与音效对齐；不堆无意义转场"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Inkscape/After Effects 等价矢量（默认 Inkscape/Blender）；OFL 字体",
+      "primary": "字幕/卖点/“概念演示”角标 + 平台按钮/预约信息；多比例",
+      "fallback": "SeedVR2 修复实机录屏",
+      "rationale": "UI/功能/参数逐项对真实产品；概念角标全程可见；平台按钮/二维码为后期叠加；无商标侵权"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；实机素材/概念镜头清单；许可台账；decision-log",
+      "primary": "六件套 + 实机录屏原文件 + 概念镜头标注清单 + 版本矩阵",
+      "fallback": "9:16/1:1 社媒版",
+      "rationale": "产品/法务审签；概念/实机分层可查；记录音乐/字体/素材授权；无虚假宣传"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual brief; Qwen3; facts, capture, UI and trademark checklist; licence ledger",
+      "primary": "Manual brief: product facts + capture plan + concept-labelling rules",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "List what is real gameplay, real feature or real spec versus what is concept only. Concept shots are labelled throughout; trademarks and music rights are checked first."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human world or benefit hook; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human arc: world or pain-point hook, three selling points, climax demo, launch details",
+      "fallback": "Qwen3 14B alternate structure",
+      "rationale": "Lead with one memorable idea: a world, character or single line. Rank features by importance and never invent performance."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Trailer script template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human fast-paced script + narration or captions",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Aim for 30-90 seconds. The first five seconds give the world hook, a new message arrives every 10-15 seconds and captions stay punchy."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Real capture, UI, AI concept and data-graphic shot table; Qwen3; Qwen2.5",
+      "primary": "Manual four-class board: gameplay, UI, concept shots, data graphics; each concept row tagged concept demo",
+      "fallback": "Qwen3 8B adds shots",
+      "rationale": "Capture real UI from the product. Concept shots only cover scenes that cannot be filmed; icons and claims stay accurate and concept is never passed off as gameplay."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; FLUX 3 Klein (under US$5M); Qwen-Image 2512 design and UI concepts; MOSS-Image; Z-Image Turbo; Qwen-Image-Edit 2511",
+      "primary": "Concept scenes and characters with Qwen-Image 2512 + Edit 2511; icon and UI concept boards with Qwen-Image 2512 or MOSS-Image",
+      "fallback": "FLUX 3 Klein under US$5M; Z-Image Turbo drafts",
+      "rationale": "Concept design may be stylised but must be internally consistent. Icons, brand type and UI are redrawn as vectors; never ship model-rendered final UI or specs."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; faster-whisper",
+      "primary": "Qwen3-TTS 0.6B narration or licensed character voice; ACE-Step 1.5 epic or electronic score; MOSS effects",
+      "fallback": "CosyVoice 3 English; Qwen3-TTS 0.6B; procedural sound design",
+      "rationale": "Trailer rhythm rides on risers, hits and impacts. Keep score and voice on separate layers and never use unauthorised game music."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "MiniMax H3 native-audio, strong-motion concept shots; LTX-2.5 atmosphere A/B; Wan 2.2 5B; Wan 2.2 Animate-2-14B character action; Kandinsky 6.0",
+      "primary": "Concept shots: MiniMax H3 (Shanghai-operator default, under US$20M, credit); atmosphere A/B: LTX-2.5 on tier A under US$10M; character action: Wan Animate-2-14B on high-tier A; tier B: Wan 2.2 5B; for US/EU/UK/KR-targeted releases lead with LTX-2.5",
+      "fallback": "Kandinsky 6.0 MIT; never closed-source game CG clips",
+      "rationale": "Real capture is the star. AI concept shots cover world, atmosphere and characters only, are colour-tagged against gameplay and never fake gameplay. Dual flagships are chosen by station fit: H3 for high-energy concept shots and native audio, LTX-2.5 for restrained atmosphere."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender for graphics and motion",
+      "primary": "FFmpeg fast cut + Blender graphic motion",
+      "fallback": "Kdenlive fine trim",
+      "rationale": "Fast pacing must keep each claim readable. UI actions and button prompts stay accurate, sound hits land on cuts and transitions earn their place."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Inkscape or Blender vector graphics; OFL fonts",
+      "primary": "Subtitles, selling points and persistent concept-demo label + platform button and date; multiple ratios",
+      "fallback": "SeedVR2 for soft capture",
+      "rationale": "Check UI, features and specs against the real product. The concept label stays visible for the full shot, buttons and QR codes are overlaid later and trademarks are cleared."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; capture and concept shot list; licence ledger; decision-log",
+      "primary": "Six deliverables + raw capture files + concept-shot label sheet + version matrix",
+      "fallback": "9:16 and 1:1 social cuts",
+      "rationale": "Product and legal sign off. Concept and gameplay layers remain auditable; music, font and asset licences are logged and no false claim ships."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

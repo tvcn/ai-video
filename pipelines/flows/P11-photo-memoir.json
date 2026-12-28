@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P11",
+  "slug": "photo-memoir",
+  "titleZh": "照片叙事 / 纪念相册：本地 AI 视频管线（P11）",
+  "titleEn": "Photo Memoir & Family Album: Local AI Video Pipeline (P11)",
+  "sourceZh": "pipelines/zh/photo-memoir.md",
+  "sourceEn": "pipelines/en/photo-memoir.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；照片/音乐/肖像授权表；许可表",
+      "primary": "手工：人物关系/时间线 + 照片授权/隐私检查",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先确认照片中每人的授权/是否已故/是否公开；婚礼/家庭/儿童照片尤其注意隐私；音乐先定授权"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工时间线/情感线；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：起点→3–5 个人生节点→现在回望→致未来/某人",
+      "fallback": "Qwen3 14B 备选文案",
+      "rationale": "少即是多：选 10–20 张关键照片，不堆图；每张照片有“为什么在这里”"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "旁白/字幕文案；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工旁白/字幕稿 + TTS 试读",
+      "fallback": "Qwen3 8B 润色；CosyVoice 3 英文",
+      "rationale": "私人叙事克制，不要假煽情；人名/日期/地点逐字核对；可只配字幕无旁白"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "时间线照片节点表；Qwen3；Qwen2.5",
+      "primary": "手工照片节点表：照片选择、顺序、景别（全图/局部）、动效类型",
+      "fallback": "Qwen3 8B 补文案",
+      "rationale": "照片顺序=时间/情绪线；先做“全图—细节—合影”节奏；给音乐段落留白"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "原照片；SeedVR2；SeedVR2；BiRefNet；Qwen-Image 2512（仅背景/氛围示意）",
+      "primary": "**原图优先**：SeedVR2 轻度修复 + SeedVR2 放大 + BiRefNet 抠图做相册拼版",
+      "fallback": "Qwen-Image 2512 生成纸张/桌面/虚化背景（不生成人物）",
+      "rationale": "**真人相似度第一：绝不重画人脸**；只做去噪/修复/轻度上色（若客户同意并标注）、放大、抠图；保留原图与修复版对照"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5/XL；Stable Audio 3（<$1M）；MOSS-SoundEffect；faster-whisper",
+      "primary": "Qwen3-TTS 0.6B（本人授权音色更佳）；ACE-Step 1.5 定制配乐；MOSS 环境声",
+      "fallback": "VoxCPM2；CosyVoice 3 英文；Stable Audio 3（<$1M 且注册）；授权歌曲",
+      "rationale": "音乐服务情绪但不盖照片叙事；旁白轻；老照片翻页/风声音效克制；音乐授权先于剪辑"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "FFmpeg 2.5D 视差/Ken Burns；Wan 2.2 5B（极轻动效）；LTX-2.5（背景氛围）；Kandinsky 6.0（不首选）",
+      "primary": "**FFmpeg 2.5D 相册运镜为主**（100% 保真）；Wan 2.2 5B 只做背景/极轻环境动效",
+      "fallback": "LTX-2.5（A 背景空镜）；不使用人脸生成/换脸",
+      "rationale": "家庭纪念片第一底线是“像本人”；Wan/LTX 只用于背景或非人物物件（窗帘/树叶/光尘），人像用真实像素"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender（相册 3D 翻页可选）",
+      "primary": "FFmpeg/Kdenlive 相册时间线 + 音乐卡点",
+      "fallback": "Blender 相册 3D 翻页",
+      "rationale": "每张照片停留 2.5–5 秒，重点照片更久；不频繁缩放；文字/日期简洁"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Inkscape 标题/日期；OFL 字体",
+      "primary": "FFmpeg 字幕/日期 + 响度；1080p/4K 可选",
+      "fallback": "SeedVR2 单张修复；多版本",
+      "rationale": "照片不拉伸不变形；人物名字/结婚日期等零错；老照片标修复说明；音乐授权入账"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；原图/修复版/成片三套；许可台账；decision-log",
+      "primary": "六件套 + 原图只读备份 + 修复版 + 照片授权表 + 工程文件",
+      "fallback": "印刷版/竖屏分享版",
+      "rationale": "原图永不覆盖；修复只生成新文件；交付前家人复核人名/顺序；删除/隐私撤回可执行"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; photo, music and portrait permission table; licence ledger",
+      "primary": "Manual brief: relationships + timeline + photo consent and privacy check",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Confirm consent and privacy for every identifiable person, especially children or deceased relatives. Clear music rights before editing."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human timeline and emotional line; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human arc: starting point, three to five milestones, present reflection, message to the future",
+      "fallback": "Qwen3 14B alternate copy",
+      "rationale": "Less is more: pick 10-20 key photos instead of dumping hundreds. Every photo must earn its place in the sequence."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Narration and caption template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human restrained narration or captions + TTS test or self-recording",
+      "fallback": "Qwen3 8B polish; CosyVoice 3 English",
+      "rationale": "Private stories avoid invented drama. Check names, dates and places carefully; captions alone are often stronger than narration."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Timeline photo node table; Qwen3; Qwen2.5",
+      "primary": "Manual node table: photo choice, order, full or detail crop, move type",
+      "fallback": "Qwen3 8B adds caption ideas",
+      "rationale": "Order photos along time and emotion, alternate full image, detail and group shots, and leave room for the music’s pauses."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Original photos; SeedVR2; SeedVR2; BiRefNet; Qwen-Image 2512 for backgrounds only",
+      "primary": "Originals first: light SeedVR2 restoration + SeedVR2 upscale + BiRefNet cut-outs for album layouts",
+      "fallback": "Qwen-Image 2512 only generates paper, desk or blurred backgrounds; never people",
+      "rationale": "Faces must match the real person. Restrict work to denoising, scratch repair, approved light colourisation and upscaling. Keep before-and-after pairs for every restored photo."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5/XL; Stable Audio 3 (under US$1M); MOSS-SoundEffect; faster-whisper",
+      "primary": "Qwen3-TTS 0.6B or the subject’s approved voice; custom ACE-Step 1.5 score; soft MOSS ambience",
+      "fallback": "VoxCPM2; CosyVoice 3 English; Stable Audio 3 under US$1M and registered; licensed songs",
+      "rationale": "Music serves memory without burying narration. Keep page-turn and breeze effects subtle and clear music rights before the cut begins."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "FFmpeg 2.5D parallax and Ken Burns; Wan 2.2 5B very light motion; LTX-2.5 background atmosphere; Kandinsky 6.0 not preferred",
+      "primary": "FFmpeg 2.5D album moves for 100 percent fidelity; Wan 2.2 5B only for backgrounds or objects",
+      "fallback": "LTX-2.5 tier A for non-human atmosphere",
+      "rationale": "The bottom line is likeness. Wan or LTX may animate curtains, leaves or dust motes only; people stay original pixels and face generation or face swap is forbidden."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender optional for 3D page turns",
+      "primary": "FFmpeg/Kdenlive photo timeline cut to music",
+      "fallback": "Blender 3D album page turns",
+      "rationale": "Hold each photo 2.5-5 seconds and longer for key shots. Avoid constant zooming; keep titles and dates sparse and let the sequence breathe."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Inkscape titles and dates; OFL fonts",
+      "primary": "FFmpeg subtitles and dates + loudness; 1080p or optional 4K",
+      "fallback": "Single-photo SeedVR2 restoration; alternate versions",
+      "rationale": "Never stretch or deform a photo. Names and dates must be exact, old photos carry a restoration note and music rights stay in the ledger."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; originals, restored copies and film as three sets; licence ledger; decision-log",
+      "primary": "Six deliverables + read-only original backup + restored copies + photo consent table + project files",
+      "fallback": "Print or vertical share versions",
+      "rationale": "Originals are never overwritten; restoration writes new files only. Family verifies names and order before delivery, and a deletion or privacy-withdrawal path must work."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

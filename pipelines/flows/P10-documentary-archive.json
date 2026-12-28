@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P10",
+  "slug": "documentary-archive",
+  "titleZh": "人文纪录 / 历史档案：本地 AI 视频管线（P10）",
+  "titleEn": "Humanities Documentary & Archive: Local AI Video Pipeline (P10)",
+  "sourceZh": "pipelines/zh/documentary-archive.md",
+  "sourceEn": "pipelines/en/documentary-archive.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；史料来源/版权/口述同意表；许可表",
+      "primary": "手工：选题 + 时间线 + 史料清单 + 授权/隐私表",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先确认档案照/地图/口述/影像的版权和授权；口述史签同意书；先定不可虚构的事实边界"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工时间线/物件/地点切入；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：物件/地点/人物切入→时空背景→3 个事实/转折→回望",
+      "fallback": "Qwen3 14B 备选结构",
+      "rationale": "讲事实不是讲传说；每条史实有出处；结尾留问题/余味；不煽情"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "解说词模板；Qwen3；TTS 试读",
+      "primary": "人工解说词逐句标出处 + 口述摘录",
+      "fallback": "Qwen3 8B 润色；Qwen3-TTS 试读",
+      "rationale": "年代、地名、人物名、事件因果逐句核；口述引语按原文；争议处并列呈现"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "档案照/地图/时间线/环境空镜/口述镜头表；Qwen3；Qwen2.5",
+      "primary": "手工：档案照+地图+时间线+环境空镜+口述音频",
+      "fallback": "Qwen3 8B 补空镜清单",
+      "rationale": "镜头标注“档案原件/修复件/AI 示意/实拍空镜”；历史人物不做 AI 换脸/伪造现场"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "档案照修复：SeedVR2、SeedVR2、BiRefNet；Qwen-Image 2512（仅空镜/氛围示意）；Z-Image/MOSS（图表/板式）",
+      "primary": "档案照用 SeedVR2/SeedVR2 修复 + BiRefNet 抠图；示意图用 Qwen-Image 2512（标注 AI 示意）",
+      "fallback": "Z-Image Turbo 生成示意草图；MOSS-Image 做年表/地图信息版式",
+      "rationale": "老照片只修复清晰/去噪/去划痕，不重画人物五官；AI 空镜不冒充历史现场；档案照授权/出处入账"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5；MOSS-SoundEffect；faster-whisper/Qwen3-ASR",
+      "primary": "Qwen3-TTS 0.6B 克制旁白 + 授权口述录音；ACE-Step 1.5 低音量配乐；MOSS/自制时代环境声",
+      "fallback": "VoxCPM2 多语言；CosyVoice 3 方言旁白/引语",
+      "rationale": "旁白不抢史料；口述保留原声质感；音乐克制；环境声不伪造具体历史事件"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "Wan 2.2 5B；LTX-2.5；Kandinsky 6.0；LongCat-Video；Hunyuan 1.5（非欧美）；H3（环境声/表演备选）",
+      "primary": "Wan 2.2 5B 做轻微动态空镜；档案照用 2.5D 视差 + FFmpeg",
+      "fallback": "LTX-2.5（A，氛围空镜）；LongCat-Video（MIT 长镜高配）；Kandinsky 6.0（MIT）",
+      "rationale": "历史题材要克制：空镜/水面/街景局部/光影；不生成历史人物特写与真实事件“现场”；任何 AI 画面标“示意/再现”"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender（可选）",
+      "primary": "FFmpeg 慢节奏 + Kdenlive 精剪",
+      "fallback": "Blender 做地图/时间线动效",
+      "rationale": "留白让档案照/口述被看见；字幕标出处；不滥用花哨转场"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper/Qwen3-ASR；FFmpeg loudnorm；Inkscape 年表/地图/引文；OFL 字体",
+      "primary": "字幕+年代/地点/出处/“AI 示意”角标；1080p",
+      "fallback": "SeedVR2 轻度修复；多语言字幕",
+      "rationale": "每个年代/人名/地名/引文可查；AI 示意角标持续可见；口述隐私处理；响度统一"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；史料来源表；图片授权/口述同意书；许可台账；decision-log",
+      "primary": "六件套 + 史料出处表 + 图片版权清单 + 口述同意书 + 修复前后对照",
+      "fallback": "展览/课堂版",
+      "rationale": "事实核查人签核；争议点记录；AI 示意镜头清单；可撤回的口述授权有机制"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; archive source, rights and oral-consent table; licence ledger",
+      "primary": "Manual brief: topic + timeline + archive inventory + rights and privacy table",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Confirm rights and consent for photos, maps, footage and oral audio before anything else. Define the factual boundary: what may never be invented or restaged."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human timeline through object, place or person; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human arc: object, place or person entry, context, three sourced turns, reflection",
+      "fallback": "Qwen3 14B alternative structure",
+      "rationale": "Tell documented facts, not legend. Every historical claim carries a source, the ending leaves a question instead of a slogan, and the tone avoids manipulation."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Narration template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human narration with per-line sources + oral-history excerpts",
+      "fallback": "Qwen3 8B polish; Qwen3-TTS test read",
+      "rationale": "Check dates, places, names and cause and effect line by line. Quotations follow the transcript; contested points are presented side by side rather than flattened."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Archive photo, map, timeline, atmospheric insert and oral clip table; Qwen3; Qwen2.5",
+      "primary": "Manual board: archive photos + maps + timelines + live inserts + oral audio",
+      "fallback": "Qwen3 8B adds insert ideas",
+      "rationale": "Tag every shot as original archive, restored archive, AI illustration or live insert. Never deepfake historical figures or fake a historical event scene."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "SeedVR2, SeedVR2, BiRefNet for archive restoration; Qwen-Image 2512 for unpeopled atmosphere only; Z-Image/MOSS for charts",
+      "primary": "SeedVR2/SeedVR2 restoration + BiRefNet cut-outs; Qwen-Image 2512 only for labelled illustrative backgrounds",
+      "fallback": "Z-Image Turbo concept sketches; MOSS-Image timeline and map layouts",
+      "rationale": "Old photos are cleaned, denoised, de-scratched and upscaled without redrawing faces. AI inserts never impersonate the historical scene; each archive asset carries a rights record."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; faster-whisper/Qwen3-ASR",
+      "primary": "Qwen3-TTS 0.6B restrained narration + consented oral recordings; low ACE-Step 1.5 score; MOSS or procedural period ambience",
+      "fallback": "VoxCPM2 multilingual; CosyVoice 3 dialect narration or quotations",
+      "rationale": "Narration must not overpower testimony. Keep oral recordings natural, music restrained and ambience generic enough not to fabricate a specific event."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "Wan 2.2 5B; LTX-2.5; Kandinsky 6.0; LongCat-Video; HunyuanVideo 1.5 outside Europe/UK/Korea; MiniMax H3 (ambience/performance alternate)",
+      "primary": "Wan 2.2 5B subtle living inserts; archive photos use 2.5D parallax in FFmpeg",
+      "fallback": "LTX-2.5 under US$10M for atmosphere; LongCat-Video MIT long takes; Kandinsky 6.0 MIT",
+      "rationale": "History needs restraint: water, light, street textures and objects, never historical figure close-ups or fake event footage. Label every AI insert as illustration or re-creation."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender optional",
+      "primary": "FFmpeg slow pace + Kdenlive fine trim",
+      "fallback": "Blender for map and timeline motion",
+      "rationale": "Leave silence and duration so archive photos and testimony can be seen. Caption sources on screen and avoid flashy transitions that compete with evidence."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper/Qwen3-ASR; FFmpeg loudnorm; Inkscape timelines, maps and quotations; OFL fonts",
+      "primary": "Subtitles + era, place, source and AI-illustration labels; 1080p",
+      "fallback": "SeedVR2 light restoration; multilingual subtitles",
+      "rationale": "Every date, name, place and quote must be checkable. The AI-illustration label stays visible for the whole shot, oral privacy is protected and loudness is consistent."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; source table; image rights and oral consents; licence ledger; decision-log",
+      "primary": "Six deliverables + source table + image rights list + oral consents + before-and-after restoration",
+      "fallback": "Exhibition or classroom cut",
+      "rationale": "Fact checker signs off, contested points are documented and AI shots are listed. Keep a working withdrawal process for oral-history consent."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

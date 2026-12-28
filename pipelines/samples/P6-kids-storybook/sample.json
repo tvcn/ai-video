@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P6",
+  "slug": "kids-storybook",
+  "status": "ready",
+  "titleZh": "《小满的纸飞机》",
+  "titleEn": "Xiaoman's Paper Plane",
+  "loglineZh": "水彩绘本里，小满把愿望折成纸飞机，风把它托过了山坡。",
+  "loglineEn": "In a watercolour storybook, Xiaoman folds a wish into a paper plane and the wind carries it over the hill.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "绘本动画优先 LTX-2.5 保持笔触与慢动作；H3 对照更丰富的环境声。",
+  "compareNoteEn": "Storybook animation favours LTX-2.5 for brushwork and gentle motion; H3 is compared for richer ambience.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；插画与角色均为 AI 原创虚构。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); illustration and character are original AI fiction.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--main.mp4",
+    "bytes": 8940379
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--main-en.mp4",
+    "bytes": 8984246
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--poster.jpg",
+    "bytes": 107452
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--anchor.png",
+    "bytes": 1371822
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P6-kids-storybook/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

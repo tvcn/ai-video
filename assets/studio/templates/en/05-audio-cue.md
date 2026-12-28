@@ -7,7 +7,7 @@
 | Track | File | Source | Licence | Length | Processing | Status |
 |---|---|---|---|---|---|---|
 | Narration | vo_1–vo_5.wav | Qwen3-TTS 0.6B CustomVoice (speaker Uncle_Fu, CPU) | Apache-2.0 | 3.168–3.885 s × 5 | levelled, placed on A1 by timecode | measured |
-| Music | bgm.wav | ACE-Step 1.5 turbo (take1) | Apache-2.0 | 50 s | +3 dB, fade in 1.5 s / out 2 s | measured |
+| Music | bgm.wav | ACE-Step 1.5 turbo (take1) | MIT | 50 s | +3 dB, fade in 1.5 s / out 2 s | measured |
 | Ambience | amb_weather.wav | self-made synthesis (dusk river → wind → storm → clearing dawn) | original | 50 s | −8 dB, fade in 0.6 s | measured |
 | Effects | sfx_lamp_hang.wav and 9 more | self-made synthesis | original | 1.4–4.2 s | each aligned to its action, see below | measured |
 

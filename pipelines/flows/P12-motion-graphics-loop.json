@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P12",
+  "slug": "motion-graphics-loop",
+  "titleZh": "动态图形 / 抽象概念 / LOOP：本地 AI 视频管线（P12）",
+  "titleEn": "Motion Graphics, Abstract & Loop: Local AI Video Pipeline (P12)",
+  "sourceZh": "pipelines/zh/motion-graphics-loop.md",
+  "sourceEn": "pipelines/en/motion-graphics-loop.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；屏幕/比例/循环/品牌规范表；许可表",
+      "primary": "手工：用途/屏幕比例/循环时长/安全区/品牌色与字体",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先确认播放屏（舞台/LED/手机/网页）与安全区/帧率/是否无缝循环；定色板与字体授权"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工概念母题；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：一个视觉母题 + 3 段节奏（入场/展开/收束）",
+      "fallback": "Qwen3 14B 提供概念备选",
+      "rationale": "抽象片也要有“起承转合”；先画最强一帧（key visual）；循环片首尾同帧"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "图形节奏脚本；Qwen3；Qwen2.5",
+      "primary": "手工：时间码→图形动作/文字/声音提示",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "用时间码写动作；字/数字/公式必须列出准确文本，不让模型代写"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "关键帧视觉板；Qwen3；Qwen2.5",
+      "primary": "手工 3–5 张关键帧 + 节奏条",
+      "fallback": "Qwen3 8B 补说明",
+      "rationale": "图形/字号/安全区先在 SVG/Blender 画；先做黑白构图再上色；循环片做首尾对照"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Inkscape/SVG；Blender；Qwen-Image 2512-0.2-Design（MIT，RGBA）；MOSS-Image（Apache，版式）；Qwen-Image 2512（纹理/背景）；Z-Image Turbo（草图）",
+      "primary": "Inkscape/SVG 矢量 + Blender 3D 为骨架；Qwen-Image 2512 做 RGBA 设计元素/纹理",
+      "fallback": "MOSS-Image 版式草图；Qwen-Image 2512 生成背景纹理；不用生成模型出最终文字",
+      "rationale": "图形/文字精确可控是第一位；AI 只做纹理/透明素材/背景；字体用 OFL 或已授权；矢量源文件保留"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "ACE-Step 1.5；Stable Audio 3（<$1M）；MOSS-SoundEffect；自制/FFmpeg 合成",
+      "primary": "ACE-Step 1.5 节奏配乐（MIT）或 MOSS-SoundEffect 点声；精确到帧用自制/FFmpeg",
+      "fallback": "Stable Audio 3（<$1M 且注册）氛围",
+      "rationale": "循环片音效也要首尾对齐；节奏点与图形脉冲一致；不堆噪"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "不依赖视频扩散模型；Blender；FFmpeg；SVG/CSS/WebGL（可选）；Qwen-Image 仅纹理/背景",
+      "primary": "Blender + FFmpeg + SVG 精确合成",
+      "fallback": "可选 Qwen-Image/Z-Image 生成 2D 纹理再合成",
+      "rationale": "这条管线最省算力、C 档可做；文字/线条/Logo 永不被模型改形；循环接缝用首尾同帧+音频对齐"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Blender；Inkscape；可选 Kdenlive",
+      "primary": "Blender 动画渲染 + FFmpeg 拼接/循环验证",
+      "fallback": "Kdenlive 合成",
+      "rationale": "检查循环接缝（首尾帧 diff）、闪烁、掉帧；不同比例重排版而非裁切"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg；Inkscape 字/数据；OFL 字体；可选 SeedVR2（纹理放大）",
+      "primary": "FFmpeg 输出多比例/多版本（含透明通道如平台需要）",
+      "fallback": "SeedVR2 放大背景纹理",
+      "rationale": "文字/数字/单位/Logo 0 错；品牌色值准确；安全区不压边；循环片导出完整周期"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；SVG/Blender 源文件；品牌规范；许可台账；decision-log",
+      "primary": "六件套 + 源文件 + 色板/字体清单 + 循环检测报告",
+      "fallback": "静态海报版",
+      "rationale": "源文件可改；字体/图片/纹理许可入账；不交付带水印/未授权素材"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; screen, ratio, loop and brand guideline table; licence ledger",
+      "primary": "Manual brief: purpose, screen ratio, loop duration, safe zone, brand colours and fonts",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Confirm the display first (stage, LED, phone, web), safe zones, frame rate and whether the loop must be seamless. Lock colour values and font rights."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human concept motif; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human motif + three movement phases: enter, develop, resolve",
+      "fallback": "Qwen3 14B alternate concepts",
+      "rationale": "Even abstract pieces need an arc. Draw the strongest single frame first; a loop must start and end on the same state."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Graphic timing script; Qwen3; Qwen2.5",
+      "primary": "Manual timecode table: graphic action, text and sound cue",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Write action by timecode. Words, numbers and formulas are locked as exact strings, never improvised by a model."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Key-frame visual board; Qwen3; Qwen2.5",
+      "primary": "Manual three to five key frames + rhythm strip",
+      "fallback": "Qwen3 8B adds notes",
+      "rationale": "Lay out shapes, sizes and safe zones in SVG/Blender first. Build composition in black and white before colour and compare first and last frames for loops."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Inkscape/SVG; Blender; Qwen-Image 2512 (MIT RGBA); MOSS-Image; Qwen-Image 2512 textures; Z-Image Turbo",
+      "primary": "Inkscape/SVG vector + Blender 3D skeleton; Qwen-Image 2512 for RGBA elements and textures",
+      "fallback": "MOSS-Image layout drafts; Qwen-Image 2512 background textures; no model-rendered final text",
+      "rationale": "Graphic and typographic precision comes first. AI only provides textures, transparent elements or backdrops; fonts are OFL or licensed and vector sources are kept."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "ACE-Step 1.5; Stable Audio 3 (under US$1M); MOSS-SoundEffect; procedural or FFmpeg synthesis",
+      "primary": "ACE-Step 1.5 rhythmic score (MIT) or MOSS-SoundEffect ticks; frame-accurate cues built in FFmpeg or code",
+      "fallback": "Stable Audio 3 only under US$1M and registered",
+      "rationale": "Loop audio must also start and end cleanly. Rhythm pulses match graphic beats and the mix avoids piled-up noise."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "No video diffusion required; Blender; FFmpeg; optional SVG/CSS/WebGL; Qwen-Image textures only",
+      "primary": "Blender + FFmpeg + SVG precise compositing",
+      "fallback": "Optional Qwen-Image or Z-Image 2D textures composited in",
+      "rationale": "The cheapest and most controllable pipeline, fully viable on tier C. Type, lines and logos never get reshaped by a model; loops use identical end frames and aligned audio."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Blender; Inkscape; optional Kdenlive",
+      "primary": "Blender render + FFmpeg assembly and loop verification",
+      "fallback": "Kdenlive compositing",
+      "rationale": "Check loop seams with a first-versus-last frame diff, plus flicker and dropped frames. Restage layouts for different ratios rather than cropping."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg; Inkscape type and data; OFL fonts; optional SeedVR2 texture upscale",
+      "primary": "FFmpeg multi-ratio and multi-version export, including alpha where needed",
+      "fallback": "SeedVR2 background texture upscale",
+      "rationale": "Zero errors in words, numbers, units and logo. Brand colour values exact, safe zones clear and loops exported as exactly one full period."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; SVG/Blender sources; brand guide; licence ledger; decision-log",
+      "primary": "Six deliverables + source files + palette and font list + loop test report",
+      "fallback": "Static poster version",
+      "rationale": "Sources stay editable and font, image and texture rights are logged. Never deliver watermarked or unlicensed assets."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

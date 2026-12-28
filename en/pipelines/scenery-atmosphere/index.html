@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Scenery, Atmosphere &amp; Travel: Local AI Video Pipeline (P1) · TVCN AI Video</title>
+<meta name="description" content="An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/pipelines/scenery-atmosphere/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Scenery, Atmosphere &amp; Travel: Local AI Video Pipeline (P1) · TVCN AI Video">
+<meta property="og:description" content="An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.">
+<meta property="og:url" content="https://ai.tvcn.org/en/pipelines/scenery-atmosphere/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Scenery, Atmosphere & Travel: Local AI Video Pipeline (P1)","description":"An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.","inLanguage":"en","url":"https://ai.tvcn.org/en/pipelines/scenery-atmosphere/","datePublished":"2026-12-28","dateModified":"2026-12-28","articleSection":"Video pipelines","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/pipelines/scenery-atmosphere/","about":{"@type":"Thing","name":"Local AI video production"}}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../pipelines/scenery-atmosphere/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/pipelines/">← Video pipelines</a>
+  <span class="v5-tag">P1 · Scenery &amp; brand</span>
+  <span class="v5-small v5-muted">Ten-station selection · first gate: free commercial use</span>
+</div>
+<nav class="pl-crumb" aria-label="Pipeline navigation">
+  <a href="../../../en/pipelines/">All pipelines</a>
+  <a href="../../../en/pipelines/#selector">Selector</a>
+  <a href="../../../en/studio/">Studio</a>
+  <a href="../../../en/models/">Models</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">PIPELINE P1 · SCENERY, ATMOSPHERE &amp; TRAVEL</p>
+  <h1>Scenery, Atmosphere &amp; Travel: Local AI Video Pipeline (P1)</h1>
+  <p class="article-deck">An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.</p>
+  <div class="article-meta"><span class="pl-meta-id">P1</span><span class="pl-badge is-live">Sample run ready</span><span>10 stations</span><span>Hardware A/B/C</span><span>Licence: check each item</span><span>Updated 2026-12-28</span><span>Review due 2027-06-28</span><span>~14 min read</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="Studio guides for the ten stations">
+  <span class="pl-station-strip-label">Studio station guides</span>
+  <div><a href="../../../en/studio/brief/"><b>00</b>Brief</a><a href="../../../en/studio/story/"><b>01</b>Story</a><a href="../../../en/studio/script/"><b>02</b>Script</a><a href="../../../en/studio/storyboard/"><b>03</b>Storyboard</a><a href="../../../en/studio/keyframes/"><b>04</b>Keyframes</a><a href="../../../en/studio/voice/"><b>05</b>Voice</a><a href="../../../en/studio/video/"><b>06</b>Video</a><a href="../../../en/studio/edit/"><b>07</b>Edit</a><a href="../../../en/studio/finish/"><b>08</b>Finish</a><a href="../../../en/studio/deliver/"><b>09</b>Deliver</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P1">
+  <div class="pl-section-head"><div><p class="eyebrow">RUN EVIDENCE</p><h2 id="pl-evidence-title-P1">See the sample and branches, then why each station was chosen</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>28 Dec 2026 route update</b>：
+  The operator is based in Asia (Shanghai, China), so the MiniMax H3 exclusion for the US, EU, UK and South Korea is not triggered. MiniMax H3 and LTX-2.5 are twin quality flagships, chosen by station fit and same-scene A/B. The selector and the licence register follow the same rule.</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">Sample run</span></span>
+    <span>LTX-2.5</span>
+    <span>1920×1080 · 24fps</span>
+    <span>16.8s</span>
+    <span>10/10 stations mapped</span>
+    <span>54 registered models + 6 tools</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main.mp4">
+      Your browser cannot play this video; download the sample MP4.
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>Tide Table</b> · A tidal flat at dawn: mist, skylight and one solitary pier.</p>
+      <p class="pl-small">AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run.</p>
+      <p class="pl-small"><b>Licence & credit</b>：LTX-2.5 (under US$10M, non-competing, AI disclosure); zero-condition fallback Wan 2.2 5B.</p>
+    </div>
+  </div>
+  <p class="pl-small">Structured station data: 10/10 stations mapped; full candidate differences, picks and rejection reasons are in the ten-station table below and the <a href="../../../pipelines/flows/P1-scenery-atmosphere.json">flows JSON</a>.</p>
+  <h3>Multiple branches of the same project</h3>
+  <p>Each pipeline gives more than one answer: 5 real branches beyond the main cut (dual-flagship switch, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>Main sample (Chinese subtitles/VO)</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main.mp4"></video>
+      </div>
+      <p>A 16.8-second real run on the primary stack: Qwen-Image 2512 anchor, two 5-second flagship shots, an anchor still, original music and narration.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="main-en">
+      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main-en.mp4"></video>
+      </div>
+      <p>Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated shots.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main-en.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="alt-model">
+      <div class="pl-branch-head"><b>Dual-flagship alternate cut</b><span>MiniMax H3</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--branch-alt.mp4"></video>
+      </div>
+      <p>A 13.2-second alternate edit that swaps the two flagships under the same anchor and brief, making motion and texture differences easy to compare.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--branch-alt.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="vertical">
+      <div class="pl-branch-head"><b>Vertical 9:16 branch</b><span>LTX-2.5 + FFmpeg 竖屏重构</span></div>
+      <div class="pl-branch-media is-vertical">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--branch-vertical.mp4"></video>
+      </div>
+      <p>Vertical recomposition of the same 16.8-second run: centred foreground, blurred fill, vertical caption safe area and rebuilt cards.</p>
+      <p class="pl-small">9:16 · 1080×1920 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--branch-vertical.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="zero-condition">
+      <div class="pl-branch-head"><b>Zero-condition branch</b><span>Qwen-Image 2512 / ACE-Step 1.5 XL / Qwen3-TTS / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--branch-zero.mp4"></video>
+      </div>
+      <p>A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--branch-zero.mp4" download>Download MP4</a></p>
+    </article></div>
+  <h3 id="compare">Dual-flagship video A/B and image-model storyboard comparison</h3>
+  <p>Video comparison covers one representative 5-second anchor shot, not a doubled full film; branch samples are produced separately. Image comparisons show real outputs where run-ready, and label missing weights honestly.</p>
+  <div class="pl-ab-grid">
+        <figure><figcaption><b>LTX-2.5</b> · 5s same first frame & brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--ltx.mp4"></video></figure>
+        <figure><figcaption><b>MiniMax H3</b> · 5s same first frame & brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--h3.mp4"></video></figure>
+      </div>
+  <div class="pl-img-grid"><figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--qwen-image-2512.png" alt="Qwen-Image 2512 same-brief storyboard comparison" loading="lazy" width="640" height="360">
+      <figcaption><b>Qwen-Image 2512</b> · Run ready<br><span class="pl-small">Apache-2.0; primary anchor model in our runs.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--z-image-turbo.png" alt="Z-Image Turbo same-brief storyboard comparison" loading="lazy" width="640" height="360">
+      <figcaption><b>Z-Image Turbo</b> · Run ready<br><span class="pl-small">Apache-2.0; 8-step Turbo, fast for sketches and style exploration.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--moss-image.png" alt="MOSS-Image same-brief storyboard comparison" loading="lazy" width="640" height="360">
+      <figcaption><b>MOSS-Image</b> · Run ready<br><span class="pl-small">Apache-2.0; texture and composition candidate.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · Weights missing<br><span class="pl-small">Conditional; 21 GB DiT / 1.2 GB image VAE weights are not installed locally — pending, not fabricated.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · Weights missing<br><span class="pl-small">Conditional (&lt;US$5M); weights are not installed and the HF repo is gated — pending.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Base</b> · Weights missing<br><span class="pl-small">Apache-2.0; only Z-Image Turbo is installed; Base weights are not installed and not conflated.</span></figcaption>
+    </figure></div>
+  <p class="pl-small">Video comparison: ready · image comparison ready 3/6 (missing weights: MiniMax H3-Image, FLUX 3 Klein, Z-Image Base). <a href="../../../en/pipelines/compare/#P1-scenery-atmosphere">Open the comparison centre →</a></p>
+</section>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer: how the scenery, atmosphere &amp; travel pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example: what good looks like</a></li><li><a href="#section-5">What goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">Start with the answer: how the scenery, atmosphere &amp; travel pipeline runs from brief to delivery</h2>
+<p>Scenery films have no dialogue to hide behind: one light jump, weather mismatch or crooked horizon breaks the spell. Lock the location and time of day first, then build space with a few patient shots. Sound carries at least half of the story.</p>
+<ul>
+<li><strong>Tier A primary (when conditions fit)</strong>: LTX-2.5 (tier A, under US$10M) + Qwen-Image 2512 anchor boards + MOSS-SoundEffect or hand-built ambience + optional ACE-Step 1.5.</li>
+<li><strong>Zero-condition fallback</strong>: Wan 2.2 5B + Qwen-Image 2512 + MOSS-SoundEffect or hand-built ambience + ACE-Step 1.5; zero extra conditions throughout.</li>
+<li><strong>Tier B / C route</strong>: Tier B uses Wan 2.2 5B at 720p or HunyuanVideo 1.5 outside Europe/UK/Korea; tier C uses licensed footage or stock plates, FFmpeg moves and ambience mixing.</li>
+<li><strong>Licence and market note</strong>: LTX requires under US$10M and AI disclosure; HunyuanVideo 1.5 excludes the EU, UK and South Korea and bans training other models on outputs; Stable Audio 3 needs under US$1M plus registration. MOSS-SoundEffect and ACE-Step 1.5 are the zero-condition defaults.</li>
+</ul>
+<p><strong>Use it for</strong>: destination impressions, city tone pieces, seasonal or day-to-night mood films and brand landscape B-roll. <strong>Do not use it for</strong>: factual journalism that must prove a real place (go to P10 and label AI shots as illustrative) or presenter-led travel shows (go to P4). Never pass generated frames off as verified footage of a real landmark.</p>
+<h2 id="section-2">Five steps to a reviewable first cut</h2>
+<ol>
+<li>Write one emotion line: where, what hour, why it is beautiful. Set aspect ratio, duration and target release regions; skip tourism slogans.</li>
+<li>Build three to five anchor boards per location to lock terrain, vegetation, light direction and colour temperature. Treat real landmarks as concept illustrations.</li>
+<li>Split the shot list into establishing wides, spatial mediums, detail close-ups and pure inserts. Record motion direction to avoid repeating same-direction spins.</li>
+<li>Lay three ambience layers first (bed, near detail, spot sounds) and bring music in only when needed. Check generated shots frame by frame for weather and light continuity.</li>
+<li>Cut on motion direction and shape matches. Give shots 3-8 seconds to breathe, unify LUT and grain, then export landscape and vertical versions.</li>
+</ol>
+<h2 id="section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</h2>
+<blockquote class="v5-quote"><p>How to read this: the primary pick assumes the publisher revenue tier and release market satisfy its conditional licence. If not, go straight to the fallback rather than shipping first and fixing rights later. Do not leave a station until the last column says what passing looks like.</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Candidate shortlist</th><th scope="col">Primary for this pipeline</th><th scope="col">Fallback / downgrade</th><th scope="col">Why, and what to accept</th></tr>
+</thead>
+<tbody>
+<tr><td>00 Brief</td><td>Manual template; Qwen3 gap check; hardware and licence sheets</td><td>One emotion line + location/hour boards + aspect ratio and duration</td><td>Qwen3 8B gap check</td><td>Fix the emotion line, target regions and whether real landmarks are shown. Decide LTX under US$10M versus a zero-condition stack before any render.</td></tr>
+<tr><td>01 Story</td><td>Human emotion arc; Qwen3 14B/8B; Qwen2.5</td><td>Human arc: invitation, spatial or temporal progression, high point, release</td><td>Qwen3 8B suggests three alternate arcs</td><td>Scenery is an emotion line rather than plot. Write where, when and why it feels beautiful before listing any shots.</td></tr>
+<tr><td>02 Script</td><td>Narration template; Qwen3; TTS test; narration optional</td><td>Usually no narration; two or three quiet prose lines when required</td><td>Qwen3 8B polish; Qwen3-TTS 0.6B test read</td><td>Leave room for wind and water. Keep narration under each shot length and avoid travel-brochure tone.</td></tr>
+<tr><td>03 Storyboard</td><td>Manual camera list; Qwen3 prompt polish; Qwen2.5-VL optional reference analysis</td><td>Route board + four shot families: wides, mediums, details, pure inserts</td><td>Qwen3 8B polish</td><td>Keep location, weather and colour temperature continuous across neighbours. Give each shot a clear motion direction and avoid chained same-direction orbits.</td></tr>
+<tr><td>04 Keyframes</td><td>Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo/Base; MOSS-Image; FLUX 3 Klein (under US$5M)</td><td>Qwen-Image 2512 location anchor boards, three images per location A/B/C</td><td>Z-Image Turbo explores compositions; Qwen-Image-Edit 2511 unifies light</td><td>Best realistic texture at Apache-2.0 cost. Hold three to five anchors per scene and label any real landmark as a concept rather than documentary evidence.</td></tr>
+<tr><td>05 Voice and sound</td><td>Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5/XL; Stable Audio 3 (under US$1M); MOSS-SoundEffect; procedural audio</td><td>MOSS-SoundEffect + procedural or CC0 layers for wind, water, birds and leaves; optional ACE-Step 1.5</td><td>Stable Audio 3 if under US$1M and registered; ACE-Step XL; Qwen3-TTS 0.6B narration</td><td>Ambience is the lead voice: bed, near perspective and spot events. Keep music below ambience and avoid narration unless the cut truly needs it.</td></tr>
+<tr><td>06 Shot generation</td><td>LTX-2.5; Wan 2.2 5B; Kandinsky 6.0; HunyuanVideo 1.5; LongCat-Video; Ovi</td><td>LTX-2.5 on tier A, under US$10M, for light and 4K texture</td><td>Wan 2.2 5B zero-condition/tier B; LongCat-Video MIT long takes; Kandinsky 6.0 MIT</td><td>Scenery depends on light, motion and spatial coherence. LTX leads the first tier; LongCat is a long-take alternative; Hunyuan only outside Europe, UK and South Korea.</td></tr>
+<tr><td>07 Edit</td><td>FFmpeg; Kdenlive/Shotcut; Blender optional</td><td>FFmpeg rhythm assembly with match cuts</td><td>Kdenlive fine trim</td><td>Let shots run 3-8 seconds. Cut on motion direction or shape rather than frequent flashes. Keep one sequence for landscape and one restaged for vertical.</td></tr>
+<tr><td>08 Finish</td><td>faster-whisper; FFmpeg loudnorm; SeedVR2/SeedVR2; RIFE optional; OFL fonts</td><td>LUT and grain, ambience mix, optional narration subtitles, 1080p or 4K</td><td>SeedVR2 restoration; RIFE only for a real frame-rate need</td><td>Unify colour temperature and horizon. Hold the last frame two seconds to let the emotion settle; inspect water, fire and crowds for texture collapse.</td></tr>
+<tr><td>09 Delivery</td><td>Archive script; licence ledger; decision-log; SHA-256 manifest</td><td>Six deliverables + anchor boards, prompt pack and ambience layer map</td><td>Landscape plus vertical editions</td><td>Record LTX, Hunyuan or Stable Audio conditions. Separate live and generated shots and keep anchor boards so a series can reuse the same look.</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Worked example: what good looks like</h2>
+<p>Example: a 45-second valley-at-dusk film with three location boards and nine shots across four families, averaging five seconds. Ambience has a stream bed, eight leaf-rustle gestures and three bird spot calls. Tier A uses LTX-2.5 for light and 4K texture; tier B renders Wan 2.2 5B at 720p with two takes per shot. Mix around -16 LUFS and let music enter only after 30 seconds.</p>
+<h2 id="section-5">What goes wrong and how to fix it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Adjacent shots jump season or light direction</td><td>Every shot was prompted independently with no anchor board</td><td>Create a location board and freeze colour temperature and sun direction</td><td>Feed the anchor image into every shot generation</td></tr>
+<tr><td>Water, foliage or crowds melt</td><td>Too much motion or interaction for the video model</td><td>Reduce motion and use a slow push instead</td><td>Inspect three frames; if it still breaks, use a still plate with FFmpeg movement</td></tr>
+<tr><td>Music turns the film into a tourism ad</td><td>Score is too dense or fast and buries ambience</td><td>Mix ambience first, then keep music 6-10 dB lower</td><td>Drop narration and let wind and water carry the scene</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every location has an anchor board with consistent colour temperature and weather</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Adjacent shots avoid repetitive motion or dizzying spins</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Ambience uses at least three layers and music never buries it</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Horizons stay level with no flicker or warping</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every shot is tagged live or generated; real landmarks are marked concept</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Landscape and vertical exports delivered with licence notes</span></label></li>
+</ul>
+<h2 id="section-7">Sources and next step</h2>
+<ul>
+<li>LTX-2.5 licence: https://ltx.io/model/license</li>
+<li>Wan 2.2 repository: https://github.com/Wan-Video/Wan2.2</li>
+<li>HunyuanVideo 1.5 model card: https://huggingface.co/tencent/HunyuanVideo-1.5</li>
+<li>Qwen-Image repository: https://github.com/QwenLM/Qwen-Image</li>
+<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">15 pipelines</a></li>
+</ul>
+<blockquote class="v5-quote"><p>Status note: this is a station-by-station specification. Candidates, primary picks, fallbacks and gates are set, but a full-film baseline has not yet been run; nothing here claims a completed run. Logs and figures will be added when the run is done.</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="Previous and next pipeline"><a class="is-prev" href="../../../en/pipelines/narrative-short/"><small>← Previous pipeline P0</small>Narrative Short Film: Local AI Video Pipeline (P0 Baseline) →</a><a class="is-next" href="../../../en/pipelines/brand-corporate/"><small>Next pipeline P2 →</small>Corporate &amp; Brand Film: Local AI Video Pipeline (P2) →</a></nav>
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/en/scenery-atmosphere.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BPipeline%20feedback%5D%20P1%20Scenery%2C%20Atmosphere%20%26%20Travel%3A%20Local%20AI%20Video%20Pipeline%20(P1)" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/pipelines/">Back to the pipeline hub and selector →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Learn Video course</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI video production (local-first)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 Watch guides, live & short-drama data</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & licences</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-28 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../../assets/pipelines.js?v=0ea3033a" defer></script>
+</body>
+</html>

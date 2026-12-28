@@ -40,9 +40,9 @@
 
 ## 6. Licence gate (first gate for new projects)
 
-- Gate 1: the video model must allow free commercial use — unrestricted free commercial first (e.g. Wan 2.2 5B, Apache-2.0); capped free commercial (e.g. LTX-2.5 used in this sample: free commercial below about US$10M annual revenue, no direct competition) must be logged and checked against the official terms; non-commercial or research-only models are banned.
+- Gate 1: the video model must allow free commercial use — conditions such as revenue caps, territory limits, credit or AI disclosure are allowed only when checked and logged clause by clause; Apache-2.0 / MIT models such as Wan 2.2 5B remain zero-condition fallbacks; LTX-2.5 used in this sample is conditional free commercial (under US$10M combined annual revenue, no direct competition, AI disclosure as required) and must be logged; non-commercial or research-only models are banned.
 - Gate 2: among models that pass gate 1, choose the highest quality; at equal quality, the fewer restrictions.
-- Stack used in the sample: Qwen-Image 2512 (images, Apache-2.0), LTX-2.5 (video, capped terms logged), Qwen3-TTS 0.6B CustomVoice (narration, Apache-2.0), ACE-Step 1.5 turbo (music, Apache-2.0), faster-whisper small (ASR, MIT), LXGW WenKai Medium v1.530 (font, OFL 1.1).
+- Stack used in the sample: Qwen-Image 2512 (images, Apache-2.0), LTX-2.5 (video, conditional free-commercial terms logged), Qwen3-TTS 0.6B CustomVoice (narration, Apache-2.0), ACE-Step 1.5 turbo (music, MIT), faster-whisper small (ASR, MIT), LXGW WenKai Medium v1.530 (font, OFL 1.1).
 
 ## 7. Machine and budget
 

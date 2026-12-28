@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P8",
+  "slug": "music-video",
+  "status": "ready",
+  "titleZh": "《末班电车》",
+  "titleEn": "Last Tram",
+  "loglineZh": "雨夜末班电车，原创 dream-pop 歌曲与城市微光；词曲、人声、画面全部本地生成。",
+  "loglineEn": "A rainy last tram, an original dream-pop song and city lights — lyrics, music, vocals and images all made locally.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "氛围向 MV 以 LTX-2.5 为主；H3 表演/同步镜头作为双旗舰对照；歌曲 ACE-Step 1.5 XL 本地生成。",
+  "compareNoteEn": "Atmospheric MV leads with LTX-2.5; H3 performance/sync shots are the dual-flagship A/B; the song is generated locally with ACE-Step 1.5 XL.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ MiniMax H3（<US$20M、署名）+ ACE-Step 1.5（MIT）+ Qwen-Image 2512 / Qwen3-TTS / Qwen3-ForcedAligner（Apache-2.0）。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + MiniMax H3 (under US$20M, credit) + ACE-Step 1.5 (MIT) + Qwen-Image 2512 / Qwen3-TTS / Qwen3-ForcedAligner (Apache-2.0).",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main.mp4",
+    "bytes": 7941479
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main-en.mp4",
+    "bytes": 7964080
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg",
+    "bytes": 88372
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--anchor.png",
+    "bytes": 1243605
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P8-music-video/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

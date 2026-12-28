@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P14",
+  "slug": "public-service",
+  "status": "ready",
+  "titleZh": "《高处不慌：高层火灾避险》",
+  "titleEn": "High-Rise Fire Safety",
+  "loglineZh": "冷静清晰的高层火灾避险示意：先摸门温、不乘电梯、低姿沿出口撤离。",
+  "loglineEn": "A calm, clear high-rise fire safety demonstration: feel the door, skip the lift, stay low and follow the exit.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "公益示意优先 LTX-2.5 的稳定与清晰；H3 对照旁白口播与环境声版本。",
+  "compareNoteEn": "Public-service explainers favour LTX-2.5 stability and clarity; H3 is compared for narration and ambience.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；内容为一般安全示意，不替代当地消防指引。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); general safety illustration only, not a substitute for local fire guidance.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--main.mp4",
+    "bytes": 6375584
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--main-en.mp4",
+    "bytes": 6375637
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--poster.jpg",
+    "bytes": 104611
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--anchor.png",
+    "bytes": 1038224
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P14-public-service/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

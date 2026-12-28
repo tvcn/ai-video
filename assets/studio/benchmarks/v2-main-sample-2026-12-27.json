@@ -25,9 +25,9 @@
     },
     "models": {
       "image": "Qwen-Image 2512 (ComfyUI, Apache-2.0)",
-      "video": "LTX-2.5 i2v 1280x704 5s (capped free commercial licence; H3 comparison only, not in film)",
+      "video": "LTX-2.5 i2v 1280x704 5s (conditional free commercial licence: under US$10M revenue, no direct competition, AI disclosure, logged; H3 not used in film)",
       "tts": "Qwen3-TTS-12Hz-0.6B-CustomVoice (CPU float32, Apache-2.0)",
-      "bgm": "ACE-Step 1.5 turbo (Apache-2.0)",
+      "bgm": "ACE-Step 1.5 turbo (MIT)",
       "asr": "faster-whisper small (CPU int8, MIT)",
       "font": "LXGW WenKai Medium v1.530 (SIL OFL 1.1)"
     },
@@ -47,7 +47,7 @@
     },
     "video": {
       "model": "LTX-2.5 i2v 1280x704 5s",
-      "license": "capped free commercial (annual revenue below about US$10M; no direct competition; check official terms)",
+      "license": "conditional free commercial (combined annual revenue below US$10M; no direct competition; AI disclosure as required; check official terms)",
       "takes": 25,
       "ok": 25,
       "elapsed_s": 1566.1,
@@ -224,6 +224,6 @@
     "Every cut is a hard cut at 5.000 s.",
     "No human blind review; QC is scripted checks plus AI frame review.",
     "Shared GPU queue is reported separately from GPU execution.",
-    "MiniMax H3 was a local comparison only and is not in the film; Wan 2.2 5B is the zero-limit fallback and was not used."
+    "MiniMax H3 is not used in this film (its conditional free terms exclude releases in the US/EU/UK/Korea, cap revenue at US$20M and require “Powered by MiniMax H3” credit); Wan 2.2 5B is the zero-condition fallback and was not used."
   ]
 }

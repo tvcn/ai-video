@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Local benchmarks: The Ferry Lamp 50-second landscape film end to end","description":"Studio benchmarks page: on 2026-12-27 an RTX 5090 Laptop 24GB reference machine measured the whole 50-second landscape sample The Ferry Lamp: Qwen-Image 2512 ran 19 tasks (157.8 s, peak 23,678 MiB), Qwen3-TTS 15 takes (245.9 s) and ACE-Step 1.5 two score takes (20.3 s), LTX-2.5 ran 25 takes at 1280×704 (1,566.1 s, peak 23,936 MiB), FFmpeg cut in 14.4 s, final encode in 22.09 s, two-pass loudnorm, final measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7. Includes stage tables, fair-comparison rules and how to write your own numbers to bench.jsonl.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/benchmarks/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/benchmarks/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -68,7 +68,7 @@
 <li><strong>GPU-only compute: 1,744.2 s ≈ 29.1 minutes</strong>: keyframes 157.8 s + score 20.3 s + LTX-2.5 shots 1,566.1 s. Shared GPU queue wait is listed separately: 731.4 minutes (keyframes 366.6 + LTX 364.9).</li>
 <li><strong>Overall VRAM peak 23,936 MiB</strong> (LTX stage), Qwen-Image keyframes 23,678 MiB, score 14,600 MiB. A 24GB card works, but headroom is only 500–600 MiB.</li>
 <li><strong>Final film</strong>: 50.000 s, 1920×1080, 24 fps, H.264 High 11,365 kbps, AAC 194 kbps; measured <strong>−14.23 LUFS / TP −1.29 dBTP / LRA 6.40</strong>; QC <strong>7/7</strong>; faster-whisper ASR found all five narration lines.</li>
-<li><strong>Selection order</strong>: licence gate (unrestricted free commercial first, limited terms logged) → quality → fewest restrictions. The video model is LTX-2.5 under limited terms; image, voice and score are Apache-2.0. Zero-restriction video projects use Wan 2.2 5B.</li>
+<li><strong>Selection order</strong>: free-commercial gate first (conditions logged clause by clause) → quality and output → fit, reputation and fewer conditions. The video model is LTX-2.5 under conditional free-commercial terms; Qwen-Image 2512 and Qwen3-TTS are Apache-2.0, and ACE-Step 1.5 is MIT. Zero-condition video projects use Wan 2.2 5B.</li>
 </ul>
 <figure class="studio-figure" data-studio-figure="bench-scorecard">
 <img src="../../../assets/studio/diagrams/bench-scorecard-en.svg" alt="The Ferry Lamp benchmark scorecard: keyframes 157.8 s, score 20.3 s, LTX-2.5 1566.1 s, total GPU 1744.2 s, peak VRAM 23936 MiB, film 50 s 1080p24, loudness -14.23 LUFS, QC 7 of 7" width="960" height="420" loading="lazy" decoding="async">
@@ -81,10 +81,10 @@
 </thead>
 <tbody>
 <tr><td>04 Keyframes</td><td>Qwen-Image 2512 (Apache-2.0)</td><td>19 (5 boards + 10 first frames + 4 q2 reruns)</td><td>157.8 s (6.0–20.2 s each, mean 8.3 s)</td><td>21,993.8 s (366.6 min)</td><td>23,678 MiB</td></tr>
-<tr><td>05 Score</td><td>ACE-Step 1.5 turbo (Apache-2.0)</td><td>2 × 50 s, pick 1</td><td>20.3 s (15.4 + 4.9 s)</td><td>—</td><td>14,600 MiB</td></tr>
+<tr><td>05 Score</td><td>ACE-Step 1.5 turbo (MIT)</td><td>2 × 50 s, pick 1</td><td>20.3 s (15.4 + 4.9 s)</td><td>—</td><td>14,600 MiB</td></tr>
 <tr><td>05 Narration</td><td>Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU)</td><td>5 lines × 3 takes = 15</td><td>245.9 s (CPU)</td><td>—</td><td>—</td></tr>
 <tr><td>05 ASR check</td><td>faster-whisper small (MIT, CPU int8)</td><td>15 takes + final film</td><td>27.3 s (takes); final load 43.72 s + transcribe 3.41 s</td><td>—</td><td>—</td></tr>
-<tr><td>06 Shots</td><td>LTX-2.5 (limited free commercial)</td><td>25 (24 first round + 1 S03 rerun)</td><td>1,566.1 s (58.4–78.2 s each, mean 62.6 s)</td><td>21,893.1 s (364.9 min)</td><td>23,936 MiB</td></tr>
+<tr><td>06 Shots</td><td>LTX-2.5 (conditional free commercial, logged)</td><td>25 (24 first round + 1 S03 rerun)</td><td>1,566.1 s (58.4–78.2 s each, mean 62.6 s)</td><td>21,893.1 s (364.9 min)</td><td>23,936 MiB</td></tr>
 <tr><td>07 Rough cut</td><td>FFmpeg <code>render-cut.mjs</code></td><td>10 shots → 50 s</td><td>14.4 s</td><td>—</td><td>—</td></tr>
 <tr><td>08 Mix</td><td>FFmpeg <code>mix-audio.mjs</code></td><td>5 VO + BGM + AMB + 10 SFX</td><td>0.45 s</td><td>—</td><td>—</td></tr>
 <tr><td>08 Loudness</td><td>FFmpeg two-pass loudnorm</td><td>50 s</td><td>0.93 + 0.90 s</td><td>—</td><td>—</td></tr>
@@ -129,7 +129,7 @@
 <li><strong>Execution and queue separate</strong>: <code>elapsed_s</code> from execution_start to execution_success; <code>queue_s</code> logged separately.</li>
 <li><strong>Hard quality rules, not vibes</strong>: identity consistency (glasses, beard, clothes), composition constraints (one lamp, no people), face and hand stability, camera control, lamp exposure.</li>
 <li><strong>At least 2 takes before comparing</strong>: single draws are noisy; the sample had clear failures among 25 takes.</li>
-<li><strong>Licence and cost side by side</strong>: no non-commercial models; LTX-2.5 limited terms never mixed with Apache-2.0.</li>
+<li><strong>Licence and cost side by side</strong>: no non-commercial models; LTX-2.5 conditional terms never mixed with Apache-2.0.</li>
 </ol>
 <p><strong>Add your own measurements</strong></p>
 <pre class="v5-code"><code class="language-powershell">'{&quot;stage&quot;:&quot;keyframes&quot;,&quot;model&quot;:&quot;qwen-image-2512&quot;,&quot;tasks&quot;:19,&quot;elapsed_s&quot;:157.8,&quot;queue_s&quot;:21993.8,&quot;peak_vram_mib&quot;:23678,&quot;hardware&quot;:&quot;RTX 5090 Laptop 24GB&quot;}' | Add-Content -Encoding utf8 .\bench.jsonl
@@ -150,7 +150,7 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Loudness, true peak, bitrate and duration measured from the final file or <code>qc.json</code></span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Comparisons align task set, resolution, hardware and software versions</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>At least 2 takes per shot, failures kept and reasons written</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Licence column distinguishes Apache-2.0 / MIT / OFL / self-made / limited terms</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Licence column distinguishes Apache-2.0 / MIT / OFL / self-made / conditional free commercial</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Your own numbers written to <code>bench.jsonl</code> with hardware and date</span></label></li>
 </ul>
 <h2 id="section-7">Common failures and fixes</h2>
@@ -198,17 +198,17 @@
 <p class="studio-widget-note">Per-station commands, raw logs and downloads are on <a href="../../../en/studio/run/">/en/studio/run/</a>; raw files live under assets/studio/sample/.</p>
 
 <h3>Reference machine and licence gate</h3>
-<div class="studio-bench-grid"><div class="studio-stat"><span>Reference machine</span><b>Intel Core Ultra 9 275HX · NVIDIA GeForce RTX 5090 Laptop GPU · 24,463 MiB · 63.4 GB RAM · Windows 11</b></div><div class="studio-stat"><span>Software</span><b>ComfyUI 0.50.0 · Python 3.11.9 · FFmpeg 9.0.1 · Node v26.8.1 · driver 621.47</b></div><div class="studio-stat"><span>Frame and duration</span><b>Keyframes 1280×720 landscape · video native 1280×704 / 121 frames / 24 fps / 5.04 s → hard cut 5.000 s · final 1920×1080 / 24 fps / 50.000 s</b></div><div class="studio-stat"><span>Licence gate</span><b>Qwen-Image 2512 / Qwen3-TTS / ACE-Step are Apache-2.0; LTX-2.5 is capped free commercial (must be recorded); Wan 2.2 5B is the zero-limit fallback</b></div></div>
+<div class="studio-bench-grid"><div class="studio-stat"><span>Reference machine</span><b>Intel Core Ultra 9 275HX · NVIDIA GeForce RTX 5090 Laptop GPU · 24,463 MiB · 63.4 GB RAM · Windows 11</b></div><div class="studio-stat"><span>Software</span><b>ComfyUI 0.50.0 · Python 3.11.9 · FFmpeg 9.0.1 · Node v26.8.1 · driver 621.47</b></div><div class="studio-stat"><span>Frame and duration</span><b>Keyframes 1280×720 landscape · video native 1280×704 / 121 frames / 24 fps / 5.04 s → hard cut 5.000 s · final 1920×1080 / 24 fps / 50.000 s</b></div><div class="studio-stat"><span>Licence gate</span><b>Qwen-Image 2512 and Qwen3-TTS are Apache-2.0, ACE-Step 1.5 is MIT; LTX-2.5 is conditional free commercial (under US$10M, no direct competition, AI disclosure; must be logged); Wan 2.2 5B is the zero-condition fallback</b></div></div>
 
 <h3>Stage measurements: time, VRAM and queue</h3>
 <div class="studio-table-wrap"><table class="studio-table">
 <thead><tr><th>Stage</th><th>Model / tool</th><th>Licence</th><th>Runs</th><th>GPU total</th><th>Per run / device</th><th>Peak VRAM</th><th>Queue total</th></tr></thead>
 <tbody>
-<tr><td><b>04 Keyframes</b></td><td>Qwen-Image 2512</td><td>Apache-2.0 (unrestricted)</td><td>19 jobs</td><td class="num">157.8 s</td><td class="num">6.0–20.2 s</td><td class="num">23,678 MiB</td><td class="num">21,993.8 s</td></tr>
-<tr><td><b>05 Narration TTS</b></td><td>Qwen3-TTS 0.6B CustomVoice</td><td>Apache-2.0 (unrestricted)</td><td>15 take</td><td class="num">245.9 s</td><td class="num">CPU</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td><b>05 Music BGM</b></td><td>ACE-Step 1.5 turbo</td><td>Apache-2.0 (unrestricted)</td><td>2 take</td><td class="num">20.3 s</td><td class="num">take 1 selected</td><td class="num">14,600 MiB</td><td class="num">—</td></tr>
-<tr><td><b>05 ASR check</b></td><td>faster-whisper small (CPU int8)</td><td>MIT (unrestricted)</td><td>15 take</td><td class="num">27.3 s</td><td class="num">CPU int8</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td><b>06 Video takes</b></td><td>LTX-2.5 i2v 1280x704 5s</td><td>Capped free commercial (recorded)</td><td>25 take</td><td class="num">1,566.1 s</td><td class="num">58.4–78.2 s</td><td class="num">23,936 MiB</td><td class="num">21,893.1 s</td></tr>
+<tr><td><b>04 Keyframes</b></td><td>Qwen-Image 2512</td><td>Apache-2.0 (zero-condition)</td><td>19 jobs</td><td class="num">157.8 s</td><td class="num">6.0–20.2 s</td><td class="num">23,678 MiB</td><td class="num">21,993.8 s</td></tr>
+<tr><td><b>05 Narration TTS</b></td><td>Qwen3-TTS 0.6B CustomVoice</td><td>Apache-2.0 (zero-condition)</td><td>15 take</td><td class="num">245.9 s</td><td class="num">CPU</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td><b>05 Music BGM</b></td><td>ACE-Step 1.5 turbo</td><td>Apache-2.0 (zero-condition)</td><td>2 take</td><td class="num">20.3 s</td><td class="num">take 1 selected</td><td class="num">14,600 MiB</td><td class="num">—</td></tr>
+<tr><td><b>05 ASR check</b></td><td>faster-whisper small (CPU int8)</td><td>MIT (zero-condition)</td><td>15 take</td><td class="num">27.3 s</td><td class="num">CPU int8</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td><b>06 Video takes</b></td><td>LTX-2.5 i2v 1280x704 5s</td><td>Conditional free commercial (logged)</td><td>25 take</td><td class="num">1,566.1 s</td><td class="num">58.4–78.2 s</td><td class="num">23,936 MiB</td><td class="num">21,893.1 s</td></tr>
 </tbody></table></div>
 <p class="studio-widget-note">19 keyframe jobs = 5 boards + 10 first frames + 4 q2 candidates; 25 video takes = 24 in round one + 1 S03 reroll with no people. TTS and ASR run on CPU and use no VRAM.</p>
 
@@ -243,7 +243,7 @@
 <div class="studio-bench-grid"><div class="studio-stat"><span>Pass 1 · measure</span><b lang="zh-CN">input_i -18.12 LUFS · input_tp 0.01 dBTP · input_lra 8.80 · output_i -14.39 LUFS · dynamic</b></div><div class="studio-stat"><span>Pass 2 · correct</span><b lang="zh-CN">input_i -18.12 LUFS · input_tp 0.01 dBTP · input_lra 8.80 · output_i -14.11 LUFS · dynamic</b></div><div class="studio-stat"><span>Final measured loudness</span><b lang="zh-CN">-14.23 LUFS · TP -1.29 dBTP · LRA 6.4</b></div></div>
 
 <h3>Still to run (not measured — no numbers)</h3>
-<div class="studio-pill-list"><span>◌ Human viewing test and blind review (currently scripted QC plus AI frame review only)</span><span>◌ Real-machine runs on macOS, AMD or 12–16 GB GPUs (this round used only the 24 GB RTX 5090 Laptop)</span><span>◌ Same-shot comparison with the Wan 2.2 5B zero-limit fallback (workflow included, not run this round)</span></div>
+<div class="studio-pill-list"><span>◌ Human viewing test and blind review (currently scripted QC plus AI frame review only)</span><span>◌ Real-machine runs on macOS, AMD or 12–16 GB GPUs (this round used only the 24 GB RTX 5090 Laptop)</span><span>◌ Same-shot comparison with the Wan 2.2 5B zero-condition fallback (workflow included, not run this round)</span></div>
 
 <h3>Raw data files</h3>
 <ul class="studio-file-list">
@@ -318,6 +318,6 @@
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
 <script src="../../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

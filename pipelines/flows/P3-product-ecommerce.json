@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P3",
+  "slug": "product-ecommerce",
+  "titleZh": "产品展示 / 电商广告：本地 AI 视频管线（P3）",
+  "titleEn": "Product & E-commerce Ad: Local AI Video Pipeline (P3)",
+  "sourceZh": "pipelines/zh/product-ecommerce.md",
+  "sourceEn": "pipelines/en/product-ecommerce.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；产品资料/成分/功效证据表；许可表",
+      "primary": "手工 brief + 产品真实性清单",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先收实拍图/包装参数/检测报告；明确不能夸大的功效、不能生成的包装字"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工卖点排序；Qwen3；Qwen2.5",
+      "primary": "人工：钩子→hero→2–3 卖点→证据→CTA",
+      "fallback": "Qwen3 8B 生成 15 秒/30 秒双版",
+      "rationale": "卖点按“用户可感知”排序；每个卖点绑定证据；先写 15 秒骨架再扩 30 秒"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "广告脚本模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工 15/30 秒口播/字幕稿 + TTS 试读",
+      "fallback": "Qwen3 14B 润色；Qwen3-TTS 0.6B 试读",
+      "rationale": "每句短、含利益点；不允许绝对化/医疗化/虚假对比；口播按时长试读"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "产品 shotlist 模板；Qwen3；Qwen2.5",
+      "primary": "手工 6–12 镜：hero/细节/使用/场景/对比/CTA；多比例安全区",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "每镜标产品角度/手部动作/是否实拍；产品标签与价格留给后期；9:16 安全区留白"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "实拍产品图；Qwen-Image 2512；Qwen-Image-Edit 2511；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（亚洲主体默认可用地区）；MOSS-Image；Z-Image Turbo",
+      "primary": "真实产品图 + Qwen-Image-Edit 2511 做一致性场景/局部修订；Qwen-Image 2512 做背景",
+      "fallback": "FLUX 3 Klein（<$5M，4K/10 参考）；H3-Image（亚洲主体默认可用地区/高配）；Z-Image Turbo 草图",
+      "rationale": "产品本体优先实拍/低重绘；生成只补背景与光线；瓶型/标签/容量/颜色零变形；包装文字后期叠"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3（英文）；ACE-Step 1.5；MiniMax Music 3（<$20M）；Stable Audio 3（<$1M）；MOSS-SoundEffect/自制；faster-whisper",
+      "primary": "Qwen3-TTS 0.6B 口播；ACE-Step 1.5 配乐；MOSS/自制音效（开盖/蒸汽/水声）",
+      "fallback": "0.6B/CosyVoice 3；MOSS-SoundEffect；Stable Audio 3 SFX",
+      "rationale": "食品/美妆靠真实拟音与节奏；BGM 不压口播；不用未授权声音克隆"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "LTX-2.5；Wan 2.2 5B；Kandinsky 6.0；H3（口播变体）；Wan 2.2 S2V（口播）",
+      "primary": "LTX-2.5 做 hero/微距/光影微动（A，<$10M）",
+      "fallback": "Wan 2.2 5B I2V（零条件/B）；Kandinsky 6.0（MIT 音画）",
+      "rationale": "产品需要“微动而非大动”：转台/推拉/倒液/蒸汽；每镜只做 1 个动作；手部与标签逐帧检查，失败换实拍/静态图+运镜"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender（可选）",
+      "primary": "FFmpeg 卡点 + 多版本自动导出",
+      "fallback": "Kdenlive 手工精剪",
+      "rationale": "3 秒钩子，15/30 秒双版；每个卖点≤3 秒；价格/活动落版≤2 秒但可读"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Inkscape 字卡；SeedVR2/SeedVR2 可选；OFL 字体",
+      "primary": "FFmpeg 输出 9:16/1:1/4:5/16:9；字幕/价格/标签矢量叠加；−14 LUFS 或平台值",
+      "fallback": "SeedVR2 放大产品细节",
+      "rationale": "产品字/价格/活动规则逐项人工核；0 错字；0 标签变形；字幕避让平台 UI"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；许可台账；decision-log；平台规格矩阵",
+      "primary": "六件套 + 产品素材授权/实拍源文件 + 多比例版本 + 合规审稿",
+      "fallback": "无字幕/多语言版",
+      "rationale": "保留产品实拍原图/生成源/成片映射；广告法用词审签留痕；记录生成模型与人工修图范围"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual brief; Qwen3 gap check; product fact, ingredient and claim evidence sheet; licence ledger",
+      "primary": "Manual brief + product truth sheet",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Collect real product plates, packaging data and test reports first. Mark claims that cannot be made and text that must never be regenerated."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human benefit ranking; Qwen3; Qwen2.5",
+      "primary": "Human structure: hook, hero, two or three benefits, proof, CTA",
+      "fallback": "Qwen3 8B drafts 15 s and 30 s variants",
+      "rationale": "Rank benefits by what the buyer can perceive, bind each to evidence, and lock the 15-second skeleton before expanding."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Ad script template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human 15/30-second voice or caption script + TTS test read",
+      "fallback": "Qwen3 14B polish; Qwen3-TTS 0.6B test",
+      "rationale": "Keep sentences short and concrete. Avoid absolute, medical or false comparison claims, and time the read before production."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Product shot-list template; Qwen3; Qwen2.5",
+      "primary": "Manual 6-12 shots: hero, detail, use, lifestyle, comparison, CTA; multi-ratio safe zones",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Mark product angle, hand action and live-versus-generated source per row. Reserve clean space for labels and prices, especially in 9:16."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Real product plates; Qwen-Image 2512; Qwen-Image-Edit 2511; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default Shanghai-operator regions); MOSS-Image; Z-Image Turbo",
+      "primary": "Real plate + Qwen-Image-Edit 2511 for consistent scene and local retouch; Qwen-Image 2512 for backgrounds",
+      "fallback": "FLUX 3 Klein under US$5M; H3-Image only in default Shanghai-operator regions; Z-Image Turbo drafts",
+      "rationale": "Keep the physical product as source pixels. Generation adds background and light only, with zero change to shape, label, volume or colour; packaging type is overlaid later."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5; MiniMax Music 3 (under US$20M); Stable Audio 3 (under US$1M); MOSS-SoundEffect; procedural foley",
+      "primary": "Qwen3-TTS 0.6B voiceover; ACE-Step 1.5 score; MOSS or procedural foley for opening, steam and pouring",
+      "fallback": "0.6B or CosyVoice 3; MOSS-SoundEffect; Stable Audio 3 SFX",
+      "rationale": "Food and beauty spots live on tactile, believable sound. Keep music below the voice and never clone a voice without authorisation."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "LTX-2.5; Wan 2.2 5B; Kandinsky 6.0; MiniMax H3 talking variant; Wan 2.2 S2V for presenter",
+      "primary": "LTX-2.5 for hero, macro and light micro-motion on tier A, under US$10M",
+      "fallback": "Wan 2.2 5B I2V zero-condition/tier B; Kandinsky 6.0 MIT with audio",
+      "rationale": "Products need micro-motion, not dramatic action: turntable, push-in, pour or steam. Inspect hands and labels every frame; fall back to a real plate when generation fails."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender optional",
+      "primary": "FFmpeg beat-cutting and multi-version export",
+      "fallback": "Kdenlive hand polish",
+      "rationale": "Open on a three-second hook and ship 15/30-second versions. Keep each benefit under three seconds and hold price or promo cards long enough to read."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Inkscape cards; SeedVR2/SeedVR2 optional; OFL fonts",
+      "primary": "FFmpeg 9:16, 1:1, 4:5 and 16:9 outputs; vector subtitles, prices and labels; -14 LUFS or platform target",
+      "fallback": "SeedVR2 for product detail upscale",
+      "rationale": "Check every product character and promotion rule by hand: zero typos, zero label warping, subtitles clear of platform UI. Keep colour and loudness consistent across ratios."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; licence ledger; decision-log; platform spec matrix",
+      "primary": "Six deliverables + product permission and live source files + multi-ratio versions + compliance sign-off",
+      "fallback": "Clean or multilingual subtitle editions",
+      "rationale": "Keep the real-to-generated source map and ad-compliance sign-off. Record which generation model and which human retouching changed each frame."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

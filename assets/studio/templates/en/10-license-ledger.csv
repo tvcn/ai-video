@@ -1,10 +1,10 @@
 id,type,name,source_url,license_name,commercial_ok,attribution_required,evidence_file,risk,reviewer,reviewed_on
 L01,software,ComfyUI,https://github.com/comfyanonymous/ComfyUI,GPL-3.0,yes (comply with GPL),no,licenses/comfyui-LICENSE.txt,medium,to fill,to fill
 L02,software,FFmpeg,https://ffmpeg.org/,LGPL/GPL (per build),yes (comply with licence),no,licenses/ffmpeg-LICENSE.txt,medium,to fill,to fill
-L03,weights,LTX-2.5,https://huggingface.co/Lightricks,capped free commercial (annual revenue about < US$10M; no direct competition),yes within cap,check official terms,licenses/ltx-2.5-LICENSE.md,medium,to fill,to fill
+L03,weights,LTX-2.5,https://ltx.io/model/license,conditional free commercial (combined annual revenue < US$10M; no direct competition; AI disclosure),yes within conditions,check official terms,licenses/ltx-2.5-LICENSE.md,medium,to fill,to fill
 L04,weights,Qwen-Image 2512,https://huggingface.co/Qwen,Qwen-Image License (Apache-2.0),yes,no,licenses/qwen-image-LICENSE.txt,low,to fill,to fill
 L05,weights,Qwen3-TTS 0.6B CustomVoice,https://github.com/QwenLM/Qwen3-TTS,Apache-2.0,yes,no,licenses/qwen3-tts-LICENSE.txt,low,to fill,to fill
-L06,weights,ACE-Step 1.5 turbo,https://github.com/ace-step/ACE-Step,Apache-2.0,yes,no,licenses/ace-step-LICENSE.txt,low,to fill,to fill
+L06,weights,ACE-Step 1.5 turbo,https://github.com/ace-step/ACE-Step,MIT,yes,no,licenses/ace-step-LICENSE.txt,low,to fill,to fill
 L07,weights,faster-whisper small,https://github.com/SYSTRAN/faster-whisper,MIT,yes,no,licenses/faster-whisper-LICENSE.txt,low,to fill,to fill
 L08,asset,ambience and 10 effects,local numpy/scipy synthesis,original,yes,no,evidence/audio-synthesis-log.txt,low,to fill,to fill
 L09,asset,original text and storyboard,written by hand for this project,original,yes,no,evidence/story-draft.md,low,to fill,to fill

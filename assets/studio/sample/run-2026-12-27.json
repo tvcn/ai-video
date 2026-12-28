@@ -10,8 +10,8 @@
     "en": "Reference-machine main sample · AI-generated visuals, narration, music and synthesised effects · not live footage, not human voice acting, not a human blind review, not a commercial delivery."
   },
   "note": {
-    "zh": "全部数字来自本机 2026-12-27 的原始日志（10_logs/ 与 sample/logs/）。本轮 01–03 由制作流程直接定稿，未调用 Ollama，已如实标注；LTX-2.5 原生 1280×704，经后期放大 1920×1080；未使用 SeedVR2。MiniMax H3 只做本地技术对照、未入成片、未公开输出。",
-    "en": "All numbers come from raw logs on the reference machine on 2026-12-27 (10_logs/ and sample/logs/). Stations 01–03 were finalised directly in the production pass without calling Ollama, stated plainly. LTX-2.5 ran at 1280×704 native and was upscaled to 1920×1080 in finishing; SeedVR2 was not used. MiniMax H3 was a local technical comparison only, not in the film and not published."
+    "zh": "全部数字来自本机 2026-12-27 的原始日志（10_logs/ 与 sample/logs/）。本轮 01–03 由制作流程直接定稿，未调用 Ollama，已如实标注；LTX-2.5 原生 1280×704，经后期放大 1920×1080；未使用 SeedVR2。MiniMax H3 本片未使用（附条件免费条款排除美欧英韩发布、限年营收 <US$20M 并须署名，本片面向全球、无对白）。",
+    "en": "All numbers come from raw logs on the reference machine on 2026-12-27 (10_logs/ and sample/logs/). Stations 01–03 were finalised directly in the production pass without calling Ollama, stated plainly. LTX-2.5 ran at 1280×704 native and was upscaled to 1920×1080 in finishing; SeedVR2 was not used. MiniMax H3 is not used in this film (its conditional free terms exclude releases in the US/EU/UK/Korea, cap revenue at US$20M and require “Powered by MiniMax H3” credit; this film is a global release with no dialogue)."
   },
   "stats": [
     {
@@ -121,8 +121,8 @@
         "en": "Upgrade the earlier portrait mood piece into a 50 s landscape three-act short with goal, obstacle, choice and handover, keeping free commercial use as a hard gate."
       },
       "input": {
-        "zh": "旧样片诊断、用户两条约束（横屏 16:9、故事性更强、整体质量更高）与模型选择顺序：可免费商用（含限额）→ 质量最高 → 限制更少。",
-        "en": "Diagnosis of the old sample, two user constraints (16:9 landscape, stronger story, higher overall quality) and the model order: free commercial use (capped licences allowed) → best quality → fewest limits."
+        "zh": "旧样片诊断、用户两条约束（横屏 16:9、故事性更强、整体质量更高）与模型选择顺序：可免费商用（附条件须逐项登记核对）→ 范围内画质/效果优先 → 同档看适配度、社区口碑与限制更少。",
+        "en": "Diagnosis of the old sample, two user constraints (16:9 landscape, stronger story, higher overall quality) and the model order: free commercial use (conditions allowed but logged clause by clause) → quality and output within that pool → fit, community reputation and fewer conditions at equal quality."
       },
       "status": "done",
       "statusLabel": {
@@ -178,8 +178,8 @@
             "en": "Licence gate"
           },
           {
-            "zh": "LTX-2.5（年营收限额内免费商用）优先；Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 均为 Apache-2.0；H3 未入成片",
-            "en": "LTX-2.5 (free commercial under revenue cap) first; Qwen-Image 2512 / Qwen3-TTS / ACE-Step 1.5 are Apache-2.0; H3 not in film"
+            "zh": "LTX-2.5（附条件免费商用：年营收 <US$10M、不直接竞争、AI 披露）优先；Qwen-Image 2512 / Qwen3-TTS 为 Apache-2.0，ACE-Step 1.5 为 MIT；H3 未入成片（面向美欧英韩发布不启用其免费条款）",
+            "en": "LTX-2.5 (conditional free commercial: under US$10M revenue, no direct competition, AI disclosure) first; Qwen-Image 2512 and Qwen3-TTS are Apache-2.0, ACE-Step 1.5 is MIT; H3 not in film (its free terms are not used for US/EU/UK/Korea releases)"
           }
         ]
       ],
@@ -591,8 +591,8 @@
         "en": "TTS 15 takes 245.9 s (CPU) · BGM 2 takes 20.3 s (GPU) · ASR 27.3 s (CPU)"
       },
       "result": {
-        "zh": "旁白：Qwen3-TTS 0.6B CustomVoice（Apache-2.0，speaker Uncle_Fu，CPU）出 15 条 take，3 取 1；选片 VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3，裁首尾静音、转 48 kHz/24-bit、RMS 统一约 −19 dBFS：VO-1 take 3 3.51s；VO-2 take 3 3.42s；VO-3 take 3 3.89s；VO-4 take 2 3.17s；VO-5 take 3 3.3s。BGM：ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒 instrumental，选 take 1（-28.3–-24 LUFS 原始，转 48 kHz/24-bit，成片里按实测电平调增益）。环境声与音效：Python numpy/scipy 程序化自制 50 秒动态天气床 + 10 个动作音效（共 11 个文件，无第三方采样）。ASR：faster-whisper small（CPU int8）回听 15 条 take 与成片（27.3 秒）。",
-        "en": "Narration: Qwen3-TTS 0.6B CustomVoice (Apache-2.0, speaker Uncle_Fu, CPU) made 15 takes, 3 per line; kept takes VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3, trimmed, converted to 48 kHz / 24-bit and normalised to RMS about −19 dBFS: VO-1 take 3 3.51s; VO-2 take 3 3.42s; VO-3 take 3 3.89s; VO-4 take 2 3.17s; VO-5 take 3 3.3s. Music: ACE-Step 1.5 turbo (Apache-2.0) made two 50 s instrumental beds; take 1 kept (-28.3–-24 LUFS raw, converted to 48 kHz / 24-bit, gain tuned after measurement). Ambience and effects: Python numpy/scipy synthesised a 50 s adaptive weather bed + 10 action effects (11 files, no third-party samples). ASR: faster-whisper small (CPU int8) listened back to 15 takes and the final mix (27.3 s)."
+        "zh": "旁白：Qwen3-TTS 0.6B CustomVoice（Apache-2.0，speaker Uncle_Fu，CPU）出 15 条 take，3 取 1；选片 VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3，裁首尾静音、转 48 kHz/24-bit、RMS 统一约 −19 dBFS：VO-1 take 3 3.51s；VO-2 take 3 3.42s；VO-3 take 3 3.89s；VO-4 take 2 3.17s；VO-5 take 3 3.3s。BGM：ACE-Step 1.5 turbo（MIT）出 2 条 50 秒 instrumental，选 take 1（-28.3–-24 LUFS 原始，转 48 kHz/24-bit，成片里按实测电平调增益）。环境声与音效：Python numpy/scipy 程序化自制 50 秒动态天气床 + 10 个动作音效（共 11 个文件，无第三方采样）。ASR：faster-whisper small（CPU int8）回听 15 条 take 与成片（27.3 秒）。",
+        "en": "Narration: Qwen3-TTS 0.6B CustomVoice (Apache-2.0, speaker Uncle_Fu, CPU) made 15 takes, 3 per line; kept takes VO-1: take 3 / VO-2: take 3 / VO-3: take 3 / VO-4: take 2 / VO-5: take 3, trimmed, converted to 48 kHz / 24-bit and normalised to RMS about −19 dBFS: VO-1 take 3 3.51s; VO-2 take 3 3.42s; VO-3 take 3 3.89s; VO-4 take 2 3.17s; VO-5 take 3 3.3s. Music: ACE-Step 1.5 turbo (MIT) made two 50 s instrumental beds; take 1 kept (-28.3–-24 LUFS raw, converted to 48 kHz / 24-bit, gain tuned after measurement). Ambience and effects: Python numpy/scipy synthesised a 50 s adaptive weather bed + 10 action effects (11 files, no third-party samples). ASR: faster-whisper small (CPU int8) listened back to 15 takes and the final mix (27.3 s)."
       },
       "pitfall": {
         "zh": "TTS 的 vo_3 take1 漏了“可”字，靠 ASR 回听 + 逐条比对文本才排除；BGM 初版电平未知，不能直接按固定 −11 dB 混，需先测 LUFS 再回写 timeline 的 beds 增益并重跑 mix-audio。SFX 全是自制合成，不写成录音棚素材。",
@@ -705,8 +705,8 @@
         "en": "GPU execution 1566.1 s (~26.1 min); queue wait 21893.1 s"
       },
       "result": {
-        "zh": "官方 LTX-2.5 横屏工作流 1280×704 / 121 帧 / 24 fps：25/25 条 take 成功（S01 × 3、S02 × 2、S03 × 2、S04 × 2、S05 × 2、S06 × 3、S07 × 3、S08 × 2、S09 × 2、S10 × 3），单条执行 58.4–78.2 秒，合计 1566.1 秒，峰值显存 23,936 MiB。逐镜选片：S01 take3、S02 take2、S03 take3、S04 take1、S05 take1、S06 take1、S07 take2、S08 take2、S09 take2、S10 take1；其余 take 因脸部/手部漂移、构图偏移或灯焰过曝被淘汰，全部保留在 06_takes/raw 与本页联系表中。MiniMax H3 只做本地技术对照，未进入成片、未公开输出；Wan 2.2 为无限制兜底。",
-        "en": "Official LTX-2.5 landscape workflow at 1280×704 / 121 frames / 24 fps: 25/25 takes succeeded (S01 × 3, S02 × 2, S03 × 2, S04 × 2, S05 × 2, S06 × 3, S07 × 3, S08 × 2, S09 × 2, S10 × 3), per-take execution 58.4–78.2 s, 1566.1 s total, peak VRAM 23,936 MiB. Picks: S01 take 3, S02 take 2, S03 take 3, S04 take 1, S05 take 1, S06 take 1, S07 take 2, S08 take 2, S09 take 2, S10 take 1; rejected takes (face or hand drift, framing shifts, over-bright flame) are kept in 06_takes/raw and the contact sheet. MiniMax H3 was a local technical comparison only, not in the film and not published; Wan 2.2 remains the unrestricted fallback."
+        "zh": "官方 LTX-2.5 横屏工作流 1280×704 / 121 帧 / 24 fps：25/25 条 take 成功（S01 × 3、S02 × 2、S03 × 2、S04 × 2、S05 × 2、S06 × 3、S07 × 3、S08 × 2、S09 × 2、S10 × 3），单条执行 58.4–78.2 秒，合计 1566.1 秒，峰值显存 23,936 MiB。逐镜选片：S01 take3、S02 take2、S03 take3、S04 take1、S05 take1、S06 take1、S07 take2、S08 take2、S09 take2、S10 take1；其余 take 因脸部/手部漂移、构图偏移或灯焰过曝被淘汰，全部保留在 06_takes/raw 与本页联系表中。MiniMax H3 本片未使用（附条件免费条款排除美欧英韩发布、限年营收 <US$20M 并须署名）；Wan 2.2 为零条件兜底。",
+        "en": "Official LTX-2.5 landscape workflow at 1280×704 / 121 frames / 24 fps: 25/25 takes succeeded (S01 × 3, S02 × 2, S03 × 2, S04 × 2, S05 × 2, S06 × 3, S07 × 3, S08 × 2, S09 × 2, S10 × 3), per-take execution 58.4–78.2 s, 1566.1 s total, peak VRAM 23,936 MiB. Picks: S01 take 3, S02 take 2, S03 take 3, S04 take 1, S05 take 1, S06 take 1, S07 take 2, S08 take 2, S09 take 2, S10 take 1; rejected takes (face or hand drift, framing shifts, over-bright flame) are kept in 06_takes/raw and the contact sheet. MiniMax H3 is not used in this film (conditional free terms exclude releases in the US/EU/UK/Korea, cap revenue at US$20M and require “Powered by MiniMax H3” credit); Wan 2.2 remains the zero-condition fallback."
       },
       "pitfall": {
         "zh": "共享 GPU 队列被其他项目长任务穿插，单条实际开跑前可能等数分钟；batch-run.mjs 一次性占位并轮询，elapsed_s 取 execution_start→execution_success 的真实执行耗时，queue_s 单列，不混写成“生成很快”。5 秒 hard cut 仍是节奏限制，不把 LTX 生成的 121 帧当 1080p 原生画质。",

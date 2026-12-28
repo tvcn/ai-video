@@ -18,9 +18,9 @@
   },
   "models": {
     "image": "Qwen-Image 2512 (ComfyUI, Apache-2.0)",
-    "video": "LTX-2.5 i2v 1280x704 5s (capped free commercial licence; H3 comparison only, not in film)",
+    "video": "LTX-2.5 i2v 1280x704 5s (conditional free commercial licence: under US$10M revenue, no direct competition, AI disclosure, logged; H3 not used in film)",
     "tts": "Qwen3-TTS-12Hz-0.6B-CustomVoice (CPU float32, Apache-2.0)",
-    "bgm": "ACE-Step 1.5 turbo (Apache-2.0)",
+    "bgm": "ACE-Step 1.5 turbo (MIT)",
     "asr": "faster-whisper small (CPU int8, MIT)",
     "font": "LXGW WenKai Medium v1.530 (SIL OFL 1.1)"
   },

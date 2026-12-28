@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P5",
+  "slug": "vertical-drama",
+  "titleZh": "竖屏微短剧 / 连载：本地 AI 视频管线（P5）",
+  "titleEn": "Vertical Micro-Drama Series: Local AI Video Pipeline (P5)",
+  "sourceZh": "pipelines/zh/vertical-drama.md",
+  "sourceEn": "pipelines/en/vertical-drama.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；平台规格/集数/角色授权表；许可表",
+      "primary": "手工：平台/集数/每集 90 秒/主场景预算/受众地区",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先确认目标市场：美欧英韩发布则不能用 H3/ H3-Image 免费条款；先定角色/场景数量上限"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工主线+人设；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工主线 + 每集 logline + 集尾钩子表",
+      "fallback": "Qwen3 14B 出 3 组反转备选",
+      "rationale": "先有整季主线再拆集；每集 15–20 秒一个信息点；钩子不能靠旁白硬解释"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "90 秒五段剧本模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工分集剧本 + TTS 试读对白时长",
+      "fallback": "Qwen3 14B 润色；VoxCPM2/CosyVoice 3 试音",
+      "rationale": "对白短、冲突明；每集 240–320 字左右；台词口型可演；不堆设定"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "16 镜竖屏 Shot List；Qwen3；Qwen2.5",
+      "primary": "手工 16 镜/集：前 3 秒特写钩子 + 每 15–20 秒信息点",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "9:16 强特写、少大远景；同一场景/服装编号；每镜标角色/情绪/动作/台词/音效"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；MiniMax-H3-Image（亚洲主体默认可用地区/高配）；FLUX 3 Klein（<$5M）；Z-Image Turbo；MOSS-Image",
+      "primary": "角色圣经 6–10 张参考 + Qwen-Image-Edit 2511 锁脸/服装；A 档 Qwen-Image 2512",
+      "fallback": "H3-Image（16 参考，默认可用地区（亚洲主体））；FLUX 3 Klein（<$5M，10 参考）；Z-Image Turbo 草图",
+      "rationale": "角色一致性是短剧生命线；先做角色多角度/表情/服装表；H3-Image/FLUX 3 仅在条件与硬件允许时升级"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B Base/CustomVoice；VoxCPM2；CosyVoice 3；IndexTTS2（需授权）；ACE-Step 1.5；MiniMax Music 3（<$20M）；MOSS-SoundEffect；faster-whisper/Qwen3-ASR",
+      "primary": "授权角色声音克隆 Qwen3-TTS 0.6B Base + CustomVoice 配角；ACE-Step 1.5 配乐；MOSS 音效",
+      "fallback": "VoxCPM2/CosyVoice 3 方言；MiniMax Music 3（满足条件）；faster-whisper 字幕",
+      "rationale": "先对白后音效音乐；每个角色声音有区分度；对白时长与口型时长闭环；不未授权克隆明星"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "H3（原生对白/口型/多参考）；Kandinsky 6.0（MIT 口型）；Wan 2.2 S2V-14B；Wan 2.2 5B（无对白/B-roll）；LTX-2.5（氛围/定场）；LongCat-Video-Avatar 1.6（长对白）；MultiTalk/EchoMimicV3/MuseTalk/LatentSync",
+      "primary": "**亚洲主体默认可用且 <US$20M**：H3 主选对白镜；定向美欧英韩发行、营收超标或不愿署名时：Kandinsky 6.0 + LTX-2.5 定场 + Wan 2.2 5B B-roll",
+      "fallback": "Wan 2.2 S2V-14B（Apache，A 高配）；LongCat-Video-Avatar 1.6（MIT，长对白高配）；MultiTalk（多角色，15 秒内）",
+      "rationale": "H3 对白/多参考/多语言最省工，需 <US$20M、署名并占用较高显存；定向美欧英韩时改用 MIT Kandinsky 6.0 保口型；LTX 只做无对白定场/氛围，不硬做口型"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender（可选）",
+      "primary": "FFmpeg 按台词切点 + Kdenlive 精剪",
+      "fallback": "Kdenlive 手工节奏",
+      "rationale": "前 3 秒必须冲突；每集结尾 3–5 秒钩子；对白不压音效；竖屏人物眼睛在安全线上"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper/Qwen3-ASR；FFmpeg loudnorm；Inkscape 标题/集数卡；OFL 字体；SeedVR2 可选",
+      "primary": "FFmpeg 竖屏字幕 + 集数/标题 + 封面；−14 LUFS 或平台值",
+      "fallback": "Qwen3-ASR 难句；SeedVR2 清晰化",
+      "rationale": "字幕逐字校对；人物名字/称谓/集数连续；封面标题不标题党；每集可独立看懂"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；角色圣经/连续性台账；许可台账；decision-log",
+      "primary": "六件套 + 角色/服装/场景连续性表 + 分集归档 + 授权书",
+      "fallback": "多平台封面/标题版",
+      "rationale": "多集命名一致；H3 署名/地域记录；对接平台投流规格；续集可复用角色板"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; platform spec, episode count and character permission sheets; licence table",
+      "primary": "Manual brief: platform, episode count, 90-second slot, standing-set budget and target regions",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Confirm target market first: US/EU/UK/South Korea release rules out H3 free terms. Cap cast and locations so a season can be produced consistently."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human season arc and character bible; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human season arc + per-episode logline + cliffhanger table",
+      "fallback": "Qwen3 14B drafts three reversal options",
+      "rationale": "Lock the season before splitting episodes. Plant one piece of information every 15-20 seconds; cliffhangers must play visually, not be explained by narration."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "90-second five-beat script template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human per-episode script + TTS test read for dialogue timing",
+      "fallback": "Qwen3 14B polish; VoxCPM2 or CosyVoice 3 voice tests",
+      "rationale": "Keep lines short and conflict clear, roughly 240-320 Chinese characters per episode. Every sentence must be performable by a lip-sync shot; do not dump lore."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "16-shot vertical board template; Qwen3; Qwen2.5",
+      "primary": "Manual 16 shots per episode: three-second close-up hook + a beat every 15-20 seconds",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Use strong close-ups in 9:16, few extreme wides, and fixed location and wardrobe IDs. Each shot names character, emotion, action, line and effect."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; MiniMax-H3-Image (default Shanghai-operator regions, high tier); FLUX 3 Klein (under US$5M); Z-Image Turbo; MOSS-Image",
+      "primary": "Six to ten character-bible plates + Qwen-Image-Edit 2511 locks face and wardrobe; Qwen-Image 2512 on tier A",
+      "fallback": "H3-Image in default Shanghai-operator regions; FLUX 3 Klein under US$5M; Z-Image Turbo drafts",
+      "rationale": "Character consistency is the spine of serial drama. Build multi-angle, expression and wardrobe sheets first; upgrade to H3-Image or FLUX 3 only when conditions and hardware allow."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B CustomVoice; VoxCPM2; CosyVoice 3; IndexTTS2 (authorised); ACE-Step 1.5; MiniMax Music 3 (under US$20M); MOSS-SoundEffect; faster-whisper/Qwen3-ASR",
+      "primary": "Licensed character voices with Qwen3-TTS 0.6B CustomVoice + VoxCPM2 supporting roles; ACE-Step 1.5 score; MOSS effects",
+      "fallback": "VoxCPM2 or CosyVoice 3 dialects; MiniMax Music 3 if permitted; faster-whisper subtitles",
+      "rationale": "Lock dialogue before effects and music. Give each character a distinct voice and close the timing loop between lines and mouth shots. Never clone celebrities without permission."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "MiniMax H3 native dialogue and lip sync; Kandinsky 6.0 MIT lip sync; Wan 2.2 S2V-14B; Wan 2.2 5B; LTX-2.5; LongCat-Video-Avatar 1.6; MultiTalk; EchoMimicV3; MuseTalk; LatentSync",
+      "primary": "For the Shanghai-based operator by default under US$20M: H3 for dialogue shots. For US/EU/UK/KR-targeted releases, revenue above the cap or if credit is declined: Kandinsky 6.0 + LTX-2.5 or Wan 2.2 5B for establishing and action",
+      "fallback": "Wan 2.2 S2V-14B Apache; LongCat-Video-Avatar 1.6 MIT for long dialogue; MultiTalk for short multi-person scenes",
+      "rationale": "H3 saves the most work on dialogue, reference consistency and multilingual lines, but needs under US$20M, a visible credit and higher VRAM. For US/EU/UK/KR-targeted releases, Kandinsky 6.0 handles mouths while LTX and Wan cover non-dialogue coverage."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender optional",
+      "primary": "FFmpeg cuts on dialogue beats + Kdenlive fine trim",
+      "fallback": "Kdenlive hand pacing",
+      "rationale": "The first three seconds must contain conflict and the last three to five seconds must hook forward. Do not bury dialogue under effects; keep eyes on the vertical safe line."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper/Qwen3-ASR; FFmpeg loudnorm; Inkscape title and episode cards; OFL fonts; SeedVR2 optional",
+      "primary": "FFmpeg vertical subtitles + episode title card + cover; -14 LUFS or platform target",
+      "fallback": "Qwen3-ASR for hard lines; SeedVR2 soft-shot clarity",
+      "rationale": "Proofread subtitles word by word. Keep character names, titles and episode numbers continuous, avoid clickbait covers and make every episode understandable on its own."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; character bible and continuity ledger; licence ledger; decision-log",
+      "primary": "Six deliverables + continuity sheet + episode archive + releases",
+      "fallback": "Multi-platform covers and titles",
+      "rationale": "Use consistent episode naming and log H3 credit and regions. Keep character plates reusable for the next season and map each platform delivery spec."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 09 Delivery and archive: six deliverables, a SHA-256 manifest and the licence ledger","description":"The last Studio station: pack The Ferry Lamp into a deliverable package that can be checked, reproduced and cleared for commercial use. Use the 00–09 folder structure; the six core deliverables are final.mp4, final.srt, cover.png, poster, timeline.json and the QC report. Every file gets bytes and SHA-256 hashes in manifest.json and SHA256SUMS.txt; licence-ledger.csv registers every model, font, score and effect. Measured zip sizes, verification commands and an acceptance checklist.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/deliver/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/deliver/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -67,7 +67,7 @@
 <ul>
 <li><strong>Six core deliverables</strong>: <code>08_finish/final.mp4</code>, <code>08_finish/final.srt</code>, <code>08_finish/cover.png</code>, the poster frames (<code>final-poster.jpg</code> and <code>final-poster-web.jpg</code>), <code>timeline.json</code>, and the QC report (<code>qc.md</code> + <code>qc.json</code>).</li>
 <li><strong>Do not confuse two packs</strong>: the delivery zip is the full project package (about 71.65 MiB); the site sample kit <code>ferry-lamp-sample-kit.zip</code> is the light package without heavy intermediates (77 files, 30.16 MiB) for following the lessons.</li>
-<li><strong>Hashes and ledger are mandatory</strong>: bytes + SHA-256 for every file in <code>manifest.json</code> and <code>SHA256SUMS.txt</code>; every model, font, score, effect and asset in <code>license-ledger.csv</code>. Write “self-made” where true, and write limited licence terms explicitly.</li>
+<li><strong>Hashes and ledger are mandatory</strong>: bytes + SHA-256 for every file in <code>manifest.json</code> and <code>SHA256SUMS.txt</code>; every model, font, score, effect and asset in <code>license-ledger.csv</code>. Write “self-made” where true, and write conditional licence terms explicitly.</li>
 </ul>
 <p><strong>Not for</strong>: people who send only <code>final.mp4</code> with no timeline, logs or licence notes.</p>
 <h2 id="section-2">Inputs and pre-flight</h2>
@@ -110,7 +110,7 @@ Compress-Archive -Path 00_brief,01_story,02_script,03_storyboard,04_keyframes,05
   &quot;files&quot;: [
     { &quot;path&quot;: &quot;08_finish/final.mp4&quot;, &quot;bytes&quot;: 72282965, &quot;sha256&quot;: &quot;02a944b9ce5acd397324a5ca24cc33295edb92850df6a016e52f8d3c48f34c03&quot; }
   ],
-  &quot;license_summary&quot;: &quot;See license-ledger.csv; LTX-2.5 limited free commercial, others Apache-2.0 / MIT / OFL 1.1 / self-made&quot;
+  &quot;license_summary&quot;: &quot;See license-ledger.csv; LTX-2.5 conditional free commercial (&lt;US$10M, no direct competition, AI disclosure); Qwen-Image 2512 / Qwen3-TTS Apache-2.0; ACE-Step 1.5 / faster-whisper MIT; font OFL 1.1; ambience self-made&quot;
 }</code></pre>
 <figure class="studio-figure" data-studio-figure="station-deliver">
 <img src="../../../assets/studio/diagrams/station-deliver-en.svg" alt="Delivery structure: ten archive folders 00 to 09, delivery zip, six core deliverables final.mp4, final.srt, cover.png, poster, timeline.json and QC report, plus SHA-256 manifest and licence ledger" width="960" height="460" loading="lazy" decoding="async">
@@ -150,12 +150,12 @@ Compress-Archive -Path 00_brief,01_story,02_script,03_storyboard,04_keyframes,05
 <tr><td>Ten video shots</td><td>LTX-2.5 local I2V</td><td>Limited free commercial (roughly &lt; US$10M revenue; no direct competition)</td><td>Logged as limited</td></tr>
 <tr><td>Ten first frames + five boards</td><td>Qwen-Image 2512</td><td>Apache-2.0</td><td>Free commercial, no extra limits</td></tr>
 <tr><td>Five narration lines</td><td>Qwen3-TTS 0.6B CustomVoice (Uncle_Fu)</td><td>Apache-2.0</td><td>Free commercial</td></tr>
-<tr><td>Score</td><td>ACE-Step 1.5 turbo (take 1 of 2)</td><td>Apache-2.0</td><td>Free commercial</td></tr>
+<tr><td>Score</td><td>ACE-Step 1.5 turbo (take 1 of 2)</td><td>MIT</td><td>Free commercial</td></tr>
 <tr><td>Ambience + ten effects</td><td>numpy / scipy self-made</td><td>Project original</td><td>No third-party samples</td></tr>
 <tr><td>ASR check</td><td>faster-whisper small</td><td>MIT</td><td>QC only, not in the film</td></tr>
 <tr><td>Subtitle font</td><td>LXGW WenKai Medium v1.530</td><td>SIL OFL 1.1</td><td>Embeddable and redistributable</td></tr>
 <tr><td>Comparison model</td><td>MiniMax H3</td><td>Not in film, not published</td><td>Not distributed</td></tr>
-<tr><td>Fallback model</td><td>Wan 2.2 5B</td><td>Apache-2.0</td><td>Not used; preferred for zero-restriction projects</td></tr>
+<tr><td>Fallback model</td><td>Wan 2.2 5B</td><td>Apache-2.0</td><td>Not used; preferred for zero-condition projects</td></tr>
 </tbody>
 </table></div>
 <p><strong>Six evidence images</strong>: <code>04-boards.jpg</code>, <code>04-keyframes.jpg</code>, <code>05-audio-waveforms.jpg</code>, <code>06-takes-mid.jpg</code>, <code>07-edit-timeline.jpg</code>, <code>08-final-poster.jpg</code>.</p>
@@ -257,6 +257,6 @@ Compress-Archive -Path 00_brief,01_story,02_script,03_storyboard,04_keyframes,05
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
 <script src="../../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

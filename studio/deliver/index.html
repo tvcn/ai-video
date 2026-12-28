@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账","description":"实战片场第 9 站：把《渡口的灯》装进可验收、可复现、可商用的交付包。目录按 00–09 十层归档：剧本/分镜/关键帧/声音/25 条 raw take 与 10 条 good/粗剪与成片/日志/交付；核心 6 件交付物是 final.mp4、final.srt、cover.png、poster、timeline.json、qc 报告；每个文件写字节数与 SHA-256，许可台账逐项登记模型、字体、音乐、音效。附实测压缩包清单与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/deliver/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/deliver/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -67,7 +67,7 @@
 <ul>
 <li><strong>核心 6 件交付物</strong>：<code>08_finish/final.mp4</code>、<code>08_finish/final.srt</code>、<code>08_finish/cover.png</code>、海报帧（<code>final-poster.jpg</code> / <code>final-poster-web.jpg</code>）、<code>timeline.json</code>、<code>08_finish/qc.md</code> + <code>qc.json</code>。</li>
 <li><strong>两层包别混</strong>：交付 zip 是给甲方/合作者的完整包（约 71.65 MiB）；站点样板包 <code>ferry-lamp-sample-kit.zip</code> 是去掉大体积中间文件的轻量包（77 文件 / 30.16 MiB），用于跟着教材复现。</li>
-<li><strong>校验和与台账必带</strong>：每个文件登记字节数 + SHA-256，写在 <code>manifest.json</code> 与 <code>SHA256SUMS.txt</code>；模型、字体、音乐、音效、素材逐条进 <code>license-ledger.csv</code>，自制写“自制”，限额许可写明条款。</li>
+<li><strong>校验和与台账必带</strong>：每个文件登记字节数 + SHA-256，写在 <code>manifest.json</code> 与 <code>SHA256SUMS.txt</code>；模型、字体、音乐、音效、素材逐条进 <code>license-ledger.csv</code>，自制写“自制”，附条件许可写明条款。</li>
 </ul>
 <p><strong>不适合谁</strong>：只交一个 <code>final.mp4</code>、不给时间线、日志或许可说明的人。</p>
 <h2 id="section-2">输入与前置检查</h2>
@@ -116,7 +116,7 @@ Compress-Archive -Path 00_plan,01_story,02_script,03_storyboard,04_keyframes,05_
   &quot;files&quot;: [
     { &quot;path&quot;: &quot;08_finish/final.mp4&quot;, &quot;bytes&quot;: 72282965, &quot;sha256&quot;: &quot;02a944b9ce5acd397324a5ca24cc33295edb92850df6a016e52f8d3c48f34c03&quot; }
   ],
-  &quot;license_summary&quot;: &quot;见 license-ledger.csv；LTX-2.5 限额免费商用，其余 Apache-2.0 / MIT / OFL 1.1 / 自制&quot;
+  &quot;license_summary&quot;: &quot;见 license-ledger.csv；LTX-2.5 附条件免费商用（已登记），其余 Apache-2.0 / MIT / OFL 1.1 / 自制&quot;
 }</code></pre>
 <figure class="studio-figure" data-studio-figure="station-deliver">
 <img src="../../assets/studio/diagrams/station-deliver.svg" alt="工位 09 交付结构：00 到 09 十个归档层与交付压缩包，核心六件交付物 final.mp4、final.srt、cover.png、海报、timeline.json、qc 报告，附 SHA-256 清单与许可台账" width="960" height="460" loading="lazy" decoding="async">
@@ -155,15 +155,15 @@ Compress-Archive -Path 00_plan,01_story,02_script,03_storyboard,04_keyframes,05_
 <tr><th scope="col">资产</th><th scope="col">来源 / 模型</th><th scope="col">许可</th><th scope="col">商用口径</th></tr>
 </thead>
 <tbody>
-<tr><td>10 条镜头视频</td><td>LTX-2.5（本地 i2v）</td><td>限额免费商用（约年营收 &lt; US$10M；不得直接竞争）</td><td>已登记，台账如实注明</td></tr>
+<tr><td>10 条镜头视频</td><td>LTX-2.5（本地 i2v）</td><td>附条件免费商用（合并年营收 &lt; US$10M；不得直接竞争；按要求 AI 披露）</td><td>已登记，台账如实注明</td></tr>
 <tr><td>10 张首帧 + 5 张板</td><td>Qwen-Image 2512</td><td>Apache-2.0</td><td>可商用，无附加限制</td></tr>
 <tr><td>5 句旁白</td><td>Qwen3-TTS 0.6B CustomVoice（Uncle_Fu）</td><td>Apache-2.0</td><td>可商用</td></tr>
-<tr><td>配乐</td><td>ACE-Step 1.5 turbo（2 条选 1）</td><td>Apache-2.0</td><td>可商用</td></tr>
+<tr><td>配乐</td><td>ACE-Step 1.5 turbo（2 条选 1）</td><td>MIT</td><td>可商用</td></tr>
 <tr><td>环境声 + 10 音效</td><td>numpy / scipy 自制</td><td>自制（项目原创）</td><td>可商用，无第三方采样</td></tr>
 <tr><td>ASR 回核</td><td>faster-whisper small</td><td>MIT</td><td>仅回听，不入成片</td></tr>
 <tr><td>字幕字体</td><td>LXGW WenKai Medium v1.530</td><td>SIL OFL 1.1</td><td>可嵌入成片与再分发</td></tr>
-<tr><td>对照模型</td><td>MiniMax H3（仅本地对照）</td><td>未入片、未公开</td><td>不随包分发、不用于成片</td></tr>
-<tr><td>兜底模型</td><td>Wan 2.2 5B</td><td>Apache-2.0</td><td>本片未启用；零限制新项目首选</td></tr>
+<tr><td>对照模型</td><td>MiniMax H3（本片未使用）</td><td>未入片、未公开</td><td>不随包分发；若用于非美欧英韩且营收&lt;US$20M 项目，须署名 “Powered by MiniMax H3”</td></tr>
+<tr><td>兜底模型</td><td>Wan 2.2 5B</td><td>Apache-2.0</td><td>本片未启用；零条件新项目首选</td></tr>
 </tbody>
 </table></div>
 <p><strong>证据图 6 张</strong>：<code>04-boards.jpg</code>、<code>04-keyframes.jpg</code>、<code>05-audio-waveforms.jpg</code>、<code>06-takes-mid.jpg</code>、<code>07-edit-timeline.jpg</code>、<code>08-final-poster.jpg</code>，随包放 <code>09_delivery/evidence/</code>。</p>
@@ -174,7 +174,7 @@ Compress-Archive -Path 00_plan,01_story,02_script,03_storyboard,04_keyframes,05_
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>manifest.json</code> 与 <code>SHA256SUMS.txt</code> 覆盖全部交付文件，复算一致</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>zip 包生成后复算 SHA-256 并与交付说明一致</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>license-ledger.csv</code> 每个素材都有许可/自制说明与来源</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 限额条款已写明；非商用/研究许可模型未进成片；H3 未入片</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 附条件条款已写明；非商用/研究许可模型未进成片；H3 未入片</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>README 写明成片规格、10 镜选片、6 条复现命令、已知瑕疵</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>证据图 6 张齐全，均为真实产物抽帧/波形，不含伪造数据</span></label></li>
 </ul>
@@ -265,6 +265,6 @@ Compress-Archive -Path 00_plan,01_story,02_script,03_storyboard,04_keyframes,05_
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

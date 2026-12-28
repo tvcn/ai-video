@@ -11,13 +11,13 @@
 | 文件 | 用途 | 主模型 / 关键依赖 | 默认规格 | 许可提示 |
 | --- | --- | --- | --- | --- |
 | `qwen-image-2512-t2i-1280x720.json` | 关键帧与设定板（成片实跑模型） | Qwen-Image 2512 FP8 + Lightning 4steps LoRA + Qwen2.5-VL 7B + Qwen-Image VAE | 1280×720 横屏，4 步，cfg 1.0，euler/simple | Apache-2.0，无营收/地域限制 |
-| `ltx25-i2v-1280x704-5s.json` | 首帧生视频（成片主线） | LTX-2.5 22B distilled NVFP4 + Gemma4-12B + 视频/音频 VAE | 1280×704 横屏，121 帧 ≈ 5.04s，24fps，带生成音轨（成片静音） | LTX-2.x 社区许可：整个实体年营收 < US$10M 免费商用；不得做直接竞争产品；须登记限额 |
-| `wan22-ti2v-5b-i2v-720p-5s.json` | 首帧生视频（零限制兜底 / 12–16GB 档） | Wan 2.2 TI2V-5B FP16 + umt5 + wan2.2 VAE | 1280×704 横屏，121 帧 ≈ 5.04s，24fps，无音频 | Apache-2.0，无营收/地域/署名门槛（本轮未启用） |
+| `ltx25-i2v-1280x704-5s.json` | 首帧生视频（成片主线） | LTX-2.5 22B distilled NVFP4 + Gemma4-12B + 视频/音频 VAE | 1280×704 横屏，121 帧 ≈ 5.04s，24fps，带生成音轨（成片静音） | LTX 开放模型许可（附条件免费商用）：合并实体年营收 < US$10M；不得做直接竞争产品；按要求 AI 披露；须登记 |
+| `wan22-ti2v-5b-i2v-720p-5s.json` | 首帧生视频（零条件兜底 / 12–16GB 档） | Wan 2.2 TI2V-5B FP16 + umt5 + wan2.2 VAE | 1280×704 横屏，121 帧 ≈ 5.04s，24fps，无音频 | Apache-2.0，无营收/地域/署名门槛（本轮未启用） |
 | `upscale-to-1920x1080.json` | 关键帧或静帧放大到 1920×1080 | 无模型（Lanczos） | 1920×1080 | 本文件原创，CC BY-SA 4.0 |
 | `models.json` | V2 模型栈、文件目录与许可清单 | — | — | 不随包分发权重 |
 | `README.md` | 本说明 | — | — | CC BY-SA 4.0 |
 
-> 不在包内：旧竖屏工作流、Z-Image / FLUX.2 klein 草稿路线、MiniMax H3 对照工作流。MiniMax H3 仅做过本地技术对照，不入片、不公开；需要零限制商用请直接用 Wan 2.2 5B。
+> 不在包内：旧竖屏工作流、Z-Image / FLUX.2 klein 草稿路线、MiniMax H3 工作流。MiniMax H3 本片未使用（仅非美欧英韩发布、年营收 <US$20M 且署名 “Powered by MiniMax H3” 的项目的附条件候选）；需要零条件商用请直接用 Wan 2.2 5B。
 
 ## 模型放哪里
 
@@ -55,10 +55,10 @@ ComfyUI 默认把权重放在 `ComfyUI/models/` 下；`models.json` 的 `folder`
 - **红节点（missing node）**：只使用 ComfyUI 内置节点；若出现红节点，先把 ComfyUI 升级到较新版本，不需要额外 custom node。
 - **模型名报错**：逐个比对 `models.json` 的 `file` 字段与本机 `ComfyUI/models/<folder>/`，大小写、连字符、量化后缀必须一字不差。
 - **24GB 显存**：参考机为 RTX 5090 Laptop 24,463 MiB。实测峰值：Qwen-Image 2512 关键帧 23,678 MiB、LTX-2.5 视频 23,936 MiB、ACE-Step 14,600 MiB；大模型不要并跑。
-- **12–16GB**：改用 `wan22-ti2v-5b-i2v-720p-5s.json`（Apache-2.0，无限制），必要时把 `width/height/length` 降到 960×544 / 81 帧。
+- **12–16GB**：改用 `wan22-ti2v-5b-i2v-720p-5s.json`（Apache-2.0，零条件），必要时把 `width/height/length` 降到 960×544 / 81 帧。
 - **LTX-2.5 官方两段式（可选进阶）**：ComfyUI 蓝图 `Image to Video (LTX-2.5).json` 用 2× 潜空间放大 + 第二阶段精修；本包为单段 9 步 distilled 直出 1280×704，便于复现与统计。
 
 ## 许可与来源
 
 - 工作流 JSON 由 TVCN 实战片场按 ComfyUI 内置节点整理，采用 CC BY-SA 4.0（署名：TVCN 实战片场）。
-- 模型权重不随本包分发；许可归各模型发布方，核验日 2026-12-27。成片使用 LTX-2.5 限额免费商用许可，已在 `10-license-ledger.csv` 如实登记；要求零限制的新项目请改用 Wan 2.2 5B。
+- 模型权重不随本包分发；许可归各模型发布方，核验日 2026-12-28。成片使用 LTX-2.5 附条件免费商用许可（<US$10M、不直接竞争、AI 披露），已在 `10-license-ledger.csv` 如实登记；要求零条件的新项目请改用 Wan 2.2 5B。

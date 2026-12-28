@@ -5,112 +5,478 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
-<title>模型矩阵：按镜头选，不按排行榜选 · TVCN AI 做视频</title>
-<meta name="description" content="没有&quot;最强模型&quot;，只有&quot;在这个镜头、这个条件、这个预算下最适合&quot;。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。">
+<title>模型全景：42 个可商用候选、许可条件与本机就绪状态 · TVCN AI 做视频</title>
+<meta name="description" content="AI 做视频模型全景：许可登记唯一真源、双旗舰取舍、本机权重就绪与 15 条管线引用情况。">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
 <link rel="canonical" href="https://ai.tvcn.org/models/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
-<meta property="og:title" content="模型矩阵：按镜头选，不按排行榜选 · TVCN AI 做视频">
-<meta property="og:description" content="没有&quot;最强模型&quot;，只有&quot;在这个镜头、这个条件、这个预算下最适合&quot;。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。">
+<meta property="og:title" content="模型全景：42 个可商用候选、许可条件与本机就绪状态 · TVCN AI 做视频">
+<meta property="og:description" content="AI 做视频模型全景：许可登记唯一真源、双旗舰取舍、本机权重就绪与 15 条管线引用情况。">
 <meta property="og:url" content="https://ai.tvcn.org/models/">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"模型矩阵：按镜头选，不按排行榜选","description":"没有\"最强模型\"，只有\"在这个镜头、这个条件、这个预算下最适合\"。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/models/","datePublished":"2026-11-28","dateModified":"2026-12-18","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/models/"}</script>
-<link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/v5.css?v=cb1b5cbb">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"模型全景：42 个可商用候选、许可条件与本机就绪状态 · TVCN AI 做视频","description":"AI 做视频模型全景：许可登记唯一真源、双旗舰取舍、本机权重就绪与 15 条管线引用情况。","url":"https://ai.tvcn.org/models/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"TVCN","url":"https://tvcn.org/"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
 <link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
 </head>
-<body class="v5-page v5-standalone v5-site-ai ">
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-models-atlas">
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="static-header v5-header">
   <div class="v5-header-inner">
-    <a class="v5-brand" href="../" aria-label="TVCN AI 做视频 首页">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
       <span class="v5-brand-badge" aria-hidden="true">🤖</span>
       <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
     </a>
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
     <div class="v5-actions">
       <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
-      <a class="v5-pill-btn lang-btn" href="../en/models/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="v5-pill-btn lang-btn" href="https://ai.tvcn.org/en/models/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
     </div>
   </div>
 </header>
 <main id="main" tabindex="-1">
-<div class="v5-wrap v5-prose v5-ai-page">
-<div class="v5-lesson-bar" data-v5-lesson>
-  <a href="../">← AI 做视频</a>
-  <span class="v5-tag">入门友好</span>
-  <span class="v5-small v5-muted">模型 · 约 13 分钟</span>
-</div>
-<header class="article-hero">
-  <p class="eyebrow">工具与模型 / 知识库</p>
-  <h1>模型矩阵：按镜头选，不按排行榜选</h1>
-  <p class="article-deck">没有&quot;最强模型&quot;，只有&quot;在这个镜头、这个条件、这个预算下最适合&quot;。13 张视频卡 + 6 张图像卡，按镜头/条件/质量档筛。</p>
-  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>一张选型表：镜头类型→主选/备选/不要；条件→云/本地；质量档→可交/不可交。</b></div><div class="v5-ai-task-item"><span>时间</span><b>30–45 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥0</b></div><div class="v5-ai-task-item"><span>难度</span><b>零基础可，进阶更有用</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想要&quot;总排行榜/唯一答案&quot;的人；本站不给。</b></div></div>
-  <div class="article-meta"><span>模型</span><span>TVCN AI Desk</span><span>编辑 2026-12-18</span><span>价格/版本核对 2026-12-18 · 下次 2027-01-01</span></div>
-</header>
-<figure class="article-photo v5-ai-photo">
-  <img src="../assets/media/photos/photo-076.jpg" alt="摄影机与镜头设备：真实记录照片（非 AI 生成）。" width="1100" height="733" loading="lazy" decoding="async">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-models-atlas">
+  <div class="v5-lesson-bar"><a href="../../">← AI 做视频</a><span class="v5-tag">模型全景 · 许可唯一真源</span></div>
+  <header class="pl-hero"><p class="eyebrow">模型全景 · MODEL ATLAS</p>
+  <h1>全站 42 个可商用候选：先过许可门槛，再看画质与适配</h1>
+  <p class="article-deck">数据直接聚合自许可登记表与本地权重检查：宽松许可 33 项、附条件免费商用 9 项、禁用隔离 6 项、工具软件 6 项。附条件模型必须逐项满足营收、地域、署名与 AI 披露；本机未安装权重的不计入“已跑”。</p>
+  <div class="pl-stats"><div><b>42</b><span>可商用候选（含附条件）</span></div><div><b>6</b><span>禁用隔离</span></div><div><b>6</b><span>工具软件</span></div><div><b>15</b><span>条管线引用</span></div></div></header>
+  <figure class="article-photo v5-ai-photo">
+  <img src="../../assets/media/photos/photo-076.jpg" alt="摄影机与镜头设备：真实记录照片（非 AI 生成）。" width="1100" height="733" loading="lazy" decoding="async">
   <figcaption>摄影机与镜头设备：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Yashica_FX-3_Blue.jpg" target="_blank" rel="noopener">Luis Alfredo Romero</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://tvcn.org/photos/#photo-076">图片台账</a><br><span class="media-credit">《Yashica FX-3 Blue.jpg》，作者：Luis Alfredo Romero，来源：Wikimedia Commons，许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0）</span></figcaption>
 </figure>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先分清：视频模型 vs 图像模型</a></li><li><a href="#s2">按镜头选：主选/备选/不要</a></li><li><a href="#s3">按条件选：云/本地/混合</a></li><li><a href="#s4">质量档：不是评分，是用途边界</a></li><li><a href="#s5">测试协议：同题 3 条，记录失败类型</a></li><li><a href="#s6">先决条件</a></li><li><a href="#s7">19 张模型卡</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">验收清单</a></li><li><a href="#s10">卡住了怎么查</a></li><li><a href="#s11">时间与成本</a></li><li><a href="#s12">本页口径</a></li><li><a href="#s13">本页下载物</a></li><li><a href="#s14">下一步</a></li><li><a href="#s15">常见失败与误读</a></li><li><a href="#s16">具体算例</a></li></ol></nav>
-<article class="article-body v5-ai-body">
-<h2 id="s1">先分清：视频模型 vs 图像模型</h2>
-<p>SDXL、SD3.5、FLUX、Seedream、Nano Banana 是图像模型，负责角色卡、关键帧、产品图、风格帧；它们不直接生成视频。视频生成靠 H3、Seedance、Kling、Veo、Runway、LTX、Wan、Hunyuan、Vidu。</p>
-<p>&quot;用 SD 做视频&quot;是常见误解：你可以用 SD 做首帧，再让视频模型图生视频；但不要指望 SD 直接出 5 秒。</p>
-<h2 id="s2">按镜头选：主选/备选/不要</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>镜头</th><th>主选</th><th>备选</th><th>不要</th></tr></thead><tbody><tr><td>对话/情绪近景</td><td>Seedance 2.5 / H3</td><td>Kling 4.0</td><td>Runway（无音频）</td></tr><tr><td>动作/舞蹈</td><td>Kling 4.0</td><td>Seedance 2.5</td><td>Wan 5B（运动弱）</td></tr><tr><td>空镜/电影感</td><td>Veo 3.1 / Runway Gen-4.5</td><td>LTX-2.5</td><td>H3（偏商用包装）</td></tr><tr><td>产品/标签</td><td>H3 / Seedance</td><td>Kling</td><td>SDXL 直接生成视频</td></tr><tr><td>30s 单段</td><td>Seedance / Wan 3.0 / Kling</td><td>LTX（20s）</td><td>Veo（8s）</td></tr><tr><td>4K 终版</td><td>LTX-2.5 / Veo 3.1 / Kling 4.0 4K</td><td>云端放大</td><td>本地 5B</td></tr><tr><td>本地零成本</td><td>Wan 2.2 5B / Hunyuan 1.5</td><td>H3 768p / LTX 量化</td><td>云端高配烧钱</td></tr><tr><td>角色关键帧</td><td>SDXL / FLUX / Seedream / Nano Banana</td><td>即梦图片</td><td>视频模型抽角色</td></tr></tbody></table></div>
-<h2 id="s3">按条件选：云/本地/混合</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>条件</th><th>推荐</th><th>原因</th><th>不要</th></tr></thead><tbody><tr><td>没有 16GB 显卡</td><td>云：H3/Seedance/Kling</td><td>不用装环境</td><td>不要装 ComfyUI</td></tr><tr><td>16GB</td><td>Wan 2.2 5B + H3 云补</td><td>能跑，但 14B 慢</td><td>不要 4K 批量</td></tr><tr><td>24GB+</td><td>Wan 14B/Hunyuan/LTX 量化 + H3 768p</td><td>本地主力</td><td>不要 H3 2K 本地</td></tr><tr><td>要 30s</td><td>Seedance/Wan 3.0/Kling 4.0</td><td>单段长</td><td>Veo 8s</td></tr><tr><td>要原生音频</td><td>H3/Seedance/Kling/Veo/LTX/Wan 3.0</td><td>音画同出</td><td>Runway</td></tr><tr><td>要 4K</td><td>LTX-2.5/Veo 3.1/Kling 4.0 4K</td><td>终版</td><td>本地 5B</td></tr></tbody></table></div>
-<h2 id="s4">质量档：不是评分，是用途边界</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>模型</th><th>可交</th><th>不要交</th><th>验收</th></tr></thead><tbody><tr><td>H3</td><td>社媒/商业 2K/口播</td><td>4K/长对白</td><td>标签/口型/手</td></tr><tr><td>Seedance</td><td>社媒/商业/短剧</td><td>4K 未核实渠道</td><td>30s 后段/参考一致</td></tr><tr><td>Kling</td><td>社媒/商业/动作</td><td>长对白/多人</td><td>手/动作/脸</td></tr><tr><td>Veo</td><td>商业/广告/空镜</td><td>30s 叙事</td><td>真实感/音频</td></tr><tr><td>Runway</td><td>B-roll/草稿/转场</td><td>对白/终版有声</td><td>运动/无音频</td></tr><tr><td>LTX</td><td>4K/长镜头/实验</td><td>新手默认</td><td>22B/量化/压缩</td></tr><tr><td>Wan 5B</td><td>草稿/练手</td><td>商业终版</td><td>运动/结构</td></tr><tr><td>Wan 14B</td><td>社媒/本地商业</td><td>4K</td><td>速度/稳定性</td></tr></tbody></table></div>
-<h2 id="s5">测试协议：同题 3 条，记录失败类型</h2>
-<p>每个候选跑同一条 5 秒提示 3 次，记录：脸、手、闪烁、物理、文字、运动六类失败。不要只打分；分数不能解释为什么不能用。</p>
-<p>测试要写清：模型/版本、分辨率、时长、参考图、参数、耗时、花费、日期。没有这些，结论三个月后就失效。</p>
-<h2 id="s6">先决条件</h2>
-<ul><li>你的镜头清单/片型。</li><li>你的条件：无显卡/16GB/24GB+。</li><li>你的交付：720/1080/2K/4K；有无对白。</li><li>价格读取日期：2026-11-24。</li></ul>
-<h2 id="s7">19 张模型卡</h2>
-<ul><li><strong>MiniMax H3</strong>（云+本地768p） — 产品、口播、音画同出、多参考 长度: 5-15s；分辨率: 768p/2K,24fps；音频: 32kHz立体声；参考: 9图+3视频+3音频 <a href="../models/#model.h3">模型卡</a> ¥0.50/秒768p；¥0.80/秒2K</li><li><strong>Seedance 2.5</strong>（云） — 30s单段、多参考、短剧、可编辑 长度: 4-30s；分辨率: 480/720/1080；4K部分渠道；音频: 有；参考: 30图+10视频+10音频 <a href="../models/#model.seedance25">模型卡</a> 约$0.20-0.30/秒720p</li><li><strong>Kling 4.0</strong>（云） — 动作、人物、30s叙事、口型 长度: 3-30s；4K模式3-15s；分辨率: 720/1080；4K模式3-15s；音频: 有；参考: 10图+5视频+7主体 <a href="../models/#model.kling4">模型卡</a> ¥0.9-1.2/秒1080；4K ¥3/秒</li><li><strong>Veo 3.1</strong>（云） — 电影感、对话、广告 长度: 4/6/8s；分辨率: 720/1080/4K；音频: 有；参考: 3参考图；首尾帧 <a href="../models/#model.veo31">模型卡</a> $0.15-0.40/秒</li><li><strong>Runway Gen-4.5</strong>（云） — 运动、镜头、B-roll、转场 长度: 2-10s；分辨率: 720p,24/25fps；音频: 无；参考: 文生/图生 <a href="../models/#model.runway45">模型卡</a> $0.12/秒</li><li><strong>LTX-2.5</strong>（云+本地） — 4K、长镜头、多镜头、本地 长度: 20s 1080；10s 4K；分辨率: 720/1080/1440/4K,24-50fps；音频: 有；参考: 多关键帧、多输入、LoRA <a href="../models/#model.ltx25">模型卡</a> API $0.04-0.16/秒</li><li><strong>Wan 3.0</strong>（云） — 30s、长镜头、多模态 长度: 最多30s；分辨率: 1080p；音频: 有；参考: 多模态参考 <a href="../models/#model.wan30">模型卡</a> 以官方/渠道页为准</li><li><strong>Wan 2.2 5B</strong>（本地ComfyUI） — 零成本入门、批量试错 长度: 5s起；分辨率: 480/720；音频: 无；参考: 图生/文生 <a href="../models/#model.wan22-5b">模型卡</a> 免费</li><li><strong>Wan 2.2 14B</strong>（本地ComfyUI） — 本地高质量、私密 长度: 5s起；分辨率: 480/720；1080放大；音频: 无；参考: 图生/文生；控制强 <a href="../models/#model.wan22-14b">模型卡</a> 免费</li><li><strong>HunyuanVideo 1.5</strong>（本地ComfyUI） — 本地电影感、8.3B轻量 长度: 5-10s；分辨率: 480/720；1080超分；音频: 无；参考: 文生/图生 <a href="../models/#model.hunyuan15">模型卡</a> 免费</li><li><strong>Vidu Q3/Q2</strong>（云） — 短剧、广告、参考生视频 长度: 1-16s；分辨率: 540/720/1080；音频: Q3有；参考: 7图参考、主体 <a href="../models/#model.viduq3">模型卡</a> 以Vidu页面为准</li><li><strong>Luma Ray3.2</strong>（云） — 视频改风格、重打光 长度: 源视频重做；分辨率: 按渠道；音频: 非核心；参考: 64关键帧 <a href="../models/#model.luma-ray32">模型卡</a> 订阅/点数</li><li><strong>Sora 2</strong>（已退场） — 仅历史参考 长度: 不适合新项目；分辨率: —；音频: —；参考: — <a href="../models/#model.sora2">模型卡</a> 不采购</li><li><strong>SDXL 1.0</strong>（本地） — 角色卡、风格帧、快 长度: 图像；分辨率: 1024；音频: 无；参考: 图生图/LoRA <a href="../models/#model.sdxl">模型卡</a> 免费</li><li><strong>SD3.5</strong>（本地/云） — 文字/构图 长度: 图像；分辨率: 1024-2K；音频: 无；参考: 多图 <a href="../models/#model.sd35">模型卡</a> 免费/按平台</li><li><strong>FLUX.1 dev</strong>（本地/云） — 手、文字、产品 长度: 图像；分辨率: 1024-2K；音频: 无；参考: 图生图 <a href="../models/#model.flux1">模型卡</a> 按许可</li><li><strong>FLUX.2</strong>（本地/云） — 高一致性、设计 长度: 图像；分辨率: 2K+；音频: 无；参考: 多图 <a href="../models/#model.flux2">模型卡</a> 按许可</li><li><strong>Seedream 5.5</strong>（云） — 产品、海报、图层、RGBA 长度: 图像；分辨率: 1K/1.5K/2K；音频: 无；参考: 10图 <a href="../models/#model.seedream55">模型卡</a> 积分/会员</li><li><strong>Nano Banana Pro / Gemini 3 Image</strong>（云） — 人脸/文字/多图融合 长度: 图像；分辨率: 1K/2K/4K；音频: 无；参考: 14图 <a href="../models/#model.nano-banana-pro">模型卡</a> 按平台</li></ul>
-<h2 id="s8">操作步骤</h2>
-<ol><li>写镜头类型和交付规格。</li><li>按&quot;按镜头选&quot;找主选/备选。</li><li>按&quot;按条件选&quot;排除跑不动的。</li><li>按&quot;质量档&quot;排除不能交的。</li><li>每个候选跑同题 3 条，记录六类失败。</li><li>按可用秒成本排序，不按单条最好看排序。</li><li>复核地区/许可/停服状态。</li><li>把结论写进模型卡，标日期。</li></ol>
-<h2 id="s9">验收清单</h2>
-<ul><li>能说出视频模型和图像模型的区别。</li><li>选型表有主选/备选/不要，不是&quot;都行&quot;。</li><li>价格/分辨率/时长标了日期。</li><li>没有&quot;最强/最好&quot;的结论。</li><li>每个候选至少 3 条同题测试。</li><li>知道 Sora 2 已退场，不作为新项目主线。</li></ul>
-<h2 id="s10">卡住了怎么查</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>症状</th><th>原因</th><th>先改</th><th>再改</th></tr></thead><tbody><tr><td>选完还是不会用</td><td>只看参数没跑测试</td><td>跑 3 条同题</td><td>记录失败类型</td></tr><tr><td>模型和账号对不上</td><td>渠道/地区/版本不同</td><td>以当前账号页为准</td><td>换渠道/替代</td></tr><tr><td>4K 出不来</td><td>账号档位/模型版本</td><td>核实 4K 权限</td><td>云端放大/换 LTX</td></tr><tr><td>本地跑不动</td><td>显存/量化/分辨率</td><td>降 480p/换 5B</td><td>回云</td></tr><tr><td>价格超预算</td><td>只算单条</td><td>加重试/订阅</td><td>降档/减镜头</td></tr></tbody></table></div>
-<h2 id="s11">时间与成本</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>项目</th><th>口径</th><th>说明</th></tr></thead><tbody><tr><td>云测试 3 模型×3 条</td><td>¥20–80</td><td>5 秒/条</td></tr><tr><td>本地测试</td><td>电费</td><td>1–2 小时/模型</td></tr><tr><td>结论复用</td><td>省 10 倍</td><td>别再抽卡</td></tr></tbody></table></div>
-<h2 id="s12">本页口径</h2>
-<ul><li>版本与日期：本页“模型矩阵：按镜头选，不按排行榜选”涉及的工具/模型信息于 2026-12-18 按官方公开页与页面卡片复核；价格、额度、排队和地区可用性随时会变，执行前以官方页为准（下次复核 2027-01-01）。</li><li>许可：页面中提到的工具/模型，其许可与商用条件由官方页决定；“免费/开源/按官方”仅是检索标签，不能当作授权依据。</li><li>复现：操作步骤、提示词、参数与验收清单可以在本地重做；平台队列、模型版本和账号额度无法复现，结果用失败表复测。</li><li>素材标识：标“非 AI 生成”的是实拍样片，标“官方公开页”的是官方截图；其余未标注图片为示意，不是本页实测输出。</li></ul>
-<h2 id="s13">本页下载物</h2>
-<ul><li><a href="../assets/templates/model-test-card.md">模型测试卡.md</a> 六类失败/参数/成本</li></ul>
-<h2 id="s14">下一步</h2>
-<p>选完模型去对应深页：H3、Seedance/Kling、Wan/LTX；或去 <a href="../tools/comfyui/">/tools/comfyui/</a> 跑本地。</p>
-<p><strong>相关阅读</strong></p>
-<ul><li><a href="../models/h3/">H3 深页 →</a></li><li><a href="../models/seedance-kling/">Seedance/Kling →</a></li><li><a href="../models/wan-ltx/">Wan/LTX →</a></li><li><a href="../tools/comfyui/">ComfyUI →</a></li></ul>
-<h2 id="s15">常见失败与误读</h2>
-<p>常见误读是把官方演示的最长时长和最高分辨率当成稳定产出；失败多发生在复杂手部动作、快速镜头和长台词。先跑短镜头和本地测试，避免用一条样片下结论。</p>
-<h2 id="s16">具体算例</h2>
-<p>例如一条 30 秒广告按镜头选模型：12 秒长镜头走路用长镜头模型，3 个产品特写用图生视频模型，8 秒主播口播用数字人工具；在分镜表每镜旁写清主选模型与 1 个备选。</p>
-<p><strong>参考来源</strong>（官方链接供复核，价格与可用性以官方发布为准。）</p>
-<ul><li><a href="https://www.minimax.io/news/minimax-h3-open-source" target="_blank" rel="noopener">MiniMax H3</a></li><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5</a></li><li><a href="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/" target="_blank" rel="noopener">Kling API</a></li><li><a href="https://ltx.io/model/ltx-2" target="_blank" rel="noopener">LTX-2</a></li></ul>
-</article>
-<div class="related v5-ai-related" aria-label="相关阅读"><a href="../models/h3/">MiniMax H3：5–15 秒、原生音频、云 2K / 本地 768p →</a> <a href="../models/seedance-kling/">Seedance 2.5 / Kling 4.0：30 秒、动作、角色怎么选 →</a> <a href="../models/wan-ltx/">Wan / LTX / Hunyuan：本地、长镜头、4K 怎么选 →</a></div>
-<div class="v5-ai-foot">
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/models/zh/index.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20%E7%BA%A0%E9%94%99%5D%20%E6%A8%A1%E5%9E%8B%E7%9F%A9%E9%98%B5%EF%BC%9A%E6%8C%89%E9%95%9C%E5%A4%B4%E9%80%89%EF%BC%8C%E4%B8%8D%E6%8C%89%E6%8E%92%E8%A1%8C%E6%A6%9C%E9%80%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
-  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
-  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../">回 AI 做视频首页 →</a>
-</div>
-</div>
+  <div class="pl-note"><b>双旗舰口径</b><p>MiniMax H3 与 LTX-2.5 同属质量第一梯队：H3 的优势是原生音频、口型/表演与强运动；LTX-2.5 的优势是电影感慢镜、材质光影与全球无地域排除。运营主体在亚洲（上海）时 H3 不受美欧英韩排除影响，但营收须 <US$20M 并显著署名 “Powered by MiniMax H3”；面向美欧英韩定向发行时改走 LTX-2.5、Wan 2.2 5B 或 S2V-14B。</p></div>
+  <p><a class="v5-btn v5-btn-sm" href="../../pipelines/#selector">去四步选型器 →</a> <a class="v5-btn v5-btn-sm" href="../../pipelines/compare/">看双旗舰同场景对照 →</a> <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../models/h3/">H3 深读 →</a> <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../models/wan-ltx/">LTX / Wan 深读 →</a></p>
+  <section><h2>按许可桶查看全部登记项</h2>
+  <h3>附条件免费商用（9）</h3><div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>模型 / 工具</th><th>许可</th><th>条件 / 地域</th><th>本机就绪</th><th>管线工位引用</th></tr></thead><tbody><tr>
+    <td><b>LTX-2.5</b><br><span class="pl-small">A 档主选之一；面向全球无地域排除。不满足营收/非竞争/披露条件时改用 Wan 2.2 5B 零条件栈。</span></td>
+    <td>LTX 开放模型许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>发布主体合并年营收低于 US$10M</li><li>不得直接与 LTX 模型竞争（含微调后竞争性使用）</li><li>按要求完成 AI 生成披露</li></ul></td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">已安装 ltx-2.5-22b-distilled-nvfp4 + 官方 gemma4 文本编码器与音视频 VAE。</span></td>
+    <td>17</td>
+  </tr><tr>
+    <td><b>FLUX 3 Klein</b><br><span class="pl-small">仅用于多参考/多主体/高压缩显存场景；不满足则用 Qwen-Image 2512/Edit 2511 或 Z-Image。与禁用的 FLUX.1 dev、FLUX.2 klein 9B 是不同模型，切勿混淆。</span></td>
+    <td>FLUX 3 Klein 非商用/附条件商用许可</td>
+    <td><ul class="pl-tight"><li>主体及关联方合并年营收低于 US$5M</li><li>内容审核或人工复核</li><li>AI 生成披露</li></ul></td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装；HF 仓库受限且本机无权重，对照中心标注 weight_missing。</span></td>
+    <td>9</td>
+  </tr><tr>
+    <td><b>MiniMax H3</b><br><span class="pl-small">原生对白/口型/多语言 TTS 强项；只在允许市场路径出现。全球或美欧英韩发布一律改用 LTX-2.5、Wan 2.2 S2V、Kandinsky 6.0 等零地域排除路线。</span></td>
+    <td>MiniMax H3 社区许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>不得在美国、欧盟、英国、韩国发布、展示或许可使用</li><li>发布主体年营收低于 US$20M（超过需另行授权）</li><li>在片尾/说明中显著标注 Powered by MiniMax H3</li></ul><br><span class="pl-small">地域排除：美国、欧盟、英国、韩国（亚洲主体不触发 H3 排除）</span></td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">minimax_h3_fl2va_pruned_int8_convrot + turbo LoRA 已安装，4-step i2v 实跑通过。</span></td>
+    <td>18</td>
+  </tr><tr>
+    <td><b>MiniMax H3-Image</b><br><span class="pl-small">仅作允许市场的高档图像备选；否则用 Qwen-Image 2512/Edit 2511、FLUX 3 Klein（&lt;US$5M）或 Z-Image。</span></td>
+    <td>MiniMax H3 社区许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>不得在美国、欧盟、英国、韩国发布、展示或展示其生成内容</li><li>发布主体年营收低于 US$20M</li><li>标注 Powered by MiniMax H3</li></ul><br><span class="pl-small">地域排除：美国、欧盟、英国、韩国（亚洲主体不触发 H3 排除）</span></td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装 21GB DiT 与图像 VAE；对照中心标注 weight_missing。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>MiniMax Music 3</b><br><span class="pl-small">带人声整曲生成的附条件选项；零条件首选 ACE-Step 1.5（MIT）与 HeartMuLa 3B。</span></td>
+    <td>MiniMax Music 3 社区许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>发布主体年营收低于 US$20M</li><li>显著展示 MiniMax-Music3 标识并按要求做 AI 披露</li></ul></td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">minimax_music3_dit_int8_convrot 已安装。</span></td>
+    <td>4</td>
+  </tr><tr>
+    <td><b>Stable Audio 3</b><br><span class="pl-small">仅作短配乐与音效的附条件备选；零条件首选 ACE-Step 1.5 与 MOSS-SoundEffect/程序化音效。</span></td>
+    <td>Stability AI 社区许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>年营收低于 US$1M</li><li>完成登记/注册并提供规定 AI 标识</li></ul></td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">stable_audio_3_medium 已安装。</span></td>
+    <td>6</td>
+  </tr><tr>
+    <td><b>HunyuanVideo 1.5</b><br><span class="pl-small">非欧美韩市场的中端视频备选；全球发布改用 Wan 2.2、LTX-2.5、Kandinsky 6.0。</span></td>
+    <td>腾讯混元社区许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>不得在欧盟、英国、韩国使用、发布或展示</li><li>不得使用其输出训练其他模型（仅可训练衍生模型）</li></ul><br><span class="pl-small">地域排除：欧盟、英国、韩国（亚洲主体不触发 H3 排除）</span></td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">hunyuanvideo1.5_480p_t2v_fp16 已安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>HunyuanImage 3.0</b><br><span class="pl-small">仅作非欧美韩市场的中文语义图像备选；默认用 Qwen-Image 2512/Edit 2511。</span></td>
+    <td>腾讯混元社区许可（附条件免费商用）</td>
+    <td><ul class="pl-tight"><li>不得在欧盟、英国、韩国使用、发布或展示</li><li>不得使用其输出训练其他模型</li></ul><br><span class="pl-small">地域排除：欧盟、英国、韩国（亚洲主体不触发 H3 排除）</span></td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>IndexTTS2</b><br><span class="pl-small">表情与零样本克隆能力强的备选；未完成登记前不得进入成片，默认改用 Qwen3-TTS 1.7B。</span></td>
+    <td>IndexTTS2 商用授权（需登记/书面授权）</td>
+    <td><ul class="pl-tight"><li>商用前确认并完成官方商用登记/书面授权</li><li>声音克隆须获得被克隆人书面同意</li></ul></td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>1</td>
+  </tr></tbody></table></div><h3>宽松许可（Apache/MIT/BSD/CC）（33）</h3><div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>模型 / 工具</th><th>许可</th><th>条件 / 地域</th><th>本机就绪</th><th>管线工位引用</th></tr></thead><tbody><tr>
+    <td><b>Qwen-Image 2512</b><br><span class="pl-small">实跑栈关键帧与设定板模型；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">已安装 qwen_image_2512_fp8_e4m3fn.safetensors + Lightning 4-step LoRA，实跑通过。</span></td>
+    <td>17</td>
+  </tr><tr>
+    <td><b>Qwen-Image-Edit 2511</b><br><span class="pl-small">同角色/同产品一致性编辑与局部修复</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">本机未安装 Edit 2511 权重；规划为角色一致性候选，未参与本轮实跑。</span></td>
+    <td>10</td>
+  </tr><tr>
+    <td><b>Qwen-Image-Layered</b><br><span class="pl-small">RGBA 分层拆件，供动态漫画/2.5D 视差</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>Qwen3-TTS 0.6B CustomVoice</b><br><span class="pl-small">实跑栈旁白配音；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">D:/aigc/models 下 0.6B CustomVoice 模型与 tts-venv 可用。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>Qwen3-TTS 1.7B</b><br><span class="pl-small">更长上下文与角色稳定配音；克隆需被克隆人书面授权</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">仅安装 0.6B；1.7B 未安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>ACE-Step 1.5</b><br><span class="pl-small">实跑栈配乐模型（workflows/models.json 登记为 MIT；旧页写 Apache-2.0 以本表为准）</span></td>
+    <td>MIT</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">已安装 acestep_v1.5_xl_turbo_bf16 与 turbo 权重。</span></td>
+    <td>16</td>
+  </tr><tr>
+    <td><b>faster-whisper small</b><br><span class="pl-small">实跑栈字幕/ASR</span></td>
+    <td>MIT</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">音频转写工具链可用。</span></td>
+    <td>1</td>
+  </tr><tr>
+    <td><b>Wan 2.2 5B</b><br><span class="pl-small">零条件视频兜底；ti2v 5B</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">wan2.2_ti2v_5B_fp16.safetensors 已安装。</span></td>
+    <td>14</td>
+  </tr><tr>
+    <td><b>Wan 2.2 S2V-14B</b><br><span class="pl-small">口播/数字人零条件替代；须有肖像与声音授权</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">本机未安装 S2V-14B 权重；装有 Animate-2-14B。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>Wan 2.2 Animate-2-14B</b><br><span class="pl-small">角色动作迁移；仅用于已授权形象</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">wan2.2_animate_14B_int8_convrot.safetensors 已安装。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>Kandinsky 6.0</b><br><span class="pl-small">MIT 音画/口型零地域条件选项（以官方仓库当前许可为准）</span></td>
+    <td>MIT</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">本机只有 Kandinsky 5 Lite，不是 6.0；未混用。</span></td>
+    <td>14</td>
+  </tr><tr>
+    <td><b>Z-Image Base</b><br><span class="pl-small">卡通/风格 LoRA 角色一致性底模</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">本机安装的是 Z-Image Turbo；Base 未安装，不混用。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>Z-Image Turbo</b><br><span class="pl-small">快速草图与风格探索</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">z_image_turbo_int8_convrot / nvfp4 已安装。</span></td>
+    <td>11</td>
+  </tr><tr>
+    <td><b>LongCat-Video</b><br><span class="pl-small">长镜头零条件选项</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>4</td>
+  </tr><tr>
+    <td><b>LongCat-Video-Avatar 1.6</b><br><span class="pl-small">长对白口型/数字人备选；仅限授权形象</span></td>
+    <td>MIT</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>1</td>
+  </tr><tr>
+    <td><b>Ovi</b><br><span class="pl-small">音画联合生成零条件备选</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>HeartMuLa 3B</b><br><span class="pl-small">带人声歌曲生成的 Apache-2.0 选项</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>Ming-Image 0.2</b><br><span class="pl-small">RGBA 设计元素与信息图组件</span></td>
+    <td>MIT</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">权重未安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>MOSS-Image</b><br><span class="pl-small">多参考图像生成与版式辅助（以官方仓库为准）</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">moss_image_sft_int8_convrot / nvfp4 已安装。</span></td>
+    <td>14</td>
+  </tr><tr>
+    <td><b>SeedVR2</b><br><span class="pl-small">老照片/低清视频修复与放大；只修复不重画人脸</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">seedvr2_3b/7b 已安装。</span></td>
+    <td>16</td>
+  </tr><tr>
+    <td><b>Real-ESRGAN</b><br><span class="pl-small">图像放大</span></td>
+    <td>BSD-3-Clause</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未找到独立 Real-ESRGAN 权重；本轮以 SeedVR2 为放大候选。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>BiRefNet</b><br><span class="pl-small">抠图与分层</span></td>
+    <td>MIT</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">birefnet.safetensors 已安装。</span></td>
+    <td>2</td>
+  </tr><tr>
+    <td><b>Kokoro</b><br><span class="pl-small">轻量英语 TTS 备选</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>Qwen2.5</b><br><span class="pl-small">本地文本辅助模型</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装本地文本模型权重。</span></td>
+    <td>32</td>
+  </tr><tr>
+    <td><b>LXGW WenKai Medium v1.530</b><br><span class="pl-small">字体，SIL OFL 允许商用与嵌入</span></td>
+    <td>OFL-1.1</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small">字体可用性在导出阶段检查；本轮样片使用系统字体兜底。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>Qwen3 8B</b><br><span class="pl-small">文本策划/结构化脚本候选；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装本地 Qwen3 8B LLM。</span></td>
+    <td>44</td>
+  </tr><tr>
+    <td><b>Qwen3 14B</b><br><span class="pl-small">文本策划/结构化脚本候选；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装本地 Qwen3 14B LLM。</span></td>
+    <td>19</td>
+  </tr><tr>
+    <td><b>Qwen3-ASR 0.6B</b><br><span class="pl-small">语音识别与字幕时间戳校验；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装；本轮以 faster-whisper 校验。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>Qwen3-ASR 1.7B</b><br><span class="pl-small">高精度语音识别候选；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>Qwen3-ForcedAligner 0.6B</b><br><span class="pl-small">P8/P5 歌词与字幕强制对齐必需项；与 Qwen3-ASR 同仓 Apache-2.0</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装；P8 歌词时间码本轮以人工/固定节拍对齐，未冒充实跑该模型。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>MOSS-SoundEffect v2.0</b><br><span class="pl-small">环境声与拟音候选；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>0</td>
+  </tr><tr>
+    <td><b>VoxCPM2</b><br><span class="pl-small">旁白/对白 TTS 候选；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>14</td>
+  </tr><tr>
+    <td><b>CosyVoice 3</b><br><span class="pl-small">多语种 TTS 候选；零附加条件</span></td>
+    <td>Apache-2.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>17</td>
+  </tr></tbody></table></div><h3>禁用隔离（非商用/研究/冲突）（6）</h3><div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>模型 / 工具</th><th>许可</th><th>条件 / 地域</th><th>本机就绪</th><th>管线工位引用</th></tr></thead><tbody><tr>
+    <td><b>FLUX.1 dev</b></td>
+    <td>非商用许可</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small"></span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>FLUX.2 klein 9B</b></td>
+    <td>非商用/研究许可</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small"></span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>Qwen-Image 2.1</b></td>
+    <td>非商用/研究许可</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small"></span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>F5-TTS</b></td>
+    <td>非商用/研究许可</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small"></span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>ChatTTS</b></td>
+    <td>非商用/研究许可</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small"></span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>MusicGen</b></td>
+    <td>非商用/研究许可</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small"></span></td>
+    <td>—</td>
+  </tr></tbody></table></div><h3>工具软件（单列）（6）</h3><div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>模型 / 工具</th><th>许可</th><th>条件 / 地域</th><th>本机就绪</th><th>管线工位引用</th></tr></thead><tbody><tr>
+    <td><b>FFmpeg</b><br><span class="pl-small">剪辑、合成、响度、封装；按分发方式遵守对应许可</span></td>
+    <td>LGPL-2.1+/GPL-2.0+（构建相关）</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">ffmpeg/ffprobe 8.1 可用。</span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>Blender</b><br><span class="pl-small">3D/2.5D 动画与合成；作为工具使用，输出不受 GPL 传染</span></td>
+    <td>GPL-3.0-or-later</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">本机已安装 Blender（本轮未用于管线样片剪辑）。</span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>Inkscape</b><br><span class="pl-small">SVG 矢量信息图与字卡</span></td>
+    <td>GPL-2.0-or-later</td>
+    <td>—</td>
+    <td><span class="pl-ready is-not_scanned">未扫描</span><br><span class="pl-small">未在本轮生成路径中调用。</span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>ComfyUI</b><br><span class="pl-small">本地工作流前端</span></td>
+    <td>GPL-3.0-or-later</td>
+    <td>—</td>
+    <td><span class="pl-ready is-verified">本机已装 · 实跑通过</span><br><span class="pl-small">ComfyUI 0.52.1 本地服务可用。</span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>Kdenlive</b><br><span class="pl-small">开源剪辑工具候选</span></td>
+    <td>GPL-3.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>—</td>
+  </tr><tr>
+    <td><b>Shotcut</b><br><span class="pl-small">开源剪辑工具候选</span></td>
+    <td>GPL-3.0</td>
+    <td>—</td>
+    <td><span class="pl-ready is-missing">本机未装</span><br><span class="pl-small">未安装。</span></td>
+    <td>—</td>
+  </tr></tbody></table></div>
+  </section>
+  <section><h2>15 条管线的主选、对照就绪与缺权重清单</h2>
+  <div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>管线</th><th>主选视频模型</th><th>样片</th><th>图像对照已跑</th><th>图像对照缺权重</th></tr></thead><tbody><tr>
+    <td><b>P0</b> · <a href="../../pipelines/narrative-short/">《渡口的灯》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P1</b> · <a href="../../pipelines/scenery-atmosphere/">《潮汐表》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P2</b> · <a href="../../pipelines/brand-corporate/">《山岚茶事》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P3</b> · <a href="../../pipelines/product-ecommerce/">《渡口冷萃茶》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P4</b> · <a href="../../pipelines/talking-head-ugc/">《小渡的工作台》</a></td>
+    <td>MiniMax H3</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P5</b> · <a href="../../pipelines/vertical-drama/">《回声邮局》第 1 集</a></td>
+    <td>MiniMax H3</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P6</b> · <a href="../../pipelines/kids-storybook/">《小满的纸飞机》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P7</b> · <a href="../../pipelines/animation-comic/">《纸船邮差》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P8</b> · <a href="../../pipelines/music-video/">《末班电车》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P9</b> · <a href="../../pipelines/explainer-tutorial/">《一条本地 AI 视频的诞生》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P10</b> · <a href="../../pipelines/documentary-archive/">《渡口旧物：一只煤油灯》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P11</b> · <a href="../../pipelines/photo-memoir/">《外婆的夏天》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P12</b> · <a href="../../pipelines/motion-graphics-loop/">《潮汐信号》</a></td>
+    <td>FFmpeg + SVG</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P13</b> · <a href="../../pipelines/game-tech-trailer/">《潮汐协议》</a></td>
+    <td>MiniMax H3</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr><tr>
+    <td><b>P14</b> · <a href="../../pipelines/public-service/">《高处不慌：高层火灾避险》</a></td>
+    <td>LTX-2.5</td>
+    <td>已出样片</td>
+    <td>Qwen-Image 2512、Z-Image Turbo、MOSS-Image</td>
+    <td>MiniMax H3-Image、FLUX 3 Klein、Z-Image Base</td>
+  </tr></tbody></table></div></section>
+  </div>
 </main>
 <footer class="static-footer v5-footer">
   <div class="v5-footer-grid">
@@ -153,7 +519,7 @@
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
-<script src="../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
 
 </body>
 </html>

@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Narrative Short Film: Local AI Video Pipeline (P0 Baseline) · TVCN AI Video</title>
+<meta name="description" content="The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/pipelines/narrative-short/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Narrative Short Film: Local AI Video Pipeline (P0 Baseline) · TVCN AI Video">
+<meta property="og:description" content="The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.">
+<meta property="og:url" content="https://ai.tvcn.org/en/pipelines/narrative-short/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Narrative Short Film: Local AI Video Pipeline (P0 Baseline)","description":"The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.","inLanguage":"en","url":"https://ai.tvcn.org/en/pipelines/narrative-short/","datePublished":"2026-12-28","dateModified":"2026-12-28","articleSection":"Video pipelines","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/pipelines/narrative-short/","about":{"@type":"Thing","name":"Local AI video production"}}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-baseline">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../pipelines/narrative-short/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/pipelines/">← Video pipelines</a>
+  <span class="v5-tag">P0 · Narrative &amp; documentary</span>
+  <span class="v5-small v5-muted">Ten-station selection · first gate: free commercial use</span>
+</div>
+<nav class="pl-crumb" aria-label="Pipeline navigation">
+  <a href="../../../en/pipelines/">All pipelines</a>
+  <a href="../../../en/pipelines/#selector">Selector</a>
+  <a href="../../../en/studio/">Studio</a>
+  <a href="../../../en/models/">Models</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">PIPELINE P0 · NARRATIVE SHORT FILM</p>
+  <h1>Narrative Short Film: Local AI Video Pipeline (P0 Baseline)</h1>
+  <p class="article-deck">The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.</p>
+  <div class="article-meta"><span class="pl-meta-id">P0</span><span class="pl-badge is-live">Validated baseline</span><span>10 stations</span><span>Hardware A/B/C</span><span>Licence: check each item</span><span>Updated 2026-12-28</span><span>Review due 2027-06-28</span><span>~14 min read</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="Studio guides for the ten stations">
+  <span class="pl-station-strip-label">Studio station guides</span>
+  <div><a href="../../../en/studio/brief/"><b>00</b>Brief</a><a href="../../../en/studio/story/"><b>01</b>Story</a><a href="../../../en/studio/script/"><b>02</b>Script</a><a href="../../../en/studio/storyboard/"><b>03</b>Storyboard</a><a href="../../../en/studio/keyframes/"><b>04</b>Keyframes</a><a href="../../../en/studio/voice/"><b>05</b>Voice</a><a href="../../../en/studio/video/"><b>06</b>Video</a><a href="../../../en/studio/edit/"><b>07</b>Edit</a><a href="../../../en/studio/finish/"><b>08</b>Finish</a><a href="../../../en/studio/deliver/"><b>09</b>Deliver</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P0">
+  <div class="pl-section-head"><div><p class="eyebrow">RUN EVIDENCE</p><h2 id="pl-evidence-title-P0">See the sample and branches, then why each station was chosen</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>28 Dec 2026 route update</b>：
+  The operator is based in Asia (Shanghai, China), so the MiniMax H3 exclusion for the US, EU, UK and South Korea is not triggered. MiniMax H3 and LTX-2.5 are twin quality flagships, chosen by station fit and same-scene A/B. The selector and the licence register follow the same rule.</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">Sample run</span></span>
+    <span>LTX-2.5</span>
+    <span>1920×1080 · 24fps</span>
+    <span>50s</span>
+    <span>10/10 stations mapped</span>
+    <span>54 registered models + 6 tools</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4">
+      Your browser cannot play this video; download the sample MP4.
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>The Ferry Lamp</b> · At dusk, Lao Zhou hangs the last lamp on the ferry dock — a restrained 50-second story of letting go.</p>
+      <p class="pl-small">AI-generated sample: the main cut is the validated 50-second Ferry Lamp Studio baseline; the four branches and A/B stills are 16.8-second evidence cuts from the same pipeline (Qwen-Image anchor plus 5-second LTX-2.5/H3 shots). All people, brands, places and archives are original fiction, generated locally with registered models.</p>
+      <p class="pl-small"><b>Licence & credit</b>：LTX-2.5 (under US$10M, non-competing, AI disclosure); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive.</p>
+    </div>
+  </div>
+  <p class="pl-small">Structured station data: 10/10 stations mapped; full candidate differences, picks and rejection reasons are in the ten-station table below and the <a href="../../../pipelines/flows/P0-narrative-short.json">flows JSON</a>.</p>
+  <h3>Multiple branches of the same project</h3>
+  <p>Each pipeline gives more than one answer: 5 real branches beyond the main cut (dual-flagship switch, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>Main sample (Chinese subtitles/VO)</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4"></video>
+      </div>
+      <p>Reuses the validated 50-second Ferry Lamp Studio baseline (Release-asset plan applies).</p>
+      <p class="pl-small">16:9 · 1920×1080 · 50s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="main-en">
+      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4"></video>
+      </div>
+      <p>Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated shots.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="alt-model">
+      <div class="pl-branch-head"><b>Dual-flagship alternate cut</b><span>MiniMax H3</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4"></video>
+      </div>
+      <p>A 13.2-second alternate edit that swaps the two flagships under the same anchor and brief, making motion and texture differences easy to compare.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="vertical">
+      <div class="pl-branch-head"><b>Vertical 9:16 branch</b><span>LTX-2.5 + FFmpeg 竖屏重构</span></div>
+      <div class="pl-branch-media is-vertical">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-vertical.mp4"></video>
+      </div>
+      <p>Vertical recomposition of the same 16.8-second run: centred foreground, blurred fill, vertical caption safe area and rebuilt cards.</p>
+      <p class="pl-small">9:16 · 1080×1920 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-vertical.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="zero-condition">
+      <div class="pl-branch-head"><b>Zero-condition branch</b><span>Qwen-Image 2512 / ACE-Step 1.5 XL / Qwen3-TTS / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-zero.mp4"></video>
+      </div>
+      <p>A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-zero.mp4" download>Download MP4</a></p>
+    </article></div>
+  <h3 id="compare">Dual-flagship video A/B and image-model storyboard comparison</h3>
+  <p>Video comparison covers one representative 5-second anchor shot, not a doubled full film; branch samples are produced separately. Image comparisons show real outputs where run-ready, and label missing weights honestly.</p>
+  <div class="pl-ab-grid">
+        <figure><figcaption><b>LTX-2.5</b> · 5s same first frame & brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--ltx.mp4"></video></figure>
+        <figure><figcaption><b>MiniMax H3</b> · 5s same first frame & brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--h3.mp4"></video></figure>
+      </div>
+  <div class="pl-img-grid"><figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--qwen-image-2512.png" alt="Qwen-Image 2512 same-brief storyboard comparison" loading="lazy" width="640" height="360">
+      <figcaption><b>Qwen-Image 2512</b> · Run ready<br><span class="pl-small">Apache-2.0; primary anchor model in our runs.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--z-image-turbo.png" alt="Z-Image Turbo same-brief storyboard comparison" loading="lazy" width="640" height="360">
+      <figcaption><b>Z-Image Turbo</b> · Run ready<br><span class="pl-small">Apache-2.0; 8-step Turbo, fast for sketches and style exploration.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare ">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--moss-image.png" alt="MOSS-Image same-brief storyboard comparison" loading="lazy" width="640" height="360">
+      <figcaption><b>MOSS-Image</b> · Run ready<br><span class="pl-small">Apache-2.0; texture and composition candidate.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · Weights missing<br><span class="pl-small">Conditional; 21 GB DiT / 1.2 GB image VAE weights are not installed locally — pending, not fabricated.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · Weights missing<br><span class="pl-small">Conditional (&lt;US$5M); weights are not installed and the HF repo is gated — pending.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Base</b> · Weights missing<br><span class="pl-small">Apache-2.0; only Z-Image Turbo is installed; Base weights are not installed and not conflated.</span></figcaption>
+    </figure></div>
+  <p class="pl-small">Video comparison: ready · image comparison ready 3/6 (missing weights: MiniMax H3-Image, FLUX 3 Klein, Z-Image Base). <a href="../../../en/pipelines/compare/#P0-narrative-short">Open the comparison centre →</a></p>
+</section>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer: how the narrative short film pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example: what good looks like</a></li><li><a href="#section-5">What goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">Start with the answer: how the narrative short film pipeline runs from brief to delivery</h2>
+<p>A narrative short succeeds or fails on continuity, not on one flashy frame: the character must hold, the light must carry, the narration must leave room, and cuts must land on action. This pipeline uses the reference-machine run of The Ferry Lamp (50 s, 1920x1080, 24 fps, ten shots) as its baseline.</p>
+<ul>
+<li><strong>Tier A primary (when conditions fit)</strong>: LTX-2.5 (tier A, under US$10M) + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5 (MIT) + FFmpeg.</li>
+<li><strong>Zero-condition fallback</strong>: Wan 2.2 5B + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5 + FFmpeg; zero extra licence conditions end to end.</li>
+<li><strong>Tier B / C route</strong>: Tier B swaps LTX for Wan 2.2 5B at 720p; tier C uses licensed stills or stock plates, FFmpeg moves, local voice and editing.</li>
+<li><strong>Licence and market note</strong>: The baseline logs LTX-2.5 conditional terms (combined annual revenue under US$10M, no direct competition, AI disclosure as required); Qwen-Image, Qwen3-TTS, ACE-Step 1.5 (MIT) and faster-whisper carry no extra conditions. MiniMax H3 is the same-scene A/B and native-ambience alternate rather than the lead, because this film is visual narration with no lip-sync dialogue.</li>
+</ul>
+<p><strong>Use it for</strong>: 1–3 minute single-protagonist stories with few locations, carried by atmosphere and narration. <strong>Do not use it for</strong>: dialogue-heavy lip-sync scenes (go to P4/P5) or factual archives and client testimony (go to P2/P10). <strong>Prerequisite</strong>: LTX-2.5 requires annual revenue under US$10M, no direct competition and AI disclosure; if that does not fit, switch to the zero-condition stack.</p>
+<h2 id="section-2">Five steps to a reviewable first cut</h2>
+<ol>
+<li>Write down the 50-second spec and delivery list (16:9, 1920x1080, 24 fps, ten shots, five narration lines, no dialogue), plus the publisher revenue tier and AI-disclosure plan.</li>
+<li>Draft the three-act beats before the five narration lines. Test-read each line with TTS and trim it under five seconds; rewrite anything that sounds written.</li>
+<li>Lock ten five-second shots in timeline.json, then produce five character/location boards and ten first frames. Do not change the character bible mid-generation.</li>
+<li>Finish narration, score, ambience bed and ten effects first, and verify narration with ASR before shot generation. Collect at least two takes per shot, inspect three frames, log the reject rate.</li>
+<li>Hard-cut a 50.000-second edit, run two-pass loudnorm, proofread every subtitle line, pass the seven QC checks, then package the six deliverables and licence ledger.</li>
+</ol>
+<h2 id="section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</h2>
+<blockquote class="v5-quote"><p>How to read this: the primary pick assumes the publisher revenue tier and release market satisfy its conditional licence. If not, go straight to the fallback rather than shipping first and fixing rights later. Do not leave a station until the last column says what passing looks like.</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Candidate shortlist</th><th scope="col">Primary for this pipeline</th><th scope="col">Fallback / downgrade</th><th scope="col">Why, and what to accept</th></tr>
+</thead>
+<tbody>
+<tr><td>00 Brief</td><td>Manual brief template; Qwen3/Qwen2.5 for gap checks; hardware and licence sheets</td><td>Manual brief + 50 s spec</td><td>Qwen3 8B gap check</td><td>The 50 s / 10-shot / no-dialogue / five-line spec is already proven. Confirm revenue under US$10M, AI disclosure and fallback before buying any model.</td></tr>
+<tr><td>01 Story</td><td>Human three-act beats; Qwen3 14B/8B; Qwen2.5 7B</td><td>Human three-act beats: setup, resistance, aftertaste</td><td>Qwen3 8B offers three alternative beat sheets</td><td>Story rhythm is the real risk; an LLM is only a sparring partner. Read each beat aloud before locking the script.</td></tr>
+<tr><td>02 Script</td><td>Script template; Qwen3; Qwen3-TTS test read</td><td>Human-locked script + Qwen3-TTS 0.6B test read</td><td>Qwen3 14B polishes narration</td><td>Every narration line must fit inside five seconds. Keep the tested wording instead of polishing it back over length.</td></tr>
+<tr><td>03 Storyboard</td><td>Manual shot list and timeline; Qwen3; Qwen2.5</td><td>Ten shots x 5 s in timeline.json</td><td>Qwen3 8B sharpens shot descriptions</td><td>Each row names framing, camera, motion and first frame. Verify the sum is exactly 50.000 s and cut points land on actions.</td></tr>
+<tr><td>04 Keyframes</td><td>Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo; FLUX 3 Klein (under US$5M); MOSS-Image</td><td>Qwen-Image 2512: five boards + ten first frames</td><td>Z-Image Turbo drafts; Qwen-Image-Edit 2511 fixes local details</td><td>Proven Apache-2.0 stack with strong realistic faces and Chinese semantic control. Do not add FLUX 3 unless multi-reference or VRAM limits demand it.</td></tr>
+<tr><td>05 Voice and sound</td><td>Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; numpy/scipy; faster-whisper</td><td>Qwen3-TTS 0.6B narration; ACE-Step 1.5 (MIT) score; ten synthesised effects; faster-whisper small</td><td>Qwen3-TTS 0.6B for expression; VoxCPM2 for timbre; MOSS for ambience</td><td>Five lines and two 50-second score takes are already validated on the reference machine. Keep effects procedural and verify narration with ASR.</td></tr>
+<tr><td>06 Shot generation</td><td>LTX-2.5; Wan 2.2 5B; Kandinsky 6.0; HunyuanVideo 1.5; LongCat-Video; MiniMax H3 for dialogue</td><td>LTX-2.5 on tier A, under US$10M, 2-3 takes per shot</td><td>Wan 2.2 5B zero-condition/tier B; Kandinsky 6.0 MIT with audio</td><td>The film is carried by light, weather and continuity, not dialogue. LTX leads on those traits; H3 adds regional, attribution and hardware burden for no benefit here.</td></tr>
+<tr><td>07 Edit</td><td>FFmpeg + timeline script; Kdenlive; Shotcut; Blender; Resolve optional</td><td>FFmpeg deterministic cut driven by timeline.json</td><td>Kdenlive for manual polish</td><td>The baseline edits ten good takes into a 50.000 s cut in 14.4 s. Keep the edit reproducible from one timeline file; avoid proprietary dependencies in the core path.</td></tr>
+<tr><td>08 Finish</td><td>faster-whisper + human subtitle pass; FFmpeg two-pass loudnorm; SeedVR2/SeedVR2 optional; OFL fonts</td><td>FFmpeg two-pass loudnorm near -14 LUFS, SRT, 1080p at 24 fps</td><td>SeedVR2 light restoration on tier A</td><td>Subtitles are proofread line by line, never trusted straight from ASR. The baseline hit -14.23 LUFS and 7/7 QC without frame interpolation.</td></tr>
+<tr><td>09 Delivery</td><td>Archive script; licence ledger; decision log; SHA-256 manifest</td><td>Six deliverables + licence ledger + cost log + decision-log.csv</td><td>Bilingual subtitle edition</td><td>Preserve the LTX-2.5 conditional record and AI disclosure in the pack. Any later model upgrade triggers a fresh single-shot test and a new ledger entry.</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Worked example: what good looks like</h2>
+<p>Baseline case: The Ferry Lamp ran all ten stations on a 24 GB laptop GPU. Keyframes took 19 jobs and 157.8 s at a 23,678 MiB peak; LTX-2.5 rendered 25 takes in 1,566.1 s at a 23,936 MiB peak. The final film measured 50.000 s at -14.23 LUFS with 7/7 QC passed. When an early frame for S03 made the ferryman look too young, it was regenerated instead of pushed into video.</p>
+<h2 id="section-5">What goes wrong and how to fix it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>The protagonist changes face every shot</td><td>No character board; jumping straight to image-to-video</td><td>Create five fixed character/wardrobe/location boards</td><td>Check every first frame against the board before station 06</td></tr>
+<tr><td>Narration overruns or sounds rushed</td><td>Writing to page length without a TTS test read</td><td>Cut words to the five-second cap and re-record</td><td>Write narration duration into the timeline before editing</td></tr>
+<tr><td>Final looks dark or turns noisy after upload</td><td>Single-pass loudness or an unchecked high-bitrate master</td><td>Mix to a -14 LUFS reference with two-pass loudnorm</td><td>Run black-frame, frozen-frame and loudness QC before export</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Ten shots total exactly 50.000 seconds</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Character, wardrobe and props stay consistent across all ten shots</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All five narration lines pass an ASR check</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Final mix sits near -14 LUFS with no clipping, black frames or frozen frames</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Licence ledger records LTX-2.5 conditions, AI disclosure and a fallback path</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Delivery pack includes final.mp4, SRT, cover, QC report, ledger and project files</span></label></li>
+</ul>
+<h2 id="section-7">Sources and next step</h2>
+<ul>
+<li>LTX-2.5 licence: https://ltx.io/model/license</li>
+<li>Wan 2.2 repository: https://github.com/Wan-Video/Wan2.2</li>
+<li>Qwen-Image repository: https://github.com/QwenLM/Qwen-Image</li>
+<li>ACE-Step repository: https://github.com/ace-step/ACE-Step</li>
+<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">15 pipelines</a></li>
+</ul>
+<blockquote class="v5-quote"><p>Status note: this page is based on the full reference-machine run (RTX 5090 Laptop 24 GB, 2026-12-27); measured figures come from the Studio run log. Re-test and update last_verified whenever models or licences change.</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="Previous and next pipeline"><a class="is-next" href="../../../en/pipelines/scenery-atmosphere/"><small>Next pipeline P1 →</small>Scenery, Atmosphere &amp; Travel: Local AI Video Pipeline (P1) →</a></nav>
+
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/en/narrative-short.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BPipeline%20feedback%5D%20P0%20Narrative%20Short%20Film%3A%20Local%20AI%20Video%20Pipeline%20(P0%20Baseline)" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/pipelines/">Back to the pipeline hub and selector →</a>
+</div>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Learn Video course</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI video production (local-first)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 Watch guides, live & short-drama data</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & licences</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-28 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../../assets/pipelines.js?v=0ea3033a" defer></script>
+</body>
+</html>

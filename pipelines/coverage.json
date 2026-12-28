@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-28",
+  "totals": {
+    "pipelines": 15,
+    "samplesReady": 15,
+    "specsPending": 0,
+    "branchesReady": 75,
+    "videoComparisonsReady": 15,
+    "flows": 15,
+    "imagesReady": 45,
+    "modelsTotal": 54,
+    "allowed": 33,
+    "conditional": 9,
+    "banned": 6,
+    "tools": 6,
+    "commercialCandidates": 42
+  },
+  "stations": {
+    "expected": 150,
+    "covered": 150
+  },
+  "statusRule": "至少一条主样片真实存在且大于 50KB 才记为 sample_ready；规范稿与实跑严格区分。",
+  "gaps": {
+    "imageCompareMissingWeights": [
+      "MiniMax H3-Image",
+      "FLUX 3 Klein",
+      "Z-Image Base"
+    ],
+    "noteZh": "上述三项因本机未安装权重，对照中心如实显示 weight_missing，不参与“已跑”计数；H3-Image 与 FLUX 3 Klein 需先完成权重与许可登记再补跑。"
+  }
+}

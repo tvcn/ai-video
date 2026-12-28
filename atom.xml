@@ -312,35 +312,35 @@
     <id>https://ai.tvcn.org/studio/choose/</id>
     <link href="https://ai.tvcn.org/studio/choose/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。</summary>
+    <summary>按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“可免费商用（附条件须逐项登记）→ 画质/效果优先 → 同档看适配度、口碑与限制更少”过门槛，非商用/研究许可禁用。</summary>
   </entry>
   <entry>
     <title>本地硬件与系统：三档配置、三系统差异与只读检测</title>
     <id>https://ai.tvcn.org/studio/stack/hardware/</id>
     <link href="https://ai.tvcn.org/studio/stack/hardware/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为无限制兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。</summary>
+    <summary>本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为零条件兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。</summary>
   </entry>
   <entry>
     <title>安装与联调：8 个检查点，从零装好本地 AI 出片环境</title>
     <id>https://ai.tvcn.org/studio/stack/install/</id>
     <link href="https://ai.tvcn.org/studio/stack/install/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。</summary>
+    <summary>本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 零条件）或 LTX-2.5（本片实跑，附条件免费商用，已登记）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。</summary>
   </entry>
   <entry>
     <title>本地模型与许可矩阵：先过免费商用门槛，再按质量选</title>
     <id>https://ai.tvcn.org/studio/stack/models/</id>
     <link href="https://ai.tvcn.org/studio/stack/models/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。</summary>
+    <summary>本地 AI 出片选型矩阵（2026-12-28 口径）：第一门槛是“可免费商用”——允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对；在此范围内按画质/效果优先，同档看管线适配度、社区口碑与限制更少，Apache-2.0 / MIT 作零条件降级；非商用/研究许可禁用。视频 LTX-2.5（本片主选、附条件）与 Wan 2.2 5B（零条件兜底），允许市场可用 MiniMax H3；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5（MIT）；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。</summary>
   </entry>
   <entry>
     <title>许可与合规：模型、字体、音乐、音效四本台账怎么记</title>
     <id>https://ai.tvcn.org/studio/stack/licenses/</id>
     <link href="https://ai.tvcn.org/studio/stack/licenses/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 &lt;US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。</summary>
+    <summary>本地 AI 出片的许可与合规操作页：按 2026-12-28 最新口径，先过“可免费商用”硬门槛（允许年营收、地域、署名、AI 标识等附条件，但必须逐项登记核对），再在范围内按画质/效果优先、同档看管线适配度与社区口碑；完全无条件 Apache-2.0/MIT 作零条件降级，非商用/研究许可禁用。逐条写清 LTX-2.5、MiniMax H3、FLUX 3 Klein、Stable Audio 3、HunyuanVideo 1.5 等附条件条款与禁用清单；附《渡口的灯》逐项台账、license-ledger.csv 模板与发布前复核清单。</summary>
   </entry>
   <entry>
     <title>本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测</title>
@@ -389,14 +389,14 @@
     <id>https://ai.tvcn.org/studio/voice/</id>
     <link href="https://ai.tvcn.org/studio/voice/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。</summary>
+    <summary>实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。</summary>
   </entry>
   <entry>
     <title>工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片</title>
     <id>https://ai.tvcn.org/studio/video/</id>
     <link href="https://ai.tvcn.org/studio/video/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。</summary>
+    <summary>实战片场第 6 站：按“可免费商用（附条件须逐项登记）→ 画质/效果优先 → 同档看适配度、口碑与限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 本片未用（仅非美欧英韩且营收 &lt;US$20M 可用并须署名），Wan 2.2 5B（Apache-2.0）做零条件兜底。</summary>
   </entry>
   <entry>
     <title>工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪</title>
@@ -432,5 +432,110 @@
     <link href="https://ai.tvcn.org/studio/downloads/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>实战片场的资料下载页：local-ai-film-pack.zip（v2.2.0）内含 24 个模板（中英各 12）、2 个只读自检脚本与 4 个 Node 生产脚本（run-comfy-workflow / render-cut / mix-audio / qc-report）、4 个 ComfyUI API 工作流与 models.json 许可清单、50 秒《渡口的灯》timeline.json 时间线真源、V2 端到端实测数据和 38 张原创 SVG 图解；另附主样片《渡口的灯》参考机实跑轻量样例包 ferry-lamp-sample-kit.zip（77 个文件 / 30.16 MiB：480p 预览、3 条精选 5 秒 take、10 张终稿首帧与 5 张角色/场景板、音频分轨与真实日志）。全部模板、工作流、图解与基准已统一为 10 镜 × 5 秒的《渡口的灯》V2 口径，旧竖屏教学例已删除。</summary>
+  </entry>
+  <entry>
+    <title>叙事短片：本地 AI 视频管线（P0 实跑基线）</title>
+    <id>https://ai.tvcn.org/pipelines/narrative-short/</id>
+    <link href="https://ai.tvcn.org/pipelines/narrative-short/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>以《渡口的灯》50 秒横屏短片为实跑基线，把三幕故事、10 镜 × 5 秒、5 句旁白、零对白从立项推到交付：每一步写清候选、主选、零条件降级、取舍理由与验收证据。</summary>
+  </entry>
+  <entry>
+    <title>风景 / 氛围 / 旅拍：本地 AI 视频管线（P1）</title>
+    <id>https://ai.tvcn.org/pipelines/scenery-atmosphere/</id>
+    <link href="https://ai.tvcn.org/pipelines/scenery-atmosphere/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>不靠情节靠情绪线：用场景锚点板、四类空镜、分层环境声和柔和组接，把地点、时辰与天气做成 30–90 秒可呼吸的风景短片；含 LTX、Wan、LongCat、Hunyuan 的适用边界。</summary>
+  </entry>
+  <entry>
+    <title>企业 / 品牌 / 机构形象：本地 AI 视频管线（P2）</title>
+    <id>https://ai.tvcn.org/pipelines/brand-corporate/</id>
+    <link href="https://ai.tvcn.org/pipelines/brand-corporate/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>真实采访和真实证据做主体，AI 只补无法拍摄的空镜、转场与氛围：一份 30/60/120 秒的品牌形象片管线，含事实核查、品牌 VI 安全区、采访优先的声音策略与 AI B-roll 标注。</summary>
+  </entry>
+  <entry>
+    <title>产品展示 / 电商广告：本地 AI 视频管线（P3）</title>
+    <id>https://ai.tvcn.org/pipelines/product-ecommerce/</id>
+    <link href="https://ai.tvcn.org/pipelines/product-ecommerce/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>产品本体优先实拍、让 AI 只做微动、光影与场景：15/30 秒电商广告的 6–12 镜结构、标签零变形检查、多比例安全区、拟音节奏与广告合规审签。</summary>
+  </entry>
+  <entry>
+    <title>口播 / 数字人 / UGC 带货：本地 AI 视频管线（P4）</title>
+    <id>https://ai.tvcn.org/pipelines/talking-head-ugc/</id>
+    <link href="https://ai.tvcn.org/pipelines/talking-head-ugc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>先签授权再谈克隆：竖屏口播与 UGC 带货的三线分镜、形象锚点、声音克隆边界、H3 与 Wan S2V/Kandinsky 的路线取舍，以及广告合规与撤回机制。</summary>
+  </entry>
+  <entry>
+    <title>竖屏微短剧 / 连载：本地 AI 视频管线（P5）</title>
+    <id>https://ai.tvcn.org/pipelines/vertical-drama/</id>
+    <link href="https://ai.tvcn.org/pipelines/vertical-drama/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>90 秒一集、角色一致性与集尾钩子优先：从角色圣经、五段剧本、16 镜竖屏分镜到对白口型路线，讲清 H3 亚洲主体默认可用（&lt;US$20M、署名）与 Kandinsky/LTX/Wan 零条件替代。</summary>
+  </entry>
+  <entry>
+    <title>儿童 / 亲子 / 绘本故事：本地 AI 视频管线（P6）</title>
+    <id>https://ai.tvcn.org/pipelines/kids-storybook/</id>
+    <link href="https://ai.tvcn.org/pipelines/kids-storybook/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>适龄、安全、低运动与统一画风优先：把温暖短句、慢分镜、低运动 Wan 2.2 5B、柔和声音与家长审看表组合成 1–3 分钟亲子绘本片。</summary>
+  </entry>
+  <entry>
+    <title>动画短片 / 动态漫画：本地 AI 视频管线（P7）</title>
+    <id>https://ai.tvcn.org/pipelines/animation-comic/</id>
+    <link href="https://ai.tvcn.org/pipelines/animation-comic/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>有限动画优先：用统一画风圣经、Qwen-Image-Layered 分层、Blender 2.5D 视差与少量 Wan 2.2 5B 低运动，避免线条沸腾、融脸与全身动作失控。</summary>
+  </entry>
+  <entry>
+    <title>MV / 音乐视觉：本地 AI 视频管线（P8）</title>
+    <id>https://ai.tvcn.org/pipelines/music-video/</id>
+    <link href="https://ai.tvcn.org/pipelines/music-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、&lt;US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。</summary>
+  </entry>
+  <entry>
+    <title>知识讲解 / 教程 / 科普：本地 AI 视频管线（P9）</title>
+    <id>https://ai.tvcn.org/pipelines/explainer-tutorial/</id>
+    <link href="https://ai.tvcn.org/pipelines/explainer-tutorial/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>信息准确高于画面炫技：真实录屏与 SVG 矢量图做骨架，AI 只做概念插图和比喻镜头；含问题链讲稿、术语发音、来源引用与版本日期核验。</summary>
+  </entry>
+  <entry>
+    <title>人文纪录 / 历史档案：本地 AI 视频管线（P10）</title>
+    <id>https://ai.tvcn.org/pipelines/documentary-archive/</id>
+    <link href="https://ai.tvcn.org/pipelines/documentary-archive/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>事实边界高于氛围：老照片只修复不重画脸，AI 空镜只做“示意/再现”并持续角标；档案照、地图时间线、授权口述与史料出处表逐项入账。</summary>
+  </entry>
+  <entry>
+    <title>照片叙事 / 纪念相册：本地 AI 视频管线（P11）</title>
+    <id>https://ai.tvcn.org/pipelines/photo-memoir/</id>
+    <link href="https://ai.tvcn.org/pipelines/photo-memoir/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>原图优先、绝不重画人脸：用原照片、SeedVR2 轻度修复、2.5D 相册运镜、克制旁白与授权音乐做成 2–6 分钟婚礼/家庭/成长纪念片。</summary>
+  </entry>
+  <entry>
+    <title>动态图形 / 抽象概念 / LOOP：本地 AI 视频管线（P12）</title>
+    <id>https://ai.tvcn.org/pipelines/motion-graphics-loop/</id>
+    <link href="https://ai.tvcn.org/pipelines/motion-graphics-loop/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>最省算力也最可控的管线：SVG/Inkscape + Blender + FFmpeg 做骨架，文字、数字、Logo 永不被模型改形；AI 只提供纹理、RGBA 设计元素与氛围底图。</summary>
+  </entry>
+  <entry>
+    <title>游戏 / App / 科技概念预告：本地 AI 视频管线（P13）</title>
+    <id>https://ai.tvcn.org/pipelines/game-tech-trailer/</id>
+    <link href="https://ai.tvcn.org/pipelines/game-tech-trailer/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>实机录屏与真实 UI 是主角，AI 概念镜头只做世界观与氛围，并全程标“概念演示”：30–90 秒预告以 MiniMax H3 概念镜头主选（亚洲主体默认可用、&lt;US$20M、署名）+ LTX-2.5 氛围 A/B + Wan Animate 角色动作，实机 UI 全部真实采集并做卖点核对。</summary>
+  </entry>
+  <entry>
+    <title>公益 / 安全 / 政策宣传：本地 AI 视频管线（P14）</title>
+    <id>https://ai.tvcn.org/pipelines/public-service/</id>
+    <link href="https://ai.tvcn.org/pipelines/public-service/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>权威原文与审签先行：真实素材/信息图为主、情景再现持续标注、不伪造官方标识与真实个人；法条、热线、日期与求助渠道逐项对原文核验。</summary>
   </entry>
 </feed>

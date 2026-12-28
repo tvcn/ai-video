@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 00 Brief: lock the brief, the hardware and the licence in 30 minutes","description":"Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware numbers; fill in license-ledger.csv before downloading models or recording voice. Finish these three documents before Station 01 Story and save half of the later rework.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/brief/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/brief/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -69,7 +69,7 @@
 <li><strong>Sheet 2 — hardware log</strong>: real GPU, VRAM, RAM, free disk and tool versions from a read-only check, not guesses.</li>
 <li><strong>Sheet 3 — licence ledger</strong>: every model, font, sound and voice source with licence, commercial terms, evidence and verification date.</li>
 </ul>
-<p><strong>Licence gate</strong>: put unrestricted free commercial first (Apache-2.0 / MIT / CC0), then quality, then fewest restrictions. Limited free commercial (LTX-2.5, roughly under US$10M annual revenue, no direct competition) is allowed only if written down. Non-commercial or research licences are banned: FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1, F5-TTS, ChatTTS, MusicGen.</p>
+<p><strong>Licence gate</strong>: put free commercial use first — conditions such as revenue caps, territory limits, credit or AI disclosure are allowed only when checked and logged clause by clause. Within that pool, quality and output lead; then pipeline fit, community reputation and fewer conditions decide. Apache-2.0 / MIT / CC0 models remain zero-condition fallbacks. LTX-2.5 (under US$10M combined annual revenue, no direct competition, AI disclosure) and FLUX 3 Klein (under US$5M, content review) are conditional candidates; non-commercial or research licences are banned: FLUX.1 dev, FLUX.2 klein 9B, Qwen-Image 2.1, F5-TTS, ChatTTS, MusicGen.</p>
 <p><strong>Not for</strong>: people who refuse to write a delivery spec and want to change the film halfway through.</p>
 <figure class="studio-figure" data-studio-figure="station-brief">
 <img src="../../../assets/studio/diagrams/station-brief-en.svg" alt="Station 00 brief has three gates: delivery spec, scope red lines, rights and budget; all three sheets must be ready before Station 01 Story" width="960" height="380" loading="lazy" decoding="async">
@@ -103,7 +103,7 @@ Characters: Lao Zhou (about 60, grey short hair, no glasses, no beard, navy jack
 Locations / props: dusk ferry dock; storm-night dock; one brass kerosene storm lamp.
 Red lines: only one lamp in S04; no people in S03; no readable text; no face shown from behind in S05.
 Gates: 50.000 s ±0.2 s; 1920×1080; QC 7/7; −14 ±1 LUFS; TP ≤ −1 dBTP.
-Licence: Apache-2.0 first; LTX-2.5 limited terms recorded; zero-restriction fallback Wan 2.2 5B.</code></pre>
+Licence: free commercial first (conditions logged clause by clause); start from zero-condition Apache-2.0/MIT such as Wan 2.2 5B; LTX-2.5 conditional terms recorded.</code></pre>
 <h2 id="section-5">Worked example: The Ferry Lamp</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -112,7 +112,7 @@ Licence: Apache-2.0 first; LTX-2.5 limited terms recorded; zero-restriction fall
 <tbody>
 <tr><td>Spec</td><td>50.000 s, 1920×1080, 24 fps, 1200 frames, 10 shots × 5 s, 5 VO, 0 dialogue</td></tr>
 <tr><td>Folder</td><td><code>ferry-lamp-film/</code> with 00–10 and <code>timeline.json</code></td></tr>
-<tr><td>Model gate</td><td>Image Qwen-Image 2512, voice Qwen3-TTS, score ACE-Step 1.5 (all Apache-2.0); video LTX-2.5 limited free commercial, logged; zero-restriction alternative Wan 2.2 5B</td></tr>
+<tr><td>Model gate</td><td>Image Qwen-Image 2512 and voice Qwen3-TTS (Apache-2.0), score ACE-Step 1.5 (MIT); video LTX-2.5 conditional free commercial (&lt;US$10M, no direct competition, AI disclosure), logged; zero-condition alternative Wan 2.2 5B</td></tr>
 <tr><td>Reference machine</td><td>Ultra 9 275HX, 63.4GB RAM, RTX 5090 Laptop 24,463 MiB, driver 621.47, FFmpeg 9.0.1, ComfyUI 0.50.0, Node v26.8.1; Ollama not installed, story written without an LLM</td></tr>
 </tbody>
 </table></div>
@@ -122,7 +122,7 @@ Licence: Apache-2.0 first; LTX-2.5 limited terms recorded; zero-restriction fall
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Hardware readings copied from the real machine</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>license-ledger.csv</code> lists image, video, voice, score, effects, font and text</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Non-commercial or research models excluded</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 limited terms written down; zero-restriction fallback noted</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 conditional terms written down; zero-condition fallback noted</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Folder <code>ferry-lamp-film/</code> and <code>timeline.json</code> created</span></label></li>
 </ul>
 <h2 id="section-6">Common failures and fixes</h2>
@@ -210,6 +210,6 @@ Licence: Apache-2.0 first; LTX-2.5 limited terms recorded; zero-restriction fall
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
 <script src="../../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

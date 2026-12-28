@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P6",
+  "slug": "kids-storybook",
+  "titleZh": "儿童 / 亲子 / 绘本故事：本地 AI 视频管线（P6）",
+  "titleEn": "Kids, Family & Storybook: Local AI Video Pipeline (P6)",
+  "sourceZh": "pipelines/zh/kids-storybook.md",
+  "sourceEn": "pipelines/en/kids-storybook.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；儿童安全/适龄清单；许可表",
+      "primary": "手工 brief + 年龄分级 + 安全边界 + 版权 IP 禁用表",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先定 3–6 岁/6–9 岁等适龄；明确无暴力、无恐怖、无闪烁、无诱导消费；不用未授权卡通 IP"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工主题；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：温暖开场→小问题→尝试/小波折→解决→正向价值/晚安",
+      "fallback": "Qwen3 14B 备选桥段",
+      "rationale": "冲突要小、可理解；重复句式；每 20–30 秒一个情绪/认知点；家长先读一遍"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "绘本旁白模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工短句旁白 + 重复句 + 角色对白",
+      "fallback": "Qwen3 8B 润色；CosyVoice 3 英文试读",
+      "rationale": "每句≤12–15 字；无恐吓词；多用拟声与动作；TTS 试听语速≤适中"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "慢分镜模板；Qwen3；Qwen2.5",
+      "primary": "手工慢分镜：每镜 4–8 秒，明亮构图，角色正面/中景",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "每屏只讲一件事；转场柔和；避免突然推近/快闪/镜头旋转；安全区留字幕"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Base/Turbo；MOSS-Image；Qwen-Image 2512（设计元素）",
+      "primary": "Qwen-Image 2512 角色/场景锚点 + Qwen-Image-Edit 2511 锁表情/配色",
+      "fallback": "Z-Image Base + 风格 LoRA（统一画风）；MOSS-Image 绘本文本版式草图",
+      "rationale": "角色圆润、表情温和、色彩柔和；同一角色比例/服饰/配色一致；最终文字用 OFL 字体后期排"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3（英文）；ACE-Step 1.5；MOSS-SoundEffect/自制；faster-whisper",
+      "primary": "Qwen3-TTS 0.6B 温柔音色（或 0.6B）；ACE-Step 1.5 轻配乐；MOSS/自制轻柔音效",
+      "fallback": "CosyVoice 3 英文；VoxCPM2 多语言；Stable Audio 3（<$1M）环境",
+      "rationale": "语速慢、语气暖、无突兀音效；配乐音量低于旁白；不用吓人低频/尖啸"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "Wan 2.2 5B；LTX-2.5；Kandinsky 6.0；Hunyuan 1.5；H3（环境声/表演备选）",
+      "primary": "Wan 2.2 5B I2V 低运动（Apache-2.0，B/A）",
+      "fallback": "LTX-2.5（A，<$10M，光影）；Kandinsky 6.0（MIT，口型/音乐）；B 档 Hunyuan 1.5（非欧美）",
+      "rationale": "儿童内容最怕动作失控/画风突变；Wan 5B 稳且零条件；只做眨眼/呼吸/轻微头动/翻页；不做快速大动作"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Audacity",
+      "primary": "FFmpeg 慢切 + 柔和叠化",
+      "fallback": "Kdenlive 手工精剪",
+      "rationale": "镜头 4–8 秒；转场以淡入淡出/匹配动作；不发抖；每 30 秒有一次视觉小变化防走神"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Inkscape 大字幕/拼音；SeedVR2/Real-CUGAN；OFL 字体",
+      "primary": "FFmpeg 字幕（可选拼音）+ 轻柔混音 + 封面；1080p",
+      "fallback": "Real-CUGAN 动画放大；SeedVR2 轻度修复",
+      "rationale": "无闪烁画面；字幕大、短、停留久；音量不过响；片头/片尾安全提示；家长审看"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；儿童安全清单；家长审看表；许可台账；decision-log",
+      "primary": "六件套 + 故事文本 + 角色板 + 家长审看单 + 版权清单",
+      "fallback": "英文/多语言版",
+      "rationale": "价值导向/安全审核留痕；无未授权 IP/音乐；不收集儿童隐私；平台儿童模式标注"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; child-safety and age-appropriateness checklist; licence table",
+      "primary": "Manual brief + age band + safety boundary + forbidden IP list",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Set the age band first and state what will never appear: violence, horror, flicker or purchase pressure. No unauthorised cartoon IP."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human theme; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human arc: warm opening, small problem, attempt or setback, resolution, value or goodnight",
+      "fallback": "Qwen3 14B alternative bridges",
+      "rationale": "Keep conflict small and understandable, use repeated phrasing, and plant one emotional or learning beat every 20-30 seconds. A parent reads it first."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Storybook narration template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human short narration + repeated lines + character dialogue",
+      "fallback": "Qwen3 8B polish; CosyVoice 3 English test",
+      "rationale": "Keep each line to 12-15 Chinese characters or a short English sentence. No scary words; use onomatopoeia and gentle action, and listen to the TTS pacing."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Slow storyboard template; Qwen3; Qwen2.5",
+      "primary": "Manual slow board: 4-8 seconds per shot, bright framing, front-facing characters at medium distance",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "One idea per screen. Use soft transitions and avoid sudden push-ins, flashes or spinning cameras. Reserve a clean subtitle area."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Base/Turbo; MOSS-Image; Qwen-Image 2512 design elements",
+      "primary": "Qwen-Image 2512 character and location anchors + Qwen-Image-Edit 2511 locks expression and palette",
+      "fallback": "Z-Image Base plus style LoRA; MOSS-Image page layout drafts",
+      "rationale": "Round shapes, gentle expressions, soft colour and consistent proportions. Keep one palette across the film; final text is typeset later in an OFL font."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect or procedural; faster-whisper",
+      "primary": "Qwen3-TTS 0.6B warm voice; ACE-Step 1.5 light score; MOSS or procedural soft effects",
+      "fallback": "CosyVoice 3 English; VoxCPM2 multilingual; Stable Audio 3 only under US$1M",
+      "rationale": "Slow pace, warm tone, no startling effects. Music stays below narration and the mix avoids scary low end or sharp highs."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "Wan 2.2 5B; LTX-2.5; Kandinsky 6.0; HunyuanVideo 1.5; MiniMax H3 (ambience/performance alternate)",
+      "primary": "Wan 2.2 5B I2V low-motion on tier A/B (Apache-2.0)",
+      "fallback": "LTX-2.5 under US$10M for light; Kandinsky 6.0 MIT; Hunyuan outside Europe/UK/Korea on tier B",
+      "rationale": "Children’s video suffers most from out-of-control motion or style drift. Wan 5B is stable and zero-condition; animate only blinking, breathing, small head movement or page turns."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Audacity",
+      "primary": "FFmpeg slow cuts with gentle dissolves",
+      "fallback": "Kdenlive hand trim",
+      "rationale": "Hold shots 4-8 seconds and favour fades or action matches. No shaking or strobe. Introduce one small visual change every 30 seconds to keep attention without overstimulation."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Inkscape large subtitles or pinyin; SeedVR2/Real-CUGAN; OFL fonts",
+      "primary": "FFmpeg optional pinyin subtitles, gentle mix, cover; 1080p",
+      "fallback": "Real-CUGAN animation upscale; SeedVR2 light restoration",
+      "rationale": "No flicker. Subtitles are large, short and slow; loudness stays comfortable. Add a brief safety line at the head or tail and obtain parent sign-off."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; child-safety checklist; parent review sheet; licence ledger; decision-log",
+      "primary": "Six deliverables + story text + character boards + parent review sheet + rights list",
+      "fallback": "English or multilingual edition",
+      "rationale": "Keep safety and value review on file. No unauthorised IP, songs or voices, no child personal data and mark the video as made for children where the platform requires it."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

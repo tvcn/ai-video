@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P5",
+  "slug": "vertical-drama",
+  "status": "ready",
+  "titleZh": "《回声邮局》第 1 集",
+  "titleEn": "Echo Post Office, Ep. 1",
+  "loglineZh": "雨夜老邮局，一封没有寄件人的旧信敲响了门。",
+  "loglineEn": "A rainy night at an old post office — an unsigned letter knocks on the door.",
+  "primaryVideoModel": "MiniMax H3",
+  "compareNoteZh": "对白与表演镜优先 H3；Wan 2.2 S2V-14B / Kandinsky 6.0 为兜底。",
+  "compareNoteEn": "Dialogue and performance shots prefer H3; Wan 2.2 S2V-14B / Kandinsky 6.0 are fallbacks.",
+  "licenseNoteZh": "MiniMax H3（亚洲主体不触发地域排除；<US$20M；署名）；配音为 Qwen3-TTS 生成的虚构角色音。",
+  "licenseNoteEn": "MiniMax H3 (Asian operator not subject to regional exclusion; under US$20M; credit); voice is Qwen3-TTS for a fictional character.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--main.mp4",
+    "bytes": 7083544
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--main-en.mp4",
+    "bytes": 7123483
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--poster.jpg",
+    "bytes": 91717
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--anchor.png",
+    "bytes": 1177135
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P5-vertical-drama/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

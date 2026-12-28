@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P1",
+  "slug": "scenery-atmosphere",
+  "titleZh": "风景 / 氛围 / 旅拍：本地 AI 视频管线（P1）",
+  "titleEn": "Scenery, Atmosphere & Travel: Local AI Video Pipeline (P1)",
+  "sourceZh": "pipelines/zh/scenery-atmosphere.md",
+  "sourceEn": "pipelines/en/scenery-atmosphere.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；硬件检测；许可表",
+      "primary": "手工路线/光线板 + 目标画幅/时长",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先定“情绪线”与地点/季节/时段；确认 LTX <$10M 或走零条件栈；不用人像/口型模型"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工情绪线；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：引子→空间/时间推进→情绪高点→回落",
+      "fallback": "Qwen3 8B 生成 3 条支线",
+      "rationale": "风景片是情绪线不是情节线；先写“在哪里/什么时辰/为什么美”"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "解说词模板；Qwen3；TTS 试读；可无旁白",
+      "primary": "多数场景不写解说词；需要时人工写 2–3 句散文旁白",
+      "fallback": "Qwen3 8B 润色；Qwen3-TTS 0.6B 试读",
+      "rationale": "保留风声/水声呼吸感，避免旅游宣传腔；每句≤镜头时长"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "手工机位表；Qwen3 提示词；Qwen2.5-VL 参考分析可选",
+      "primary": "路线板 + 远景/中景/细节/空镜四类 shotlist",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "相邻镜保证同地点/同天气/同色温；为每镜写运动方向，避免连续同方向旋转"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Turbo/Base；MOSS-Image；FLUX 3 Klein（<$5M）；LongCat 仅视频",
+      "primary": "Qwen-Image 2512 场景锚点板（地点 A/B/C，各 3 张）",
+      "fallback": "Z-Image Turbo 批量试构图；Qwen-Image-Edit 2511 统一光线",
+      "rationale": "写实细节/自然纹理最佳且 Apache-2.0；同一场景保留 3–5 张锚点；禁止 AI 画面伪造真实地标/景区（如标“概念”）"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5/XL；Stable Audio 3（<$1M）；MOSS-SoundEffect；自制；faster-whisper",
+      "primary": "以环境声为主：MOSS-SoundEffect + 自制/CC0（风/水/鸟/叶）；可选 ACE-Step 1.5 配乐",
+      "fallback": "Stable Audio 3（<$1M 且注册）或 ACE-Step XL；Qwen3-TTS 0.6B 旁白",
+      "rationale": "环境声必须分层（底噪/近景/点声）；音乐不盖环境；旁白少而留白"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "LTX-2.5；Wan 2.2 5B；Kandinsky 6.0；Hunyuan 1.5；LongCat-Video；Ovi",
+      "primary": "LTX-2.5（A 档，<$10M；4K/光影）",
+      "fallback": "Wan 2.2 5B（零条件/B）；LongCat-Video（MIT 长镜，高配）；Hunyuan 1.5（非欧美 B）；Kandinsky 6.0（MIT）",
+      "rationale": "风景看光影/运动/空间连贯；LTX 第一梯队；长镜/航拍感加 LongCat 备选；有水/火/人群的场景逐条抽帧"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender（可选）",
+      "primary": "FFmpeg 按节奏组接 + 匹配剪辑",
+      "fallback": "Kdenlive 手工微调",
+      "rationale": "镜头 3–8 秒，给呼吸；以运动方向/形状匹配剪辑；不频繁闪切"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；SeedVR2/SeedVR2；RIFE 可选；OFL 字体",
+      "primary": "FFmpeg 调色 LUT + 环境声混音 + 可选旁白字幕；1080p/4K",
+      "fallback": "SeedVR2 修复（A）；RIFE 补帧可选",
+      "rationale": "统一 LUT/颗粒；地平线/色温/季节一致；片尾留 2 秒余韵"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；许可台账；decision-log；SHA-256",
+      "primary": "六件套 + 场景锚点/提示词包 + 环境声分层表",
+      "fallback": "横竖双版",
+      "rationale": "记录 LTX/Hunyuan/Stable 条件；实拍/生成素材分别标注；可复用模板生成系列集"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3 gap check; hardware and licence sheets",
+      "primary": "One emotion line + location/hour boards + aspect ratio and duration",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Fix the emotion line, target regions and whether real landmarks are shown. Decide LTX under US$10M versus a zero-condition stack before any render."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human emotion arc; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human arc: invitation, spatial or temporal progression, high point, release",
+      "fallback": "Qwen3 8B suggests three alternate arcs",
+      "rationale": "Scenery is an emotion line rather than plot. Write where, when and why it feels beautiful before listing any shots."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Narration template; Qwen3; TTS test; narration optional",
+      "primary": "Usually no narration; two or three quiet prose lines when required",
+      "fallback": "Qwen3 8B polish; Qwen3-TTS 0.6B test read",
+      "rationale": "Leave room for wind and water. Keep narration under each shot length and avoid travel-brochure tone."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Manual camera list; Qwen3 prompt polish; Qwen2.5-VL optional reference analysis",
+      "primary": "Route board + four shot families: wides, mediums, details, pure inserts",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Keep location, weather and colour temperature continuous across neighbours. Give each shot a clear motion direction and avoid chained same-direction orbits."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo/Base; MOSS-Image; FLUX 3 Klein (under US$5M)",
+      "primary": "Qwen-Image 2512 location anchor boards, three images per location A/B/C",
+      "fallback": "Z-Image Turbo explores compositions; Qwen-Image-Edit 2511 unifies light",
+      "rationale": "Best realistic texture at Apache-2.0 cost. Hold three to five anchors per scene and label any real landmark as a concept rather than documentary evidence."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5/XL; Stable Audio 3 (under US$1M); MOSS-SoundEffect; procedural audio",
+      "primary": "MOSS-SoundEffect + procedural or CC0 layers for wind, water, birds and leaves; optional ACE-Step 1.5",
+      "fallback": "Stable Audio 3 if under US$1M and registered; ACE-Step XL; Qwen3-TTS 0.6B narration",
+      "rationale": "Ambience is the lead voice: bed, near perspective and spot events. Keep music below ambience and avoid narration unless the cut truly needs it."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "LTX-2.5; Wan 2.2 5B; Kandinsky 6.0; HunyuanVideo 1.5; LongCat-Video; Ovi",
+      "primary": "LTX-2.5 on tier A, under US$10M, for light and 4K texture",
+      "fallback": "Wan 2.2 5B zero-condition/tier B; LongCat-Video MIT long takes; Kandinsky 6.0 MIT",
+      "rationale": "Scenery depends on light, motion and spatial coherence. LTX leads the first tier; LongCat is a long-take alternative; Hunyuan only outside Europe, UK and South Korea."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender optional",
+      "primary": "FFmpeg rhythm assembly with match cuts",
+      "fallback": "Kdenlive fine trim",
+      "rationale": "Let shots run 3-8 seconds. Cut on motion direction or shape rather than frequent flashes. Keep one sequence for landscape and one restaged for vertical."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; SeedVR2/SeedVR2; RIFE optional; OFL fonts",
+      "primary": "LUT and grain, ambience mix, optional narration subtitles, 1080p or 4K",
+      "fallback": "SeedVR2 restoration; RIFE only for a real frame-rate need",
+      "rationale": "Unify colour temperature and horizon. Hold the last frame two seconds to let the emotion settle; inspect water, fire and crowds for texture collapse."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; licence ledger; decision-log; SHA-256 manifest",
+      "primary": "Six deliverables + anchor boards, prompt pack and ambience layer map",
+      "fallback": "Landscape plus vertical editions",
+      "rationale": "Record LTX, Hunyuan or Stable Audio conditions. Separate live and generated shots and keep anchor boards so a series can reuse the same look."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

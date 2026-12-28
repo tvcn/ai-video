@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P7",
+  "slug": "animation-comic",
+  "status": "ready",
+  "titleZh": "《纸船邮差》",
+  "titleEn": "The Paper Boat Postman",
+  "loglineZh": "雨后江南水巷，一只戴邮差帽的纸船出发送信。",
+  "loglineEn": "After the rain, a paper boat in a postman’s cap sets off down a Jiangnan canal with a letter.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "有限动画优先 LTX-2.5 的线条稳定性；H3 作为水波与氛围对照。",
+  "compareNoteEn": "Limited animation prioritises LTX-2.5 line stability; H3 is the water and ambience comparison.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；2D 画风与角色为原创虚构。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); 2D style and character are original fiction.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--main.mp4",
+    "bytes": 12282214
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--main-en.mp4",
+    "bytes": 12345477
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--poster.jpg",
+    "bytes": 172268
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--anchor.png",
+    "bytes": 1443790
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P7-animation-comic/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

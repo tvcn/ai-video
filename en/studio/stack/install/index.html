@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
 <title>Install and integration: eight checkpoints from bare machine to local AI studio · TVCN AI Video</title>
-<meta name="description" content="Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.">
+<meta name="description" content="Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Install and integration: eight checkpoints from bare machine to local AI studio · TVCN AI Video">
-<meta property="og:description" content="Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.">
+<meta property="og:description" content="Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/stack/install/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Install and integration: eight checkpoints from bare machine to local AI studio","description":"Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/stack/install/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/stack/install/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Install and integration: eight checkpoints from bare machine to local AI studio","description":"Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/stack/install/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/stack/install/"}</script>
 <link rel="stylesheet" href="../../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -56,7 +56,7 @@
 <header class="article-hero">
   <p class="eyebrow">LOCAL STACK · INSTALL</p>
   <h1>Install and integration: eight checkpoints from bare machine to local AI studio</h1>
-  <p class="article-deck">Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.</p>
+  <p class="article-deck">Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>A local environment that passes all eight checkpoints, a folder convention and an integration log in hardware-log.md</b></div><div class="v5-ai-task-item"><span>time</span><b>1–2 hours on tier A; 40–90 minutes on tier B or C</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY, only bandwidth and disk</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner to intermediate: copy commands, read errors, follow the table</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone with no command-line experience who will not read error messages; use cloud top-up first</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-03-27</span><span>Hardware：A/B/C</span><span>Licence: no risk item</span><span>~12 min read</span></div>
 </header>
@@ -67,7 +67,7 @@
 <ol>
 <li><strong>Base first</strong>: GPU driver → FFmpeg → Node.js (22+, reference v26.8.1) → Python 3.10+.</li>
 <li><strong>Engine next</strong>: ComfyUI 0.50.0 on port 8188 with <code>/system_stats</code> reachable. Ollama is optional for LLM drafting (not installed on the reference machine; the story was written by hand).</li>
-<li><strong>Validate the chain before big downloads</strong>: run Qwen-Image 2512 (Apache-2.0) at 1280×720 first; for video test Wan 2.2 5B (Apache-2.0, unrestricted) at 720p first; download LTX-2.5 only to reproduce <em>The Ferry Lamp</em> (limited free commercial, about 17.4GB plus a 14.3GB text encoder, logged).</li>
+<li><strong>Validate the chain before big downloads</strong>: run Qwen-Image 2512 (Apache-2.0) at 1280×720 first; for video test Wan 2.2 5B (Apache-2.0, zero-condition) at 720p first; download LTX-2.5 only to reproduce <em>The Ferry Lamp</em> (conditional free commercial: under US$10M revenue, no direct competition, AI disclosure; about 17.4GB plus a 14.3GB text encoder, logged).</li>
 <li><strong>Voice last</strong>: Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU-capable) + faster-whisper small (MIT).</li>
 <li><strong>Integrate with the pack scripts</strong>: <code>check-local-ai.ps1</code> read-only check, then <code>run-comfy-workflow.mjs</code>, <code>render-cut.mjs</code>, <code>mix-audio.mjs</code> and <code>qc-report.mjs</code> for one minimal loop.</li>
 </ol>
@@ -86,7 +86,7 @@
 <tr><td>3</td><td>Node / Python</td><td>Node 22+ (reference v26.8.1); Python 3.10+</td><td><code>node -v</code>, <code>python --version</code> work</td><td>Multiple versions conflict; pin one terminal</td></tr>
 <tr><td>4</td><td>ComfyUI</td><td>Official Windows package or manual deploy on <code>127.0.0.1:8188</code></td><td><code>curl http://127.0.0.1:8188/system_stats</code> returns JSON; reference 0.50.0</td><td>Port busy, model folders missing</td></tr>
 <tr><td>5</td><td>Image model</td><td>Install Qwen-Image 2512; submit <code>workflows/qwen-image-2512-t2i-1280x720.json</code></td><td>1280×720 landscape in under a minute, no black image; record peak VRAM (reference 23,678 MiB)</td><td>Close other apps, lower resolution or use lower bit depth</td></tr>
-<tr><td>6</td><td>Video model</td><td>Unrestricted: <code>wan22-ti2v-5b-i2v-720p-5s.json</code>; sample: <code>ltx25-i2v-1280x704-5s.json</code></td><td>A 5 s clip plays with correct frame count; LTX reference 58.4–78.2 s and 23,936 MiB</td><td>Tier B: Wan 2.2 5B at 576p; read first-load logs</td></tr>
+<tr><td>6</td><td>Video model</td><td>Zero-condition: <code>wan22-ti2v-5b-i2v-720p-5s.json</code>; sample: <code>ltx25-i2v-1280x704-5s.json</code></td><td>A 5 s clip plays with correct frame count; LTX reference 58.4–78.2 s and 23,936 MiB</td><td>Tier B: Wan 2.2 5B at 576p; read first-load logs</td></tr>
 <tr><td>7</td><td>Voice and subtitles</td><td>Qwen3-TTS 0.6B CustomVoice (CPU) + faster-whisper small</td><td>One 48 kHz WAV generated; ASR transcribes it</td><td>Check FFmpeg PATH and model download</td></tr>
 <tr><td>8</td><td>Script integration</td><td>Run <code>check-local-ai.ps1</code>; run the four Node scripts on a minimal test</td><td>Rough cut mp4, <code>mix.wav</code> and <code>qc.md</code> produced; QC reads 7 checks</td><td>Spaces in paths, Node version, wrong working folder</td></tr>
 </tbody>
@@ -115,7 +115,7 @@ node scripts/qc-report.mjs --help</code></pre>
 <tr><td>Hardware</td><td>Ultra 9 275HX, RTX 5090 Laptop 24,463 MiB, 63.4GB RAM, Windows 11</td></tr>
 <tr><td>Software</td><td>Driver 621.47, ComfyUI 0.50.0, FFmpeg 9.0.1, Node v26.8.1, Ollama not installed</td></tr>
 <tr><td>Models used in film</td><td>Qwen-Image 2512, LTX-2.5, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 turbo, faster-whisper small</td></tr>
-<tr><td>Backup / comparison</td><td>Wan 2.2 5B not enabled; MiniMax H3 local comparison only, not in film</td></tr>
+<tr><td>Backup / comparison</td><td>Wan 2.2 5B not enabled; MiniMax H3 not used in this film (allowed only outside US/EU/UK/Korea, under US$20M revenue, with credit)</td></tr>
 <tr><td>Peak VRAM</td><td>Qwen-Image 23,678 MiB; LTX-2.5 23,936 MiB; ACE-Step 14,600 MiB</td></tr>
 <tr><td>Measured time</td><td>Qwen-Image 19 tasks 157.8 s; LTX 25 takes 1,566.1 s; Qwen3-TTS 15 takes 245.9 s (CPU)</td></tr>
 </tbody>
@@ -145,7 +145,7 @@ node scripts/qc-report.mjs --help</code></pre>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Narration produces a 48 kHz WAV and ASR transcribes it</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Four scripts run; <code>qc-report.mjs</code> reads 7 checks</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Licences checked; no non-commercial or research model in the project</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>First tests use Apache-2.0 models such as Wan 2.2 5B or Qwen-Image 2512; LTX-2.5 limited terms understood and logged</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>First tests use Apache-2.0 models such as Wan 2.2 5B or Qwen-Image 2512; LTX-2.5 conditional terms understood and logged</span></label></li>
 </ul>
 <h2 id="section-7">Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
@@ -234,6 +234,6 @@ node scripts/qc-report.mjs --help</code></pre>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
 <script src="../../../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P4",
+  "slug": "talking-head-ugc",
+  "titleZh": "口播 / 数字人 / UGC 带货：本地 AI 视频管线（P4）",
+  "titleEn": "Talking Head, Avatar & UGC: Local AI Video Pipeline (P4)",
+  "sourceZh": "pipelines/zh/talking-head-ugc.md",
+  "sourceEn": "pipelines/en/talking-head-ugc.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；肖像/声音克隆/出镜授权书；许可表",
+      "primary": "手工 brief + 出镜/声音授权书先签",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先确认“真人出镜 vs 数字人 vs 只旁白”；没有书面授权不进克隆/数字人"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工选题/人设；Qwen3；Qwen2.5",
+      "primary": "人工：3 秒钩子→身份/信任→3 个信息点→转折→行动",
+      "fallback": "Qwen3 8B 生成 5 个钩子备选",
+      "rationale": "口播是“人话”，先抓痛点/反常识；不要编造亲测经历"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "口播稿模板；Qwen3 14B/8B；Qwen3-TTS 试读",
+      "primary": "人工定稿 + Qwen3-TTS 试读对齐时长",
+      "fallback": "Qwen3 14B 润色；CosyVoice 3（英文）试读",
+      "rationale": "每句≤一行字幕；去书面语；语速按 4–5 字/秒试读；留气口"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "手工 A-roll/B-roll/字卡三线表；Qwen3；Qwen2.5",
+      "primary": "手工三线分镜：口播机位 + 插入 B-roll + 关键词字卡",
+      "fallback": "Qwen3 8B 补 B-roll 清单",
+      "rationale": "每条信息点配对应画面；B-roll 不用无关空镜；先定竖屏安全区/字幕位"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Turbo；MOSS-Image；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（亚洲主体默认可用地区）",
+      "primary": "Qwen-Image 2512 做形象/场景锚点；Qwen-Image-Edit 2511 统一服装/环境",
+      "fallback": "Z-Image Turbo 草图；FLUX 3 Klein（<$5M）多参考",
+      "rationale": "数字人形象先锁脸/服装/背景 5–8 张；不得未经授权用真人照片当参考；画面不做假证言"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B Base/CustomVoice；VoxCPM2；CosyVoice 3；Chatterbox（归档）；ACE-Step 1.5；MOSS-SoundEffect；faster-whisper",
+      "primary": "本人授权声音克隆：Qwen3-TTS 0.6B Base；无克隆：CustomVoice/VoxCPM2；配乐 ACE-Step 1.5",
+      "fallback": "0.6B CPU；CosyVoice 3 方言；CosyVoice 3 英文",
+      "rationale": "先定声音再定画面；克隆须签授权书；试听口癖/气口/数字读法；不冒充专家/医生/真人客户"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "H3（原生对白/口型）；Wan 2.2 S2V-14B；Kandinsky 6.0；LatentSync 1.6；MuseTalk；MultiTalk；EchoMimicV3；Wan 2.2 5B（B-roll）；LTX-2.5（B-roll）",
+      "primary": "A 档：H3（亚洲运营主体默认可用，不作美欧英韩定向发行；<US$20M、署名）或 Wan 2.2 S2V-14B（Apache，授权真人/形象）；B 档：Kandinsky 6.0（MIT 口型）；真实口播视频重配音用 LatentSync 1.6/MuseTalk",
+      "fallback": "Wan 2.2 5B + 旁白 + 实拍/素材 B-roll（零条件）；C 档不跑生成，真人实拍+剪辑",
+      "rationale": "口型/对白优先选原生音画双旗舰 H3；定向美欧英韩时用 Wan 2.2 S2V/Kandinsky 零条件兜底；纯 B-roll 用 LTX/Wan；数字人表演/手部/口型逐条验；不使用 InfiniteTalk 等待核模型"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Audacity",
+      "primary": "FFmpeg 按口播节奏去气口 + 字卡/B-roll 插入",
+      "fallback": "Kdenlive/Shotcut 手工精剪",
+      "rationale": "前 3 秒钩子必须出现；每 3–5 秒画面变化；大字幕逐句同步；响度达标"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；Qwen3-ASR；FFmpeg loudnorm；Inkscape 字卡；OFL 字体",
+      "primary": "faster-whisper 生成字幕 + 人工校对 + 重点词放大；FFmpeg 导出 9:16",
+      "fallback": "Qwen3-ASR 困难音频；SeedVR2 提高素材清晰度",
+      "rationale": "字幕零错字；数字/价格/功效词重点核；封面/标题与实际内容一致；广告标识合规"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；肖像/声音授权书；许可台账；decision-log",
+      "primary": "六件套 + 授权书 + 源素材 + 平台多版",
+      "fallback": "多语言字幕/配音版",
+      "rationale": "克隆声音授权链可追溯；数字人画面标注（如平台要求）；保留删除/撤回机制"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual brief; Qwen3 gap check; portrait, voice-clone and appearance releases; licence ledger",
+      "primary": "Manual brief + signed appearance/voice releases first",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Decide between real presenter, avatar or voice-only before anything else. No written release means no clone and no digital double."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human topic and persona; Qwen3; Qwen2.5",
+      "primary": "Human arc: three-second hook, identity/trust, three points, turn, action",
+      "fallback": "Qwen3 8B drafts five hook options",
+      "rationale": "Talk like a person: lead with a pain point or surprise. Never invent first-hand tests the creator did not perform."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Talking-head script template; Qwen3 14B/8B; Qwen3-TTS test read",
+      "primary": "Human-locked script + Qwen3-TTS test read to time the cut",
+      "fallback": "Qwen3 14B polish; CosyVoice 3 for English test",
+      "rationale": "Keep each sentence within one subtitle line, strip written-style phrasing, time it at 4-5 Chinese characters or about 2.5 English words per second, and leave breaths."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Manual three-line A-roll, B-roll and card table; Qwen3; Qwen2.5",
+      "primary": "Three lines: presenter camera, B-roll inserts, keyword cards",
+      "fallback": "Qwen3 8B adds B-roll ideas",
+      "rationale": "Match every point with a literal visual. Keep B-roll relevant and draw the vertical safe zone and subtitle line before generation."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo; MOSS-Image; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default Shanghai-operator regions)",
+      "primary": "Qwen-Image 2512 avatar/scene anchors; Qwen-Image-Edit 2511 locks wardrobe and lighting",
+      "fallback": "Z-Image Turbo drafts; FLUX 3 Klein under US$5M multi-reference",
+      "rationale": "Lock five to eight consistent face, wardrobe and background anchors. Never use a real person photo without permission, and never script fake testimony."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B CustomVoice; VoxCPM2; CosyVoice 3; CosyVoice 3; Chatterbox archived; ACE-Step 1.5; MOSS-SoundEffect; faster-whisper",
+      "primary": "Authorised clone Qwen3-TTS 0.6B CustomVoice; otherwise CustomVoice or VoxCPM2; ACE-Step 1.5 score",
+      "fallback": "0.6B CPU; CosyVoice 3 dialect; CosyVoice 3 English",
+      "rationale": "Choose voice before face. Cloning requires a signed release; listen for filler words, breaths and number pronunciation. Never pretend to be a doctor, expert or real customer."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Audacity",
+      "primary": "FFmpeg removes dead air and inserts cards/B-roll on speech beats",
+      "fallback": "Kdenlive or Shotcut hand polish",
+      "rationale": "The hook must land in the first three seconds and the picture should change every 3-5 seconds. Keep big captions in sync and hit platform loudness."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; Qwen3-ASR; FFmpeg loudnorm; Inkscape cards; OFL fonts",
+      "primary": "faster-whisper subtitles + human pass + emphasised keywords; FFmpeg 9:16",
+      "fallback": "Qwen3-ASR for difficult audio; SeedVR2 for soft source",
+      "rationale": "Zero subtitle typos; recheck digits, prices and claim words. Cover and title must match the actual content, and ad disclosure must be present where required."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; portrait and voice releases; licence ledger; decision-log",
+      "primary": "Six deliverables + releases + source media + platform variants",
+      "fallback": "Multilingual subtitle or dub versions",
+      "rationale": "The clone release chain must be auditable. Label avatars where platforms require and keep a takedown or withdrawal process ready."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

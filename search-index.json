@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-28",
-  "total": 122,
+  "total": 152,
   "items": [
     {
       "title": "关于与编辑标准",
@@ -1294,7 +1294,7 @@
     },
     {
       "title": "系统与硬件选择器：5 步拿到你的本地 AI 推荐栈",
-      "summary": "按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“完全免费商用无限制优先，限额免费商用须登记，非商用/研究许可禁用”过门槛。",
+      "summary": "按操作系统、显卡、显存、内存、磁盘和创作目标，5 步选出你的本地 AI 推荐栈：Qwen2.5 + Qwen-Image 2512 + LTX-2.5 / Wan 2.2 5B 兜底 + Qwen3-TTS 0.6B CustomVoice + ACE-Step 1.5 + faster-whisper。附 9 条规则、只读检测方法和不登录不上传的本地计算说明；新项目按“可免费商用（附条件须逐项登记）→ 画质/效果优先 → 同档看适配度、口碑与限制更少”过门槛，非商用/研究许可禁用。",
       "basePath": "/studio/choose/",
       "url": "https://ai.tvcn.org/studio/choose/",
       "lang": "zh",
@@ -1309,7 +1309,7 @@
     },
     {
       "title": "System and hardware selector: your local AI stack in five steps",
-      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, Wan 2.2 5B as the unrestricted video option or LTX-2.5 as used in The Ferry Lamp under its limited terms, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 and faster-whisper. Includes licence order, tier rules, read-only checks and a private in-browser calculation with no login and no upload.",
+      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, LTX-2.5 under its logged free-commercial terms with Wan 2.2 5B as the zero-condition fallback, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 (MIT) and faster-whisper. Includes the licence order (free commercial first → quality → fit, reputation and fewer conditions), tier rules, read-only checks and a private in-browser selector.",
       "basePath": "/en/studio/choose/",
       "url": "https://ai.tvcn.org/en/studio/choose/",
       "lang": "en",
@@ -1324,7 +1324,7 @@
     },
     {
       "title": "本地硬件与系统：三档配置、三系统差异与只读检测",
-      "summary": "本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为无限制兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。",
+      "summary": "本地 AI 出片的硬件与系统底盘：A / B / C 三档配置、Windows / macOS / Linux 差异、显存与可跑模型对照（Qwen-Image 2512 峰值 23,678 MiB、LTX-2.5 峰值 23,936 MiB、ACE-Step 1.5 峰值 14,600 MiB、Wan 2.2 5B 作为零条件兜底）、只读检测命令，以及 RTX 5090 Laptop 24GB 参考机的真实检测与《渡口的灯》实测记录（2026-12-27）。",
       "basePath": "/studio/stack/hardware/",
       "url": "https://ai.tvcn.org/studio/stack/hardware/",
       "lang": "zh",
@@ -1339,7 +1339,7 @@
     },
     {
       "title": "Local hardware and systems: three tiers, three operating systems, one read-only check",
-      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.",
+      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.",
       "basePath": "/en/studio/stack/hardware/",
       "url": "https://ai.tvcn.org/en/studio/stack/hardware/",
       "lang": "en",
@@ -1354,7 +1354,7 @@
     },
     {
       "title": "安装与联调：8 个检查点，从零装好本地 AI 出片环境",
-      "summary": "本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 无限制）或 LTX-2.5（本片实跑，限额条款）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。",
+      "summary": "本地 AI 出片环境的安装顺序与 8 个联调检查点：显卡驱动、FFmpeg、Node/Python、ComfyUI、图像模型 Qwen-Image 2512（Apache-2.0）、视频模型 Wan 2.2 5B（Apache-2.0 零条件）或 LTX-2.5（本片实跑，附条件免费商用，已登记）、旁白 Qwen3-TTS 0.6B CustomVoice 与 faster-whisper（MIT）、剪辑混音 QC 脚本。附可直接提交的横屏 API 工作流、统一 runner、只读自检脚本与参考机实测读数。",
       "basePath": "/studio/stack/install/",
       "url": "https://ai.tvcn.org/studio/stack/install/",
       "lang": "zh",
@@ -1369,7 +1369,7 @@
     },
     {
       "title": "Install and integration: eight checkpoints from bare machine to local AI studio",
-      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.",
+      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.",
       "basePath": "/en/studio/stack/install/",
       "url": "https://ai.tvcn.org/en/studio/stack/install/",
       "lang": "en",
@@ -1384,7 +1384,7 @@
     },
     {
       "title": "本地模型与许可矩阵：先过免费商用门槛，再按质量选",
-      "summary": "本地 AI 出片选型矩阵（2026-12-27 口径）：第一关是许可——完全免费商用、无使用限制优先（Apache-2.0 / MIT / CC0），限额免费商用如实登记，非商用/研究许可禁用；过门槛后质量优先、同质量选限制更少。视频 Wan 2.2 5B（无限制兜底）与 LTX-2.5（本片实跑、限额条款）；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。",
+      "summary": "本地 AI 出片选型矩阵（2026-12-28 口径）：第一门槛是“可免费商用”——允许年营收、地域、署名、AI 标识等附条件，但须逐项登记核对；在此范围内按画质/效果优先，同档看管线适配度、社区口碑与限制更少，Apache-2.0 / MIT 作零条件降级；非商用/研究许可禁用。视频 LTX-2.5（本片主选、附条件）与 Wan 2.2 5B（零条件兜底），允许市场可用 MiniMax H3；图像 Qwen-Image 2512；旁白 Qwen3-TTS 0.6B CustomVoice；配乐 ACE-Step 1.5（MIT）；字幕 faster-whisper；附 24GB 参考机实测耗时、显存与禁用名单。",
       "basePath": "/studio/stack/models/",
       "url": "https://ai.tvcn.org/studio/stack/models/",
       "lang": "zh",
@@ -1399,7 +1399,7 @@
     },
     {
       "title": "Local models and licences: pass the free-commercial gate first, then pick quality",
-      "summary": "Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.",
+      "summary": "Local AI filmmaking model matrix (2026-12-28 policy): the first gate is free commercial use — conditional terms (revenue, territory, credit, AI disclosure) are allowed only when checked and logged; within that pool quality and output win, then pipeline fit, community reputation and fewer conditions. Apache-2.0/MIT models remain zero-condition fallbacks; non-commercial or research licences are banned. Video: LTX-2.5 as the sample's main pick under logged conditions and Wan 2.2 5B as zero-condition fallback, plus MiniMax H3 only where its market and revenue terms fit; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5 (MIT); subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.",
       "basePath": "/en/studio/stack/models/",
       "url": "https://ai.tvcn.org/en/studio/stack/models/",
       "lang": "en",
@@ -1414,7 +1414,7 @@
     },
     {
       "title": "许可与合规：模型、字体、音乐、音效四本台账怎么记",
-      "summary": "本地 AI 出片的许可与合规操作页：先过“完全免费商用、无使用限制优先”硬门槛，再按四类分级（无限制 / 限额 / 地域排除 / 非商用）。逐条写清 LTX-2.5 约年营收 <US$10M 免费商用且不得直接竞争、MiniMax H3 仅本地对照不入成片、FLUX.1 dev / FLUX.2 klein 9B / Qwen-Image 2.1 等非商用或研究许可禁用；附《渡口的灯》逐项台账、可直接填写的 license-ledger.csv 模板与发布前复核清单。",
+      "summary": "本地 AI 出片的许可与合规操作页：按 2026-12-28 最新口径，先过“可免费商用”硬门槛（允许年营收、地域、署名、AI 标识等附条件，但必须逐项登记核对），再在范围内按画质/效果优先、同档看管线适配度与社区口碑；完全无条件 Apache-2.0/MIT 作零条件降级，非商用/研究许可禁用。逐条写清 LTX-2.5、MiniMax H3、FLUX 3 Klein、Stable Audio 3、HunyuanVideo 1.5 等附条件条款与禁用清单；附《渡口的灯》逐项台账、license-ledger.csv 模板与发布前复核清单。",
       "basePath": "/studio/stack/licenses/",
       "url": "https://ai.tvcn.org/studio/stack/licenses/",
       "lang": "zh",
@@ -1429,7 +1429,7 @@
     },
     {
       "title": "Licensing and compliance: how to keep four ledgers for models, fonts, music and effects",
-      "summary": "A practical licensing page for local AI filmmaking: pass the “unrestricted free commercial first” gate, then classify each item into four levels: unrestricted, capped, territory/attribution and non-commercial. Covers LTX-2.5's roughly US$10M revenue cap and no-direct-competition clause, MiniMax H3 kept local-only and absent from the film, and banned non-commercial or research licences such as FLUX.1 dev, FLUX.2 klein 9B and Qwen-Image 2.1. Includes The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.",
+      "summary": "A practical licensing page for local AI filmmaking using the 2026-12-28 policy: pass the “free commercial” gate first (revenue, territory, credit and AI-disclosure conditions are allowed only when logged and checked clause by clause), then rank by quality and output, then by pipeline fit, community reputation and fewer conditions. Apache-2.0/MIT models remain zero-condition fallbacks; non-commercial or research licences are banned. Covers LTX-2.5, MiniMax H3, FLUX 3 Klein, Stable Audio 3, HunyuanVideo 1.5 and the banned list, plus The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.",
       "basePath": "/en/studio/stack/licenses/",
       "url": "https://ai.tvcn.org/en/studio/stack/licenses/",
       "lang": "en",
@@ -1624,7 +1624,7 @@
     },
     {
       "title": "工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效",
-      "summary": "实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（Apache-2.0）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。",
+      "summary": "实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。",
       "basePath": "/studio/voice/",
       "url": "https://ai.tvcn.org/studio/voice/",
       "lang": "zh",
@@ -1639,7 +1639,7 @@
     },
     {
       "title": "Station 05 Voice and sound: narration, score, ambience and effects on four separate stems",
-      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.",
+      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (MIT) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.",
       "basePath": "/en/studio/voice/",
       "url": "https://ai.tvcn.org/en/studio/voice/",
       "lang": "en",
@@ -1654,7 +1654,7 @@
     },
     {
       "title": "工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片",
-      "summary": "实战片场第 6 站：按“完全免费商用 / 宽松许可 → 质量最高 → 同质量限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 只做本地对照不公开，Wan 2.2 5B（Apache-2.0）做无限制兜底。",
+      "summary": "实战片场第 6 站：按“可免费商用（附条件须逐项登记）→ 画质/效果优先 → 同档看适配度、口碑与限制更少”选视频模型。《渡口的灯》用 LTX-2.5 横屏工作流（1280×704 / 121 帧 / 24fps）首轮出 24 条 take，S03 因人物漂移重跑 1 条，共 25 条；逐镜抽帧选 10 条，淘汰原因全部留档。MiniMax H3 本片未用（仅非美欧英韩且营收 <US$20M 可用并须署名），Wan 2.2 5B（Apache-2.0）做零条件兜底。",
       "basePath": "/studio/video/",
       "url": "https://ai.tvcn.org/studio/video/",
       "lang": "zh",
@@ -1669,7 +1669,7 @@
     },
     {
       "title": "Station 06 Shot generation: pass the licence gate first, then pick the best takes",
-      "summary": "Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.",
+      "summary": "Studio station 6: choose video models by the free-commercial gate first (log every condition) → quality and output → fit, reputation and fewer conditions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; conditional free commercial under US$10M revenue, no direct competition, AI disclosure, logged). Wan 2.2 5B (Apache-2.0) is the zero-condition fallback; MiniMax H3 is not used in this film (only outside the US/EU/UK/Korea, under US$20M revenue, with “Powered by MiniMax H3” credit). 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.",
       "basePath": "/en/studio/video/",
       "url": "https://ai.tvcn.org/en/studio/video/",
       "lang": "en",
@@ -1830,6 +1830,570 @@
         "studio",
         "beginner",
         "studio-downloads"
+      ]
+    },
+    {
+      "title": "叙事短片：本地 AI 视频管线（P0 实跑基线）",
+      "summary": "以《渡口的灯》50 秒横屏短片为实跑基线，把三幕故事、10 镜 × 5 秒、5 句旁白、零对白从立项推到交付：每一步写清候选、主选、零条件降级、取舍理由与验收证据。",
+      "basePath": "/pipelines/narrative-short/",
+      "url": "https://ai.tvcn.org/pipelines/narrative-short/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-narrative-short",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-narrative-short",
+        "P0",
+        "narrative-short",
+        "narrative",
+        "基线",
+        "baseline"
+      ]
+    },
+    {
+      "title": "Narrative Short Film: Local AI Video Pipeline (P0 Baseline)",
+      "summary": "The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.",
+      "basePath": "/en/pipelines/narrative-short/",
+      "url": "https://ai.tvcn.org/en/pipelines/narrative-short/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-narrative-short",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-narrative-short",
+        "P0",
+        "narrative-short",
+        "narrative",
+        "基线",
+        "baseline"
+      ]
+    },
+    {
+      "title": "风景 / 氛围 / 旅拍：本地 AI 视频管线（P1）",
+      "summary": "不靠情节靠情绪线：用场景锚点板、四类空镜、分层环境声和柔和组接，把地点、时辰与天气做成 30–90 秒可呼吸的风景短片；含 LTX、Wan、LongCat、Hunyuan 的适用边界。",
+      "basePath": "/pipelines/scenery-atmosphere/",
+      "url": "https://ai.tvcn.org/pipelines/scenery-atmosphere/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-scenery-atmosphere",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-scenery-atmosphere",
+        "P1",
+        "scenery-atmosphere",
+        "visual"
+      ]
+    },
+    {
+      "title": "Scenery, Atmosphere & Travel: Local AI Video Pipeline (P1)",
+      "summary": "An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.",
+      "basePath": "/en/pipelines/scenery-atmosphere/",
+      "url": "https://ai.tvcn.org/en/pipelines/scenery-atmosphere/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-scenery-atmosphere",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-scenery-atmosphere",
+        "P1",
+        "scenery-atmosphere",
+        "visual"
+      ]
+    },
+    {
+      "title": "企业 / 品牌 / 机构形象：本地 AI 视频管线（P2）",
+      "summary": "真实采访和真实证据做主体，AI 只补无法拍摄的空镜、转场与氛围：一份 30/60/120 秒的品牌形象片管线，含事实核查、品牌 VI 安全区、采访优先的声音策略与 AI B-roll 标注。",
+      "basePath": "/pipelines/brand-corporate/",
+      "url": "https://ai.tvcn.org/pipelines/brand-corporate/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-brand-corporate",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-brand-corporate",
+        "P2",
+        "brand-corporate",
+        "visual"
+      ]
+    },
+    {
+      "title": "Corporate & Brand Film: Local AI Video Pipeline (P2)",
+      "summary": "A 30/60/120-second corporate and brand pipeline where real interviews and evidence stay the backbone, and local AI only fills unfilmable B-roll and transitions. Includes fact-checking, brand-safety zones, an interview-first sound strategy and clear AI-shot labelling.",
+      "basePath": "/en/pipelines/brand-corporate/",
+      "url": "https://ai.tvcn.org/en/pipelines/brand-corporate/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-brand-corporate",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-brand-corporate",
+        "P2",
+        "brand-corporate",
+        "visual"
+      ]
+    },
+    {
+      "title": "产品展示 / 电商广告：本地 AI 视频管线（P3）",
+      "summary": "产品本体优先实拍、让 AI 只做微动、光影与场景：15/30 秒电商广告的 6–12 镜结构、标签零变形检查、多比例安全区、拟音节奏与广告合规审签。",
+      "basePath": "/pipelines/product-ecommerce/",
+      "url": "https://ai.tvcn.org/pipelines/product-ecommerce/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-product-ecommerce",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-product-ecommerce",
+        "P3",
+        "product-ecommerce",
+        "commerce",
+        "产品",
+        "电商",
+        "product"
+      ]
+    },
+    {
+      "title": "Product & E-commerce Ad: Local AI Video Pipeline (P3)",
+      "summary": "A 15/30-second e-commerce pipeline built around real product plates: AI handles only micro-motion, lighting and backgrounds, while every label, price and claim stays under human control. Covers 6-12 shot structure, multi-ratio safe zones, foley rhythm and ad compliance.",
+      "basePath": "/en/pipelines/product-ecommerce/",
+      "url": "https://ai.tvcn.org/en/pipelines/product-ecommerce/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-product-ecommerce",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-product-ecommerce",
+        "P3",
+        "product-ecommerce",
+        "commerce",
+        "产品",
+        "电商",
+        "product"
+      ]
+    },
+    {
+      "title": "口播 / 数字人 / UGC 带货：本地 AI 视频管线（P4）",
+      "summary": "先签授权再谈克隆：竖屏口播与 UGC 带货的三线分镜、形象锚点、声音克隆边界、H3 与 Wan S2V/Kandinsky 的路线取舍，以及广告合规与撤回机制。",
+      "basePath": "/pipelines/talking-head-ugc/",
+      "url": "https://ai.tvcn.org/pipelines/talking-head-ugc/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-talking-head-ugc",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-talking-head-ugc",
+        "P4",
+        "talking-head-ugc",
+        "dialogue",
+        "口播",
+        "数字人",
+        "UGC"
+      ]
+    },
+    {
+      "title": "Talking Head, Avatar & UGC: Local AI Video Pipeline (P4)",
+      "summary": "Rights first, cloning second: a vertical talking-head and UGC pipeline covering three-line storyboards, avatar anchors, voice-clone boundaries, the choice between H3, Wan 2.2 S2V and Kandinsky 6.0, and ad-compliance plus takedown records.",
+      "basePath": "/en/pipelines/talking-head-ugc/",
+      "url": "https://ai.tvcn.org/en/pipelines/talking-head-ugc/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-talking-head-ugc",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-talking-head-ugc",
+        "P4",
+        "talking-head-ugc",
+        "dialogue",
+        "口播",
+        "数字人",
+        "UGC"
+      ]
+    },
+    {
+      "title": "竖屏微短剧 / 连载：本地 AI 视频管线（P5）",
+      "summary": "90 秒一集、角色一致性与集尾钩子优先：从角色圣经、五段剧本、16 镜竖屏分镜到对白口型路线，讲清 H3 亚洲主体默认可用（<US$20M、署名）与 Kandinsky/LTX/Wan 零条件替代。",
+      "basePath": "/pipelines/vertical-drama/",
+      "url": "https://ai.tvcn.org/pipelines/vertical-drama/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-vertical-drama",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-vertical-drama",
+        "P5",
+        "vertical-drama",
+        "dialogue",
+        "短剧",
+        "drama"
+      ]
+    },
+    {
+      "title": "Vertical Micro-Drama Series: Local AI Video Pipeline (P5)",
+      "summary": "A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 applies to the Shanghai-based operator (under US$20M, with credit).",
+      "basePath": "/en/pipelines/vertical-drama/",
+      "url": "https://ai.tvcn.org/en/pipelines/vertical-drama/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-vertical-drama",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-vertical-drama",
+        "P5",
+        "vertical-drama",
+        "dialogue",
+        "短剧",
+        "drama"
+      ]
+    },
+    {
+      "title": "儿童 / 亲子 / 绘本故事：本地 AI 视频管线（P6）",
+      "summary": "适龄、安全、低运动与统一画风优先：把温暖短句、慢分镜、低运动 Wan 2.2 5B、柔和声音与家长审看表组合成 1–3 分钟亲子绘本片。",
+      "basePath": "/pipelines/kids-storybook/",
+      "url": "https://ai.tvcn.org/pipelines/kids-storybook/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-kids-storybook",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-kids-storybook",
+        "P6",
+        "kids-storybook",
+        "family"
+      ]
+    },
+    {
+      "title": "Kids, Family & Storybook: Local AI Video Pipeline (P6)",
+      "summary": "A gentle, age-appropriate pipeline for 1-3 minute family storybook films: short warm narration, slow storyboards, low-motion Wan 2.2 5B shots, soft sound, bright consistent characters and a parent review sheet.",
+      "basePath": "/en/pipelines/kids-storybook/",
+      "url": "https://ai.tvcn.org/en/pipelines/kids-storybook/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-kids-storybook",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-kids-storybook",
+        "P6",
+        "kids-storybook",
+        "family"
+      ]
+    },
+    {
+      "title": "动画短片 / 动态漫画：本地 AI 视频管线（P7）",
+      "summary": "有限动画优先：用统一画风圣经、Qwen-Image-Layered 分层、Blender 2.5D 视差与少量 Wan 2.2 5B 低运动，避免线条沸腾、融脸与全身动作失控。",
+      "basePath": "/pipelines/animation-comic/",
+      "url": "https://ai.tvcn.org/pipelines/animation-comic/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-animation-comic",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-animation-comic",
+        "P7",
+        "animation-comic",
+        "family"
+      ]
+    },
+    {
+      "title": "Animation Short & Motion Comic: Local AI Video Pipeline (P7)",
+      "summary": "Limited animation first: a style bible, Qwen-Image-Layered cut-outs, Blender 2.5D parallax and a small amount of low-motion Wan 2.2 5B keep lines stable and faces intact while finishing a real animated short or motion comic.",
+      "basePath": "/en/pipelines/animation-comic/",
+      "url": "https://ai.tvcn.org/en/pipelines/animation-comic/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-animation-comic",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-animation-comic",
+        "P7",
+        "animation-comic",
+        "family"
+      ]
+    },
+    {
+      "title": "MV / 音乐视觉：本地 AI 视频管线（P8）",
+      "summary": "音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、<US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。",
+      "basePath": "/pipelines/music-video/",
+      "url": "https://ai.tvcn.org/pipelines/music-video/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-music-video",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-music-video",
+        "P8",
+        "music-video",
+        "music",
+        "MV",
+        "music video"
+      ]
+    },
+    {
+      "title": "Music Video & Music Visuals: Local AI Video Pipeline (P8)",
+      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; Shanghai-operator default, under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner word timing is a plan only (not installed locally; the sample uses ACE-Step beat timing plus manual cuts). No ready-made MV or outside licensed track is required.",
+      "basePath": "/en/pipelines/music-video/",
+      "url": "https://ai.tvcn.org/en/pipelines/music-video/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-music-video",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-music-video",
+        "P8",
+        "music-video",
+        "music",
+        "MV",
+        "music video"
+      ]
+    },
+    {
+      "title": "知识讲解 / 教程 / 科普：本地 AI 视频管线（P9）",
+      "summary": "信息准确高于画面炫技：真实录屏与 SVG 矢量图做骨架，AI 只做概念插图和比喻镜头；含问题链讲稿、术语发音、来源引用与版本日期核验。",
+      "basePath": "/pipelines/explainer-tutorial/",
+      "url": "https://ai.tvcn.org/pipelines/explainer-tutorial/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-explainer-tutorial",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-explainer-tutorial",
+        "P9",
+        "explainer-tutorial",
+        "music"
+      ]
+    },
+    {
+      "title": "Explainer, Tutorial & Science: Local AI Video Pipeline (P9)",
+      "summary": "Accuracy outranks spectacle: real screen recordings and SVG diagrams carry the structure while local AI only supplies concept illustrations and metaphor shots. Covers question-chain scripts, term pronunciation, citations and version dating.",
+      "basePath": "/en/pipelines/explainer-tutorial/",
+      "url": "https://ai.tvcn.org/en/pipelines/explainer-tutorial/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-explainer-tutorial",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-explainer-tutorial",
+        "P9",
+        "explainer-tutorial",
+        "music"
+      ]
+    },
+    {
+      "title": "人文纪录 / 历史档案：本地 AI 视频管线（P10）",
+      "summary": "事实边界高于氛围：老照片只修复不重画脸，AI 空镜只做“示意/再现”并持续角标；档案照、地图时间线、授权口述与史料出处表逐项入账。",
+      "basePath": "/pipelines/documentary-archive/",
+      "url": "https://ai.tvcn.org/pipelines/documentary-archive/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-documentary-archive",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-documentary-archive",
+        "P10",
+        "documentary-archive",
+        "narrative"
+      ]
+    },
+    {
+      "title": "Humanities Documentary & Archive: Local AI Video Pipeline (P10)",
+      "summary": "Facts before atmosphere: restore archive photos without redrawing faces, label every AI shot as illustrative or re-creation, and log archive rights, oral-history consent, maps and timelines in a source table.",
+      "basePath": "/en/pipelines/documentary-archive/",
+      "url": "https://ai.tvcn.org/en/pipelines/documentary-archive/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-documentary-archive",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-documentary-archive",
+        "P10",
+        "documentary-archive",
+        "narrative"
+      ]
+    },
+    {
+      "title": "照片叙事 / 纪念相册：本地 AI 视频管线（P11）",
+      "summary": "原图优先、绝不重画人脸：用原照片、SeedVR2 轻度修复、2.5D 相册运镜、克制旁白与授权音乐做成 2–6 分钟婚礼/家庭/成长纪念片。",
+      "basePath": "/pipelines/photo-memoir/",
+      "url": "https://ai.tvcn.org/pipelines/photo-memoir/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-photo-memoir",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-photo-memoir",
+        "P11",
+        "photo-memoir",
+        "narrative"
+      ]
+    },
+    {
+      "title": "Photo Memoir & Family Album: Local AI Video Pipeline (P11)",
+      "summary": "Original pixels first and never redraw a face: build a 2-6 minute wedding, family or growth memoir from real photos, light SeedVR2 restoration, 2.5D album camera moves, restrained narration and cleared music.",
+      "basePath": "/en/pipelines/photo-memoir/",
+      "url": "https://ai.tvcn.org/en/pipelines/photo-memoir/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-photo-memoir",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-photo-memoir",
+        "P11",
+        "photo-memoir",
+        "narrative"
+      ]
+    },
+    {
+      "title": "动态图形 / 抽象概念 / LOOP：本地 AI 视频管线（P12）",
+      "summary": "最省算力也最可控的管线：SVG/Inkscape + Blender + FFmpeg 做骨架，文字、数字、Logo 永不被模型改形；AI 只提供纹理、RGBA 设计元素与氛围底图。",
+      "basePath": "/pipelines/motion-graphics-loop/",
+      "url": "https://ai.tvcn.org/pipelines/motion-graphics-loop/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-motion-graphics-loop",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-motion-graphics-loop",
+        "P12",
+        "motion-graphics-loop",
+        "music"
+      ]
+    },
+    {
+      "title": "Motion Graphics, Abstract & Loop: Local AI Video Pipeline (P12)",
+      "summary": "The lightest and most controllable pipeline: SVG/Inkscape, Blender and FFmpeg carry the structure while type, numbers and logos never touch a model. AI only supplies textures, RGBA design elements and atmospheric backdrops.",
+      "basePath": "/en/pipelines/motion-graphics-loop/",
+      "url": "https://ai.tvcn.org/en/pipelines/motion-graphics-loop/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-motion-graphics-loop",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-motion-graphics-loop",
+        "P12",
+        "motion-graphics-loop",
+        "music"
+      ]
+    },
+    {
+      "title": "游戏 / App / 科技概念预告：本地 AI 视频管线（P13）",
+      "summary": "实机录屏与真实 UI 是主角，AI 概念镜头只做世界观与氛围，并全程标“概念演示”：30–90 秒预告以 MiniMax H3 概念镜头主选（亚洲主体默认可用、<US$20M、署名）+ LTX-2.5 氛围 A/B + Wan Animate 角色动作，实机 UI 全部真实采集并做卖点核对。",
+      "basePath": "/pipelines/game-tech-trailer/",
+      "url": "https://ai.tvcn.org/pipelines/game-tech-trailer/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-game-tech-trailer",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-game-tech-trailer",
+        "P13",
+        "game-tech-trailer",
+        "commerce"
+      ]
+    },
+    {
+      "title": "Game, App & Tech Concept Trailer: Local AI Video Pipeline (P13)",
+      "summary": "A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the Shanghai-based operator (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.",
+      "basePath": "/en/pipelines/game-tech-trailer/",
+      "url": "https://ai.tvcn.org/en/pipelines/game-tech-trailer/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-game-tech-trailer",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-game-tech-trailer",
+        "P13",
+        "game-tech-trailer",
+        "commerce"
+      ]
+    },
+    {
+      "title": "公益 / 安全 / 政策宣传：本地 AI 视频管线（P14）",
+      "summary": "权威原文与审签先行：真实素材/信息图为主、情景再现持续标注、不伪造官方标识与真实个人；法条、热线、日期与求助渠道逐项对原文核验。",
+      "basePath": "/pipelines/public-service/",
+      "url": "https://ai.tvcn.org/pipelines/public-service/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-public-service",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-public-service",
+        "P14",
+        "public-service",
+        "visual"
+      ]
+    },
+    {
+      "title": "Public Service, Safety & Policy: Local AI Video Pipeline (P14)",
+      "summary": "Authoritative text and sign-off come first: real footage and infographics lead, dramatised scenes are labelled, official symbols and real people are never faked, and every legal reference, hotline, date and help channel is verified against the source.",
+      "basePath": "/en/pipelines/public-service/",
+      "url": "https://ai.tvcn.org/en/pipelines/public-service/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-public-service",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-public-service",
+        "P14",
+        "public-service",
+        "visual"
       ]
     }
   ]

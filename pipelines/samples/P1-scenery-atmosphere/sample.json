@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P1",
+  "slug": "scenery-atmosphere",
+  "status": "ready",
+  "titleZh": "《潮汐表》",
+  "titleEn": "Tide Table",
+  "loglineZh": "黎明退潮的滩涂，薄雾、天光与一座孤立栈桥。",
+  "loglineEn": "A tidal flat at dawn: mist, skylight and one solitary pier.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "风景片优先 LTX-2.5 的慢推与自然光影；H3 对照原生环境声。",
+  "compareNoteEn": "Scenery favours LTX-2.5 slow push and natural light; H3 is compared for native ambience.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；零条件降级 Wan 2.2 5B。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); zero-condition fallback Wan 2.2 5B.",
+  "durationSec": 16.8,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main.mp4",
+    "bytes": 10181670
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main-en.mp4",
+    "bytes": 10197246
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg",
+    "bytes": 87146
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--anchor.png",
+    "bytes": 1149537
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P1-scenery-atmosphere/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+}

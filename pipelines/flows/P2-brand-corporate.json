@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P2",
+  "slug": "brand-corporate",
+  "titleZh": "企业 / 品牌 / 机构形象：本地 AI 视频管线（P2）",
+  "titleEn": "Corporate & Brand Film: Local AI Video Pipeline (P2)",
+  "sourceZh": "pipelines/zh/brand-corporate.md",
+  "sourceEn": "pipelines/en/brand-corporate.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；硬件检测；品牌/事实/授权清单",
+      "primary": "手工品牌 brief + 事实清单 + 授权清单",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先列“必须真实”的资质/客户/数据/员工/厂房；明确不可用 AI 冒充真实场景"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工单一主张；Qwen3；Qwen2.5",
+      "primary": "人工：痛点/背景→能力/流程→证据→愿景/CTA",
+      "fallback": "Qwen3 14B 备选结构",
+      "rationale": "一稿只讲一个主张；每个主张对应一条证据；拒绝空话"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "旁白稿/采访提纲模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工旁白 + 真实采访提纲要；Qwen3-TTS 试读",
+      "fallback": "Qwen3 14B 润色",
+      "rationale": "采访对象/证言必须真实授权；旁白不写无法证明的“第一/唯一”"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "手工分镜检查“真实素材/AI 空镜/图形”；Qwen3；Qwen2.5",
+      "primary": "手工三色分镜：实拍/授权素材、AI B-roll、图形数据",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "镜头表标注素材来源；Logo/字幕条/数据图预留后期安全区"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Turbo；MOSS-Image；FLUX 3 Klein（<$5M）",
+      "primary": "Qwen-Image 2512 做 B-roll 概念板；真实素材做主体",
+      "fallback": "Z-Image Turbo 草图；MOSS-Image 版式 / 数据图草图",
+      "rationale": "不用生成模型伪造真实厂房/团队/客户；真人与真实场景实拍；品牌 VI 色/字/Logo 后期套用"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "真人采访/旁白；Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5；MOSS-SoundEffect；faster-whisper",
+      "primary": "真人采访 + Qwen3-TTS 0.6B 旁白（或客户授权真人）；ACE-Step 1.5 配乐",
+      "fallback": "0.6B 不适用时 VoxCPM2；英文 CosyVoice 3",
+      "rationale": "采访优先级高于 AI 配音；品牌调性克制；字幕条/姓名职务逐字校对"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "LTX-2.5；Wan 2.2 5B；Hunyuan 1.5；Kandinsky 6.0；H3（对白）",
+      "primary": "LTX-2.5 做电影感空镜/B-roll（<$10M）",
+      "fallback": "Wan 2.2 5B（零条件/B）；Hunyuan 1.5（非欧美 B）",
+      "rationale": "品牌片主体是真实素材，AI 只补无法拍摄的空镜/转场；不用 H3 生成“假员工/假客户”"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Resolve 可选（调色）",
+      "primary": "FFmpeg/脚本做结构，Kdenlive 做采访精剪",
+      "fallback": "Resolve 免费版调色（可选）",
+      "rationale": "采访声画先行，再铺 B-roll；数据图/字幕条用矢量，不用 AI 字"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Inkscape/SVG 图表；OFL 字体",
+      "primary": "字幕/数据图/Logo 后期叠加 + −14 LUFS；30/60/120 秒版本",
+      "fallback": "SeedVR2 修复旧素材",
+      "rationale": "所有数字/资质/客户名逐项对作者稿；无夸大字幕；横竖双版"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；授权书/事实核查表/许可台账/审批单",
+      "primary": "六件套 + 事实核查表 + 素材授权表 + 品牌规范包",
+      "fallback": "多平台版本",
+      "rationale": "品牌/法务/业务三方审签留痕；AI B-roll 与真实素材分目录可查"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual brief; Qwen3 gap check; brand, fact and permission checklists",
+      "primary": "Manual brand brief + evidence list + permission list",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Start with whatever must stay real: qualifications, customers, numbers, staff and facilities. State explicitly that generated visuals never impersonate them."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human single-claim structure; Qwen3; Qwen2.5",
+      "primary": "Human arc: context, capability, proof, vision and call to action",
+      "fallback": "Qwen3 14B alternative structure",
+      "rationale": "One film speaks for one claim. Pair every claim with evidence and drop empty superlatives before scripting."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Narration and interview guide templates; Qwen3; Qwen3-TTS test read",
+      "primary": "Human narration + real interview questions; TTS test read",
+      "fallback": "Qwen3 14B polish; client-approved voice",
+      "rationale": "Interview subjects and testimony must be real and authorised. Narration must not claim first, only or best unless evidence proves it."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Manual three-colour storyboard; Qwen3; Qwen2.5",
+      "primary": "Three-colour board: live/licensed, AI B-roll, graphic data",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Every row carries a source. Reserve lower-third and chart safe zones before generating anything, and keep AI strictly for gaps."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo; MOSS-Image; FLUX 3 Klein (under US$5M)",
+      "primary": "Qwen-Image 2512 concept boards for B-roll; real footage for people and places",
+      "fallback": "Z-Image Turbo sketches; MOSS-Image chart drafts",
+      "rationale": "Never generate a fake factory, team or customer. Real people and places are filmed; logo, brand colours and type are applied later from vector masters."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Live interview/narration; Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; faster-whisper",
+      "primary": "Real interview + Qwen3-TTS 0.6B narration or approved human voice; ACE-Step 1.5 score",
+      "fallback": "VoxCPM2; CosyVoice 3 for English",
+      "rationale": "Real interview audio outranks synthetic voice. Keep score restrained, proofread names and job titles, and secure voice rights before cloning anything."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "LTX-2.5; Wan 2.2 5B; HunyuanVideo 1.5; Kandinsky 6.0; MiniMax H3 for dialogue",
+      "primary": "LTX-2.5 for cinematic B-roll on tier A, under US$10M",
+      "fallback": "Wan 2.2 5B zero-condition/tier B; Hunyuan outside Europe/UK/Korea",
+      "rationale": "Real footage is the backbone; AI adds only transitions and atmospheres that cannot be filmed. Do not use H3 to invent employees or customers."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Resolve optional for grading",
+      "primary": "FFmpeg/script structural cuts, Kdenlive for interview fine cut",
+      "fallback": "Resolve free grading optional",
+      "rationale": "Lock interview picture and sound first, then lay B-roll. Keep charts and lower thirds as vector overlays; never let a model generate corporate typography."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Inkscape/SVG charts; OFL fonts",
+      "primary": "Vector overlays + -14 LUFS mix; 30/60/120-second versions",
+      "fallback": "SeedVR2 for old footage restoration",
+      "rationale": "Check every number, credential and client name against approved copy. Deliver wide and vertical cuts and make sure the subtitles make no larger claim than the narration."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; permission log; fact-check sheet; licence ledger; approval record",
+      "primary": "Six deliverables + fact-check sheet + footage permission table + brand pack",
+      "fallback": "Multi-platform versions",
+      "rationale": "Brand, legal and business owners sign off and the record stays in the pack. Separate AI B-roll from real footage in folders so anyone can audit the mix."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

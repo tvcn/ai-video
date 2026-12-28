@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P0",
+  "slug": "narrative-short",
+  "titleZh": "叙事短片：本地 AI 视频管线（P0 实跑基线）",
+  "titleEn": "Narrative Short Film: Local AI Video Pipeline (P0 Baseline)",
+  "sourceZh": "pipelines/zh/narrative-short.md",
+  "sourceEn": "pipelines/en/narrative-short.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3/Qwen2.5 辅助；硬件/许可表",
+      "primary": "手工 brief + 模板",
+      "fallback": "Qwen3 8B 补漏",
+      "rationale": "50 秒/10 镜/零对白/5 句旁白已跑通；先确认 <$10M、AI 披露；记录基线"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工三幕；Qwen3 14B/8B；Qwen2.5 7B",
+      "primary": "人工三幕：建置→对抗→余味",
+      "fallback": "Qwen3 8B 出 3 组节拍备选",
+      "rationale": "叙事短片成败在节拍，LLM 只做备选；拍板前做一次朗读时长检查"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "剧本模板；Qwen3；TTS 试读（Qwen3-TTS 0.6B）",
+      "primary": "人工定稿 + Qwen3-TTS 0.6B 试读",
+      "fallback": "Qwen3 14B 润色旁白",
+      "rationale": "5 句旁白全部可 5 秒内读完；已有实跑口径不改"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "手工 shotlist/timeline；Qwen3 提示词；Qwen2.5",
+      "primary": "10 镜 × 5 秒 `timeline.json`",
+      "fallback": "Qwen3 8B 润色镜头描述",
+      "rationale": "每镜写清景别、机位、运动、首尾帧；总时长 50.000 秒校验"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Turbo；FLUX 3 Klein（<$5M）；MOSS-Image",
+      "primary": "Qwen-Image 2512（5 张参考板 + 10 首帧）",
+      "fallback": "Z-Image Turbo（快速草案）；Qwen-Image-Edit 2511（局部修订）",
+      "rationale": "现有实跑栈、Apache-2.0、写实/中文语义稳；Uniform 角色板；不选 FLUX 3 除非显存/多参考需求明确"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5；MOSS-SoundEffect；自制；faster-whisper",
+      "primary": "旁白 Qwen3-TTS 0.6B（实跑）；配乐 ACE-Step 1.5（MIT）；10 个自制音效；faster-whisper small",
+      "fallback": "1.7B 提表现力；VoxCPM2 提音质；MOSS 补环境音",
+      "rationale": "现有 5 句旁白/两条 50 秒配乐已验证；注意把页面 ACE-Step 许可从 Apache-2.0 改为 MIT"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "LTX-2.5；Wan 2.2 5B；Kandinsky 6.0；Hunyuan 1.5；LongCat；H3（对白向）",
+      "primary": "LTX-2.5（A 档，<$10M；25 条 1280×704 take 实跑）",
+      "fallback": "Wan 2.2 5B（零条件/B 档）；Kandinsky 6.0（MIT 带音频）",
+      "rationale": "P0 是横屏视觉叙事+旁白，不靠对白；LTX 光影、连续性与多镜口碑最优；H3 作为同场景 A/B 与原生环境声对照，不设为主选"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg/脚本；Kdenlive；Shotcut；Blender；Resolve 可选",
+      "primary": "FFmpeg + `timeline.json`",
+      "fallback": "Kdenlive 手工微调",
+      "rationale": "已实现 10 镜确定性拼接；不引入专有软件依赖"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper + 人工字幕；FFmpeg loudnorm；SeedVR2/SeedVR2（可选）；OFL 字体",
+      "primary": "FFmpeg 两遍 loudnorm 至 −14 LUFS；SRT；1080p/24fps",
+      "fallback": "SeedVR2 轻度修复（A 档）",
+      "rationale": "现有 −14.23 LUFS、QC 7/7；字幕逐句人工校对；不加 RIFE 除非有明确帧率需求"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；许可台账；决策记录；SHA-256",
+      "primary": "六件套 + 许可台账 + 成本日志 + 新 `decision-log.csv`",
+      "fallback": "多语言字幕版",
+      "rationale": "保留 LTX 附条件登记与 AI 披露；归入 `09_delivery`；后续模型升级须重跑"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual brief template; Qwen3/Qwen2.5 for gap checks; hardware and licence sheets",
+      "primary": "Manual brief + 50 s spec",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "The 50 s / 10-shot / no-dialogue / five-line spec is already proven. Confirm revenue under US$10M, AI disclosure and fallback before buying any model."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human three-act beats; Qwen3 14B/8B; Qwen2.5 7B",
+      "primary": "Human three-act beats: setup, resistance, aftertaste",
+      "fallback": "Qwen3 8B offers three alternative beat sheets",
+      "rationale": "Story rhythm is the real risk; an LLM is only a sparring partner. Read each beat aloud before locking the script."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Script template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human-locked script + Qwen3-TTS 0.6B test read",
+      "fallback": "Qwen3 14B polishes narration",
+      "rationale": "Every narration line must fit inside five seconds. Keep the tested wording instead of polishing it back over length."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Manual shot list and timeline; Qwen3; Qwen2.5",
+      "primary": "Ten shots x 5 s in timeline.json",
+      "fallback": "Qwen3 8B sharpens shot descriptions",
+      "rationale": "Each row names framing, camera, motion and first frame. Verify the sum is exactly 50.000 s and cut points land on actions."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo; FLUX 3 Klein (under US$5M); MOSS-Image",
+      "primary": "Qwen-Image 2512: five boards + ten first frames",
+      "fallback": "Z-Image Turbo drafts; Qwen-Image-Edit 2511 fixes local details",
+      "rationale": "Proven Apache-2.0 stack with strong realistic faces and Chinese semantic control. Do not add FLUX 3 unless multi-reference or VRAM limits demand it."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; numpy/scipy; faster-whisper",
+      "primary": "Qwen3-TTS 0.6B narration; ACE-Step 1.5 (MIT) score; ten synthesised effects; faster-whisper small",
+      "fallback": "Qwen3-TTS 0.6B for expression; VoxCPM2 for timbre; MOSS for ambience",
+      "rationale": "Five lines and two 50-second score takes are already validated on the reference machine. Keep effects procedural and verify narration with ASR."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "LTX-2.5; Wan 2.2 5B; Kandinsky 6.0; HunyuanVideo 1.5; LongCat-Video; MiniMax H3 for dialogue",
+      "primary": "LTX-2.5 on tier A, under US$10M, 2-3 takes per shot",
+      "fallback": "Wan 2.2 5B zero-condition/tier B; Kandinsky 6.0 MIT with audio",
+      "rationale": "The film is carried by light, weather and continuity, not dialogue. LTX leads on those traits; H3 adds regional, attribution and hardware burden for no benefit here."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg + timeline script; Kdenlive; Shotcut; Blender; Resolve optional",
+      "primary": "FFmpeg deterministic cut driven by timeline.json",
+      "fallback": "Kdenlive for manual polish",
+      "rationale": "The baseline edits ten good takes into a 50.000 s cut in 14.4 s. Keep the edit reproducible from one timeline file; avoid proprietary dependencies in the core path."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper + human subtitle pass; FFmpeg two-pass loudnorm; SeedVR2/SeedVR2 optional; OFL fonts",
+      "primary": "FFmpeg two-pass loudnorm near -14 LUFS, SRT, 1080p at 24 fps",
+      "fallback": "SeedVR2 light restoration on tier A",
+      "rationale": "Subtitles are proofread line by line, never trusted straight from ASR. The baseline hit -14.23 LUFS and 7/7 QC without frame interpolation."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; licence ledger; decision log; SHA-256 manifest",
+      "primary": "Six deliverables + licence ledger + cost log + decision-log.csv",
+      "fallback": "Bilingual subtitle edition",
+      "rationale": "Preserve the LTX-2.5 conditional record and AI disclosure in the pack. Any later model upgrade triggers a fresh single-shot test and a new ledger entry."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

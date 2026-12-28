@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 00 立项：30 分钟把 Brief、硬件与授权钉死","description":"实战片场第 0 站：用一页 Brief 固定交付规格、范围红线、验收口径与预算，用只读自检脚本拿到硬件读数，用 license-ledger.csv 先登记软件、权重与声音。2026-12-27 主样片《渡口的灯》就是从这里立项：50 秒横屏、10 镜 × 5 秒、2 个角色、1 盏煤油灯；先把三张纸写清，后面 9 个工位少一半返工。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/brief/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/brief/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../assets/v5.css?v=cb1b5cbb">
+<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -88,7 +88,7 @@
 <li><strong>建目录</strong>：按<a href="../../studio/project/">样板项目</a>的 00–10 结构建好 <code>ferry-lamp-film/</code>，把 <code>00-project-brief.md</code> 复制成 <code>01_brief/project-brief.md</code>。</li>
 <li><strong>跑只读自检</strong>：Windows 运行 <code>powershell -ExecutionPolicy Bypass -File .\check-local-ai.ps1</code>，macOS / Linux 运行 <code>bash ./check-local-ai.sh</code>；把输出原样贴进 <code>00_brief/hardware-log.md</code>。</li>
 <li><strong>填交付规格与红线</strong>：画幅 16:9、1920×1080、24fps、50 秒、10 镜 × 5 秒；2 个角色（老周、阿海）、2 个场景板（黄昏渡口 / 暴雨渡口）、1 个核心道具（黄铜煤油防风灯）；明确“不做口型、不做可读文字、不做多人调度”。</li>
-<li><strong>先过模型许可门槛</strong>：新项目只选<strong>完全免费商用、无使用限制、优先 Apache-2.0 / MIT 等宽松许可</strong>的本地模型；FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1 等非商用或研究许可模型直接禁用。主样片实际用了 Qwen-Image 2512、Qwen3-TTS、ACE-Step 1.5（均 Apache-2.0）与 faster-whisper（MIT）；视频 LTX-2.5 属“年营收限额内免费商用”，已在台账如实登记，若项目要求零限制，改用 Wan 2.2（Apache-2.0）兜底。</li>
+<li><strong>先过模型许可门槛</strong>：第一门槛是<strong>可免费商用</strong>——允许年营收、地域、署名、AI 标识等附条件，但必须逐项登记核对；过门槛后按画质/效果优先，同档看管线适配度与社区口碑，Apache-2.0 / MIT 模型留作零条件降级。FLUX.1 dev、FLUX.2 klein 9B、Qwen-Image 2.1 等非商用或研究许可模型直接禁用。主样片实际用了 Qwen-Image 2512、Qwen3-TTS（Apache-2.0）、ACE-Step 1.5（MIT）与 faster-whisper（MIT）；视频 LTX-2.5 属“附条件免费商用”（年营收 &lt;US$10M、不直接竞争、AI 披露），已在台账如实登记，要求零条件时改用 Wan 2.2（Apache-2.0）兜底。</li>
 <li><strong>建许可台账</strong>：复制 <code>10-license-ledger.csv</code> 到 <code>09_deliver/</code>，先登记 3 类：软件（Ollama / ComfyUI / FFmpeg）、权重（图像、视频、声音各 1 项）、声音与字体（是否用旁白、音色授权、字幕字体许可）。</li>
 <li><strong>让本地 LLM 挑矛盾</strong>（可选）并锁版：只让 Qwen2.5 找“互相冲突或缺失的条目”，不许它改规格；在 Brief 末尾记下日期与版本号。</li>
 </ol>
@@ -130,7 +130,7 @@ Brief：{粘贴 project-brief.md}</code></pre>
 <li><strong>红线</strong>：2 角色（老周约 60 岁、阿海约 22 岁）、2 个渡口场景板、1 盏黄铜煤油防风灯；零对白、无口型、无可读文字、无现代建筑穿帮。</li>
 <li><strong>旁白</strong>：5 句，分别落在 S01 / S02 / S04 / S07 / S10，给画面留呼吸。</li>
 <li><strong>自检读数（参考机，2026-12-27）</strong>：Ultra 9 275HX、63.4 GB RAM、RTX 5090 Laptop 24,463 MiB、FFmpeg 9.0.1、ComfyUI 0.50.0、Node v26.8.1；Ollama 未装，本轮故事由人工与既有素材直接定稿，不写“LLM 实跑”。</li>
-<li><strong>台账初版</strong>：Qwen-Image 2512（Apache-2.0）、Qwen3-TTS 0.6B CustomVoice（Apache-2.0）、ACE-Step 1.5 turbo（Apache-2.0）、faster-whisper small（MIT）、LXGW WenKai Medium（OFL 1.1）；LTX-2.5（年营收限额内免费商用）、MiniMax H3（仅本地对照，不入成片、不公开）。</li>
+<li><strong>台账初版</strong>：Qwen-Image 2512（Apache-2.0）、Qwen3-TTS 0.6B CustomVoice（Apache-2.0）、ACE-Step 1.5 turbo（MIT）、faster-whisper small（MIT）、LXGW WenKai Medium（OFL 1.1）；LTX-2.5（附条件免费商用：&lt;US$10M、不直接竞争、AI 披露）；MiniMax H3 本片未使用（若用于非美欧英韩发布且营收 &lt;US$20M，须署名 “Powered by MiniMax H3”）。</li>
 <li><strong>耗时</strong>：立项准备未单独计时；产出 3 个文件。</li>
 </ul>
 <h2 id="section-6">验收清单</h2>
@@ -139,7 +139,7 @@ Brief：{粘贴 project-brief.md}</code></pre>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>红线里写明了角色数（2）、场景板数（2）、道具数（1）和“不做”的 3 件事</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>hardware-log.md</code> 有系统、CPU、内存、显卡、显存、磁盘、工具版本七项</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Brief 里写明了是否商用，并决定许可台账的口径</span></label></li>
-<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>模型门槛写明“完全免费商用、无使用限制、优先 Apache-2.0 / MIT”，并列出禁用名单</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>模型门槛写明“可免费商用（附条件须逐项登记核对）→ 画质/效果优先 → 同档看适配度、口碑与限制更少；Apache-2.0 / MIT 作零条件降级”，并列出禁用名单</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>license-ledger.csv</code> 至少有 3 行（软件、权重、声音）</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>云补位预算写了具体数字（《渡口的灯》为 0 元）</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>验收口径至少 5 条，且每条都能用“是 / 否”判断</span></label></li>
@@ -152,7 +152,7 @@ Brief：{粘贴 project-brief.md}</code></pre>
 </thead>
 <tbody>
 <tr><td>做到第 6 镜发现时长超了 10 秒</td><td>Brief 没写“总时长 ±1 秒”</td><td>回 Brief 补时长硬指标</td><td>按分镜表压缩单镜时长，而不是加镜头</td></tr>
-<tr><td>选了非商用模型，成片不能公开</td><td>只看画质、没先过许可门槛</td><td>回 Brief 写死“只允许完全免费商用宽松许可”，查模型卡原文</td><td>换成 Apache-2.0 / MIT 同类模型并重跑受影响工位</td></tr>
+<tr><td>选了非商用模型，成片不能公开</td><td>只看画质、没先过许可门槛</td><td>回 Brief 写死“只允许可免费商用模型（附条件须登记）”，查模型卡原文</td><td>换成 Apache-2.0 / MIT 同类模型并重跑受影响工位</td></tr>
 <tr><td>自检脚本被系统拦住不让跑</td><td>PowerShell 执行策略限制</td><td>用 <code>-ExecutionPolicy Bypass</code> 参数运行</td><td>仍不行就手动跑 <code>nvidia-smi</code> 与 <code>ffmpeg -version</code></td></tr>
 <tr><td>台账只有软件，忘了声音与字体</td><td>不知道“声音、字体也算一项”</td><td>补一行“旁白音色”“字幕字体”和授权方式</td><td>查平台对 AI 配音的标注要求</td></tr>
 <tr><td>客户中途加需求，工期失控</td><td>没有变更记录和“默认不做”条款</td><td>把新需求写进变更记录并评估工时</td><td>超出红线就重新报价或砍镜头</td></tr>
@@ -231,6 +231,6 @@ Brief：{粘贴 project-brief.md}</code></pre>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../assets/studio.js?v=9c2a004b" defer></script>
+<script src="../../assets/studio.js?v=431765b8" defer></script>
 </body>
 </html>

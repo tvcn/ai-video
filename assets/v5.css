@@ -299,7 +299,7 @@ body.v5-page .static-footer a:hover { color: var(--site-ink, var(--v5-ink)); }
 /* 首页 Hero */
 .v5-hero { position: relative; overflow: hidden; padding: 36px 0 22px; }
 .v5-hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(250px, .65fr); gap: 26px; align-items: center; }
-.v5-hero h1 { margin: 0 0 14px; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.08; letter-spacing: -.035em; font-weight: 950; }
+.v5-hero h1 { margin: 0 0 14px; font-size: clamp(34px, 5.4vw, 58px); line-height: 1.08; letter-spacing: -.035em; font-weight: 950; text-wrap: balance; }
 .v5-hero h1 em { font-style: normal; background: linear-gradient(transparent 62%, var(--v5-yellow) 62%); padding: 0 4px; }
 .v5-hero-deck { margin: 0 0 18px; font-size: clamp(16px, 2vw, 19px); line-height: 1.65; color: var(--v5-ink-2); max-width: 62ch; }
 .v5-hero-art { position: relative; display: grid; place-items: center; min-height: 220px; }

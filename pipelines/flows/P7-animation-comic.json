@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P7",
+  "slug": "animation-comic",
+  "titleZh": "动画短片 / 动态漫画：本地 AI 视频管线（P7）",
+  "titleEn": "Animation Short & Motion Comic: Local AI Video Pipeline (P7)",
+  "sourceZh": "pipelines/zh/animation-comic.md",
+  "sourceEn": "pipelines/en/animation-comic.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；风格圣经模板；许可表",
+      "primary": "手工：风格/制作方式（全 AI 动画 vs 2.5D 动态漫画 vs 有限动画）",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先定“有限动画”策略，别承诺全身复杂动作；先定风格关键词/线条/色板"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工/分镜驱动；Qwen3；Qwen2.5",
+      "primary": "人工：设定→冲突/目标→动作升级→反转/笑点→收束",
+      "fallback": "Qwen3 14B 备选桥段",
+      "rationale": "动画靠视觉动作与节奏，不靠长台词；先想清关键动作是否可生成"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "对白/旁白模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工对白/旁白 + 分镜动作说明",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "台词短；动作描述写“起始→结束”状态；口型只做关键句"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "漫画格/镜头表；Qwen3；Qwen2.5",
+      "primary": "手工：每格/每镜一个动作，标注分层/视差/口型",
+      "fallback": "Qwen3 8B 润色",
+      "rationale": "画面层次（前景/角色/背景）先设计；转场用形状/动作匹配；避免复杂透视大动作"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Qwen-Image-Layered；Z-Image Base/Turbo；MOSS-Image；Qwen-Image 2512（设计元素）；FLUX 3 Klein（<$5M）",
+      "primary": "Qwen-Image 2512 角色/场景风格锚点 + Qwen-Image-Edit 2511 多表情/多角度 + Qwen-Image-Layered 分层",
+      "fallback": "Z-Image Base + 风格 LoRA；Qwen-Image 2512（RGBA 设计元素）；MOSS-Image 版式",
+      "rationale": "风格一致性 = 同一模型/同一 LoRA/同一色板/同一参考；用分层给 2.5D 动画做素材；不混用写实模型"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5；MOSS-SoundEffect；faster-whisper/Qwen3-ASR",
+      "primary": "Qwen3-TTS CustomVoice/授权角色音；ACE-Step 1.5 配乐；MOSS 拟音（脚步/风/魔法等）",
+      "fallback": "VoxCPM2（多语言/48kHz）；CosyVoice 3 英文；CosyVoice 3 方言",
+      "rationale": "动画声音可夸张但要有层次；口型只对关键帧；配乐段落服务动作"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "Wan 2.2 5B（I2V 低运动）；Wan 2.2 Animate-2-14B；LTX-2.5；Kandinsky 6.0；Wan 2.2 S2V；H3（备选）",
+      "primary": "Qwen-Image-Layered/Wan 2.2 5B + Blender 分层视差/局部动效（有限动画）",
+      "fallback": "Wan Animate-2-14B（动作参考，A 高配）；LTX-2.5（氛围镜头）；Kandinsky 6.0（口型/MIT）",
+      "rationale": "动画最怕线条沸腾/融脸；有限动画+分层运镜比硬做全身动作更稳；复杂动作改为关键帧/角色板+手动合成"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "Blender；FFmpeg；Kdenlive/Shotcut",
+      "primary": "Blender 2.5D/图形合成 + FFmpeg 组装",
+      "fallback": "Kdenlive 精剪",
+      "rationale": "分层视差/局部动效/口型帧；镜头时长按动画节奏；保持画风/线条/颜色全片一致"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Real-CUGAN（动画放大）；RIFE（可选）；Inkscape 字卡；OFL 字体",
+      "primary": "FFmpeg 统一色彩/帧率 + 字幕；1080p",
+      "fallback": "Real-CUGAN 放大；RIFE 补帧",
+      "rationale": "检查线条抖动/融脸/多指/颜色漂移；字幕对比清晰；统一描线/纹理"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；风格圣经；分层源文件；许可台账；decision-log",
+      "primary": "六件套 + 角色板/分层文件/动作说明 + 工程文件",
+      "fallback": "多语言/竖屏版",
+      "rationale": "源文件（PSD/分层 PNG/Blender 工程）随交付；记录 AI 动画范围；不抄未授权画风/IP"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; style-bible template; licence table",
+      "primary": "Manual brief: style, production mode (full AI, 2.5D motion comic or limited animation)",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Commit to limited animation before promising full-body action. Lock style keywords, line weight, palette and character proportions first."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human or board-led story; Qwen3; Qwen2.5",
+      "primary": "Human arc: setup, conflict or goal, rising action, twist or punchline, resolution",
+      "fallback": "Qwen3 14B alternative beats",
+      "rationale": "Animation runs on visual action and timing, not long speeches. Decide early which key actions are actually producible."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Dialogue and narration template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human dialogue or narration + action notes per panel",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Keep lines short and describe actions as start state to end state. Reserve lip sync for key sentences only."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Comic panel or shot table; Qwen3; Qwen2.5",
+      "primary": "Manual board: one action per panel, tagged layer, parallax and mouth needs",
+      "fallback": "Qwen3 8B polish",
+      "rationale": "Design foreground, character and background layers early. Use shape or action matches between panels and avoid complex perspective stunts."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Qwen-Image-Layered; Z-Image Base/Turbo; MOSS-Image; Qwen-Image 2512; FLUX 3 Klein (under US$5M)",
+      "primary": "Qwen-Image 2512 style anchors + Qwen-Image-Edit 2511 expressions and angles + Qwen-Image-Layered cut-outs",
+      "fallback": "Z-Image Base plus style LoRA; Qwen-Image 2512 RGBA elements; MOSS layout",
+      "rationale": "Style consistency comes from one model, one LoRA, one palette and shared references. Do not mix realistic and cartoon models; layered assets feed 2.5D animation directly."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect; faster-whisper/Qwen3-ASR",
+      "primary": "Qwen3-TTS CustomVoice or licensed character voice; ACE-Step 1.5 score; MOSS foley for steps, wind and magic",
+      "fallback": "VoxCPM2 multilingual; CosyVoice 3 English; CosyVoice 3 dialect",
+      "rationale": "Animation sound can be stylised but needs layers. Match music sections to action beats and keep mouth sync only on key frames."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "Wan 2.2 5B low-motion I2V; Wan 2.2 Animate-2-14B; LTX-2.5; Kandinsky 6.0; Wan 2.2 S2V; MiniMax H3 optional",
+      "primary": "Qwen-Image-Layered + Wan 2.2 5B + Blender parallax and local motion for limited animation",
+      "fallback": "Wan Animate-2-14B on high-tier A; LTX-2.5 atmosphere; Kandinsky 6.0 MIT mouth shapes",
+      "rationale": "Line boil and melting faces are the main enemies. Layered limited animation is far more stable than full-body generation; build complex moves from key plates and hand compositing."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "Blender; FFmpeg; Kdenlive/Shotcut",
+      "primary": "Blender 2.5D and graphic compositing + FFmpeg assembly",
+      "fallback": "Kdenlive fine cut",
+      "rationale": "Build parallax, local motion and mouth frames in layers. Cut to animation timing and keep line, texture and colour identical across the whole film."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Real-CUGAN; RIFE optional; Inkscape cards; OFL fonts",
+      "primary": "FFmpeg colour and frame-rate lock + subtitles; 1080p",
+      "fallback": "Real-CUGAN animation upscale; RIFE optional",
+      "rationale": "Check line jitter, face melt, hand count and hue drift. Subtitles need clear contrast and the whole film needs one line and texture treatment."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; style bible; layered source files; licence ledger; decision-log",
+      "primary": "Six deliverables + character boards, layers and action notes + project files",
+      "fallback": "Multilingual or vertical editions",
+      "rationale": "Deliver layered source files (PSD, PNG layers, Blender project) with the film. Record what AI animated and never ship copied styles or IP."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

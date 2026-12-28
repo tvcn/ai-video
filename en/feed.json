@@ -310,35 +310,35 @@
       "id": "https://ai.tvcn.org/en/studio/choose/",
       "url": "https://ai.tvcn.org/en/studio/choose/",
       "title": "System and hardware selector: your local AI stack in five steps",
-      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, Wan 2.2 5B as the unrestricted video option or LTX-2.5 as used in The Ferry Lamp under its limited terms, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 and faster-whisper. Includes licence order, tier rules, read-only checks and a private in-browser calculation with no login and no upload.",
+      "summary": "Answer five questions about operating system, GPU, VRAM, RAM, disk and creative goals to get a local AI stack: Qwen2.5 (optional), Qwen-Image 2512, LTX-2.5 under its logged free-commercial terms with Wan 2.2 5B as the zero-condition fallback, Qwen3-TTS 0.6B CustomVoice, ACE-Step 1.5 (MIT) and faster-whisper. Includes the licence order (free commercial first → quality → fit, reputation and fewer conditions), tier rules, read-only checks and a private in-browser selector.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
       "id": "https://ai.tvcn.org/en/studio/stack/hardware/",
       "url": "https://ai.tvcn.org/en/studio/stack/hardware/",
       "title": "Local hardware and systems: three tiers, three operating systems, one read-only check",
-      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the unrestricted fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.",
+      "summary": "The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
       "id": "https://ai.tvcn.org/en/studio/stack/install/",
       "url": "https://ai.tvcn.org/en/studio/stack/install/",
       "title": "Install and integration: eight checkpoints from bare machine to local AI studio",
-      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, unrestricted) or LTX-2.5 (used in the sample under limited terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.",
+      "summary": "Install order and eight integration checkpoints for a local AI filmmaking setup: GPU driver, FFmpeg, Node/Python, ComfyUI, image model Qwen-Image 2512 (Apache-2.0), video model Wan 2.2 5B (Apache-2.0, zero-condition) or LTX-2.5 (used in the sample under logged conditional free-commercial terms), narration Qwen3-TTS 0.6B CustomVoice and faster-whisper (MIT), then editing, mixing and QC scripts. Includes ready-to-submit landscape workflows, one runner, a read-only check script and reference readings.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
       "id": "https://ai.tvcn.org/en/studio/stack/models/",
       "url": "https://ai.tvcn.org/en/studio/stack/models/",
       "title": "Local models and licences: pass the free-commercial gate first, then pick quality",
-      "summary": "Local AI filmmaking model matrix (as of 2026-12-27): licence is the first gate — unrestricted free commercial first (Apache-2.0 / MIT / CC0), limited free commercial logged, non-commercial or research licences banned. Above the gate, quality wins; fewer restrictions break ties. Video: Wan 2.2 5B as the unrestricted fallback and LTX-2.5 as used in the sample under limited terms; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5; subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.",
+      "summary": "Local AI filmmaking model matrix (2026-12-28 policy): the first gate is free commercial use — conditional terms (revenue, territory, credit, AI disclosure) are allowed only when checked and logged; within that pool quality and output win, then pipeline fit, community reputation and fewer conditions. Apache-2.0/MIT models remain zero-condition fallbacks; non-commercial or research licences are banned. Video: LTX-2.5 as the sample's main pick under logged conditions and Wan 2.2 5B as zero-condition fallback, plus MiniMax H3 only where its market and revenue terms fit; image Qwen-Image 2512; narration Qwen3-TTS 0.6B CustomVoice; score ACE-Step 1.5 (MIT); subtitles and ASR faster-whisper. Includes 24GB reference measurements, VRAM and the exclusion list.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
       "id": "https://ai.tvcn.org/en/studio/stack/licenses/",
       "url": "https://ai.tvcn.org/en/studio/stack/licenses/",
       "title": "Licensing and compliance: how to keep four ledgers for models, fonts, music and effects",
-      "summary": "A practical licensing page for local AI filmmaking: pass the “unrestricted free commercial first” gate, then classify each item into four levels: unrestricted, capped, territory/attribution and non-commercial. Covers LTX-2.5's roughly US$10M revenue cap and no-direct-competition clause, MiniMax H3 kept local-only and absent from the film, and banned non-commercial or research licences such as FLUX.1 dev, FLUX.2 klein 9B and Qwen-Image 2.1. Includes The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.",
+      "summary": "A practical licensing page for local AI filmmaking using the 2026-12-28 policy: pass the “free commercial” gate first (revenue, territory, credit and AI-disclosure conditions are allowed only when logged and checked clause by clause), then rank by quality and output, then by pipeline fit, community reputation and fewer conditions. Apache-2.0/MIT models remain zero-condition fallbacks; non-commercial or research licences are banned. Covers LTX-2.5, MiniMax H3, FLUX 3 Klein, Stable Audio 3, HunyuanVideo 1.5 and the banned list, plus The Ferry Lamp ledger, a fillable license-ledger.csv template and a pre-publication checklist.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
@@ -387,14 +387,14 @@
       "id": "https://ai.tvcn.org/en/studio/voice/",
       "url": "https://ai.tvcn.org/en/studio/voice/",
       "title": "Station 05 Voice and sound: narration, score, ambience and effects on four separate stems",
-      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (Apache-2.0) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.",
+      "summary": "Studio station 5: use Qwen3-TTS 0.6B CustomVoice (Apache-2.0, CPU) to generate three takes for each of five narration lines and pick the best; ACE-Step 1.5 turbo (MIT) for two 50-second score candidates; numpy/scipy to synthesise a dynamic 50-second weather bed and ten action effects. All stems are 48 kHz / 24-bit WAV with a timecode table, voice-rights logging, ASR playback checks and copy-ready prompts.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
       "id": "https://ai.tvcn.org/en/studio/video/",
       "url": "https://ai.tvcn.org/en/studio/video/",
       "title": "Station 06 Shot generation: pass the licence gate first, then pick the best takes",
-      "summary": "Studio station 6: choose video models in the order licence gate → highest quality → fewest restrictions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; free commercial below roughly US$10M annual revenue, recorded in the ledger). Wan 2.2 5B (Apache-2.0) is the zero-restriction fallback; MiniMax H3 is local comparison only, never published or used in the film. 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.",
+      "summary": "Studio station 6: choose video models by the free-commercial gate first (log every condition) → quality and output → fit, reputation and fewer conditions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; conditional free commercial under US$10M revenue, no direct competition, AI disclosure, logged). Wan 2.2 5B (Apache-2.0) is the zero-condition fallback; MiniMax H3 is not used in this film (only outside the US/EU/UK/Korea, under US$20M revenue, with “Powered by MiniMax H3” credit). 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.",
       "date_published": "2026-12-18T00:00:00+08:00"
     },
     {
@@ -430,6 +430,111 @@
       "url": "https://ai.tvcn.org/en/studio/downloads/",
       "title": "Downloads: templates, scripts, workflows, benchmark data and The Ferry Lamp sample kit",
       "summary": "Studio downloads: local-ai-film-pack.zip (v2.2.0) holds 24 templates (12 per language), 2 read-only self-check scripts, 4 Node production scripts (run-comfy-workflow, render-cut, mix-audio, qc-report), 4 ComfyUI API workflows plus models.json, the 50-second The Ferry Lamp timeline.json, V2 end-to-end measurements and 38 original SVG diagrams. Includes ferry-lamp-sample-kit.zip (77 files / 30.16 MiB: 480p preview, 3 selected 5 s takes, 10 final first frames, 5 boards, audio stems and real logs). All templates, workflows, diagrams and benchmarks now use The Ferry Lamp ten-shot V2 spec; the old portrait example has been removed.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/narrative-short/",
+      "url": "https://ai.tvcn.org/en/pipelines/narrative-short/",
+      "title": "Narrative Short Film: Local AI Video Pipeline (P0 Baseline)",
+      "summary": "The validated 50-second landscape baseline The Ferry Lamp: a three-act story, ten five-second shots, five narration lines and no dialogue, documented station by station with candidates, primary picks, licence-safe fallbacks and acceptance checks.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/scenery-atmosphere/",
+      "url": "https://ai.tvcn.org/en/pipelines/scenery-atmosphere/",
+      "title": "Scenery, Atmosphere & Travel: Local AI Video Pipeline (P1)",
+      "summary": "An emotion-led pipeline for 30-90 second scenery and travel films: location anchor boards, four shot families, layered ambience and patient cutting, with clear boundaries for LTX-2.5, Wan 2.2, LongCat and HunyuanVideo.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/brand-corporate/",
+      "url": "https://ai.tvcn.org/en/pipelines/brand-corporate/",
+      "title": "Corporate & Brand Film: Local AI Video Pipeline (P2)",
+      "summary": "A 30/60/120-second corporate and brand pipeline where real interviews and evidence stay the backbone, and local AI only fills unfilmable B-roll and transitions. Includes fact-checking, brand-safety zones, an interview-first sound strategy and clear AI-shot labelling.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/product-ecommerce/",
+      "url": "https://ai.tvcn.org/en/pipelines/product-ecommerce/",
+      "title": "Product & E-commerce Ad: Local AI Video Pipeline (P3)",
+      "summary": "A 15/30-second e-commerce pipeline built around real product plates: AI handles only micro-motion, lighting and backgrounds, while every label, price and claim stays under human control. Covers 6-12 shot structure, multi-ratio safe zones, foley rhythm and ad compliance.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/talking-head-ugc/",
+      "url": "https://ai.tvcn.org/en/pipelines/talking-head-ugc/",
+      "title": "Talking Head, Avatar & UGC: Local AI Video Pipeline (P4)",
+      "summary": "Rights first, cloning second: a vertical talking-head and UGC pipeline covering three-line storyboards, avatar anchors, voice-clone boundaries, the choice between H3, Wan 2.2 S2V and Kandinsky 6.0, and ad-compliance plus takedown records.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/vertical-drama/",
+      "url": "https://ai.tvcn.org/en/pipelines/vertical-drama/",
+      "title": "Vertical Micro-Drama Series: Local AI Video Pipeline (P5)",
+      "summary": "A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 applies to the Shanghai-based operator (under US$20M, with credit).",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/kids-storybook/",
+      "url": "https://ai.tvcn.org/en/pipelines/kids-storybook/",
+      "title": "Kids, Family & Storybook: Local AI Video Pipeline (P6)",
+      "summary": "A gentle, age-appropriate pipeline for 1-3 minute family storybook films: short warm narration, slow storyboards, low-motion Wan 2.2 5B shots, soft sound, bright consistent characters and a parent review sheet.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/animation-comic/",
+      "url": "https://ai.tvcn.org/en/pipelines/animation-comic/",
+      "title": "Animation Short & Motion Comic: Local AI Video Pipeline (P7)",
+      "summary": "Limited animation first: a style bible, Qwen-Image-Layered cut-outs, Blender 2.5D parallax and a small amount of low-motion Wan 2.2 5B keep lines stable and faces intact while finishing a real animated short or motion comic.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/music-video/",
+      "url": "https://ai.tvcn.org/en/pipelines/music-video/",
+      "title": "Music Video & Music Visuals: Local AI Video Pipeline (P8)",
+      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; Shanghai-operator default, under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner word timing is a plan only (not installed locally; the sample uses ACE-Step beat timing plus manual cuts). No ready-made MV or outside licensed track is required.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/explainer-tutorial/",
+      "url": "https://ai.tvcn.org/en/pipelines/explainer-tutorial/",
+      "title": "Explainer, Tutorial & Science: Local AI Video Pipeline (P9)",
+      "summary": "Accuracy outranks spectacle: real screen recordings and SVG diagrams carry the structure while local AI only supplies concept illustrations and metaphor shots. Covers question-chain scripts, term pronunciation, citations and version dating.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/documentary-archive/",
+      "url": "https://ai.tvcn.org/en/pipelines/documentary-archive/",
+      "title": "Humanities Documentary & Archive: Local AI Video Pipeline (P10)",
+      "summary": "Facts before atmosphere: restore archive photos without redrawing faces, label every AI shot as illustrative or re-creation, and log archive rights, oral-history consent, maps and timelines in a source table.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/photo-memoir/",
+      "url": "https://ai.tvcn.org/en/pipelines/photo-memoir/",
+      "title": "Photo Memoir & Family Album: Local AI Video Pipeline (P11)",
+      "summary": "Original pixels first and never redraw a face: build a 2-6 minute wedding, family or growth memoir from real photos, light SeedVR2 restoration, 2.5D album camera moves, restrained narration and cleared music.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/motion-graphics-loop/",
+      "url": "https://ai.tvcn.org/en/pipelines/motion-graphics-loop/",
+      "title": "Motion Graphics, Abstract & Loop: Local AI Video Pipeline (P12)",
+      "summary": "The lightest and most controllable pipeline: SVG/Inkscape, Blender and FFmpeg carry the structure while type, numbers and logos never touch a model. AI only supplies textures, RGBA design elements and atmospheric backdrops.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/game-tech-trailer/",
+      "url": "https://ai.tvcn.org/en/pipelines/game-tech-trailer/",
+      "title": "Game, App & Tech Concept Trailer: Local AI Video Pipeline (P13)",
+      "summary": "A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the Shanghai-based operator (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/en/pipelines/public-service/",
+      "url": "https://ai.tvcn.org/en/pipelines/public-service/",
+      "title": "Public Service, Safety & Policy: Local AI Video Pipeline (P14)",
+      "summary": "Authoritative text and sign-off come first: real footage and infographics lead, dramatised scenes are labelled, official symbols and real people are never faked, and every legal reference, hotline, date and help channel is verified against the source.",
       "date_published": "2026-12-18T00:00:00+08:00"
     }
   ]

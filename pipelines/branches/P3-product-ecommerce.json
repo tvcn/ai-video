@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P3",
+  "slug": "product-ecommerce",
+  "status": "ready",
+  "branches": [
+    {
+      "id": "main",
+      "labelZh": "主样片（中文字幕/旁白）",
+      "labelEn": "Main sample (Chinese subtitles/VO)",
+      "model": "LTX-2.5",
+      "format": "16:9 · 1920×1080",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main.mp4",
+      "durationSec": 16.8,
+      "notesZh": "按本管线主选栈制作的 16.8 秒实跑样片：Qwen-Image 2512 锚点 + 双旗舰 5 秒镜头 + 锚点静帧 + 原创配乐与旁白。",
+      "notesEn": "A 16.8-second real run on the primary stack: Qwen-Image 2512 anchor, two 5-second flagship shots, an anchor still, original music and narration."
+    },
+    {
+      "id": "main-en",
+      "labelZh": "English cut",
+      "labelEn": "English cut",
+      "model": "LTX-2.5",
+      "format": "16:9 · 1920×1080",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main-en.mp4",
+      "durationSec": 16.8,
+      "notesZh": "独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。",
+      "notesEn": "Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated shots."
+    },
+    {
+      "id": "alt-model",
+      "labelZh": "双旗舰对照分支",
+      "labelEn": "Dual-flagship alternate cut",
+      "model": "MiniMax H3",
+      "format": "16:9 · 1920×1080",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--branch-alt.mp4",
+      "durationSec": 13.2,
+      "notesZh": "同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。",
+      "notesEn": "A 13.2-second alternate edit that swaps the two flagships under the same anchor and brief, making motion and texture differences easy to compare."
+    },
+    {
+      "id": "vertical",
+      "labelZh": "竖屏 9:16 分支",
+      "labelEn": "Vertical 9:16 branch",
+      "model": "LTX-2.5 + FFmpeg 竖屏重构",
+      "format": "9:16 · 1080×1920",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--branch-vertical.mp4",
+      "durationSec": 16.8,
+      "notesZh": "对同一 16.8 秒实跑画面做竖屏重构：主体画幅居中、模糊背景填充、竖屏字幕安全区与头尾卡重排。",
+      "notesEn": "Vertical recomposition of the same 16.8-second run: centred foreground, blurred fill, vertical caption safe area and rebuilt cards."
+    },
+    {
+      "id": "zero-condition",
+      "labelZh": "零条件栈分支",
+      "labelEn": "Zero-condition branch",
+      "model": "Qwen-Image 2512 / ACE-Step 1.5 XL / Qwen3-TTS / FFmpeg",
+      "format": "16:9 · 1920×1080",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--branch-zero.mp4",
+      "durationSec": 12,
+      "notesZh": "不依赖任何附条件模型的 12 秒降级路线：Qwen-Image 锚点静帧 + FFmpeg 2.5D Ken Burns 动效 + ACE-Step 配乐 + Qwen3-TTS 旁白，无视频扩散模型。",
+      "notesEn": "A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion."
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

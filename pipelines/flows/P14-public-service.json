@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P14",
+  "slug": "public-service",
+  "titleZh": "公益 / 安全 / 政策宣传：本地 AI 视频管线（P14）",
+  "titleEn": "Public Service, Safety & Policy: Local AI Video Pipeline (P14)",
+  "sourceZh": "pipelines/zh/public-service.md",
+  "sourceEn": "pipelines/en/public-service.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "手工模板；Qwen3；官方原文/发布主体/审核链路表；许可表",
+      "primary": "手工：官方文件原文 + 受众 + 求助渠道 + 审签流程",
+      "fallback": "Qwen3 8B 查漏",
+      "rationale": "先拿到权威原文/机构口径；列法条/热线/日期/适用范围；情景再现需标注；未成年人保护前置"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工真实风险场景/受益者问题；Qwen3 14B/8B；Qwen2.5",
+      "primary": "人工：真实场景→错误做法/后果→正确做法 1-2-3→权威提示/求助渠道",
+      "fallback": "Qwen3 14B 备选结构",
+      "rationale": "不猎奇、不污名化、不制造恐慌；用真实案例要授权；政策片按“谁适用—变了什么—怎么办”"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "宣传片脚本模板；Qwen3；Qwen3-TTS 试读",
+      "primary": "人工逐句核口径 + 审核版脚本",
+      "fallback": "Qwen3 8B 润色（不得改法条）",
+      "rationale": "法条/机构名/热线/日期按官方原文；剧情冲突服务正确做法；不写绝对化承诺"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "真实素材/情景再现/信息图三类镜头表；Qwen3；Qwen2.5",
+      "primary": "手工标注三类：真实素材、情景再现（标注）、信息图",
+      "fallback": "Qwen3 8B 补镜",
+      "rationale": "情景再现镜头必须显著标“情景再现/演绎”；涉未成年人用侧拍/背影/马赛克；不影射真实个人"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "真实照片/视频；Qwen-Image 2512（概念插图/信息图底图）；Inkscape/SVG（信息图）；MOSS-Image/Qwen-Image 2512（版式）；SeedVR2 修复真实照片",
+      "primary": "真实素材为主；信息图/流程用 Inkscape SVG；概念插图用 Qwen-Image 2512（标注）",
+      "fallback": "SeedVR2 修复真实旧照；Qwen-Image 2512/MOSS-Image 信息图版式",
+      "rationale": "不伪造官方标识/公文/新闻截图；不生成真实个人可识别肖像；信息图文字/法条后期矢量叠"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；VoxCPM2；CosyVoice 3；ACE-Step 1.5；MOSS-SoundEffect/自制；faster-whisper",
+      "primary": "Qwen3-TTS 0.6B 稳重旁白；ACE-Step 1.5 克制配乐；MOSS/自制音效",
+      "fallback": "VoxCPM2/CosyVoice 3 方言；faster-whisper 字幕",
+      "rationale": "语气可信不煽动；不配恐吓音效；热线/落版口播与字幕一致"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "真实素材/实拍；Wan 2.2 5B；LTX-2.5；Wan 2.2 S2V（授权演员对白）；Kandinsky 6.0；H3（可选但非必要）",
+      "primary": "真实素材/实拍为主；情景再现空镜/氛围用 Wan 2.2 5B（Apache）",
+      "fallback": "LTX-2.5（A，<$10M）；Kandinsky 6.0（MIT）；Wan S2V（授权演员）",
+      "rationale": "政策/公益不宜用“全能生成”演真人真事；AI 只做模拟情景/示意 B-roll，且角标；不生成官方机构画面"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；Blender/Inkscape 信息图",
+      "primary": "FFmpeg 清晰结构 + Kdenlive 精剪",
+      "fallback": "Blender/SVG 做信息图动效",
+      "rationale": "逻辑清楚优先；应急信息/求助方式给足停留；不放大恐惧/不剪断上下文；字幕/口播一致"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "faster-whisper；FFmpeg loudnorm；Inkscape 权威落版/信息图；OFL 字体",
+      "primary": "字幕 + 官方落版/求助热线/二维码 + 情景再现角标；1080p/多比例",
+      "fallback": "Qwen3-ASR 难句；SeedVR2 修复素材",
+      "rationale": "法条/机构名/热线/日期逐项对原文；二维码实测可扫；多语言版同步审签；无障碍字幕"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；权威原文对照表；审签单；许可台账；decision-log",
+      "primary": "六件套 + 政策原文对照表 + 审签单 + 素材授权 + 情景再现标注清单",
+      "fallback": "社区/校园版",
+      "rationale": "业务/法务/宣传部门审签留痕；发布前最终人工核一遍热线/落款；保留修改历史"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Manual template; Qwen3; official source, publisher and approval-chain table; licence ledger",
+      "primary": "Manual brief: official text + audience + help channel + sign-off chain",
+      "fallback": "Qwen3 8B gap check",
+      "rationale": "Obtain the authoritative wording first and list legal references, hotlines, dates and eligible groups. Protect minors up front; label dramatisation before scripting."
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human real-risk scene or beneficiary problem; Qwen3 14B/8B; Qwen2.5",
+      "primary": "Human arc: real scene, wrong move and consequence, correct 1-2-3 steps, official advice or help channel",
+      "fallback": "Qwen3 14B alternate structure",
+      "rationale": "Do not exploit misery, stigmatise groups or manufacture panic. Use authorised real cases only, and structure policy films around who qualifies, what changed and what to do."
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Campaign script template; Qwen3; Qwen3-TTS test read",
+      "primary": "Human line-by-line checked script with approved wording",
+      "fallback": "Qwen3 8B polish without touching legal text",
+      "rationale": "Legal references, agency names, hotlines and dates follow official text exactly. Drama serves the correct action and promises stay absolute-free."
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Three-class table: real material, dramatisation, infographic; Qwen3; Qwen2.5",
+      "primary": "Manual three-class board with dramatisation rows clearly labelled",
+      "fallback": "Qwen3 8B adds shots",
+      "rationale": "Every dramatised shot carries a visible dramatisation label. Minors appear from behind, in profile or blurred; no shot implies a real identifiable person."
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Real photos and footage; Qwen-Image 2512 for concept illustration or background only; Inkscape/SVG infographics; MOSS-Image/Qwen-Image 2512 layouts; SeedVR2 restoration",
+      "primary": "Real material leads; Inkscape SVG for flowcharts and infographics; Qwen-Image 2512 only for labelled concept illustration",
+      "fallback": "SeedVR2 restores old real photos; Qwen-Image 2512 or MOSS layouts",
+      "rationale": "Never fake official emblems, public documents or news screenshots, and never generate a real identifiable person. Legal text and numbers are overlaid as vectors."
+    },
+    {
+      "station": "05 Voice and sound",
+      "candidates": "Qwen3-TTS 0.6B; VoxCPM2; CosyVoice 3; ACE-Step 1.5; MOSS-SoundEffect or procedural; faster-whisper",
+      "primary": "Qwen3-TTS 0.6B steady narration; restrained ACE-Step 1.5 score; MOSS or procedural effects",
+      "fallback": "VoxCPM2 or CosyVoice 3 dialect; faster-whisper subtitles",
+      "rationale": "Tone is credible, never inciting. Avoid frightening sound design; hotline voiceover and closing card must match the captions exactly."
+    },
+    {
+      "station": "06 Shot generation",
+      "candidates": "Real footage or live action; Wan 2.2 5B; LTX-2.5; Wan 2.2 S2V for consented actors; Kandinsky 6.0; MiniMax H3 optional and unnecessary",
+      "primary": "Real material leads; Wan 2.2 5B (Apache-2.0) for anonymous dramatised atmosphere inserts",
+      "fallback": "LTX-2.5 under US$10M; Kandinsky 6.0 MIT; Wan 2.2 S2V with authorised actors",
+      "rationale": "Public-interest and policy films should not use a general model to impersonate real people or events. AI only supplies simulated atmosphere with a label and never generates official institutional scenes."
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; Blender or Inkscape infographic motion",
+      "primary": "FFmpeg clear structure + Kdenlive fine trim",
+      "fallback": "Blender or SVG infographic animation",
+      "rationale": "Clarity first. Give emergency information and help steps enough screen time, never clip context to exaggerate fear and keep captions aligned with narration."
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "faster-whisper; FFmpeg loudnorm; Inkscape official end card and hotline; OFL fonts",
+      "primary": "Subtitles + official end card, hotline and QR code + dramatisation label; 1080p/multi-ratio",
+      "fallback": "Qwen3-ASR for hard lines; SeedVR2 restoration of old material",
+      "rationale": "Check every legal reference, agency name, hotline and date against the source. Test QR codes on two phones and keep accessible captions. Multilingual cuts get the same sign-off."
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; official-text comparison table; sign-off sheet; licence ledger; decision-log",
+      "primary": "Six deliverables + policy source comparison + sign-off sheet + asset permissions + dramatisation shot list",
+      "fallback": "Community or school versions",
+      "rationale": "Business, legal and communications approvals stay on file. Recheck hotlines and signatures one last time before release and keep full revision history."
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-28"
+}

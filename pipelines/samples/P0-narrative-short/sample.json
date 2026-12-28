@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P0",
+  "slug": "narrative-short",
+  "status": "ready",
+  "titleZh": "《渡口的灯》",
+  "titleEn": "The Ferry Lamp",
+  "loglineZh": "黄昏渡口，老周挂起最后一盏灯；用 50 秒讲一个克制的离别故事。",
+  "loglineEn": "At dusk, Lao Zhou hangs the last lamp on the ferry dock — a restrained 50-second story of letting go.",
+  "primaryVideoModel": "LTX-2.5",
+  "compareNoteZh": "LTX-2.5 已跑完整片；MiniMax H3 作为同场景 A/B 锚点对照。",
+  "compareNoteEn": "LTX-2.5 carries the full baseline film; MiniMax H3 is the same-scene anchor A/B.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg 为零条件或宽松许可。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive.",
+  "durationSec": 50,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4",
+    "bytes": 72282965
+  },
+  "masterEn": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4",
+    "bytes": 10981875
+  },
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg",
+    "bytes": 193659
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--anchor.png",
+    "bytes": 1109884
+  },
+  "branches": [
+    "main",
+    "main-en",
+    "alt-model",
+    "vertical",
+    "zero-condition"
+  ],
+  "branchesCount": 5,
+  "comparisonPath": "/pipelines/comparisons/P0-narrative-short/comparison.json",
+  "generatedAt": "2026-12-28",
+  "honestyZh": "AI 生成样片：主片为 Studio 已验收的 50 秒《渡口的灯》完整基线；其余四项分支与对照为同管线 16.8 秒证据剪辑（Qwen-Image 锚点 + LTX-2.5/H3 5 秒镜头），人物、品牌、地点与档案均为原创虚构，全部在本机用登记台账内模型生成。",
+  "honestyEn": "AI-generated sample: the main cut is the validated 50-second Ferry Lamp Studio baseline; the four branches and A/B stills are 16.8-second evidence cuts from the same pipeline (Qwen-Image anchor plus 5-second LTX-2.5/H3 shots). All people, brands, places and archives are original fiction, generated locally with registered models."
+}

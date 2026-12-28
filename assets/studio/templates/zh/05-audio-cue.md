@@ -7,7 +7,7 @@
 | 轨 | 文件 | 来源 | 许可 | 时长 | 处理 | 状态 |
 |---|---|---|---|---|---|---|
 | 旁白 | vo_1–vo_5.wav | Qwen3-TTS 0.6B CustomVoice（speaker Uncle_Fu，CPU） | Apache-2.0 | 3.168–3.885 秒 × 5 | 统一电平，按时间码排入 A1 | 已实跑 |
-| 音乐 | bgm.wav | ACE-Step 1.5 turbo（take1） | Apache-2.0 | 50 秒 | +3 dB，淡入 1.5 秒 / 淡出 2 秒 | 已实跑 |
+| 音乐 | bgm.wav | ACE-Step 1.5 turbo（take1） | MIT | 50 秒 | +3 dB，淡入 1.5 秒 / 淡出 2 秒 | 已实跑 |
 | 环境 | amb_weather.wav | 自制程序合成（黄昏河面→风→暴雨→雨歇清晨） | 原创 | 50 秒 | −8 dB，淡入 0.6 秒 | 已实跑 |
 | 音效 | sfx_lamp_hang.wav 等 10 个 | 自制程序合成 | 原创 | 1.4–4.2 秒 | 逐点对齐动作，见下表 | 已实跑 |
 

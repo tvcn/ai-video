@@ -23,7 +23,7 @@ Intel Core Ultra 9 275HX · 63.4 GB RAM · NVIDIA GeForce RTX 5090 Laptop 24,463
 - `elapsed_s` 为 ComfyUI `execution_start → execution_success` 的 GPU 执行时间；`queue_s` 为提交到开跑的排队时间（共享队列），两者分开统计。
 - 峰值显存为 `nvidia-smi` 整卡轮询采样，包含桌面空载占用；不同工位直接对比峰值，不换算“净增”。
 - 图像 1280×720（横屏），视频原生 1280×704 / 121 帧 / 24 fps / 5.04 秒，硬切为 5.000 秒；成片 1920×1080 / 24 fps / 50.000 秒。
-- 关键帧、旁白、配乐用 Apache-2.0 模型；视频主线 LTX-2.5 为限额免费商用（约年营收 < US$10M、不得直接竞争，须按官方条款登记）；零限制兜底为 Wan 2.2 5B（Apache-2.0，本轮未启用）。MiniMax H3 仅本地技术对照，不入片、不公开。
+- 关键帧、旁白为 Apache-2.0 模型，配乐 ACE-Step 1.5 为 MIT；视频主线 LTX-2.5 为附条件免费商用（合并年营收 < US$10M、不得直接竞争、按要求 AI 披露，已按官方条款登记）；零条件兜底为 Wan 2.2 5B（Apache-2.0，本轮未启用）。MiniMax H3 本片未使用（仅非美欧英韩且营收 <US$20M 可用，须署名 “Powered by MiniMax H3”）。
 - 没有真人盲评；所有观感结论均为 AI 抽帧与短段播放走查。未重跑的项不补数字。
 
 ## 重跑

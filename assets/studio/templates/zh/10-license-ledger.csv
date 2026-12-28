@@ -1,14 +1,14 @@
 编号,类型,名称,来源链接,许可名称,是否可商用,是否需署名,证据文件,风险等级,核对人,核对日期
 L01,软件,ComfyUI,https://github.com/comfyanonymous/ComfyUI,GPL-3.0,是（需遵守 GPL）,否,licenses/comfyui-LICENSE.txt,中,待填,待填
 L02,软件,FFmpeg,https://ffmpeg.org/,LGPL/GPL（按构建）,是（需遵守许可）,否,licenses/ffmpeg-LICENSE.txt,中,待填,待填
-L03,权重,LTX-2.5,https://huggingface.co/Lightricks,限额免费商用（年营收约 < US$10M、不得直接竞争）,是（限额内）,待核对官方条款,licenses/ltx-2.5-LICENSE.md,中,待填,待填
+L03,权重,LTX-2.5,https://ltx.io/model/license,附条件免费商用（合并年营收 < US$10M、不得直接竞争、AI 披露）,是（条件内）,待核对官方条款,licenses/ltx-2.5-LICENSE.md,中,待填,待填
 L04,权重,Qwen-Image 2512,https://huggingface.co/Qwen,Qwen-Image License（Apache-2.0）,是,否,licenses/qwen-image-LICENSE.txt,低,待填,待填
 L05,权重,Qwen3-TTS 0.6B CustomVoice,https://github.com/QwenLM/Qwen3-TTS,Apache-2.0,是,否,licenses/qwen3-tts-LICENSE.txt,低,待填,待填
-L06,权重,ACE-Step 1.5 turbo,https://github.com/ace-step/ACE-Step,Apache-2.0,是,否,licenses/ace-step-LICENSE.txt,低,待填,待填
+L06,权重,ACE-Step 1.5 turbo,https://github.com/ace-step/ACE-Step,MIT,是,否,licenses/ace-step-LICENSE.txt,低,待填,待填
 L07,权重,faster-whisper small,https://github.com/SYSTRAN/faster-whisper,MIT,是,否,licenses/faster-whisper-LICENSE.txt,低,待填,待填
 L08,素材,环境声与 10 个音效,本地 numpy/scipy 合成,原创,是,否,evidence/audio-synthesis-log.txt,低,待填,待填
 L09,素材,原创文本与分镜,本项目人工撰写,原创,是,否,evidence/story-draft.md,低,待填,待填
 L10,字体,LXGW WenKai Medium v1.530,https://github.com/lxgw/LxgwWenKai,SIL OFL 1.1,是,否,licenses/OFL-LXGWWenKai.txt,低,待填,待填
-L11,对照,MiniMax H3（仅本地技术对照，不入片不公开）,https://www.minimax.io/,以官方条款为准,未入片不适用,不适用,evidence/h3-local-only.txt,高,待填,待填
+L11,对照,MiniMax H3（本片未用；仅非美欧英韩且营收 <US$20M 可用并须署名）,https://www.minimaxi.com/news/minimax-h3-open-source,MiniMax H3 社区许可（附条件免费商用）,未入片不适用,须署名 Powered by MiniMax H3；美欧英韩不得使用,evidence/h3-license-check.txt,高,待填,待填
 L12,备选,Wan 2.2 5B（兜底未启用）,https://github.com/Wan-Video/Wan2.2,Apache-2.0,是,否,licenses/wan22-LICENSE.txt,低,待填,待填
 L13,平台,发布平台条款（示例）,https://ai.tvcn.org/studio/stack/licenses/,平台条款原文链接,待核对,待核对,evidence/platform-terms.txt,中,待填,待填
