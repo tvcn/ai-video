@@ -2,6 +2,7 @@
   "name": "TVCN AI 做视频",
   "short_name": "TVCN",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#FFF8E8",
   "theme_color": "#FF6B4A",

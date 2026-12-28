@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
-<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
 <link rel="canonical" href="https://ai.tvcn.org/en/studio/run/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
@@ -20,9 +20,9 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Reference run log: The Ferry Lamp, a 50 s landscape sample from 00 to 09","description":"On an RTX 5090 Laptop 24 GB reference machine, the ten Studio stations were re-run for a landscape main sample, The Ferry Lamp: 16:9 / 1920×1080 / 24 fps / 50 s / 10 shots × 5 s / 5 narration lines. Qwen-Image 2512 ran 19 landscape jobs (15 first pass + 4 q2 retries) for 5 boards and 10 final first frames; Qwen3-TTS made 15 takes, 5 kept; ACE-Step 1.5 made two 50 s music beds; a 50 s adaptive ambience bed and ten action effects were synthesised; LTX-2.5 made 25 takes at 1280×704 (24 first-round + 1 no-person S03 re-roll); FFmpeg mixed five sound groups, two-pass loudnorm, grade, open-font title and subtitles, and seven QC checks. The film, subtitles, keyframes, stems, logs and sample kit are downloadable.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/run/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/run/"}</script>
-<link rel="stylesheet" href="../../../assets/tokens.css">
-<link rel="stylesheet" href="../../../assets/studio.css">
-<link rel="stylesheet" href="../../../assets/v5.css">
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/studio.css?v=fa04a8a8">
+<link rel="stylesheet" href="../../../assets/v5.css?v=cb1b5cbb">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -94,15 +94,15 @@
 <section class="studio-widget studio-run-page" data-studio-run aria-label="Reference-machine run log">
 <div class="studio-run-hero">
   <div class="studio-run-video">
-    <video controls preload="metadata" playsinline poster="../../../assets/studio/sample/final-poster.jpg"><source src="../../../assets/studio/sample/final.mp4" type="video/mp4">Your browser cannot play HTML5 video; download the film below.</video>
+    <video controls preload="metadata" playsinline poster="../../../assets/studio/sample/final-poster.jpg"><source src="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4" type="video/mp4">Your browser cannot play HTML5 video; download the film below.</video>
     <p class="studio-run-disclaimer">Reference-machine main sample · AI-generated visuals, narration, music and synthesised effects · not live footage, not human voice acting, not a human blind review, not a commercial delivery.</p>
   </div>
   <div class="studio-run-summary">
     <div class="studio-run-stats"><div class="studio-run-stat"><b>50.000 s</b><span>1920×1080 / 24fps · 10 shots · 5 VO lines</span></div><div class="studio-run-stat"><b>7 / 7</b><span>QC checks passed · -14.1 LUFS / -1.5 dBTP</span></div><div class="studio-run-stat"><b>~29.1 min</b><span>GPU inference total (keyframes+BGM+LTX; queue 731.4 min excluded)</span></div><div class="studio-run-stat"><b>23,936 MiB</b><span>Peak VRAM (whole-card sampling)</span></div><div class="studio-run-stat"><b>25 → 10</b><span>LTX-2.5 takes → selected shots (3 for hero shots, 2 otherwise)</span></div><div class="studio-run-stat"><b>106.25 MB</b><span>Site sample assets + kit (film 68.93 MB)</span></div></div>
-    <div class="studio-run-actions"><a class="studio-btn studio-btn-primary" href="../../../assets/studio/sample/final.mp4" download>⬇ Download final MP4</a>
+    <div class="studio-run-actions"><a class="studio-btn studio-btn-primary" href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4" download>⬇ Download final MP4</a>
     <a class="studio-btn" href="../../../assets/studio/sample/final.srt" download>Subtitles final.srt</a>
     <a class="studio-btn" href="../../../assets/studio/sample/qc.md">QC report</a>
-    <a class="studio-btn" href="../../../assets/studio/downloads/ferry-lamp-sample-kit.zip" download>⬇ Download sample kit</a>
+    <a class="studio-btn" href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip" download>⬇ Download sample kit</a>
     <a class="studio-btn studio-btn-ghost" href="../../../assets/studio/sample/run-2026-12-27.json">run.json</a></div>
     <p class="studio-widget-note studio-run-kitsha">Sample kit <code>ferry-lamp-sample-kit.zip</code> · SHA-256 <code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></p>
     <p class="studio-widget-note">All numbers come from raw logs on the reference machine on 2026-12-27 (10_logs/ and sample/logs/). Stations 01–03 were finalised directly in the production pass without calling Ollama, stated plainly. LTX-2.5 ran at 1280×704 native and was upscaled to 1920×1080 in finishing; SeedVR2 was not used. MiniMax H3 was a local technical comparison only, not in the film and not published.</p>
@@ -280,6 +280,10 @@ Get-FileHash content/video-production-course/ai/studio/assets/studio/downloads/f
     </ul></div>
     <div><h3>About & Help</h3><ul>
       <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
       <li><a href="https://tvcn.org/en/search/">Site search</a></li>
       <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
       <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
@@ -297,11 +301,11 @@ Get-FileHash content/video-production-course/ai/studio/assets/studio/downloads/f
   </div>
   <div class="v5-footer-note">
     <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
-    <span>Updated 2026-12-17 · TVCN V5</span>
+    <span>Updated 2026-12-28 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
-<script src="../../../assets/v5.js" defer></script>
-<script src="../../../assets/studio.js" defer></script>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../../assets/studio.js?v=9c2a004b" defer></script>
 </body>
 </html>
