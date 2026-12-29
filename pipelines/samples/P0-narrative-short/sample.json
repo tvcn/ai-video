@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P0-narrative-short/comparison.json",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "honestyZh": "AI 生成样片：主片为 Studio 已验收的 50 秒《渡口的灯》完整基线；其余四项分支与对照为同管线 16.8 秒证据剪辑（Qwen-Image 锚点 + LTX-2.5/H3 5 秒镜头），人物、品牌、地点与档案均为原创虚构，全部在本机用登记台账内模型生成。",
   "honestyEn": "AI-generated sample: the main cut is the validated 50-second Ferry Lamp Studio baseline; the four branches and A/B stills are 16.8-second evidence cuts from the same pipeline (Qwen-Image anchor plus 5-second LTX-2.5/H3 shots). All people, brands, places and archives are original fiction, generated locally with registered models."
 }

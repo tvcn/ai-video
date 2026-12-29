@@ -35,7 +35,7 @@
       "model": "MiniMax H3",
       "format": "16:9 · 1920×1080",
       "status": "ready",
-      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--branch-alt.mp4",
+      "file": "/pipelines/assets/P9-explainer-tutorial/branch-alt.mp4",
       "durationSec": 13.2,
       "notesZh": "同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。",
       "notesEn": "A 13.2-second alternate edit that swaps the two flagships under the same anchor and brief, making motion and texture differences easy to compare."
@@ -65,5 +65,5 @@
       "notesEn": "A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion."
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

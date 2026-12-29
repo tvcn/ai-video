@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P9-explainer-tutorial/comparison.json",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
   "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
 }

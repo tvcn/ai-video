@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P20",
+  "slug": "property-interior",
+  "titleZh": "家装 / 房产 / 空间漫游：本地 AI 视频管线（P20）",
+  "titleEn": "Interior, Property & Space Tours: Local AI Video Pipeline (P20)",
+  "sourceZh": "pipelines/zh/property-interior.md",
+  "sourceEn": "pipelines/en/property-interior.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "房源核验表；户型图；授权与隐私清单",
+      "primary": "人工确认面积/朝向/价格/租期与拍摄边界",
+      "fallback": "民宿/展厅单空间版",
+      "rationale": "不虚构房源/价格；不拍门牌/私人信息；AI 改造须标示意"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工动线；Qwen3 8B 查漏；户型图",
+      "primary": "一条真实动线：进门→公共区→主空间→亮点→收束",
+      "fallback": "按房间顺序平铺",
+      "rationale": "空间连接必须真实；不把不同房源拼成一套"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "核验表；Qwen3；TTS 试读",
+      "primary": "人工写 60–90 字卖点讲解，数字/朝向按核验表",
+      "fallback": "无旁白 + 字卡",
+      "rationale": "不使用“投资必涨/学区保证”等承诺；不虚构配套距离"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "平面图；相机路径表；Qwen3 8B",
+      "primary": "每镜标空间 A→B、相机高度/方向、实拍或 AI 示意",
+      "fallback": "固定机位看房版",
+      "rationale": "同一空间尺度/门窗位置一致；AI 镜头单独编号"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；Blender；授权实景图",
+      "primary": "Qwen-Image 2512 锚点板 + Blender 白模 + 实景图",
+      "fallback": "纯实景图 + SVG 平面图",
+      "rationale": "不生成假窗景冒充实景；不改承重墙/户型结构；业主物品不重绘"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B；ACE-Step 1.5；现场声；FFmpeg",
+      "primary": "真实环境声 + 轻讲解 + 轻配乐",
+      "fallback": "纯讲解 + 字幕",
+      "rationale": "不虚构“紧邻地铁 3 分钟”等未核验信息；音乐不盖讲解"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "Blender；Wan 2.2 5B；LTX-2.5 仅合规示意",
+      "primary": "实景为主；Wan 2.2 5B 做转场/光斑空镜",
+      "fallback": "全部实景 + 平面图动画",
+      "rationale": "AI 改造/风格图必须标“AI 概念示意·非实景”；不用作购房依据"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut",
+      "primary": "实景漫游 + 矢量卖点卡 + 前后对照",
+      "fallback": "竖屏单房间版",
+      "rationale": "空间方向不跳轴；改造前后同一机位并标注"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg；字幕；矢量平面图",
+      "primary": "横 16:9 + 竖 9:16 + 封面 + 字幕 + 平面动线图",
+      "fallback": "仅竖屏看房版",
+      "rationale": "免责声明与面积/价格口径完整；不露隐私；字幕不遮空间"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "核验表；许可台账；SHA-256",
+      "primary": "成片、竖版、平面动线图、AI 示意清单、授权与 QC",
+      "fallback": "多房源模板",
+      "rationale": "保留业主/经纪人确认版本；模型与字体许可入包"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Listing verification sheet; floor plan; privacy/release list",
+      "primary": "Human confirms area/orientation/price/lease and filming boundaries",
+      "fallback": "Single-space B&B/showroom version",
+      "rationale": "No invented listing/price; no door numbers/private data; AI concepts labelled"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human circulation; Qwen3 8B gap check; floor plan",
+      "primary": "One real route: entry, shared zone, main rooms, highlights, close",
+      "fallback": "Room-by-room chronological tour",
+      "rationale": "Spatial connections must be real; never splice different listings into one home"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Verification sheet; Qwen3; TTS test read",
+      "primary": "Human writes 60-90 characters of points; numbers/orientation from sheet",
+      "fallback": "No narration, titles only",
+      "rationale": "No investment/guaranteed school claims; no invented distances"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Plan; camera path sheet; Qwen3 8B",
+      "primary": "Each shot names space A to B, camera height/direction, real or AI illustrative",
+      "fallback": "Fixed-camera walkthrough",
+      "rationale": "Keep scale, doors/windows consistent; number AI shots separately"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; Blender; licensed real photos",
+      "primary": "Qwen-Image 2512 anchor boards + Blender white model + real photos",
+      "fallback": "Real photos + SVG floor plan only",
+      "rationale": "Never fake window views as real; no structural changes; no redrawing owner belongings"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Qwen3-TTS 0.6B; ACE-Step 1.5; ambience; FFmpeg",
+      "primary": "Real ambience + light narration + light score",
+      "fallback": "Narration + captions only",
+      "rationale": "No unverified “3 minutes to metro” claims; music under voice"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "Blender; Wan 2.2 5B; LTX-2.5 only eligible concept",
+      "primary": "Real footage leads; Wan 2.2 5B transitions/light inserts",
+      "fallback": "All real footage + plan animation",
+      "rationale": "Label AI renovation/style shots AI concept, not the real space; not buying evidence"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut",
+      "primary": "Real tour + vector feature cards + before/after",
+      "fallback": "Vertical single-room version",
+      "rationale": "No axis jumps; before/after from the same camera position and labelled"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg; captions; vector floor plan",
+      "primary": "16:9 + 9:16 + cover + captions + plan route",
+      "fallback": "Vertical listing cut only",
+      "rationale": "Keep disclaimer and area/price basis; hide private details; captions clear of space"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Verification sheet; licence ledger; SHA-256",
+      "primary": "Film, vertical, plan route, AI-shot list, releases and QC",
+      "fallback": "Multi-listing template",
+      "rationale": "Keep owner/agent-approved version; include model/font licences"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

@@ -488,7 +488,10 @@
             "zh": "任务与成功率",
             "en": "Jobs and pass rate"
           },
-          "19/19 成功（boards + 逐镜 q1）"
+          {
+            "zh": "19/19 成功（boards + 逐镜 q1）",
+            "en": "19/19 succeeded (boards + per-shot q1)"
+          }
         ],
         [
           {
@@ -505,7 +508,10 @@
             "zh": "显存峰值",
             "en": "Peak VRAM"
           },
-          "23,678 MiB（nvidia-smi 整卡采样）"
+          {
+            "zh": "23,678 MiB（nvidia-smi 整卡采样）",
+            "en": "23,678 MiB (whole-card sampling via nvidia-smi)"
+          }
         ],
         [
           {
@@ -950,7 +956,7 @@
           },
           {
             "zh": "片头「渡 口 的 灯 / THE FERRY LAMP」0.8–4.0s；5 条中文字幕底部居中，字体 LXGW WenKai Medium (OFL 1.1)",
-            "en": "Opening title 渡口的灯 / THE FERRY LAMP 0.8–4.0 s; five bottom-centred Chinese subtitles in LXGW WenKai Medium (OFL 1.1)"
+            "en": "Opening title THE FERRY LAMP 0.8–4.0 s; five bottom-centred Chinese subtitles in LXGW WenKai Medium (OFL 1.1)"
           }
         ],
         [

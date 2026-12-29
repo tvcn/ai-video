@@ -24,9 +24,9 @@
     {
       "station": "02 剧本",
       "candidates": "歌词/概念脚本模板；ACE-Step 1.5/XL 生成原创歌曲；Qwen3；Qwen3-ForcedAligner",
-      "primary": "原创歌词 + ACE-Step 1.5 XL（MIT）本地生成整首歌/分轨 + 人工视觉脚本 + Qwen3-ForcedAligner 词级时间码",
+      "primary": "原创歌词 + ACE-Step 1.5 XL（MIT）本地生成整首歌/分轨 + 人工视觉脚本 + Qwen3-ForcedAligner 0.6B（旁白实测；演唱退化回退段落块）",
       "fallback": "HeartMuLa 3B；MiniMax Music 3（<$20M 且署名）；Qwen3 8B 润色",
-      "rationale": "歌词按拍点写，歌曲与分轨本地生成并保存提示词/种子/生成记录；时间码误差≤0.2 秒目标；不使用外部词曲/音轨"
+      "rationale": "歌词按拍点写，歌曲与分轨本地生成并保存提示词/种子/生成记录；旁白字幕误差≤0.3 秒；演唱段落块如实标注；不使用外部词曲/音轨"
     },
     {
       "station": "03 分镜",
@@ -37,22 +37,22 @@
     },
     {
       "station": "04 关键帧",
-      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（亚洲主体默认可用地区）；Z-Image Turbo；MOSS-Image",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（非美欧英韩限定地区）；Z-Image Turbo；MOSS-Image",
       "primary": "Qwen-Image 2512 主视觉/角色板 + Qwen-Image-Edit 2511 统一形象",
-      "fallback": "FLUX 3 Klein（<$5M，多参考）；H3-Image（亚洲主体默认可用地区/高配）；Z-Image Turbo 草图",
+      "fallback": "FLUX 3 Klein（<$5M，多参考）；H3-Image（非美欧英韩限定地区/高配）；Z-Image Turbo 草图",
       "rationale": "视觉统一优先；先做 5 张主视觉+歌手/角色 6–10 张参考；不抄袭现成 MV 镜头/明星肖像"
     },
     {
       "station": "05 声音",
       "candidates": "ACE-Step 1.5/XL；HeartMuLa 3B；MiniMax Music 3（<$20M）；Stable Audio 3（<$1M）；MOSS-SoundEffect；Qwen3-ASR/ForcedAligner；Qwen3-TTS（少量念白）",
-      "primary": "**全原创**：ACE-Step 1.5 XL（MIT）生成本地原创歌曲与分轨；音效 MOSS/自制；Qwen3-ForcedAligner 对齐",
+      "primary": "**全原创**：ACE-Step 1.5 XL（MIT）生成本地原创歌曲与分轨；音效 MOSS/自制；旁白/念白用 ForcedAligner 量跨度，演唱歌词按段落块或人工听点",
       "fallback": "HeartMuLa 3B（Apache-2.0）；MiniMax Music 3（满足条件且要整歌）；Qwen3-TTS 少量念白",
       "rationale": "不要外部授权歌曲；歌曲、人声、伴奏全部本地生成并留存提示词/种子/分轨；若需整歌人声且 <$20M + 署名，可考虑 Music 3；必须留生成记录与许可台账"
     },
     {
       "station": "06 镜头生成",
       "candidates": "LTX-2.5；MiniMax H3；Kandinsky 6.0；Wan 2.2 5B；LongCat-Video；Ovi；Wan 2.2 S2V（表演对口型）",
-      "primary": "**氛围/概念向主选**：LTX-2.5（A，<$10M，全球无地域排除）；**表演/对口型主选**：MiniMax H3（<$20M、亚洲主体默认可用、署名）",
+      "primary": "**氛围/概念向主选**：LTX-2.5（A，<$10M，全球无地域排除）；**表演/对口型主选**：MiniMax H3（<$20M、仅限非美欧英韩限定发行（全球公开页不使用）、署名）",
       "fallback": "Kandinsky 6.0（MIT 音画/口型）；Wan 2.2 5B（零条件/B）；LongCat-Video（MIT 长镜高配）；Ovi（Apache 音画备选）",
       "rationale": "双旗舰按工位取舍：氛围/概念用 LTX-2.5，人物对唱/口型表演用 H3（<US$20M、署名）；定向美欧英韩发行时改用 LTX-2.5 或零条件栈；无对白表演镜头不要硬上口型模型；全片画面本地生成，不混用现成 MV 镜头"
     },
@@ -65,10 +65,10 @@
     },
     {
       "station": "08 导出",
-      "candidates": "Qwen3-ForcedAligner 歌词时间码；faster-whisper；FFmpeg loudnorm；SeedVR2/SeedVR2；OFL 字体",
+      "candidates": "Qwen3-ForcedAligner 0.6B（旁白实测）；FFmpeg loudnorm；SeedVR2；OFL 字体",
       "primary": "FFmpeg 中英歌词字幕 + 调色 + 响度；出 master 横屏 + 竖屏 9:16 + 歌词版",
       "fallback": "Qwen3-ASR 歌词核对；SeedVR2 清晰化",
-      "rationale": "歌词零错字/时间码准确；竖屏重构而非直接裁切；封面用主视觉；标注 AI 生成音乐与画面"
+      "rationale": "歌词零错字；旁白字幕对齐，演唱段落块如实标注；竖屏重构而非直接裁切；封面用主视觉；标注 AI 生成音乐与画面"
     },
     {
       "station": "09 交付",
@@ -95,10 +95,10 @@
     },
     {
       "station": "02 Script",
-      "candidates": "Lyrics and concept script template; ACE-Step 1.5/XL; Qwen3; Qwen3-ForcedAligner",
-      "primary": "Original lyrics + ACE-Step 1.5 XL (MIT) local song and stems + human visual script + Qwen3-ForcedAligner word timing",
+      "candidates": "Lyrics and concept script template; ACE-Step 1.5/XL; Qwen3; Qwen3-ForcedAligner for spoken lines, section blocks or manual timing for sung lyrics",
+      "primary": "Original lyrics + ACE-Step 1.5 XL (MIT) local song and stems + human visual script + Qwen3-ForcedAligner 0.6B (tested on speech; falls back to blocks on singing)",
       "fallback": "HeartMuLa 3B; MiniMax Music 3 under US$20M with credit; Qwen3 8B polish",
-      "rationale": "Write lyrics to the beat and generate the song locally. Each section states scene, character, palette, camera move and beat cue; target lyric timing accuracy of 0.2 seconds or better."
+      "rationale": "Write lyrics to the beat and generate the song locally. Each section states scene, character, palette, camera move and beat cue; spoken subtitle cues within 0.3 seconds; sung lyrics use labelled section blocks."
     },
     {
       "station": "03 Storyboard",
@@ -109,9 +109,9 @@
     },
     {
       "station": "04 Keyframes",
-      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default Shanghai-operator regions); Z-Image Turbo; MOSS-Image",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default non-US/EU/UK/KR limited regions); Z-Image Turbo; MOSS-Image",
       "primary": "Qwen-Image 2512 key visuals and character plates + Qwen-Image-Edit 2511 locks the look",
-      "fallback": "FLUX 3 Klein under US$5M multi-reference; H3-Image default Shanghai-operator regions; Z-Image Turbo drafts",
+      "fallback": "FLUX 3 Klein under US$5M multi-reference; H3-Image default non-US/EU/UK/KR limited regions; Z-Image Turbo drafts",
       "rationale": "Unify visuals first: five key visuals plus six to ten singer or character references. Do not copy existing music-video shots or celebrity likenesses."
     },
     {
@@ -124,9 +124,9 @@
     {
       "station": "06 Shot generation",
       "candidates": "LTX-2.5; MiniMax H3; Kandinsky 6.0; Wan 2.2 5B; LongCat-Video; Ovi; Wan 2.2 S2V",
-      "primary": "Atmosphere or concept (primary): LTX-2.5 on tier A under US$10M, no regional exclusion. Performance and lip sync (Shanghai-operator default, under US$20M, with credit): MiniMax H3",
+      "primary": "Atmosphere or concept (primary): LTX-2.5 on tier A under US$10M, no regional exclusion. Performance and lip sync (limited non-US/EU/UK/KR route (never on global public pages), under US$20M, with credit): MiniMax H3",
       "fallback": "Kandinsky 6.0 MIT with audio and lip sync; Wan 2.2 5B zero-condition/tier B; LongCat-Video MIT long takes; Ovi Apache audio-video",
-      "rationale": "Generate every shot locally; never mix in footage from an existing MV. For atmosphere, story or dance, LTX offers continuity and no regional exclusion. For singing or lip sync on the Shanghai-operator default route, H3 does it with less work. For US/EU/UK/KR-targeted releases use LTX-2.5 or the zero-condition stack. Do not force lip sync on non-vocal shots."
+      "rationale": "Generate every shot locally; never mix in footage from an existing MV. For atmosphere, story or dance, LTX offers continuity and no regional exclusion. For singing or lip sync on the limited non-US/EU/UK/KR route (never on global public pages), H3 does it with less work. For US/EU/UK/KR-targeted releases use LTX-2.5 or the zero-condition stack. Do not force lip sync on non-vocal shots."
     },
     {
       "station": "07 Edit",
@@ -137,10 +137,10 @@
     },
     {
       "station": "08 Finish",
-      "candidates": "Qwen3-ForcedAligner lyric timecode; faster-whisper; FFmpeg loudnorm; SeedVR2/SeedVR2; OFL fonts",
+      "candidates": "Qwen3-ForcedAligner 0.6B (tested on speech); FFmpeg loudnorm; SeedVR2; OFL fonts",
       "primary": "FFmpeg bilingual lyric subtitles + grade + loudness; landscape master, vertical 9:16 and lyric version",
       "fallback": "Qwen3-ASR lyric check; SeedVR2 clarity",
-      "rationale": "Zero lyric typos and accurate timing. Restage vertical rather than cropping the master. Use key art for the cover and label AI-generated music and visuals."
+      "rationale": "Zero lyric typos; spoken subtitle cues within 0.3s, and sung lyric blocks labelled honestly. Restage vertical rather than cropping the master. Use key art for the cover and label AI-generated music and visuals."
     },
     {
       "station": "09 Delivery",
@@ -151,5 +151,5 @@
     }
   ],
   "stationsCount": 10,
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

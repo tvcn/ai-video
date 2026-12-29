@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Podcast, Interview &amp; Roundtable: Local AI Video Pipeline (P15) · TVCN AI Video</title>
+<meta name="description" content="Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and…">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/pipelines/podcast-interview/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Podcast, Interview &amp; Roundtable: Local AI Video Pipeline (P15) · TVCN AI Video">
+<meta property="og:description" content="Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and…">
+<meta property="og:url" content="https://ai.tvcn.org/en/pipelines/podcast-interview/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Podcast, Interview & Roundtable: Local AI Video Pipeline (P15)","description":"Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and context first, then add local transcription, chapters, dubbing and packaging.","inLanguage":"en","url":"https://ai.tvcn.org/en/pipelines/podcast-interview/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"Video pipelines","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/pipelines/podcast-interview/","about":{"@type":"Thing","name":"Local AI video production"}}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../pipelines/podcast-interview/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/pipelines/">← Video pipelines</a>
+  <span class="v5-tag">P15 · Talking head &amp; drama</span>
+  <span class="v5-small v5-muted">Ten-station selection · first gate: free commercial use</span>
+</div>
+<nav class="pl-crumb" aria-label="Pipeline navigation">
+  <a href="../../../en/pipelines/">All pipelines</a>
+  <a href="https://tvcn.org/en/formats/podcast-interview/">Format: Podcast &amp; Interview</a>
+  <a href="https://tvcn.org/en/stages/initiation/">Stage: Initiation</a>
+  <a href="../../../en/pipelines/#selector">Selector</a>
+  <a href="../../../en/studio/">Studio</a>
+  <a href="../../../en/models/">Models</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">PIPELINE P15 · PODCAST, INTERVIEW &amp; ROUNDTABLE</p>
+  <h1>Podcast, Interview &amp; Roundtable: Local AI Video Pipeline (P15)</h1>
+  <p class="article-deck">Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and context first, then add local transcription, chapters, dubbing and packaging.</p>
+  <div class="article-meta"><span class="pl-meta-id">P15</span><span class="pl-badge is-live">Sample run ready</span><span>10 stations</span><span>Hardware A/B/C</span><span>Licence: check each item</span><span>Updated 2026-12-29</span><span>Review due 2027-06-29</span><span>~14 min read</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="Studio guides for the ten stations">
+  <span class="pl-station-strip-label">Studio station guides</span>
+  <div><a href="../../../en/studio/brief/"><b>00</b>Brief</a><a href="../../../en/studio/story/"><b>01</b>Story</a><a href="../../../en/studio/script/"><b>02</b>Script</a><a href="../../../en/studio/storyboard/"><b>03</b>Storyboard</a><a href="../../../en/studio/keyframes/"><b>04</b>Keyframes</a><a href="../../../en/studio/voice/"><b>05</b>Voice</a><a href="../../../en/studio/video/"><b>06</b>Video</a><a href="../../../en/studio/edit/"><b>07</b>Edit</a><a href="../../../en/studio/finish/"><b>08</b>Finish</a><a href="../../../en/studio/deliver/"><b>09</b>Deliver</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P15">
+  <div class="pl-section-head"><div><p class="eyebrow">RUN EVIDENCE</p><h2 id="pl-evidence-title-P15">See the sample and branches, then why each station was chosen</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>29 Dec 2026 licence update</b>: 
+  Free access never waives conditional licences: revenue caps apply to the publishing entity and regional exclusions restrict where output may be published, displayed or licensed. Models with regional exclusions (such as MiniMax H3 and HunyuanVideo 1.5) stay out of global public defaults and the CC BY 4.0 free asset library; global public releases prefer LTX-2.5 (no regional exclusion, under US$10M, non-competing, AI disclosure) or the zero-condition Wan 2.2 5B stack. Legacy H3 sample shots are on the stage-0 review and replacement list.</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">Sample run</span></span>
+    <span>Qwen3-ASR + Qwen3-TTS + FFmpeg</span>
+    <span>1920×1080 · 24fps</span>
+    <span>67.53s</span>
+    <span>10/10 stations mapped</span>
+    <span>54 registered models + 6 tools</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4">
+      Your browser cannot play this video; download the sample MP4.
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>Three Lines at the Roundtable</b> · A 67.5-second AI-synthesised fictional roundtable on first failures plus a 29.8-second vertical slice: three built-in voices, no real recording or human guests; a real recording can later replace it with the same workflow.</p>
+      <p class="pl-small">Synthetic fictional roundtable: three built-in voices (Uncle_Fu, Serena, Dylan), no real recording or human guests; artwork is original Qwen-Image 2512 stills with FFmpeg 2.5D slow push and original ACE-Step 1.5 BGM. Demonstrates multi-voice, chapter cards, captions and vertical slicing for the audio-first pipeline; not a real interview.</p>
+      <p class="pl-small"><b>Licence & credit</b>: Qwen3-ASR, Qwen3, Qwen3-TTS, ACE-Step 1.5 and Qwen-Image 2512 are Apache-2.0 or MIT; guest portraits and recordings need written releases; synthetic branches are labelled and kept separate from real audio.</p>
+    </div>
+  </div>
+  <p class="pl-small">Structured station data: 10/10 stations mapped; full candidate differences, picks and rejection reasons are in the ten-station table below and the <a href="../../../pipelines/flows/P15-podcast-interview.json">flows JSON</a>.</p>
+  <h3>Multiple branches of the same project</h3>
+  <p>Each pipeline gives more than one answer: 2 real branches beyond the main cut (dual-flagship switch, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>Three Lines at the Roundtable · main sample</b><span>Qwen-Image 2512 / Qwen3-TTS 0.6B / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4"></video>
+      </div>
+      <p>Synthetic fictional roundtable: three built-in voices (Uncle_Fu, Serena, Dylan), no real recording or human guests; artwork is original Qwen-Image 2512 stills with FFmpeg 2.5D slow push and original ACE-Step 1.5 BGM. Demonstrates multi-voice, chapter cards, captions and vertical slicing for the audio-first pipeline; not a real interview.</p>
+      <p class="pl-small">16:9 · 1280×720 · 67.53s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="branch-vertical">
+      <div class="pl-branch-head"><b>Vertical slice</b><span>Qwen-Image 2512 / Qwen3-TTS 0.6B / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--branch-vertical.mp4"></video>
+      </div>
+      <p>9:16 vertical recomposition slice</p>
+      <p class="pl-small">9:16 · 720×1280 · 15s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--branch-vertical.mp4" download>Download MP4</a></p>
+    </article></div>
+  
+  <h3 id="compare">Dual-flagship video A/B and image-model storyboard comparison</h3>
+  <p>Video comparison covers one representative 5-second anchor shot, not a doubled full film; branch samples are produced separately. Image comparisons show real outputs where run-ready, and label missing weights honestly.</p>
+  <p class="pl-small">Video A/B is being finalised.</p>
+  <div class="pl-img-grid"><figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>Qwen-Image 2512</b> · Pending<br><span class="pl-small">Apache-2.0; primary anchor model in our runs.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Turbo</b> · Pending<br><span class="pl-small">Apache-2.0; 8-step Turbo, fast for sketches and style exploration.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>MOSS-Image</b> · Pending<br><span class="pl-small">Apache-2.0; texture and composition candidate.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · Weights missing<br><span class="pl-small">Conditional; 21 GB DiT / 1.2 GB image VAE weights are not installed locally — pending, not fabricated.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · Weights missing<br><span class="pl-small">Conditional (&lt;US$5M); weights are not installed and the HF repo is gated — pending.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Base</b> · Weights missing<br><span class="pl-small">Apache-2.0; only Z-Image Turbo is installed; Base weights are not installed and not conflated.</span></figcaption>
+    </figure></div>
+  <p class="pl-small">Video comparison: pending · image comparison ready 1/6 (missing weights: MiniMax H3-Image, FLUX 3 Klein, Z-Image Base). <a href="../../../en/pipelines/compare/#P15-podcast-interview">Open the comparison centre →</a></p>
+</section>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer: how the podcast, interview &amp; roundtable pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example: what good looks like</a></li><li><a href="#section-5">What goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">Start with the answer: how the podcast, interview &amp; roundtable pipeline runs from brief to delivery</h2>
+<p>Interviews and roundtables live or die on who said what and whether context survives. Lock guest releases and a speaker roster first, then separate, denoise and transcribe, proof proper nouns and numbers, and only then cut audio, subtitled video and clips by chapter and hook.</p>
+<ul>
+<li><strong>Tier A primary (when conditions fit)</strong>: Qwen3-ASR 0.6B plus faster-whisper small cross-check + Qwen3 14B/8B for chapter and pull-quote candidates + Qwen3-TTS 0.6B CustomVoice (clearly labelled AI narration/synthetic branch only) + ACE-Step 1.5 + FFmpeg.</li>
+<li><strong>Zero-condition fallback</strong>: The whole primary stack is free-commercial Apache-2.0/MIT models and tools with no conditional video model; Qwen-Image 2512 covers artwork and SVG/FFmpeg handles graphics.</li>
+<li><strong>Tier B / C route</strong>: Tier B uses single-pass faster-whisper plus human proofing; tier C delivers audio-only episodes with static covers.</li>
+<li><strong>Licence and market note</strong>: Qwen3-ASR, faster-whisper, Qwen3, Qwen3-TTS, ACE-Step 1.5 and Qwen-Image 2512 are permissively licensed. Guest audio and portraits need written releases; no voice cloning of real people. Any H3 visuals stay on eligible-market routes only, not global defaults.</li>
+</ul>
+<p><strong>Use it for</strong>: two-person interviews, roundtables, podcasts and guest-led livestream replays. <strong>Do not use it for</strong>: fabricating interviews with real people or faking expert endorsements; multi-camera stage shows go to P18. <strong>Prerequisite</strong>: portrait, voice and content releases; human review of speaker separation and proper nouns; synthetic-voice branches must be labelled AI and never merged into the real guest track.</p>
+<h2 id="section-2">Five steps to a reviewable first cut</h2>
+<ol>
+<li>Fill the brief: show format, runtime, guest releases, platforms and speaker roster. Keep the real recording master separate from any clearly labelled synthetic branch.</li>
+<li>Lock three to five chapter questions and an opening hook. Build a proofing sheet for sensitive names, terms and numbers; never let the model invent facts.</li>
+<li>Prepare a 16 kHz mono work track: denoise, de-ess, compress and normalise to separate podcast and video targets. Preserve the original master.</li>
+<li>Cross-transcribe with Qwen3-ASR and faster-whisper; proof speaker turns, proper nouns, numbers, laughter and overlaps line by line; output SRT/VTT and word timing.</li>
+<li>Cut a 60-90 second interview edit and three vertical clips by chapter. Add cover and AI disclosure, check context and loudness, deliver audio, video and clip list.</li>
+</ol>
+<h2 id="section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</h2>
+<blockquote class="v5-quote"><p>How to read this: the primary pick assumes the publisher revenue tier and release market satisfy its conditional licence. If not, go straight to the fallback rather than shipping first and fixing rights later. Do not leave a station until the last column says what passing looks like.</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Candidate shortlist</th><th scope="col">Primary for this pipeline</th><th scope="col">Fallback / downgrade</th><th scope="col">Why, and what to accept</th></tr>
+</thead>
+<tbody>
+<tr><td>00 Brief</td><td>Show brief; Qwen3 8B gap check; release checklist</td><td>Human locks format, runtime, platforms and guest releases</td><td>Single interview trimmed to audio; roundtable split by chapter</td><td>No portrait/audio release means no edit; label synthetic branches separately</td></tr>
+<tr><td>01 Story</td><td>Human chapter design; Qwen3 14B/8B structure sparring</td><td>Human writes three to five chapter questions and an opening hook</td><td>Qwen3 8B suggests three alternate question orders</td><td>Questions serve the guest meaning; no baiting conflict or manufactured quotes</td></tr>
+<tr><td>02 Script</td><td>Outline template; Qwen3; names/terms sheet</td><td>Human outline + proper-noun sheet + sensitive-topic boundaries</td><td>Qwen3 14B polishes questions, never writes guest answers</td><td>Questions stay short and answerable; never attribute model guesses to guests</td></tr>
+<tr><td>03 Storyboard</td><td>Chapter sheet; timecode sheet; Qwen3 8B summaries</td><td>Chapter map + caption safe areas + vertical clip shot list</td><td>FFmpeg still cover + audio waveform visualiser</td><td>Lock structure by timecode before deciding visuals; clips keep context</td></tr>
+<tr><td>04 Keyframes</td><td>Qwen-Image 2512; SVG/FFmpeg graphics</td><td>Qwen-Image 2512 covers and chapter cards; licensed live footage for interviews</td><td>Solid/gradient still cover; never fake guest photos</td><td>Covers must not fake photos or institutions; people only from licensed footage</td></tr>
+<tr><td>05 Sound</td><td>Qwen3-ASR; faster-whisper; Qwen3-TTS; ACE-Step 1.5; FFmpeg</td><td>Real recording leads; dual ASR proofing; ACE-Step or licensed BGM</td><td>Single-pass faster-whisper proofing; voice-only version</td><td>Check podcast and video loudness separately; music never buries speech; label synthetic narration</td></tr>
+<tr><td>06 Shots</td><td>FFmpeg; SVG; licensed footage; no video diffusion</td><td>Licensed interview footage, screen capture, waveform and cover compositing</td><td>Audio-only with static chapter cards</td><td>No AI fake interviews or synthetic faces of real people; visuals serve information</td></tr>
+<tr><td>07 Edit</td><td>FFmpeg; Kdenlive/Shotcut</td><td>Chapter rough cut + 60-90 second edit + three vertical clips</td><td>Manual pacing polish; multilingual subtitle version</td><td>No out-of-context clips; keep guest audio; retain context sentence</td></tr>
+<tr><td>08 Finish</td><td>FFmpeg loudnorm; faster-whisper subtitles; SRT/VTT</td><td>MP3/WAV audio + 1080p subtitled video + vertical clips + cover</td><td>Audio-first delivery, video optional</td><td>Line-by-line proofing; zero name/number errors; separate loudness targets</td></tr>
+<tr><td>09 Delivery</td><td>Archive script; licence ledger; SHA-256; chapter file</td><td>Split audio, final mix, video, subtitles, clips, cover, licences and QC</td><td>Chapter Markdown for podcast hosts</td><td>Pack releases and model ledger; separate AI synthetic parts from real recording</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Worked example: what good looks like</h2>
+<p>For a 24-minute two-person interview: both guests sign releases; preserve a lossless master and a 16 kHz mono work track; cross-check 12 proper nouns with two ASR passes; cut a 75-second exchange and three 30-second vertical clips on budget, first failure and advice, each keeping the surrounding sentence. Synthetic narration appears only in a 5-second intro, labelled AI narration.</p>
+<h2 id="section-5">What goes wrong and how to fix it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Clip goes viral but changes the meaning</td><td>Selecting lines by keywords or emotion only, dropping conditions</td><td>Keep at least one sentence of context before and after</td><td>Human re-listen against transcript; drop the clip if context fails</td></tr>
+<tr><td>Speakers cross over and subtitles drift</td><td>Unstable diarisation or no human timecode check</td><td>Use speaker-labelled transcripts and align section by section</td><td>Keep overlapping speech with a simultaneous-speech tag</td></tr>
+<tr><td>Synthetic narration is mistaken for the guest</td><td>Synthetic branch mixed into the real recording track</td><td>Export separately and label AI synthesis in the intro/notes</td><td>Check tracks before release; never replace real guest audio</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Guest portrait, voice and content releases filed</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Transcript human-proofed with zero name/number/speaker errors</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every vertical clip keeps context and does not distort meaning</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Real recording and synthetic narration/dubbing separated and labelled</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Audio and video loudness both pass with no clipping</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Deliver audio, subtitled video, three clips, cover, chapters and licence ledger</span></label></li>
+</ul>
+<h2 id="section-7">Sources and next step</h2>
+<ul>
+<li>Qwen3-ASR repository: https://github.com/QwenLM/Qwen3-ASR</li>
+<li>Qwen3-TTS repository: https://github.com/QwenLM/Qwen3-TTS</li>
+<li>faster-whisper repository: https://github.com/SYSTRAN/faster-whisper</li>
+<li>ACE-Step repository: https://github.com/ace-step/ACE-Step</li>
+<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">23 pipelines</a></li>
+</ul>
+<blockquote class="v5-quote"><p>Status note: this pipeline now ships a local AI-synthesised fictional roundtable sample (67.5s horizontal + 29.8s vertical slice, poster and bilingual subtitles, 2026-12-29), upgraded from spec to evidence. All three guests are fictional characters voiced by built-in synthetic voices — not a real recording or interview. A licensed real recording can replace it through the same station workflow.</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="Previous and next pipeline"><a class="is-prev" href="../../../en/pipelines/public-service/"><small>← Previous pipeline P14</small>Public Service, Safety &amp; Policy: Local AI Video Pipeline (P14) →</a><a class="is-next" href="../../../en/pipelines/repurpose-clips/"><small>Next pipeline P16 →</small>Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16) →</a></nav>
+
+<div class="v5-ai-foot" data-repro-pack>
+  <a class="v5-btn v5-btn-sm" href="../../../repro/P15-podcast-interview-repro-pack.zip" download>📦 Download one-click repro pack (text) · 44 KB</a>
+  <span class="v5-small v5-muted">README, plan, prompts, workflow, storyboard, licences and checksums.sha256 (no big video) · SHA-256 <code>ca5c3d6b38030502…</code></span>
+</div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/en/podcast-interview.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BPipeline%20feedback%5D%20P15%20Podcast%2C%20Interview%20%26%20Roundtable%3A%20Local%20AI%20Video%20Pipeline%20(P15)" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/pipelines/">Back to the pipeline hub and selector →</a>
+</div>
+<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · NEXT STEPS</p><h2>Where to go after this page</h2><p>Tailored to where you are now — every card says why it is worth opening, across at least two sub-sites.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/formats/podcast-interview/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Format guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Podcast &amp; Interview: format guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Back to the parent format page “Podcast &amp; Interview”: decide whether it fits and what to prepare.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Stage guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Initiation: stage guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Parent stage “Initiation”: goal, done criteria and three-plus lessons.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/talking-head/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · Lesson</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Talking Head: Make One 60-Second Idea Verifiable</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Learn the foundation behind this pipeline: “Talking Head: Make One 60-Second Idea Verifiable”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/en/guides/ai-generated-assets/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">Resources · Sourcing guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">AI-generated assets licence guide: can you use the output commercially?</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Find the matching assets: work through the sourcing pack and licences.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/en/article/china-tv-1958/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">Image History · Lineage</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">China’s TV launch in 1958: from a makeshift studio to the family screen</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">See the lineage: where this format came from.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+  </div>
+</section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Learn Video course</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI video production (local-first)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 Watch guides, live & short-drama data</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & licences</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../../assets/pipelines.js?v=706e743b" defer></script>
+</body>
+</html>

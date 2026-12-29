@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P20",
+  "slug": "property-interior",
+  "status": "ready",
+  "titleZh": "《68㎡ 的两居晨光》概念示意",
+  "titleEn": "Morning Light in a 68 sqm Flat — Concept Demo",
+  "loglineZh": "虚构 68㎡ 两居 30 秒空间概念示意：户型/面积/朝向/动线全部标为虚构，画面全为 Qwen-Image 原创 AI 示意，每帧水印提示“非真实房源，不作购房依据”。",
+  "loglineEn": "A 30-second spatial concept demo for a fictional 68 sqm two-room flat: layout, area, orientation and circulation are all marked fictional; every visual is original Qwen-Image AI illustration with a per-frame “not a real listing” watermark.",
+  "primaryVideoModel": "Blender + Qwen-Image 2512 + Wan 2.2 5B + FFmpeg",
+  "compareNoteZh": "真实空间为主的概念演示版：Qwen-Image + Qwen3-TTS + FFmpeg；AI 示意显著标注，不伪造结构尺寸/价格/窗景；真实房源漫游待业主授权。",
+  "compareNoteEn": "Concept demo for a real-space-first pipeline: Qwen-Image, Qwen3-TTS and FFmpeg; AI illustration is clearly labelled and no structure, dimension, price or view is faked; a real tour awaits owner licensing.",
+  "licenseNoteZh": "业主/经纪人授权户型与实景，不盗用平台图；AI 改造必须标“AI 概念示意·非实景”；面积/朝向/价格可核验；不得作购房依据。",
+  "licenseNoteEn": "Owner/agent licenses plan and footage, no platform scraping; AI renovation must say AI concept, not real space; area/orientation/price verifiable; not buying evidence.",
+  "durationSec": 30.209999999999997,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--main.mp4",
+    "bytes": 3958387
+  },
+  "masterEn": null,
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--poster.jpg",
+    "bytes": 113674
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--anchor.png",
+    "bytes": 992591
+  },
+  "branches": [
+    "main"
+  ],
+  "branchesCount": 1,
+  "comparisonPath": "/pipelines/comparisons/P20-property-interior/comparison.json",
+  "generatedAt": "2026-12-29",
+  "honestyZh": "家装/房产管线的空间概念示意：因暂无业主/经纪人授权的真实房源，本片户型、68㎡ 面积、朝向与动线全部标为虚构概念，画面全为 Qwen-Image 2512 AI 原创示意（非实拍房源、非真实装修），每帧带“AI 概念示意”水印，旁白明确“以真实房产资料为准，不作购房依据”。不伪造结构尺寸/价格/窗景，真实房源漫游与改造前后对照待授权素材后补跑。",
+  "honestyEn": "Spatial concept demo for the property pipeline: with no owner/agent-licensed listing, the layout, 68 sqm area, orientation and circulation are all marked fictional, and every visual is Qwen-Image 2512 AI illustration (not a real home or renovation). Every frame carries an “AI concept” watermark, and the voiceover says real property documents govern and this is not buying evidence. No structure, dimension, price or view is presented as real; a real tour and before/after await licensed footage."
+}

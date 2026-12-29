@@ -37,9 +37,9 @@
     },
     {
       "station": "04 关键帧",
-      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；MiniMax-H3-Image（亚洲主体默认可用地区/高配）；FLUX 3 Klein（<$5M）；Z-Image Turbo；MOSS-Image",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；MiniMax-H3-Image（非美欧英韩限定地区/高配）；FLUX 3 Klein（<$5M）；Z-Image Turbo；MOSS-Image",
       "primary": "角色圣经 6–10 张参考 + Qwen-Image-Edit 2511 锁脸/服装；A 档 Qwen-Image 2512",
-      "fallback": "H3-Image（16 参考，默认可用地区（亚洲主体））；FLUX 3 Klein（<$5M，10 参考）；Z-Image Turbo 草图",
+      "fallback": "H3-Image（16 参考，非美欧英韩限定地区）；FLUX 3 Klein（<$5M，10 参考）；Z-Image Turbo 草图",
       "rationale": "角色一致性是短剧生命线；先做角色多角度/表情/服装表；H3-Image/FLUX 3 仅在条件与硬件允许时升级"
     },
     {
@@ -52,7 +52,7 @@
     {
       "station": "06 镜头生成",
       "candidates": "H3（原生对白/口型/多参考）；Kandinsky 6.0（MIT 口型）；Wan 2.2 S2V-14B；Wan 2.2 5B（无对白/B-roll）；LTX-2.5（氛围/定场）；LongCat-Video-Avatar 1.6（长对白）；MultiTalk/EchoMimicV3/MuseTalk/LatentSync",
-      "primary": "**亚洲主体默认可用且 <US$20M**：H3 主选对白镜；定向美欧英韩发行、营收超标或不愿署名时：Kandinsky 6.0 + LTX-2.5 定场 + Wan 2.2 5B B-roll",
+      "primary": "**仅限非美欧英韩限定发行且 <US$20M（全球公开页不使用）**：H3 主选对白镜；定向美欧英韩发行、营收超标或不愿署名时：Kandinsky 6.0 + LTX-2.5 定场 + Wan 2.2 5B B-roll",
       "fallback": "Wan 2.2 S2V-14B（Apache，A 高配）；LongCat-Video-Avatar 1.6（MIT，长对白高配）；MultiTalk（多角色，15 秒内）",
       "rationale": "H3 对白/多参考/多语言最省工，需 <US$20M、署名并占用较高显存；定向美欧英韩时改用 MIT Kandinsky 6.0 保口型；LTX 只做无对白定场/氛围，不硬做口型"
     },
@@ -109,9 +109,9 @@
     },
     {
       "station": "04 Keyframes",
-      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; MiniMax-H3-Image (default Shanghai-operator regions, high tier); FLUX 3 Klein (under US$5M); Z-Image Turbo; MOSS-Image",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; MiniMax-H3-Image (default non-US/EU/UK/KR limited regions, high tier); FLUX 3 Klein (under US$5M); Z-Image Turbo; MOSS-Image",
       "primary": "Six to ten character-bible plates + Qwen-Image-Edit 2511 locks face and wardrobe; Qwen-Image 2512 on tier A",
-      "fallback": "H3-Image in default Shanghai-operator regions; FLUX 3 Klein under US$5M; Z-Image Turbo drafts",
+      "fallback": "H3-Image in default non-US/EU/UK/KR limited regions; FLUX 3 Klein under US$5M; Z-Image Turbo drafts",
       "rationale": "Character consistency is the spine of serial drama. Build multi-angle, expression and wardrobe sheets first; upgrade to H3-Image or FLUX 3 only when conditions and hardware allow."
     },
     {
@@ -124,7 +124,7 @@
     {
       "station": "06 Shot generation",
       "candidates": "MiniMax H3 native dialogue and lip sync; Kandinsky 6.0 MIT lip sync; Wan 2.2 S2V-14B; Wan 2.2 5B; LTX-2.5; LongCat-Video-Avatar 1.6; MultiTalk; EchoMimicV3; MuseTalk; LatentSync",
-      "primary": "For the Shanghai-based operator by default under US$20M: H3 for dialogue shots. For US/EU/UK/KR-targeted releases, revenue above the cap or if credit is declined: Kandinsky 6.0 + LTX-2.5 or Wan 2.2 5B for establishing and action",
+      "primary": "For the limited non-US/EU/UK/KR operator (never on global public pages) by default under US$20M: H3 for dialogue shots. For US/EU/UK/KR-targeted releases, revenue above the cap or if credit is declined: Kandinsky 6.0 + LTX-2.5 or Wan 2.2 5B for establishing and action",
       "fallback": "Wan 2.2 S2V-14B Apache; LongCat-Video-Avatar 1.6 MIT for long dialogue; MultiTalk for short multi-person scenes",
       "rationale": "H3 saves the most work on dialogue, reference consistency and multilingual lines, but needs under US$20M, a visible credit and higher VRAM. For US/EU/UK/KR-targeted releases, Kandinsky 6.0 handles mouths while LTX and Wan cover non-dialogue coverage."
     },
@@ -151,5 +151,5 @@
     }
   ],
   "stationsCount": 10,
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

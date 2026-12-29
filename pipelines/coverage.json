@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "totals": {
-    "pipelines": 15,
-    "samplesReady": 15,
+    "pipelines": 23,
+    "samplesReady": 23,
     "specsPending": 0,
-    "branchesReady": 75,
+    "branchesReady": 89,
     "videoComparisonsReady": 15,
-    "flows": 15,
-    "imagesReady": 45,
+    "flows": 23,
+    "imagesReady": 53,
     "modelsTotal": 54,
     "allowed": 33,
     "conditional": 9,
@@ -18,7 +18,7 @@
   },
   "stations": {
     "expected": 150,
-    "covered": 150
+    "covered": 230
   },
   "statusRule": "至少一条主样片真实存在且大于 50KB 才记为 sample_ready；规范稿与实跑严格区分。",
   "gaps": {

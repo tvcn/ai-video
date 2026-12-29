@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
-<title>Export, platform specs and 12-point QC · TVCN AI Video</title>
-<meta name="description" content="A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.">
+<title>Delivery and export: platform specs, encoding settings and file naming · TVCN AI Video</title>
+<meta name="description" content="Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform…">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
@@ -14,14 +14,14 @@
 <link rel="canonical" href="https://ai.tvcn.org/en/deliver/export/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Export, platform specs and 12-point QC · TVCN AI Video">
-<meta property="og:description" content="A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.">
+<meta property="og:title" content="Delivery and export: platform specs, encoding settings and file naming · TVCN AI Video">
+<meta property="og:description" content="Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform…">
 <meta property="og:url" content="https://ai.tvcn.org/en/deliver/export/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Export, platform specs and 12-point QC","description":"A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.","inLanguage":"en","url":"https://ai.tvcn.org/en/deliver/export/","datePublished":"2026-11-28","dateModified":"2026-12-18","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/deliver/export/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Delivery and export: platform specs, encoding settings and file naming","description":"Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform specs, real local FFmpeg settings, a bilingual VTT workflow and six full-film examples.","inLanguage":"en","url":"https://ai.tvcn.org/en/deliver/export/","datePublished":"2026-11-28","dateModified":"2026-12-29","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/deliver/export/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -48,65 +48,93 @@
 <div class="v5-wrap v5-prose v5-ai-page">
 <div class="v5-lesson-bar" data-v5-lesson>
   <a href="../../../">← AI Video</a>
-  <span class="v5-tag">进阶</span>
+  <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">Delivery · ~10 min read</span>
 </div>
-<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>Parent pipelines (start here)</span><b><a href="../../../en/pipelines/narrative-short/">P0 叙事短片 →</a> · <a href="../../../en/pipelines/">All 15 pipelines & selector →</a></b></div></aside>
+<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>Parent pipelines (start here)</span><b><a href="../../../en/pipelines/narrative-short/">P0 Narrative short →</a> · <a href="../../../en/pipelines/">All 23 pipelines & selector →</a></b></div></aside>
 <header class="article-hero">
-  <p class="eyebrow">Fix &amp; deliver / Delivery guide</p>
-  <h1>Export, platform specs and 12-point QC</h1>
-  <p class="article-deck">A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.</p>
-  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>MP4 + SRT + cover + delivery note + QC sheet.</b></div><div class="v5-ai-task-item"><span>Time</span><b>1–2 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0</b></div><div class="v5-ai-task-item"><span>Level</span><b>Beginner</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>You need a broadcast master; this is social/web delivery.</b></div></div>
-  <div class="article-meta"><span>Delivery</span><span>TVCN AI Desk</span><span>Updated 2026-12-18</span><span>Price/version check 2026-12-18 · next 2027-01-01</span></div>
+  <p class="eyebrow">Delivery / export and acceptance</p>
+  <h1>Delivery and export: platform specs, encoding settings and file naming</h1>
+  <p class="article-deck">Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform specs, real local FFmpeg settings, a bilingual VTT workflow and six full-film examples.</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>Upload-ready MP4 + platform spec check + zh/en VTT + licence and asset archive list.</b></div><div class="v5-ai-task-item"><span>Time</span><b>20–40 minutes for encode and spot checks</b></div><div class="v5-ai-task-item"><span>Cost</span><b>Local $0; cloud transcode about $0–5.</b></div><div class="v5-ai-task-item"><span>Level</span><b>Advanced</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>Swapping export settings before locking runtime and platform; lock one master cut first.</b></div></div>
+  <div class="article-meta"><span>Delivery</span><span>TVCN AI Desk</span><span>Updated 2026-12-29</span><span>Price/version check 2026-12-18 · next 2027-01-01</span></div>
 </header>
 <figure class="article-photo v5-ai-photo">
   <img src="../../../assets/media/photos/photo-074.jpg" alt="Colour grading &amp; monitoring: documentary photograph (not AI-generated)." width="1100" height="825" loading="lazy" decoding="async">
   <figcaption>Colour grading &amp; monitoring: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:Nucoda_with_Precision_Panel_and_Dolby_Reference_Monitor.jpg" target="_blank" rel="noopener">folkestoneflyer</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY SA 4.0</a> · <a href="https://tvcn.org/en/photos/#photo-074">photo ledger</a><br><span class="media-credit">&quot;Nucoda with Precision Panel and Dolby Reference Monitor.jpg&quot; by folkestoneflyer, via Wikimedia Commons, CC BY SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)</span></figcaption>
 </figure>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Platform specs (read 2026-11-24)</a></li><li><a href="#s2">Encoding and audio</a></li><li><a href="#s3">12 QC checks</a></li><li><a href="#s4">Naming and delivery pack</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li><li><a href="#s14">Common failures and misconceptions</a></li><li><a href="#s15">Worked example</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Start with the answer: most delivery failures are three small things</a></li><li><a href="#s2">Platform spec quick reference (checked 18 December 2026)</a></li><li><a href="#s3">Encoding and container: one set of locally verified settings</a></li><li><a href="#s4">Bilingual subtitles and voice-over: measure speech spans first</a></li><li><a href="#s5">What goes into the delivery package</a></li><li><a href="#s6">Example: six full films through the same QC</a></li><li><a href="#s7">Steps: from project to delivery pack</a></li><li><a href="#s8">Common failures and troubleshooting</a></li><li><a href="#s9">Time and cost</a></li><li><a href="#s10">Sources</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="s1">Platform specs (read 2026-11-24)</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Platform</th><th>Ratio</th><th>Length</th><th>Resolution / bitrate</th></tr></thead><tbody><tr><td>Douyin</td><td>9:16</td><td>15s–3min</td><td>1080×1920, 8–12Mbps</td></tr><tr><td>Xiaohongshu</td><td>9:16 / 1:1</td><td>15s–5min</td><td>1080×1920, 6–10Mbps</td></tr><tr><td>Bilibili</td><td>16:9</td><td>No limit</td><td>1920×1080, 8–16Mbps</td></tr><tr><td>YouTube</td><td>16:9 / 9:16</td><td>No limit</td><td>1920×1080 / 1080×1920</td></tr><tr><td>TikTok</td><td>9:16</td><td>15s–10min</td><td>1080×1920</td></tr><tr><td>Reels</td><td>9:16</td><td>15–90s</td><td>1080×1920</td></tr></tbody></table></div>
-<h2 id="s2">Encoding and audio</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Setting</th><th>Why</th></tr></thead><tbody><tr><td>Container</td><td>MP4</td><td>Compatibility</td></tr><tr><td>Video</td><td>H.264</td><td>Social standard</td></tr><tr><td>Frame rate</td><td>30fps</td><td>Match source</td></tr><tr><td>Bitrate</td><td>8–12Mbps 1080p</td><td>Avoid blocky shadows</td></tr><tr><td>Audio</td><td>AAC 48kHz</td><td>-14 LUFS, TP -1dB</td></tr><tr><td>Subtitles</td><td>SRT / burned-in</td><td>Platform choice</td></tr></tbody></table></div>
-<h2 id="s3">12 QC checks</h2>
-<ul><li>Correct ratio, no black bars or stretch.</li><li>Length fits the platform; no trailing black frames.</li><li>Resolution/frame rate stable.</li><li>Bitrate high enough; shadows not blocky.</li><li>Captions accurate, not covering faces or outside safe area.</li><li>Dialogue clear on phone speakers.</li><li>Ambience continuous; music does not mask dialogue.</li><li>Loudness -14 LUFS, true peak -1dB.</li><li>Character/costume/light direction continuous.</li><li>No unlicensed music, brand, or likeness.</li><li>AI generation / avatar disclosure done.</li><li>File name/version/platform correct.</li></ul>
-<h2 id="s4">Naming and delivery pack</h2>
-<p><code>project_episode_version_date_platform_ratio.mp4</code>. The pack includes the video, SRT, cover, QC sheet, rights notes and the project file.</p>
-<h2 id="s5">Prerequisites</h2>
-<ul><li>Finished edit</li><li>Jianying/DaVinci/FFmpeg</li><li>Target platform</li><li>SRT + cover</li></ul>
-<h2 id="s6">Steps</h2>
-<ol><li>Set 1080×1920 / 30fps.</li><li>Export H.264 8–12Mbps.</li><li>Check loudness -14 LUFS / TP -1dB.</li><li>Export and proof the SRT.</li><li>Pick a cover frame with safe area.</li><li>Run 12 QC checks.</li><li>Rename and archive.</li><li>Upload privately and watch on phone.</li></ol>
-<h2 id="s7">Copy-ready prompts / settings</h2>
-<p><strong>FFmpeg reference</strong></p>
-<pre class="v5-code"><code class="language-text">ffmpeg -i input.mp4 -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 output.mp4
-# vertical 1080×1920; loudness needs a separate two-pass loudnorm</code></pre>
-<h2 id="s8">Checks</h2>
-<ul><li>Uploads successfully.</li><li>Dialogue clear on phone.</li><li>Captions safe.</li><li>No black bars/jumps.</li><li>Loudness/bitrate pass.</li><li>Rights/disclosure/file name complete.</li></ul>
-<h2 id="s9">Troubleshooting</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Cause</th><th>First fix</th><th>Then</th></tr></thead><tbody><tr><td>Blurry after upload</td><td>Low bitrate/re-encode</td><td>Raise bitrate</td><td>H.264 re-export</td></tr><tr><td>Black bars</td><td>Wrong ratio</td><td>1080×1920</td><td>Crop/scale</td></tr><tr><td>A/V drift</td><td>Frame rate/audio start</td><td>30fps, align</td><td>Re-export</td></tr></tbody></table></div>
-<h2 id="s10">Time and cost</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Basis</th><th>Note</th></tr></thead><tbody><tr><td>Export</td><td>¥0</td><td>Editor</td></tr><tr><td>Upload test</td><td>¥0</td><td>Private</td></tr><tr><td>Time</td><td>1–2h</td><td>QC</td></tr></tbody></table></div>
-<h2 id="s11">Page basis</h2>
-<ul><li>Version and date: for “Export, platform specs and 12-point QC”, tool and model parameters were checked against official public pages and the cards here on 2026-12-18. Prices, quotas, queues and regional availability change, so re-check the official page before you run it (next review 2027-01-01).</li><li>License: each tool or model follows its own official licence and commercial terms; “free / open source / see official” is a finding label here, not a licensing conclusion.</li><li>Reproducibility: steps, prompts, settings and checklists are reproducible; platform queues, model versions and account quotas are not, so retest against the fix table.</li><li>Asset labels: “not AI-generated” marks real-shot samples; “official public page” marks official screenshots; unlabelled images are illustrative, not outputs tested on this page.</li></ul>
-<h2 id="s12">Downloads</h2>
-<ul><li><a href="../../../assets/templates/en/platform-specs.csv">Platform specs</a> Six platforms</li><li><a href="../../../assets/templates/en/qc-checklist.md">QC sheet</a> 12 checks</li></ul>
-<h2 id="s13">Next</h2>
-<p>Archive the project in <a href="../../../workflow/">/workflow/</a>, or go back to <a href="../../../en/drama/">/en/drama/</a> for the next episode.</p>
-<p><strong>相关阅读</strong></p>
-<ul><li><a href="../../../en/drama/">Drama →</a></li><li><a href="../../../en/deliver/export/">Export →</a></li><li><a href="../../../en/tools/">Tools →</a></li></ul>
-<h2 id="s14">Common failures and misconceptions</h2>
-<p>Common failures are subtitles cropped by a ratio change, audio peaks over limit and inconsistent filenames; the misconception is that exporting one MP4 finishes delivery. Avoid testing only one platform and check every version before upload.</p>
-<h2 id="s15">Worked example</h2>
-<p>For example, deliver a 30-second 1080p film: keep 1 master and export 3 platform versions (16:9, 9:16, 1:1); run 6 QC checks on each (picture, audio, subtitles, borders, bitrate, filename) and confirm all 3 play before upload.</p>
-<p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
-<ul><li><a href="https://support.google.com/youtube/answer/1722171" target="_blank" rel="noopener">YouTube upload specs</a></li><li><a href="https://support.tiktok.com/en/using-tiktok/creating-videos/video-upload-specifications" target="_blank" rel="noopener">TikTok upload specs</a></li><li><a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve</a></li></ul>
+<h2 id="s1">Start with the answer: most delivery failures are three small things</h2>
+<p>A film plays fine locally, then looks soft, loses sound, drifts out of subtitle sync or gets flagged after upload. The cause is usually one of three things: wrong codec or bitrate, audio and subtitles not checked separately, or missing filename and licence records. Turn those three into a fixed template before touching creative work.</p>
+<p>This page pairs with the delivery station in all <a href="https://ai.tvcn.org/en/pipelines/" target="_blank" rel="noopener">23 pipelines</a>: pipeline pages say what each format must hand over; this page gives common specs, commands and checks.</p>
+<h2 id="s2">Platform spec quick reference (checked 18 December 2026)</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Platform / use</th><th>Picture</th><th>Runtime</th><th>Video bitrate</th><th>Audio</th><th>Note</th></tr></thead><tbody><tr><td>Landscape master (site / Bilibili)</td><td>1920×1080, 16:9</td><td>30–90s</td><td>8–12 Mbps</td><td>AAC 192k 48kHz</td><td>Lock 24 or 30fps; do not mix frame rates</td></tr><tr><td>Vertical drama (Douyin / Kuaishou / WeChat Channels)</td><td>1080×1920, 9:16</td><td>30–60s</td><td>6–10 Mbps</td><td>AAC 192k 48kHz</td><td>Keep subtitles 12–18% above the bottom, clear of UI buttons</td></tr><tr><td>Short landscape (Xiaohongshu / Channels)</td><td>1920×1080 or 1080×1260</td><td>30–60s</td><td>6–10 Mbps</td><td>AAC 192k 48kHz</td><td>Export landscape and vertical separately; do not crop safe areas</td></tr><tr><td>Brand big-screen playback</td><td>1920×1080</td><td>30–60s</td><td>12–16 Mbps</td><td>AAC 192k 48kHz</td><td>Confirm sRGB and black level with the client screen</td></tr><tr><td>Web demo / GitHub preview</td><td>1280×720 or 1080×1920</td><td>≤60s</td><td>4–6 Mbps</td><td>AAC 128k 48kHz</td><td>Requires <code>+faststart</code> for instant start</td></tr></tbody></table></div>
+<p>Platform rules change. Treat this table as a baseline and re-check resolution, ratio and ad disclosure on the official help page before a campaign goes live.</p>
+<h2 id="s3">Encoding and container: one set of locally verified settings</h2>
+<p>All six finished films on this site (P3 Chinese and English, P8 MV, two P5 episodes, P0 alternate ending) were exported with the same settings and can be verified with <code>ffprobe</code>:</p>
+<pre class="v5-code"><code class="language-bash">ffmpeg -i in.mp4 -vf &quot;scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=24,format=yuv420p&quot; \
+  -c:v libx264 -preset fast -crf 19 -c:a aac -b:a 192k -ar 48000 \
+  -movflags +faststart -metadata title=&quot;Film title&quot; out.mp4</code></pre>
+<ul><li>Video: H.264 (libx264), CRF 19, yuv420p, 24fps. Do not push CRF to 28 for a smaller file: AI-generated shadow noise turns into blocks.</li><li>Audio: AAC 192k, 48kHz stereo. After mixing, level with <code>loudnorm=I=-16:TP=-1.5:LRA=11</code>.</li><li>Subtitles: keep both VTT and ASS. Burn in bilingual subtitles for platform playback and ship separate <code>.zh.vtt</code> / <code>.en.vtt</code> files for web <code>&lt;track&gt;</code> playback and later edits.</li><li>Naming: <code>project-version-language-date</code> (for example <code>P3-ferry-cold-brew-en.mp4</code>), with matching <code>.jpg</code> poster and <code>.zh.vtt</code> / <code>.en.vtt</code>.</li></ul>
+<h2 id="s4">Bilingual subtitles and voice-over: measure speech spans first</h2>
+<p>A TTS WAV file's duration is not its speech start. Measure the first and last speech timestamp with Qwen3-ForcedAligner 0.6B before setting subtitle cues:</p>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Step</th><th>Output</th><th>How to check</th></tr></thead><tbody><tr><td>Generate zh/en TTS WAVs</td><td>Per-line wav files</td><td><code>ffprobe</code> for sample rate and duration</td></tr><tr><td>Run ForcedAligner</td><td>vo-timing.json</td><td>Ten local VO lines start near 0.16s and end about 0.3s before file end</td></tr><tr><td>Write ASS and burn in</td><td>Subtitled MP4</td><td>Spot-check three frames: first, middle and last line unobstructed</td></tr><tr><td>Export VTT</td><td><code>.zh.vtt</code> / <code>.en.vtt</code></td><td>Load in the browser player and click through every cue</td></tr><tr><td>Normalise loudness</td><td>AAC 192k track</td><td>Re-listen to head and tail fades after <code>loudnorm</code></td></tr></tbody></table></div>
+<p><strong>Important limit</strong>: ForcedAligner works on spoken voice-over but degenerated on this machine's 48-second P8 sung vocal (all-zero or an 11-second span for one character). That film uses five section-block lyric subtitles and says so explicitly. Never label block subtitles as line-synced.</p>
+<h2 id="s5">What goes into the delivery package</h2>
+<ul><li>[ ] Main MP4 (landscape or vertical master for the platform) plus poster JPG at 1920×1080 or 1080×1920.</li><li>[ ] zh and en VTT subtitles; if only Chinese VO exists, mark the English VTT as a translation, not a dub.</li><li>[ ] Platform spec sheet: resolution, frame rate, bitrate, runtime, file size.</li><li>[ ] Generation and asset ledger: model name, version, seed, sampling settings, prompt, date; external assets carry source and licence.</li><li>[ ] Model licence table: Apache-2.0 / MIT marked unconditional; LTX-2.5, MiniMax H3 and other conditional models record operator revenue, territory, credit and disclosure.</li><li>[ ] One-sentence synopsis and AI-generation disclosure copy.</li></ul>
+<h2 id="s6">Example: six full films through the same QC</h2>
+<p>The six local full films on the <a href="https://ai.tvcn.org/en/films/" target="_blank" rel="noopener">Full films page</a> all ship with the same export settings: P3 Chinese and English at 38s each (1920×1080), P8 Last Tram at 48s (1920×1080, five block lyric subtitles), P5 Echo Post Office episodes 1–2 at 36s each (1080×1920), and P0 The Ferry Lamp alternate ending at 64s (1920×1080, original 50s plus 14s new). Each has a poster, zh/en VTT files, model list and licence disclosure ready to inspect.</p>
+<h2 id="s7">Steps: from project to delivery pack</h2>
+<ol><li>Lock runtime, aspect ratio and primary language version; stop editing. Confirm no missing assets or empty tracks.</li><li>Encode the master with the FFmpeg settings above, then run <code>ffprobe</code> and record resolution, frame rate, runtime and bitrate.</li><li>Make a poster: export one frame or a dedicated card, keep it under 200KB and match the film ratio.</li><li>Export zh/en VTT files (mark translation when there is no English VO) and verify cue switching in a browser player.</li><li>Archive source shots, audio, subtitles, generation ledger and licence table in the project folder; check size and missing files before zipping.</li><li>After upload, watch the platform copy once: thumbnail, first frame, muted autoplay and default subtitle track.</li><li>Keep a clean cut without title cards for future platform variants or subtitle changes.</li></ol>
+<h2 id="s8">Common failures and troubleshooting</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Root cause</th><th>Fix</th></tr></thead><tbody><tr><td>Web player downloads the whole file before playing</td><td>Missing <code>-movflags +faststart</code></td><td>Remux and confirm moov sits at the file head</td></tr><tr><td>Soft picture or blocky shadows after upload</td><td>Bitrate too low or CRF too high</td><td>Start at CRF 19 and respect platform minimum bitrate</td></tr><tr><td>VO and subtitles half a beat apart</td><td>Cues timed from TTS file duration</td><td>Measure speech spans with ForcedAligner; leave 0.15–0.3s headroom</td></tr><tr><td>Vertical subtitles hidden behind platform buttons</td><td>Bottom safe area ignored</td><td>Raise subtitle baseline and check a phone screenshot</td></tr><tr><td>Duplicate or copyright flag after release</td><td>Only said &quot;AI generated&quot;, without model licence or asset sources</td><td>Complete licence table, run logs and source links before appealing</td></tr></tbody></table></div>
+<h2 id="s9">Time and cost</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Step</th><th>Local time</th><th>Cash cost</th></tr></thead><tbody><tr><td>Encode + poster + VTT</td><td>10–20 minutes</td><td>$0</td></tr><tr><td>Spot check and post-upload review</td><td>10–20 minutes</td><td>$0</td></tr><tr><td>Optional cloud transcode</td><td>5–15 minutes</td><td>About $0–5</td></tr></tbody></table></div>
+<h2 id="s10">Sources</h2>
+<ul><li><a href="https://ffmpeg.org/ffmpeg-codecs.html" target="_blank" rel="noopener">FFmpeg documentation: H.264 and AAC codecs</a></li><li><a href="https://ffmpeg.org/ffmpeg-formats.html" target="_blank" rel="noopener">FFmpeg documentation: movflags faststart</a></li><li><a href="https://www.w3.org/TR/webvtt1/" target="_blank" rel="noopener">WebVTT specification (W3C)</a></li><li><a href="https://github.com/QwenLM/Qwen3-ASR" target="_blank" rel="noopener">Qwen3-ForcedAligner official repository</a></li></ul>
+<p>Platform specs and policies keep the 18 December 2026 check as a baseline; re-check official help pages before publishing. Generation and alignment records come from local runs logged on 29 December 2026.</p>
 </article>
 <div class="related v5-ai-related" aria-label="Related guides"><a href="../../../en/start/route/">Pick your first AI video route in 10 minutes →</a> <a href="../../../en/models/">13 video models and 6 image models: pick by shot, not by leaderboard →</a> <a href="../../../en/tools/">21 AI video tools: what each one is actually for →</a></div>
+<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · NEXT STEPS</p><h2>Where to go after this page</h2><p>Tailored to where you are now — every card says why it is worth opening, across at least two sub-sites.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/formats/narrative-short/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Format guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Narrative Short: format guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Put this article back into the Narrative Short format guide: verdict, sample, lineage and checklist.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/stages/finish/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Stage guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Captions, Mix &amp; Export: stage guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Open the Captions, Mix &amp; Export stage: done criteria, three-plus lessons and common mistakes.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/pipelines/narrative-short/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · Pipeline</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Narrative Short Film: Local AI Video Pipeline (P0 Baseline)</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Make a film end to end: walk pipeline P0 station by station.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/logline/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · Lesson</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">The One-Line Story: Who Wants What, and What Stands in the Way</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Pair this with the foundation lesson “The One-Line Story: Who Wants What, and What Stands in the Way”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/en/guides/short-story-32s/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">Resources · Sourcing guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">32-second vertical short-story asset pack</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Check licences and credits against the sourcing pack before you start.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+  </div>
+</section>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/deliver/en/export.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20feedback%5D%20Export%2C%20platform%20specs%20and%2012-point%20QC" target="_blank" rel="noopener">✍️ Report an issue</a>
-  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20feedback%5D%20Delivery%20and%20export%3A%20platform%20specs%2C%20encoding%20settings%20and%20file%20naming" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/en/search/">🔍 Site search</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../">AI Video home →</a>
 </div>
 </div>
@@ -120,6 +148,10 @@
     </div>
     <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
     <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
       <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
       <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
       <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
@@ -148,7 +180,7 @@
   </div>
   <div class="v5-footer-note">
     <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
-    <span>Updated 2026-12-28 · TVCN V5</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>

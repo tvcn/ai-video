@@ -7,32 +7,32 @@
   <updated>2026-12-18T00:00:00+08:00</updated>
   <author><name>TVCN</name></author>
   <entry>
-    <title>关于与编辑标准</title>
+    <title>关于与编辑标准：我们怎样写 AI 视频教程</title>
     <id>https://ai.tvcn.org/about/</id>
     <link href="https://ai.tvcn.org/about/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>TVCN AI 视频工作库怎么写、怎么复核、AI 使用边界和更正规则。</summary>
+    <summary>AI 做视频站的编辑原则：先过免费商用门槛，再比质量；实跑、规划与示意分开标注；每个数字尽量可复核；英语页面经 AI 辅助编辑但不是母语人工终审。本页公开我们的结构、来源与纠错方式。</summary>
   </entry>
   <entry>
-    <title>全部页面</title>
+    <title>全部页面：从哪里开始读</title>
     <id>https://ai.tvcn.org/articles/</id>
     <link href="https://ai.tvcn.org/articles/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>按任务线分组的全部 AI 视频页面。</summary>
+    <summary>AI 做视频站的完整导航：先看 6 支完整成片与 15 条本地管线，再按 16 个栏目进深读。每篇旧栏目文章都已挂片型/工位标签，并回链到对应管线与模型许可登记。</summary>
   </entry>
   <entry>
     <title>品牌/氛围片：空镜、B-roll、统一色调</title>
     <id>https://ai.tvcn.org/brand/</id>
     <link href="https://ai.tvcn.org/brand/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验\&quot;统一\&quot;：色调、运镜、质感、节奏，缺一个就像素材拼盘。</summary>
+    <summary>无对白的品牌片不靠台词撑场，靠 5 个视觉参数、6 条空镜结构和一条声音轨。本页把 mood board、镜头顺序、本地模型栈与《渡口冷萃茶》38 秒成片案例拆开，给可照抄的参数、步骤与验收表。</summary>
   </entry>
   <entry>
-    <title>导出/平台规格/QC：能上传，才算完成</title>
+    <title>交付与导出：平台规格、压缩参数与文件命名</title>
     <id>https://ai.tvcn.org/deliver/export/</id>
     <link href="https://ai.tvcn.org/deliver/export/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>成片在剪辑软件里好看没用，要能上传、手机外放清楚、字幕不挡脸、码率不被平台压糊。导出前跑 12 项 QC，不要直接传原始文件。</summary>
+    <summary>成片做完只是半步，交付还要过平台规格、编码、字幕、命名和版权五道关。本页给 2026-12-18 核对的平台规格、本地 FFmpeg 实跑参数、双语 VTT 交付流程和 6 支完整成片案例。</summary>
   </entry>
   <entry>
     <title>配音、口型、音效：先对白，后音乐</title>
@@ -98,11 +98,11 @@
     <summary>竖屏观众可能在第 2 秒划走。不要先放片名和空镜，用一个可见冲突、一个反常动作或一句有代价的台词开场，再在 4–8 秒内补人物关系。</summary>
   </entry>
   <entry>
-    <title>教程/解说：录屏 + AI 插入 + 旁白</title>
+    <title>教程/解说：录屏 + 比喻插入 + 旁白字幕</title>
     <id>https://ai.tvcn.org/explainer/</id>
     <link href="https://ai.tvcn.org/explainer/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>教程片的主角是信息，不是画面。录屏保证准确，AI 只做插入镜头和比喻画面，旁白和字幕保证可懂。</summary>
+    <summary>教程片最怕画面漂亮却讲不清。本页给一条可照做的本地栈：60%–70% 录屏保真、20%–30% AI 比喻插入、10% 图卡，再用 Qwen3-TTS 与 ForcedAligner 把旁白和字幕对齐到 0.3 秒内。</summary>
   </entry>
   <entry>
     <title>压缩与平台二次压糊：先找原因再导出</title>
@@ -140,11 +140,11 @@
     <summary>自动字幕能省八成听写时间，但数字、专名、断句和阅读速度仍要人工校。按“听写—断句—译文—样式—导出”五步交付 SRT 与 VTT。</summary>
   </entry>
   <entry>
-    <title>AI 实验室：3 条 Demo 配方 + 10 秒选工具</title>
+    <title>AI 实验室：3 条已实跑配方 + 10 秒选工具</title>
     <id>https://ai.tvcn.org/lab/</id>
     <link href="https://ai.tvcn.org/lab/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>Demo 不是一支假成片，而是一张能照着跑的镜头表。这里把短剧、产品、口播拆成时间轴，再用四个问题给出工具组合。没有真实素材，就不放装饰图。</summary>
+    <summary>实验室不是放炫技 Demo，而是把真实跑通的配方拆成时间、景别、模型、声音和验收门槛。本页用 2026-12-29 本机实跑的三条配方——38 秒广告、48 秒 MV、36 秒竖屏短剧——教你在 10 秒内选对路线。</summary>
   </entry>
   <entry>
     <title>MiniMax H3：5–15 秒、原生音频、云 2K / 本地 768p</title>
@@ -175,11 +175,11 @@
     <summary>本地视频不是\&quot;一个模型解决所有\&quot;。Wan 2.2 5B 适合入门，14B 适合社媒，Wan 3.0 云补 30 秒，LTX-2.5 做 4K/长镜头，Hunyuan 1.5 做本地电影感。</summary>
   </entry>
   <entry>
-    <title>MV/概念片：节拍、风格、转场</title>
+    <title>MV 音乐视频：先定歌，再做画面</title>
     <id>https://ai.tvcn.org/music-video/</id>
     <link href="https://ai.tvcn.org/music-video/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>MV 不是\&quot;给视频配一首歌\&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。</summary>
+    <summary>MV 不是“给歌配素材”，而是先写歌、量小节、锁角色和场景，再按 5 个段落做 6–8 条 5 秒镜头。本页用 48 秒原创 MV《末班电车》的真实链路，拆开歌曲结构、分镜、双引擎和字幕边界。</summary>
   </entry>
   <entry>
     <title>第一条 15 秒：3 个镜头，3 秒钩子</title>
@@ -273,11 +273,11 @@
     <summary>工具不是按\&quot;最强\&quot;排，是按\&quot;这一步要什么\&quot;选。先看任务，再看工具；先跑通，再订阅；先一个前端，再全家桶。</summary>
   </entry>
   <entry>
-    <title>旅拍/空间：场景板、光线、空间不跳</title>
+    <title>旅行/空间：地点感、路线逻辑与 6 镜头结构</title>
     <id>https://ai.tvcn.org/travel/</id>
     <link href="https://ai.tvcn.org/travel/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。</summary>
+    <summary>旅行空间片最贵的不是画质，而是可信度：同一地点要在 6 个镜头里保持建筑、光线和方向一致。本页给一套 6 镜头空间结构、锚点地图法、本地模型栈和可执行的验收清单。</summary>
   </entry>
   <entry>
     <title>项目/素材/版本/备份：10 分钟找到任何东西</title>
@@ -473,7 +473,7 @@
     <id>https://ai.tvcn.org/pipelines/vertical-drama/</id>
     <link href="https://ai.tvcn.org/pipelines/vertical-drama/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>90 秒一集、角色一致性与集尾钩子优先：从角色圣经、五段剧本、16 镜竖屏分镜到对白口型路线，讲清 H3 亚洲主体默认可用（&lt;US$20M、署名）与 Kandinsky/LTX/Wan 零条件替代。</summary>
+    <summary>90 秒一集、角色一致性与集尾钩子优先：从角色圣经、五段剧本、16 镜竖屏分镜到对白口型路线，讲清 H3 仅限非美欧英韩限定发行（&lt;US$20M、署名；全球公开页不使用）与 Kandinsky/LTX/Wan 零条件替代。</summary>
   </entry>
   <entry>
     <title>儿童 / 亲子 / 绘本故事：本地 AI 视频管线（P6）</title>
@@ -494,7 +494,7 @@
     <id>https://ai.tvcn.org/pipelines/music-video/</id>
     <link href="https://ai.tvcn.org/pipelines/music-video/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、&lt;US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。</summary>
+    <summary>音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，仅限非美欧英韩限定发行（全球公开页不使用）、&lt;US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 0.6B 已在本机安装并实测：对旁白/对白人声有效（10 条 VO 语音跨度已量用），对 48 秒演唱人声退化，因此成片歌词字幕采用 5 段段落块并如实标注，不冒充逐句同步；另已完成 48 秒完整 MV《末班电车》（6 条 LTX-2.5 + 2 条 MiniMax H3）。</summary>
   </entry>
   <entry>
     <title>知识讲解 / 教程 / 科普：本地 AI 视频管线（P9）</title>
@@ -529,7 +529,7 @@
     <id>https://ai.tvcn.org/pipelines/game-tech-trailer/</id>
     <link href="https://ai.tvcn.org/pipelines/game-tech-trailer/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>实机录屏与真实 UI 是主角，AI 概念镜头只做世界观与氛围，并全程标“概念演示”：30–90 秒预告以 MiniMax H3 概念镜头主选（亚洲主体默认可用、&lt;US$20M、署名）+ LTX-2.5 氛围 A/B + Wan Animate 角色动作，实机 UI 全部真实采集并做卖点核对。</summary>
+    <summary>实机录屏与真实 UI 是主角，AI 概念镜头只做世界观与氛围，并全程标“概念演示”：30–90 秒预告以 MiniMax H3 概念镜头主选（仅限非美欧英韩限定发行（全球公开页不使用）、&lt;US$20M、署名）+ LTX-2.5 氛围 A/B + Wan Animate 角色动作，实机 UI 全部真实采集并做卖点核对。</summary>
   </entry>
   <entry>
     <title>公益 / 安全 / 政策宣传：本地 AI 视频管线（P14）</title>
@@ -537,5 +537,61 @@
     <link href="https://ai.tvcn.org/pipelines/public-service/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>权威原文与审签先行：真实素材/信息图为主、情景再现持续标注、不伪造官方标识与真实个人；法条、热线、日期与求助渠道逐项对原文核验。</summary>
+  </entry>
+  <entry>
+    <title>播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）</title>
+    <id>https://ai.tvcn.org/pipelines/podcast-interview/</id>
+    <link href="https://ai.tvcn.org/pipelines/podcast-interview/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>把多人录音或访谈实拍做成可听的音频节目、可看的字幕视频和可传播的竖屏切片：先保住真实说话人的语气与上下文，再用本地转写、章节、配音与包装补全。</summary>
+  </entry>
+  <entry>
+    <title>长视频切条 / 直播切片：本地 AI 视频管线（P16）</title>
+    <id>https://ai.tvcn.org/pipelines/repurpose-clips/</id>
+    <link href="https://ai.tvcn.org/pipelines/repurpose-clips/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>把自有长视频、课程或直播回放拆成 3–30 条 15–45 秒竖屏切片：用本地 ASR 与 LLM 找高光，人工复核上下文，再自动重构竖屏、字幕安全区与封面。</summary>
+  </entry>
+  <entry>
+    <title>多语言配音 / 出海本地化：本地 AI 视频管线（P17）</title>
+    <id>https://ai.tvcn.org/pipelines/localization-dubbing/</id>
+    <link href="https://ai.tvcn.org/pipelines/localization-dubbing/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>把自有成片做成多语字幕、配音音轨和可选口型版本：术语表、时轴重排、文化改写、TTS 配音与分地区许可检查一条龙，只承诺已实测的语种。</summary>
+  </entry>
+  <entry>
+    <title>活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18）</title>
+    <id>https://ai.tvcn.org/pipelines/event-highlight/</id>
+    <link href="https://ai.tvcn.org/pipelines/event-highlight/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>真实多机位/手机素材 + 版权清晰音乐，做 45–90 秒活动、婚礼或演出快剪：先同步和选片，再用 AI 做转写、字幕、调色与包装，不拿 AI 画面假造现场。</summary>
+  </entry>
+  <entry>
+    <title>本地生活 / 美食 / 探店：本地 AI 视频管线（P19）</title>
+    <id>https://ai.tvcn.org/pipelines/local-life-food/</id>
+    <link href="https://ai.tvcn.org/pipelines/local-life-food/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>门店/菜品实拍为主，AI 只补无法拍到的氛围空镜与信息动效：做 15–60 秒探店、团购或食谱片，价格、地址、套餐与食物特写逐项可核验。</summary>
+  </entry>
+  <entry>
+    <title>家装 / 房产 / 空间漫游：本地 AI 视频管线（P20）</title>
+    <id>https://ai.tvcn.org/pipelines/property-interior/</id>
+    <link href="https://ai.tvcn.org/pipelines/property-interior/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>以真实户型、房源或自拍空间为骨架，做 30–60 秒连续空间漫游与前后改造对照：尺寸、朝向、面积与价格逐项可核验，AI 改造镜头永远标“示意”。</summary>
+  </entry>
+  <entry>
+    <title>有声书 / 广播剧 / 音频故事：本地 AI 视频管线（P21）</title>
+    <id>https://ai.tvcn.org/pipelines/audiobook-audio-drama/</id>
+    <link href="https://ai.tvcn.org/pipelines/audiobook-audio-drama/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>把原创或公版文本做成 5–20 分钟多角色音频章节：分章、选角、多音色合成、音效/BGM、响度统一与 ASR 回核，交付封面、章节 MP3/M4B 与 VTT。</summary>
+  </entry>
+  <entry>
+    <title>游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22）</title>
+    <id>https://ai.tvcn.org/pipelines/game-stream-vtuber/</id>
+    <link href="https://ai.tvcn.org/pipelines/game-stream-vtuber/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>以自有或授权录屏/直播回放为主，剪 30–90 秒高光或口播段：本地 ASR 字幕、事件/高光辅助选片、竖屏追踪裁切与虚拟形象包装；绝不伪造实机、战绩或真实主播。</summary>
   </entry>
 </feed>

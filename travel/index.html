@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
-<title>旅拍/空间：场景板、光线、空间不跳 · TVCN AI 做视频</title>
-<meta name="description" content="旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。">
+<title>旅行/空间：地点感、路线逻辑与 6 镜头结构 · TVCN AI 做视频</title>
+<meta name="description" content="旅行空间片最贵的不是画质，而是可信度：同一地点要在 6 个镜头里保持建筑、光线和方向一致。本页给一套 6 镜头空间结构、锚点地图法、本地模型栈和可执行的验收清单。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -14,14 +14,14 @@
 <link rel="canonical" href="https://ai.tvcn.org/travel/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
-<meta property="og:title" content="旅拍/空间：场景板、光线、空间不跳 · TVCN AI 做视频">
-<meta property="og:description" content="旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。">
+<meta property="og:title" content="旅行/空间：地点感、路线逻辑与 6 镜头结构 · TVCN AI 做视频">
+<meta property="og:description" content="旅行空间片最贵的不是画质，而是可信度：同一地点要在 6 个镜头里保持建筑、光线和方向一致。本页给一套 6 镜头空间结构、锚点地图法、本地模型栈和可执行的验收清单。">
 <meta property="og:url" content="https://ai.tvcn.org/travel/">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"旅拍/空间：场景板、光线、空间不跳","description":"旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/travel/","datePublished":"2026-11-28","dateModified":"2026-12-18","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/travel/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"旅行/空间：地点感、路线逻辑与 6 镜头结构","description":"旅行空间片最贵的不是画质，而是可信度：同一地点要在 6 个镜头里保持建筑、光线和方向一致。本页给一套 6 镜头空间结构、锚点地图法、本地模型栈和可执行的验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/travel/","datePublished":"2026-11-28","dateModified":"2026-12-29","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/travel/"}</script>
 <link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="../assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -49,77 +49,87 @@
 <div class="v5-lesson-bar" data-v5-lesson>
   <a href="../">← AI 做视频</a>
   <span class="v5-tag">专业进阶</span>
-  <span class="v5-small v5-muted">旅拍与空间 · 约 8 分钟</span>
+  <span class="v5-small v5-muted">旅拍与空间 · 约 9 分钟</span>
 </div>
-<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>对应管线（先看处方）</span><b><a href="../pipelines/scenery-atmosphere/">P1 风景/旅拍 →</a> · <a href="../pipelines/">全部 15 条管线与选型器 →</a></b></div></aside>
+<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>对应管线（先看处方）</span><b><a href="../pipelines/scenery-atmosphere/">P1 风景/旅拍 →</a> · <a href="../pipelines/">全部 23 条管线与选型器 →</a></b></div></aside>
 <header class="article-hero">
-  <p class="eyebrow">短视频 / 扩展任务页</p>
-  <h1>旅拍/空间：场景板、光线、空间不跳</h1>
-  <p class="article-deck">旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。</p>
-  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>30–60 秒 16:9 成片 + 场景板 + 光线表 + AI 标注。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 天</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥50–200</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想伪造真实酒店/景点/房产的人；不做。</b></div></div>
-  <div class="article-meta"><span>旅拍与空间</span><span>TVCN AI Desk</span><span>编辑 2026-12-18</span><span>价格/版本核对 2026-12-18 · 下次 2027-01-01</span></div>
+  <p class="eyebrow">旅行空间 / 扩展任务页</p>
+  <h1>旅行/空间：地点感、路线逻辑与 6 镜头结构</h1>
+  <p class="article-deck">旅行空间片最贵的不是画质，而是可信度：同一地点要在 6 个镜头里保持建筑、光线和方向一致。本页给一套 6 镜头空间结构、锚点地图法、本地模型栈和可执行的验收清单。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>30–60 秒旅行/空间短片 + 地点锚点图 + 路线分镜 + 双语字幕/许可表。</b></div><div class="v5-ai-task-item"><span>时间</span><b>半天到 1 天</b></div><div class="v5-ai-task-item"><span>花费</span><b>本地 ¥0–80；云端备选 ¥50–200。</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>需要真实新闻取证或精确地理测绘的内容；AI 生成不能当实拍证据。</b></div></div>
+  <div class="article-meta"><span>旅拍与空间</span><span>TVCN AI Desk</span><span>编辑 2026-12-29</span><span>价格/版本核对 2026-12-18 · 下次 2027-01-01</span></div>
 </header>
 <figure class="article-photo v5-ai-photo">
   <img src="../assets/media/photos/photo-063.jpg" alt="旅拍场景与空间：真实记录照片（非 AI 生成）。" width="1100" height="825" loading="lazy" decoding="async">
   <figcaption>旅拍场景与空间：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:Bavaro_%E2%80%94_Iberostar_%E2%80%94_bungalow_inside_(main_room_2).JPG" target="_blank" rel="noopener">User:Mattes</a> · <a href="https://creativecommons.org/licenses/by/2.0/de/deed.en" target="_blank" rel="noopener">CC BY 2.0 de</a> · <a href="https://tvcn.org/photos/#photo-063">图片台账</a><br><span class="media-credit">《Bavaro — Iberostar — bungalow inside (main room 2).JPG》，作者：User:Mattes，来源：Wikimedia Commons，许可：CC BY 2.0 de（https://creativecommons.org/licenses/by/2.0/de/deed.en）</span></figcaption>
 </figure>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先画平面图，不先写提示词</a></li><li><a href="#s2">5 镜头结构</a></li><li><a href="#s3">光线表：时间/色温/方向</a></li><li><a href="#s4">不伪造真实地点</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">这一步用什么模型</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">可复制提示词 / 参数</a></li><li><a href="#s10">验收清单</a></li><li><a href="#s11">卡住了怎么查</a></li><li><a href="#s12">时间与成本</a></li><li><a href="#s13">本页口径</a></li><li><a href="#s14">本页下载物</a></li><li><a href="#s15">下一步</a></li><li><a href="#s16">常见失败与误读</a></li><li><a href="#s17">具体算例</a></li></ol></nav>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先说结论：旅行片先画“路线图”，再写提示词</a></li><li><a href="#s2">6 个镜头撑起一条路线</a></li><li><a href="#s3">锚点地图法：让同一个地点 6 次都长得一样</a></li><li><a href="#s4">本地模型选择与许可条件</a></li><li><a href="#s5">实跑对照：从 Studio 的渡口场景学到什么</a></li><li><a href="#s6">操作步骤：做一条 30 秒旅行空间片</a></li><li><a href="#s7">验收清单</a></li><li><a href="#s8">常见失败与排障</a></li><li><a href="#s9">时间与成本</a></li><li><a href="#s10">参考来源</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="s1">先画平面图，不先写提示词</h2>
-<p>拿一张纸画平面图：门在哪、窗在哪、沙发/床/桌子在哪、相机从哪进。每个镜头写&quot;相机位置 + 朝向 + 焦段&quot;。空间连贯不是运气，是平面图。</p>
-<p>旅拍片最常翻车：S01 门在左，S02 门在右；S03 窗外是海，S04 窗外是山。生成前把门窗/外景写死。</p>
-<h2 id="s2">5 镜头结构</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>镜头</th><th>内容</th><th>空间锚点</th></tr></thead><tbody><tr><td>S01</td><td>入口/建立</td><td>门/走廊/招牌</td></tr><tr><td>S02</td><td>主空间全景</td><td>窗/家具/朝向</td></tr><tr><td>S03</td><td>细节</td><td>材质/器物/光</td></tr><tr><td>S04</td><td>人物/尺度</td><td>站位/视线</td></tr><tr><td>S05</td><td>收尾</td><td>回到入口/远景</td></tr></tbody></table></div>
-<h2 id="s3">光线表：时间/色温/方向</h2>
-<p>同一个空间，上午/黄昏/夜晚是三种片子。先定一个时间，所有镜头统一色温和光向。不要 S01 黄昏、S02 正午、S03 霓虹，除非你有转场理由。</p>
-<h2 id="s4">不伪造真实地点</h2>
-<ul><li>不要用 AI 生成&quot;某真实酒店/景点&quot;的室内，冒充实拍。</li><li>虚构空间可以，但发布时标注 AI 合成/概念示意。</li><li>房产/酒店商用片：必须用真实素材或明确标注概念。</li><li>人物肖像/音乐授权同其他片型。</li></ul>
-<h2 id="s5">先决条件</h2>
-<ul><li>一个真实空间或明确虚构的场景；不要假装真实地点。</li><li>5 个镜头：入口/主空间/细节/人物/收尾。</li><li>场景板：平面图/门朝向/窗位置/家具。</li><li>Veo/Runway/LTX/Wan 任一。</li></ul>
-<h2 id="s6">这一步用什么工具</h2>
-<ul><li><strong>Runway</strong>（云） — Gen-4.5 电影感、Aleph 编辑、B-roll 价格: $0.12/秒起；限制: 2-10秒、720p、无原生音频 <a href="../tools/#tool-tool.runway">工具卡</a> used_in P15, P16</li><li><strong>Google Veo / Gemini</strong>（云） — Veo 3.1 电影感、4K、原生音频 价格: $0.15-0.40/秒；限制: 4/6/8秒；贵；渠道退役快 <a href="../tools/#tool-tool.veo">工具卡</a> used_in P15, P18</li><li><strong>ComfyUI</strong>（本地） — 本地图像/视频工作流、批量、私密 价格: 免费开源；限制: 要显卡/模型/节点；新手第一周痛苦 <a href="../tools/#tool-tool.comfyui">工具卡</a> used_in P03, P21, P24</li></ul>
-<h2 id="s7">这一步用什么模型</h2>
-<ul><li><strong>Veo 3.1</strong>（云） — 电影感、对话、广告 长度: 4/6/8s；分辨率: 720/1080/4K；音频: 有；参考: 3参考图；首尾帧 <a href="../models/#model.veo31">模型卡</a> $0.15-0.40/秒</li><li><strong>Runway Gen-4.5</strong>（云） — 运动、镜头、B-roll、转场 长度: 2-10s；分辨率: 720p,24/25fps；音频: 无；参考: 文生/图生 <a href="../models/#model.runway45">模型卡</a> $0.12/秒</li><li><strong>LTX-2.5</strong>（云+本地） — 4K、长镜头、多镜头、本地 长度: 20s 1080；10s 4K；分辨率: 720/1080/1440/4K,24-50fps；音频: 有；参考: 多关键帧、多输入、LoRA <a href="../models/#model.ltx25">模型卡</a> API $0.04-0.16/秒</li><li><strong>Wan 2.2 14B</strong>（本地ComfyUI） — 本地高质量、私密 长度: 5s起；分辨率: 480/720；1080放大；音频: 无；参考: 图生/文生；控制强 <a href="../models/#model.wan22-14b">模型卡</a> 免费</li></ul>
-<h2 id="s8">操作步骤</h2>
-<ol><li>画平面图：门/窗/家具/相机路径。</li><li>写 5 镜头，每个写相机位置/朝向/焦段。</li><li>定时间/色温/光向，做光线表。</li><li>做场景板：3–5 张参考，统一风格。</li><li>先做 S01/S02 关键帧，确认空间关系。</li><li>生成 5 镜头，每镜头 2–3 条。</li><li>检查门窗/家具/外景是否连续。</li><li>剪辑：硬切为主，转场只在空间变化时用。</li><li>统一调色；加环境声/音乐。</li><li>标注 AI 合成；导出。</li></ol>
-<h2 id="s9">可复制提示词 / 参数</h2>
-<p><strong>空间建立提示词</strong></p>
-<pre class="v5-code"><code class="language-text">空间：____（虚构/概念）。
-平面：门在左，窗在右，沙发靠窗，相机从门口向内。
-镜头：全景，24mm 感，固定水平，缓慢推近。
-光：____（黄昏/阴天），色温____，窗光从右。
-风格：写实，低饱和，无人物正脸。
-时长：5 秒，16:9。
-负面：不要门窗反向、不要家具漂移、不要外景突变、不要文字/品牌。</code></pre>
-<p><strong>细节提示词</strong></p>
-<pre class="v5-code"><code class="language-text">同一空间，细节特写：____（桌面/窗帘/器物）。
-光向与 S02 一致；材质真实；5 秒，16:9。
-负面：不要换房间、不要改变窗位置、不要过度锐化。</code></pre>
-<h2 id="s10">验收清单</h2>
-<ul><li>30–60 秒，5 镜头，空间连贯。</li><li>门窗/家具/外景在镜头间不跳。</li><li>光线/色温统一。</li><li>不伪造真实地点；AI 标注完成。</li><li>环境声/音乐授权。</li></ul>
-<h2 id="s11">卡住了怎么查</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>症状</th><th>原因</th><th>先改</th><th>再改</th></tr></thead><tbody><tr><td>门窗反向</td><td>没有平面图</td><td>回到平面图</td><td>重生成 S01/S02</td></tr><tr><td>外景突变</td><td>提示词没写死</td><td>写死窗外</td><td>后期换天</td></tr><tr><td>家具漂移</td><td>参考不足</td><td>补场景参考</td><td>固定构图</td></tr><tr><td>像游戏场景</td><td>光太假/过锐</td><td>降对比/加颗粒</td><td>换模型</td></tr></tbody></table></div>
-<h2 id="s12">时间与成本</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>项目</th><th>口径</th><th>说明</th></tr></thead><tbody><tr><td>5 镜头×2</td><td>¥30–120</td><td>Veo/Runway/LTX</td></tr><tr><td>场景板</td><td>¥0–30</td><td>参考图</td></tr><tr><td>剪辑/调色</td><td>1–2 天</td><td>剪映/DaVinci</td></tr><tr><td>合计</td><td>¥50–200</td><td></td></tr></tbody></table></div>
-<h2 id="s13">本页口径</h2>
-<ul><li>版本与日期：本页“旅拍/空间：场景板、光线、空间不跳”的工具/模型参数依据 2026-12-18 复核的官方公开页与页面卡片；价格、额度、排队及地区可用性会变，执行前请查官方页（下次复核 2027-01-01）。</li><li>许可：工具与模型的许可及商用条款以官方页为准；“免费/开源/按官方”仅是检索标签，不构成授权结论。</li><li>复现：步骤、提示词、参数与验收清单可以复现；平台队列、模型版本和账号额度不可复现，结果按失败表复测。</li><li>素材标识：标注“非 AI 生成”为实拍样片，标注“官方公开页”为官方截图；未标注图片为示意，不是本页实测输出。</li></ul>
-<h2 id="s14">本页下载物</h2>
-<ul><li><a href="../assets/templates/platform-specs.csv">平台导出规格.csv</a> 16:9/9:16</li></ul>
-<h2 id="s15">下一步</h2>
-<p>旅拍片稳定后，去 <a href="../brand/">/brand/</a> 做无对白氛围，或回 <a href="../drama/">/drama/</a> 做空间叙事。</p>
-<p><strong>相关阅读</strong></p>
-<ul><li><a href="../brand/">品牌/氛围 →</a></li><li><a href="../music-video/">MV/概念 →</a></li><li><a href="../models/">模型矩阵 →</a></li><li><a href="../deliver/export/">导出 →</a></li></ul>
-<h2 id="s16">常见失败与误读</h2>
-<p>常见失败是地点切换没有方向感、每镜都超过 5 秒导致节奏拖沓；误读是把素材数量当成成片质量。避免一次塞入全部镜头，先剪短版测试。</p>
-<h2 id="s17">具体算例</h2>
-<p>例如一条 30 秒旅行短片：选 6 个地点镜头各 4 秒、2 个转场各 3 秒；先按 15 秒剪 1 版测试节奏，再扩到 30 秒，避免把 3 天素材一次堆进时间线。</p>
-<p><strong>参考来源</strong>（官方链接供复核，价格与可用性以官方发布为准。）</p>
-<ul><li><a href="https://fal.ai/veo-3.1" target="_blank" rel="noopener">Veo 3.1</a></li><li><a href="https://docs.dev.runwayml.com/" target="_blank" rel="noopener">Runway Gen-4.5</a></li></ul>
+<h2 id="s1">先说结论：旅行片先画“路线图”，再写提示词</h2>
+<p>旅行/空间片看上去是风景大赏，实际是空间逻辑题：观众要相信这 6 个镜头拍的是同一个地方。最稳的做法是先画一张 3–5 个地点的路线草图：从哪进、经过什么、在哪停、在哪收尾；再把每个地点拆成“建立镜头—材质细节—人物/动作—离开”的镜头任务。方向、光线和建筑锚点一旦定下，就逐条写进提示词。</p>
+<p>本页与 <a href="https://ai.tvcn.org/pipelines/scenery-atmosphere/" target="_blank" rel="noopener">P1 旅行空间管线</a> 互补：管线页给 10 工位候选与验收门槛，本页给路线结构、锚点地图法与低成本执行流程。</p>
+<h2 id="s2">6 个镜头撑起一条路线</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>镜号</th><th>路线任务</th><th>画面内容</th><th>时长</th></tr></thead><tbody><tr><td>S01</td><td>到达</td><td>远景建立地点：车站/码头/山门/街口</td><td>5 秒</td></tr><tr><td>S02</td><td>走近</td><td>中景道路或走廊，方向指向下一镜</td><td>5 秒</td></tr><tr><td>S03</td><td>细节</td><td>材质特写：石阶、木栏、雨水、招牌（无乱码）</td><td>5 秒</td></tr><tr><td>S04</td><td>停留</td><td>人物背影/手部/窗景，给空间尺度</td><td>5 秒</td></tr><tr><td>S05</td><td>转折</td><td>光线或天气变化：云开/灯亮/雨落</td><td>5 秒</td></tr><tr><td>S06</td><td>收束</td><td>回望或远景留白，接片尾卡</td><td>5 秒</td></tr></tbody></table></div>
+<p>30 秒成片 = 6 条 5 秒镜头；若做 60 秒版，在开头加 4 秒地图/标题卡、中间加 2 条过渡镜头、结尾加 4 秒字卡。镜头之间避免 180 度方向翻转：观众必须能感到“沿着同一条路走”。</p>
+<h2 id="s3">锚点地图法：让同一个地点 6 次都长得一样</h2>
+<ol><li><strong>选 3 个核心地点</strong>，每个地点只生成 1 张“主锚点”并锁定建筑轮廓、招牌位置、路面材质、主光方向。</li><li><strong>从主锚点派生细节</strong>：用局部编辑或新种子生成材质特写，但必须在提示词里复述主锚点的 3 个固定特征（如“灰瓦屋檐、青色江水、湿石板路”）。</li><li><strong>画一张 2×3 接触表</strong>，把 6 条镜头首帧排在一起，逐项检查色温、地平线高度、建筑方向是否连续。</li><li><strong>每镜只留一个运动动词</strong>：slow push-in、clouds drifting、rain falling、lamplight flickering；不要同时摇镜+人物走动。</li><li><strong>不要生成清晰可读的外文招牌</strong>：AI 容易生成乱码文字；需要品牌/地名时后期叠图卡，或在提示词里写“画面无文字，招牌虚化”。</li></ol>
+<h2 id="s4">本地模型选择与许可条件</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>环节</th><th>本地主选</th><th>许可条件</th><th>零条件降级</th></tr></thead><tbody><tr><td>场景锚点</td><td>Qwen-Image 2512 Lightning 4-step</td><td>Apache-2.0，无条件</td><td>复用已有场景图（自行授权）</td></tr><tr><td>5 秒镜头</td><td>LTX-2.5 distilled nvfp4</td><td>附条件：主体年营收 &lt; US$10M、非竞争、AI 披露</td><td>Wan 2.2 5B（Apache-2.0）</td></tr><tr><td>可选双旗舰</td><td>MiniMax H3 4-step turbo</td><td>附条件：年营收 &lt; US$20M、排除美欧英韩主体、标注 Powered by MiniMax H3</td><td>Wan 2.2 5B</td></tr><tr><td>环境音/配乐</td><td>ACE-Step 1.5 XL turbo（纯音乐）</td><td>MIT（登记表口径）</td><td>本地环境声或免版权音效（记录来源）</td></tr><tr><td>旁白/字幕</td><td>Qwen3-TTS 0.6B + Qwen3-ForcedAligner 0.6B</td><td>均为 Apache-2.0；对齐用于说话旁白有效，演唱退化</td><td>纯字幕 + 人工听点</td></tr><tr><td>合成</td><td>FFmpeg</td><td>按自身许可使用</td><td>本地剪辑软件导出</td></tr></tbody></table></div>
+<p>附条件模型发布前逐项核对；不满足就用 Wan 2.2 5B 零条件栈。若使用真实旅行照片作锚点，必须先确认照片与人物肖像授权，不要拿他人照片直接生成再商用。</p>
+<h2 id="s5">实跑对照：从 Studio 的渡口场景学到什么</h2>
+<p>本机 Studio 主片《渡口的灯》与第二结局都围绕同一个渡口空间展开：原 50 秒主片已建立码头、木桩与灯，<a href="https://ai.tvcn.org/films/#p0-alt" target="_blank" rel="noopener">第二结局</a> 只新增 2 条 5 秒 LTX-2.5 清晨渡口镜头（桥、木桩铜灯、远岸）和 4 秒片尾卡，承接原片空间与情绪。它验证了一条重要经验：<strong>续拍新镜头时，先确认原片光线、建筑与色调，再写新提示词</strong>；第二结局新增清晨锚点 P0_alt_lamp，保持暖铜灯与青灰晨雾，没有把原片重画一遍。</p>
+<h2 id="s6">操作步骤：做一条 30 秒旅行空间片</h2>
+<ol><li>写 50 字路线梗概：从 A 到 B，经过 C，情绪从“赶路”到“停下”。</li><li>画出 6 镜头表和每镜一个运动动词；确定主光时间（清晨/黄昏/雨夜）。</li><li>生成 3 张主锚点，逐张检查建筑、路面、光线；有文字的招牌改虚化或后期叠字。</li><li>生成 6 条 5 秒镜头，记录 seed/prompt/锚点；失败镜头隔离重生成。</li><li>生成纯音乐或环境声，控制音量 0.35–0.45；需要旁白时一句不超过 20 字。</li><li>合成：1920×1080、24fps、H.264 CRF19、AAC 192k、faststart；片头片尾字卡各留 3–4 秒。</li><li>导出中英 VTT、poster 与生成台账，按下方清单验收后交付。</li></ol>
+<h2 id="s7">验收清单</h2>
+<ul><li>[ ] 6 条镜头路线方向连续，没有无理由的 180 度翻转。</li><li>[ ] 同一地点的建筑、路面与主光方向在抽查帧中一致，无乱码招牌。</li><li>[ ] 每镜只有一个主动作，镜头时长 5 秒左右，无明显变形/融化。</li><li>[ ] 音乐/环境声/旁白响度平衡，片尾有淡出，不放任音频突然截断。</li><li>[ ] 使用外部照片时已记录授权；附条件模型满足条件或改用零条件栈。</li><li>[ ] 成片附中英字幕、封面、生成日志与 AI 生成披露。</li></ul>
+<h2 id="s8">常见失败与排障</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>现象</th><th>原因</th><th>处理</th></tr></thead><tbody><tr><td>同一地点每个镜头都像换地方</td><td>锚点特征没写进每条提示词</td><td>在主提示词里复述 3 个固定建筑/光线特征</td></tr><tr><td>招牌和路牌出现乱码</td><td>让图像/视频模型直接生成可读文字</td><td>画面写“无文字，招牌虚化”，地名后期叠字卡</td></tr><tr><td>镜头像明信片幻灯片</td><td>全部固定机位，没有路线运动和声音</td><td>每镜一个运动词，加环境声与镜头间方向引导</td></tr><tr><td>用真人旅行照作锚点被质疑授权</td><td>没记录照片与肖像许可</td><td>改用自制锚点或补授权记录；不确认就不商用</td></tr></tbody></table></div>
+<h2 id="s9">时间与成本</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>场景</th><th>时间</th><th>现金成本</th><th>说明</th></tr></thead><tbody><tr><td>全本地 30 秒</td><td>半天</td><td>¥0–80 电费</td><td>约 6 条镜头 + 1 张主锚点</td></tr><tr><td>全本地 60 秒</td><td>1 天</td><td>¥0–100 电费</td><td>10 条左右镜头，含重生成余量</td></tr><tr><td>云补镜头</td><td>半天</td><td>¥50–200</td><td>只建议补本地不擅长的特写/天气镜头</td></tr></tbody></table></div>
+<p>云端价格沿用 2026-12-18 核对基线，下单前看官方页；本机规格与镜头耗时来自 2026-12-29 实跑记录。</p>
+<h2 id="s10">参考来源</h2>
+<ul><li><a href="https://github.com/QwenLM/Qwen-Image" target="_blank" rel="noopener">Qwen-Image 官方仓库（Apache-2.0）</a></li><li><a href="https://ltx.io/model/license" target="_blank" rel="noopener">LTX 模型许可</a></li><li><a href="https://github.com/Wan-Video/Wan2.2" target="_blank" rel="noopener">Wan 2.2 官方仓库（Apache-2.0）</a></li><li><a href="https://github.com/ace-step/ACE-Step" target="_blank" rel="noopener">ACE-Step 官方仓库（MIT）</a></li><li><a href="https://ffmpeg.org/ffmpeg-doc.html" target="_blank" rel="noopener">FFmpeg 官方文档</a></li></ul>
+<p>许可与可商用状态以 <a href="https://ai.tvcn.org/models/" target="_blank" rel="noopener">模型全景</a> 与本地模型许可登记表为唯一真源。</p>
 </article>
-<div class="related v5-ai-related" aria-label="相关阅读"><a href="../start/route/">路线与条件：先判断你该走云还是本地 →</a> <a href="../models/">模型矩阵：按镜头选，不按排行榜选 →</a> <a href="../deliver/export/">导出/平台规格/QC：能上传，才算完成 →</a></div>
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../start/route/">路线与条件：先判断你该走云还是本地 →</a> <a href="../models/">模型矩阵：按镜头选，不按排行榜选 →</a> <a href="../deliver/export/">交付与导出：平台规格、压缩参数与文件命名 →</a></div>
+<section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>看完这一页，下一步可以做什么</h2><p>按你当前的位置推荐，每条都说明为什么值得点开；覆盖 2 个以上站点。</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/scenery-atmosphere/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">风景氛围：片型策展页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">把这篇放回「风景氛围」片型策展页：先看判断、样片、来路与验收清单。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">立项：工位页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到「立项」工位页：看这一站的交付标准、至少 3 篇课程与常见错误。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/pipelines/scenery-atmosphere/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI 做视频 · 管线</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">风景 / 氛围 / 旅拍：本地 AI 视频管线（P1）</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">想直接照着做成片：走 P1 本地管线，逐站选型与验收。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/vlog-structure/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">旅拍 Vlog 结构：先给一个地方的理由</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">补一门配套基础课：“旅拍 Vlog 结构：先给一个地方的理由”。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/travel-vlog-3min/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">素材 · 选材指南</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">3 分钟旅行 Vlog 素材包</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">动手前按素材包核对许可与署名。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+  </div>
+</section>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/travel/zh/index.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20%E7%BA%A0%E9%94%99%5D%20%E6%97%85%E6%8B%8D%2F%E7%A9%BA%E9%97%B4%EF%BC%9A%E5%9C%BA%E6%99%AF%E6%9D%BF%E3%80%81%E5%85%89%E7%BA%BF%E3%80%81%E7%A9%BA%E9%97%B4%E4%B8%8D%E8%B7%B3" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20%E7%BA%A0%E9%94%99%5D%20%E6%97%85%E8%A1%8C%2F%E7%A9%BA%E9%97%B4%EF%BC%9A%E5%9C%B0%E7%82%B9%E6%84%9F%E3%80%81%E8%B7%AF%E7%BA%BF%E9%80%BB%E8%BE%91%E4%B8%8E%206%20%E9%95%9C%E5%A4%B4%E7%BB%93%E6%9E%84" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
   <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../">回 AI 做视频首页 →</a>
 </div>
@@ -134,6 +144,10 @@
     </div>
     <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
     <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（38 成片场景 · 9 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（23 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
       <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
       <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
       <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
@@ -162,7 +176,7 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-28 · TVCN V5</span>
+    <span>更新 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>

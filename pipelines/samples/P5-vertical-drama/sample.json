@@ -10,15 +10,15 @@
   "primaryVideoModel": "MiniMax H3",
   "compareNoteZh": "对白与表演镜优先 H3；Wan 2.2 S2V-14B / Kandinsky 6.0 为兜底。",
   "compareNoteEn": "Dialogue and performance shots prefer H3; Wan 2.2 S2V-14B / Kandinsky 6.0 are fallbacks.",
-  "licenseNoteZh": "MiniMax H3（亚洲主体不触发地域排除；<US$20M；署名）；配音为 Qwen3-TTS 生成的虚构角色音。",
-  "licenseNoteEn": "MiniMax H3 (Asian operator not subject to regional exclusion; under US$20M; credit); voice is Qwen3-TTS for a fictional character.",
+  "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用——免费也不豁免，全球公开默认页与免费素材库不纳入其输出；历史样片列入阶段 0 复核与替换清单）；配音为 Qwen3-TTS 生成的虚构角色音。",
+  "licenseNoteEn": "MiniMax H3 (under US$20M; “Powered by MiniMax H3” credit; not to be published, displayed or licensed in the US, EU, UK or South Korea — free access does not exempt it; excluded from global public defaults and the free asset library; legacy sample enters stage-0 audit and replacement list); voice is Qwen3-TTS for a fictional character.",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--main.mp4",
+    "path": "/pipelines/assets/P5-vertical-drama/main.mp4",
     "bytes": 7083544
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--main-en.mp4",
+    "path": "/pipelines/assets/P5-vertical-drama/main-en.mp4",
     "bytes": 7123483
   },
   "poster": {
@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P5-vertical-drama/comparison.json",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
   "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
 }

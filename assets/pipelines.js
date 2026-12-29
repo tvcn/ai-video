@@ -72,7 +72,7 @@
             caution = strings.revenueCap || '';
           }
         } else if (market === 'unsure') {
-          // 亚洲运营主体默认 H3 可用；不确定是否定向美欧英韩时，先给不依赖 H3 的保守路线并提示。
+          // 默认与未知区域按全球公开处理：不展示 H3 输出；只有明确限定在非美欧英韩发行的路线才评估 H3 条款。
           if (id === 'P4' || id === 'P5' || id === 'P13' || premium.indexOf('H3') >= 0) {
             route = zero;
             caution = strings.unsureH3 || strings.globalNoH3 || '';

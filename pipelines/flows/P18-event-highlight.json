@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P18",
+  "slug": "event-highlight",
+  "titleZh": "活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18）",
+  "titleEn": "Event, Wedding & Performance Highlights: Local AI Video Pipeline (P18)",
+  "sourceZh": "pipelines/zh/event-highlight.md",
+  "sourceEn": "pipelines/en/event-highlight.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "活动流程表；机位/音频清单；授权表",
+      "primary": "人工确认活动流程、必保瞬间、肖像与音乐授权",
+      "fallback": "单机位版；纯现场声版",
+      "rationale": "不故意拍/传播未授权隐私；不把 AI 画面包装成现场"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工情绪线；流程表；Qwen3 8B 查漏",
+      "primary": "开场→人物→细节→高点→收束五段情绪线",
+      "fallback": "按时间线平铺纪录版",
+      "rationale": "优先真实情绪，不编造未发生的环节；单机位标注"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "致辞/采访转写；Qwen3-ASR；人工校对",
+      "primary": "现场声 + 必要字幕/标题卡；不写假旁白",
+      "fallback": "纯音乐 + 现场声，无旁白",
+      "rationale": "不替宾客/新人发言；致辞引用不断章取义"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "多机位同步表；选片表；Qwen3 8B",
+      "primary": "按必保瞬间列镜头表：主机位/特写/反应/空镜",
+      "fallback": "单机位按时间顺序选 8–12 镜",
+      "rationale": "同步误差先解决再剪；每个关键人物至少一个清晰镜头"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "真实素材；Qwen-Image 2512 标题卡",
+      "primary": "真实画面为主；标题卡可用 Qwen-Image 2512 生成",
+      "fallback": "纯色标题卡 + 现场字幕",
+      "rationale": "不用 AI 图替代现场/人物；标题卡不伪造主办方或明星"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "现场声；FFmpeg 降噪/响度；ACE-Step 1.5；Qwen3-ASR",
+      "primary": "现场声为主 + 原创配乐/授权曲；致辞字幕回核",
+      "fallback": "纯现场声；单声道采访",
+      "rationale": "音乐不盖现场声/致辞；无未授权热门曲；响度统一"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "不调用视频扩散；FFmpeg/Blender/调色工具",
+      "primary": "真实剪辑 + 稳定/调色 + 轻量动效字幕",
+      "fallback": "固定模板快剪",
+      "rationale": "不生成假活动画面；不换脸、不伪造宾客或演出"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；节拍分析辅助",
+      "primary": "按情绪线和节拍组接；高光 45–90 秒",
+      "fallback": "60 秒精简版；竖屏重构图",
+      "rationale": "保留自然现场声呼吸；切点不打断致辞关键句"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg loudnorm；字幕；调色 LUT",
+      "primary": "横屏 16:9 主版 + 竖屏 9:16 版；字幕校对",
+      "fallback": "只出竖版社媒版",
+      "rationale": "肤色统一；爆音/黑帧/糊片剔除；文件名带日期场地版本"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "素材清单；许可台账；SHA-256；QC 表",
+      "primary": "成片、竖版、字幕、封面、音源许可、宾客肖像清单",
+      "fallback": "花絮素材包",
+      "rationale": "涉未成年人/隐私镜头发布前复核；记录音乐与模型许可"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Run of show; camera/audio list; release sheet",
+      "primary": "Human confirms schedule, must-keep moments, portrait and music rights",
+      "fallback": "Single-camera edit; live-sound only",
+      "rationale": "Never capture or share private moments without consent; no AI faked event shots"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human emotion line; run of show; Qwen3 8B gap check",
+      "primary": "Five beats: opening, people, details, peak, close",
+      "fallback": "Chronological documentary cut",
+      "rationale": "Real emotion first; do not invent segments; label single-camera"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Speech/interview transcript; Qwen3-ASR; human proof",
+      "primary": "Live sound plus captions/title cards; no fake narration",
+      "fallback": "Music + live sound, no narration",
+      "rationale": "Never speak for guests; quote speeches with context"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Multicam sync map; selection sheet; Qwen3 8B",
+      "primary": "Shot list by must-keep moment: master, close-up, reaction, detail",
+      "fallback": "Single camera 8-12 shots in time order",
+      "rationale": "Fix sync before editing; every key person gets one clear shot"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Real footage; Qwen-Image 2512 title cards",
+      "primary": "Real footage leads; Qwen-Image 2512 title cards",
+      "fallback": "Solid title cards + live captions",
+      "rationale": "No AI replacement for people or venue; never fake organisers or stars"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Live sound; FFmpeg denoise/loudnorm; ACE-Step 1.5; Qwen3-ASR",
+      "primary": "Live sound leads + original/licensed music; proofed speech captions",
+      "fallback": "Live sound only; mono interview",
+      "rationale": "Music never buries speeches; no uncleared hits; unified loudness"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "No video diffusion; FFmpeg/Blender/colour tools",
+      "primary": "Real edit + stabilise/colour + light animated captions",
+      "fallback": "Fixed template quick cut",
+      "rationale": "Never generate fake event shots; no face swap or fake guests"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; beat analysis assist",
+      "primary": "Cut by emotion and beat; 45-90 second highlight",
+      "fallback": "60-second cut; vertical reframe",
+      "rationale": "Keep natural live-sound breathing; never cut mid-sentence in a speech"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg loudnorm; captions; colour LUT",
+      "primary": "16:9 landscape master + 9:16 vertical; proofed captions",
+      "fallback": "Vertical social cut only",
+      "rationale": "Unify skin tones; remove clipping/black frames/soft shots; filenames carry date-venue-version"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Asset list; licence ledger; SHA-256; QC sheet",
+      "primary": "Film, vertical, captions, cover, music licence, guest portrait list",
+      "fallback": "BTS asset pack",
+      "rationale": "Review minors/private shots before release; log music and model licences"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

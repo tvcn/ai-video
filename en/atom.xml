@@ -7,25 +7,25 @@
   <updated>2026-12-18T00:00:00+08:00</updated>
   <author><name>TVCN</name></author>
   <entry>
-    <title>About and editorial standards</title>
+    <title>About and editorial standards: how we write AI video guides</title>
     <id>https://ai.tvcn.org/en/about/</id>
     <link href="https://ai.tvcn.org/en/about/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>How the TVCN AI Video Field Guide writes, reviews, limits AI and corrects errors.</summary>
+    <summary>Editorial rules behind AI Video: free commercial use comes first, quality second; local runs, plans and illustrations are labelled separately; numbers are traceable. English pages are AI-assisted edited, not signed off by a native-speaker human editor.</summary>
   </entry>
   <entry>
-    <title>All pages</title>
+    <title>All pages: where to start reading</title>
     <id>https://ai.tvcn.org/en/articles/</id>
     <link href="https://ai.tvcn.org/en/articles/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>Every AI video page, grouped by task line.</summary>
+    <summary>A complete map of AI Video: watch six full films and 15 local pipelines first, then dive into 16 columns. Every older column article now carries format and station tags and links back to its pipeline and licence register.</summary>
   </entry>
   <entry>
-    <title>Export, platform specs and 12-point QC</title>
+    <title>Delivery and export: platform specs, encoding settings and file naming</title>
     <id>https://ai.tvcn.org/en/deliver/export/</id>
     <link href="https://ai.tvcn.org/en/deliver/export/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.</summary>
+    <summary>Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform specs, real local FFmpeg settings, a bilingual VTT workflow and six full-film examples.</summary>
   </entry>
   <entry>
     <title>Build dialogue, lip sync and a four-track mix in the right order</title>
@@ -126,11 +126,11 @@
     <summary>Auto captions save most of the transcription time, yet numbers, names, line breaks and reading speed still need review. Deliver SRT and VTT through five steps: transcript, cueing, translation, styling, export.</summary>
   </entry>
   <entry>
-    <title>AI lab: three demo recipes + a 10-second tool picker</title>
+    <title>AI Lab: three tested recipes and a ten-second route picker</title>
     <id>https://ai.tvcn.org/en/lab/</id>
     <link href="https://ai.tvcn.org/en/lab/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task.</summary>
+    <summary>The lab is not a showreel of tricks; it breaks real local runs into timing, shot size, models, sound and gates. Three recipes ran on this machine on 29 December 2026: a 38-second commercial, a 48-second MV and a 36-second vertical episode.</summary>
   </entry>
   <entry>
     <title>MiniMax H3: native audio, 9 references, and the 2K cloud line</title>
@@ -249,28 +249,28 @@
     <id>https://ai.tvcn.org/en/brand/</id>
     <link href="https://ai.tvcn.org/en/brand/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>No dialogue, no people — just 5–8 empty shots and one music track. It looks like the easiest format, yet it depends entirely on unity: colour, camera movement, texture and rhythm. Miss one and it becomes a stock-footage collage.</summary>
+    <summary>A dialogue-free brand film stands on five visual parameters, a six-shot structure and one sound bed. This page breaks down the mood board, shot order, local model stack and a real 38-second Ferry Cold Brew Tea case, with copyable settings, steps and checks.</summary>
   </entry>
   <entry>
-    <title>Tutorial / explainer: screen capture + AI inserts + voice-over</title>
+    <title>Explainer / tutorial: screen capture, analogy inserts and synced voice-over</title>
     <id>https://ai.tvcn.org/en/explainer/</id>
     <link href="https://ai.tvcn.org/en/explainer/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>An explainer is led by information, not by beauty shots. Screen capture keeps it accurate; AI only provides inserts and metaphors; voice-over and captions keep it clear.</summary>
+    <summary>A tutorial fails when it looks pretty but explains nothing. This page gives a local-first recipe: 60–70% faithful screen capture, 20–30% AI analogy inserts and 10% cards, with Qwen3-TTS and ForcedAligner keeping subtitles within 0.3s of the voice.</summary>
   </entry>
   <entry>
-    <title>Music video / concept piece: beats, style and transitions</title>
+    <title>Music video: write the song first, then the shots</title>
     <id>https://ai.tvcn.org/en/music-video/</id>
     <link href="https://ai.tvcn.org/en/music-video/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>A music video is not &apos;a song slapped onto footage&apos; — the picture follows the beat. Build a beat map first, then 4–8 shots; every cut needs a musical reason.</summary>
+    <summary>An MV is not stock footage laid over a track. Write and generate the song first, cut it into verse, chorus and bridge, lock character and location anchors, then build six to eight five-second shots. A real 48-second Last Tram case shows the whole chain and its subtitle limits.</summary>
   </entry>
   <entry>
-    <title>Travel / space: location board, light and spatial continuity</title>
+    <title>Travel and space: place identity, route logic and a six-shot structure</title>
     <id>https://ai.tvcn.org/en/travel/</id>
     <link href="https://ai.tvcn.org/en/travel/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>What gives away an AI travel film is rarely the face — it is the space: a door flips sides, the view outside changes, furniture jumps. Draw the floor plan before you chase beauty.</summary>
+    <summary>Travel films are not judged by sharpness alone; credibility depends on six shots sharing one building, light direction and route. This page gives a six-shot spatial structure, an anchor-map method, local model choices and a practical acceptance checklist.</summary>
   </entry>
   <entry>
     <title>Wan, LTX or Hunyuan: choosing local, long-take and 4K models</title>
@@ -473,7 +473,7 @@
     <id>https://ai.tvcn.org/en/pipelines/vertical-drama/</id>
     <link href="https://ai.tvcn.org/en/pipelines/vertical-drama/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 applies to the Shanghai-based operator (under US$20M, with credit).</summary>
+    <summary>A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 is limited to a release outside the US/EU/UK/KR (under US$20M, with credit).</summary>
   </entry>
   <entry>
     <title>Kids, Family &amp; Storybook: Local AI Video Pipeline (P6)</title>
@@ -494,7 +494,7 @@
     <id>https://ai.tvcn.org/en/pipelines/music-video/</id>
     <link href="https://ai.tvcn.org/en/pipelines/music-video/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; Shanghai-operator default, under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner word timing is a plan only (not installed locally; the sample uses ACE-Step beat timing plus manual cuts). No ready-made MV or outside licensed track is required.</summary>
+    <summary>Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; limited non-US/EU/UK/KR route (never on global public pages), under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner 0.6B is now installed and was run locally: it works on spoken voice-over (speech spans for 10 VO lines were measured) but degenerated on the 48-second sung vocal, so the film uses five section-block lyric subtitles and says so explicitly. A 48-second full MV, Last Tram, is also finished (six LTX-2.5 shots plus two MiniMax H3 shots). No ready-made MV or outside licensed track is required.</summary>
   </entry>
   <entry>
     <title>Explainer, Tutorial &amp; Science: Local AI Video Pipeline (P9)</title>
@@ -529,7 +529,7 @@
     <id>https://ai.tvcn.org/en/pipelines/game-tech-trailer/</id>
     <link href="https://ai.tvcn.org/en/pipelines/game-tech-trailer/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
-    <summary>A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the Shanghai-based operator (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.</summary>
+    <summary>A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the limited non-US/EU/UK/KR operator (never on global public pages) (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.</summary>
   </entry>
   <entry>
     <title>Public Service, Safety &amp; Policy: Local AI Video Pipeline (P14)</title>
@@ -537,5 +537,61 @@
     <link href="https://ai.tvcn.org/en/pipelines/public-service/"/>
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>Authoritative text and sign-off come first: real footage and infographics lead, dramatised scenes are labelled, official symbols and real people are never faked, and every legal reference, hotline, date and help channel is verified against the source.</summary>
+  </entry>
+  <entry>
+    <title>Podcast, Interview &amp; Roundtable: Local AI Video Pipeline (P15)</title>
+    <id>https://ai.tvcn.org/en/pipelines/podcast-interview/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/podcast-interview/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and context first, then add local transcription, chapters, dubbing and packaging.</summary>
+  </entry>
+  <entry>
+    <title>Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16)</title>
+    <id>https://ai.tvcn.org/en/pipelines/repurpose-clips/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/repurpose-clips/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect context, then automated vertical recomposition, caption safe areas and covers finish the set.</summary>
+  </entry>
+  <entry>
+    <title>Multilingual Dubbing &amp; Localisation: Local AI Video Pipeline (P17)</title>
+    <id>https://ai.tvcn.org/en/pipelines/localization-dubbing/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/localization-dubbing/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Turn owned films into multilingual subtitles, dubbing tracks and optional lip-sync versions: terminology, timing, cultural adaptation, TTS dubbing and market-licence checks in one route, promising only languages actually tested.</summary>
+  </entry>
+  <entry>
+    <title>Event, Wedding &amp; Performance Highlights: Local AI Video Pipeline (P18)</title>
+    <id>https://ai.tvcn.org/en/pipelines/event-highlight/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/event-highlight/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Real multi-camera or phone footage with cleared music becomes a 45-90 second event, wedding or performance highlight: sync and select first, then use AI for transcription, captions, colour and packaging, never to fake the event.</summary>
+  </entry>
+  <entry>
+    <title>Local Life, Food &amp; Store Visits: Local AI Video Pipeline (P19)</title>
+    <id>https://ai.tvcn.org/en/pipelines/local-life-food/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/local-life-food/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Real store and dish footage leads, with AI only filling unfilmable atmosphere and information graphics: 15-60 second store visits, group-buy ads or recipes with every price, address, deal and food shot verifiable.</summary>
+  </entry>
+  <entry>
+    <title>Interior, Property &amp; Space Tours: Local AI Video Pipeline (P20)</title>
+    <id>https://ai.tvcn.org/en/pipelines/property-interior/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/property-interior/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Use real floor plans, listings or self-shot spaces as the backbone for a 30-60 second continuous tour and before/after comparison: dimensions, orientation, area and price stay verifiable, and AI renovation shots are always labelled illustrative.</summary>
+  </entry>
+  <entry>
+    <title>Audiobook &amp; Audio Drama: Local AI Video Pipeline (P21)</title>
+    <id>https://ai.tvcn.org/en/pipelines/audiobook-audio-drama/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/audiobook-audio-drama/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Turn original or public-domain text into 5-20 minute multi-character audio chapters: chaptering, casting, multi-voice synthesis, SFX/score, loudness and ASR back-check, delivered with cover, chapter MP3/M4B and VTT.</summary>
+  </entry>
+  <entry>
+    <title>Game Highlights, Streams &amp; Virtual Presenters: Local AI Video Pipeline (P22)</title>
+    <id>https://ai.tvcn.org/en/pipelines/game-stream-vtuber/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/game-stream-vtuber/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight selection assists, vertical tracking crops and virtual-avatar packaging; never fake gameplay, records or real streamers.</summary>
   </entry>
 </feed>

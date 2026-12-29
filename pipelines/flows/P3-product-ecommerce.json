@@ -37,9 +37,9 @@
     },
     {
       "station": "04 关键帧",
-      "candidates": "实拍产品图；Qwen-Image 2512；Qwen-Image-Edit 2511；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（亚洲主体默认可用地区）；MOSS-Image；Z-Image Turbo",
+      "candidates": "实拍产品图；Qwen-Image 2512；Qwen-Image-Edit 2511；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（非美欧英韩限定地区）；MOSS-Image；Z-Image Turbo",
       "primary": "真实产品图 + Qwen-Image-Edit 2511 做一致性场景/局部修订；Qwen-Image 2512 做背景",
-      "fallback": "FLUX 3 Klein（<$5M，4K/10 参考）；H3-Image（亚洲主体默认可用地区/高配）；Z-Image Turbo 草图",
+      "fallback": "FLUX 3 Klein（<$5M，4K/10 参考）；H3-Image（非美欧英韩限定地区/高配）；Z-Image Turbo 草图",
       "rationale": "产品本体优先实拍/低重绘；生成只补背景与光线；瓶型/标签/容量/颜色零变形；包装文字后期叠"
     },
     {
@@ -109,9 +109,9 @@
     },
     {
       "station": "04 Keyframes",
-      "candidates": "Real product plates; Qwen-Image 2512; Qwen-Image-Edit 2511; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default Shanghai-operator regions); MOSS-Image; Z-Image Turbo",
+      "candidates": "Real product plates; Qwen-Image 2512; Qwen-Image-Edit 2511; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default non-US/EU/UK/KR limited regions); MOSS-Image; Z-Image Turbo",
       "primary": "Real plate + Qwen-Image-Edit 2511 for consistent scene and local retouch; Qwen-Image 2512 for backgrounds",
-      "fallback": "FLUX 3 Klein under US$5M; H3-Image only in default Shanghai-operator regions; Z-Image Turbo drafts",
+      "fallback": "FLUX 3 Klein under US$5M; H3-Image only in default non-US/EU/UK/KR limited regions; Z-Image Turbo drafts",
       "rationale": "Keep the physical product as source pixels. Generation adds background and light only, with zero change to shape, label, volume or colour; packaging type is overlaid later."
     },
     {
@@ -151,5 +151,5 @@
     }
   ],
   "stationsCount": 10,
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

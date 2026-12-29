@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P15",
+  "slug": "podcast-interview",
+  "titleZh": "播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）",
+  "titleEn": "Podcast, Interview & Roundtable: Local AI Video Pipeline (P15)",
+  "sourceZh": "pipelines/zh/podcast-interview.md",
+  "sourceEn": "pipelines/en/podcast-interview.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "节目立项表；Qwen3 8B 查漏；许可与授权清单",
+      "primary": "人工锁定节目形态、时长、平台与嘉宾授权",
+      "fallback": "单人访谈缩为音频版；圆桌拆章节",
+      "rationale": "没有肖像/音频授权不进入剪辑；合成分支必须单独标注"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工章节设计；Qwen3 14B/8B 结构建议",
+      "primary": "人工做 3–5 个章节问题与开场钩子",
+      "fallback": "Qwen3 8B 给三个备选问题顺序",
+      "rationale": "章节问题必须服务嘉宾原意，不诱导冲突或制造金句"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "提纲模板；Qwen3；专名表",
+      "primary": "人工提纲 + 专名校对表 + 敏感话题边界",
+      "fallback": "Qwen3 14B 润色问题，不替嘉宾写答案",
+      "rationale": "问题短、可回答；禁止把模型猜测写成嘉宾观点"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "章节表；时间码表；Qwen3 8B 摘要",
+      "primary": "章节 + 字幕安全区 + 竖屏切片镜头表",
+      "fallback": "FFmpeg 静态封面 + 音频波形可视化",
+      "rationale": "先按时间码定结构，再决定是否拍/剪画面；切片保留上下文"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；SVG/FFmpeg 图形",
+      "primary": "Qwen-Image 2512 做封面与章节卡；真实访谈用授权实拍",
+      "fallback": "纯色/渐变静态封面；不伪造嘉宾照片",
+      "rationale": "封面不得冒充真实照片或虚构机构；人物照只使用授权实拍"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-ASR；faster-whisper；Qwen3-TTS；ACE-Step 1.5；FFmpeg",
+      "primary": "真实录音为主；ASR 双路回核；BGM 用 ACE-Step 1.5 或已授权",
+      "fallback": "单路 faster-whisper 校对；无 BGM 纯人声版",
+      "rationale": "响度按播客与视频分别过检；人声不被音乐盖；合成旁白必须标注"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "FFmpeg；SVG；授权实拍；不使用视频扩散模型",
+      "primary": "真实访谈/录屏/波形可视化与封面合成",
+      "fallback": "纯音频 + 静态章节卡",
+      "rationale": "不做 AI 假访谈或让模型模拟真人臉；画面只服务信息"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut",
+      "primary": "按章节粗剪 + 60–90 秒精剪 + 3 条竖屏切片",
+      "fallback": "人工微调节奏；多语字幕版",
+      "rationale": "切片不断章取义；嘉宾原声不替换；保留上下文句"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg loudnorm；faster-whisper 字幕；SRT/VTT",
+      "primary": "音频 MP3/WAV + 1080p 字幕视频 + 竖屏切片 + 封面",
+      "fallback": "音频优先交付，视频作为附加",
+      "rationale": "字幕逐句校对；专名/数字零错；视频/音频响度分别达标"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "归档脚本；许可台账；SHA-256；章节文件",
+      "primary": "分轨音频、最终混音、视频、字幕、切片、封面、许可与 QC",
+      "fallback": "播客托管用章节 Markdown",
+      "rationale": "嘉宾授权与模型清单入包；标注 AI 合成片段与真实录音边界"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Show brief; Qwen3 8B gap check; release checklist",
+      "primary": "Human locks format, runtime, platforms and guest releases",
+      "fallback": "Single interview trimmed to audio; roundtable split by chapter",
+      "rationale": "No portrait/audio release means no edit; label synthetic branches separately"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human chapter design; Qwen3 14B/8B structure sparring",
+      "primary": "Human writes three to five chapter questions and an opening hook",
+      "fallback": "Qwen3 8B suggests three alternate question orders",
+      "rationale": "Questions serve the guest meaning; no baiting conflict or manufactured quotes"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Outline template; Qwen3; names/terms sheet",
+      "primary": "Human outline + proper-noun sheet + sensitive-topic boundaries",
+      "fallback": "Qwen3 14B polishes questions, never writes guest answers",
+      "rationale": "Questions stay short and answerable; never attribute model guesses to guests"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Chapter sheet; timecode sheet; Qwen3 8B summaries",
+      "primary": "Chapter map + caption safe areas + vertical clip shot list",
+      "fallback": "FFmpeg still cover + audio waveform visualiser",
+      "rationale": "Lock structure by timecode before deciding visuals; clips keep context"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; SVG/FFmpeg graphics",
+      "primary": "Qwen-Image 2512 covers and chapter cards; licensed live footage for interviews",
+      "fallback": "Solid/gradient still cover; never fake guest photos",
+      "rationale": "Covers must not fake photos or institutions; people only from licensed footage"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Qwen3-ASR; faster-whisper; Qwen3-TTS; ACE-Step 1.5; FFmpeg",
+      "primary": "Real recording leads; dual ASR proofing; ACE-Step or licensed BGM",
+      "fallback": "Single-pass faster-whisper proofing; voice-only version",
+      "rationale": "Check podcast and video loudness separately; music never buries speech; label synthetic narration"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "FFmpeg; SVG; licensed footage; no video diffusion",
+      "primary": "Licensed interview footage, screen capture, waveform and cover compositing",
+      "fallback": "Audio-only with static chapter cards",
+      "rationale": "No AI fake interviews or synthetic faces of real people; visuals serve information"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut",
+      "primary": "Chapter rough cut + 60-90 second edit + three vertical clips",
+      "fallback": "Manual pacing polish; multilingual subtitle version",
+      "rationale": "No out-of-context clips; keep guest audio; retain context sentence"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg loudnorm; faster-whisper subtitles; SRT/VTT",
+      "primary": "MP3/WAV audio + 1080p subtitled video + vertical clips + cover",
+      "fallback": "Audio-first delivery, video optional",
+      "rationale": "Line-by-line proofing; zero name/number errors; separate loudness targets"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Archive script; licence ledger; SHA-256; chapter file",
+      "primary": "Split audio, final mix, video, subtitles, clips, cover, licences and QC",
+      "fallback": "Chapter Markdown for podcast hosts",
+      "rationale": "Pack releases and model ledger; separate AI synthetic parts from real recording"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

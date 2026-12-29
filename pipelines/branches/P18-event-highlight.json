@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P18",
+  "slug": "event-highlight",
+  "status": "ready",
+  "branches": [
+    {
+      "id": "main",
+      "labelZh": "《雨停之后》快剪结构演示 · 主样片",
+      "labelEn": "After the Rain — Structure Demo · main sample",
+      "model": "Qwen-Image 2512 / ACE-Step 1.5 BGM / FFmpeg",
+      "format": "16:9 · 1280×720",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--main.mp4",
+      "durationSec": 48,
+      "notesZh": "婚礼/活动快剪的节奏结构演示：因暂无真实多机位授权素材，按计划不生成假婚礼人物与假现场，仅用 Qwen-Image 2512 原创“雨后光色”空镜 + FFmpeg 节拍卡点 + ACE-Step 1.5 原创配乐展示 48 秒快剪结构（引子/誓言/祝福/尾声）。本样片为 evidence 级结构演示，不冒充真实活动记录；多机位同步与现场声混音待授权实拍后补跑。",
+      "notesEn": "Rhythm/structure demo for event highlights: with no licensed real multicam footage yet, we do not fabricate wedding people or venues. It uses original Qwen-Image 2512 rain-and-light atmosphere plates, FFmpeg beat cuts and original ACE-Step 1.5 music to show a 48-second structure (intro / vow / blessing / coda). This is evidence-level structure only, not a real event record; multicam sync and live-audio mix remain pending licensed footage."
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}

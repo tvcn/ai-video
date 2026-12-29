@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P21",
+  "slug": "audiobook-audio-drama",
+  "titleZh": "有声书 / 广播剧 / 音频故事：本地 AI 视频管线（P21）",
+  "titleEn": "Audiobook & Audio Drama: Local AI Video Pipeline (P21)",
+  "sourceZh": "pipelines/zh/audiobook-audio-drama.md",
+  "sourceEn": "pipelines/en/audiobook-audio-drama.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "文本版权表；音色授权表；Qwen3 查漏",
+      "primary": "人工确认文本权利、章节数、角色表与音色来源",
+      "fallback": "单人朗读版",
+      "rationale": "文本/音色授权不清不做；儿童内容控制惊吓与音量"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "原文；人工章节表；Qwen3 14B",
+      "primary": "人工分章：每章 5–15 分钟，有钩子与收束",
+      "fallback": "按原书章节",
+      "rationale": "不篡改原意；儿童改编去除不适龄内容并标注改编"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "原文；角色表；Qwen3 14B；人工校对",
+      "primary": "逐句标注说话人/情绪/停顿，校对多音字与数字",
+      "fallback": "单人旁白 + 对白朗读",
+      "rationale": "角色不串线；旁白与对白清楚分层；不添加原文没有的事实"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "章节表；时间码粗估；场景音效表",
+      "primary": "每章场景/情绪曲线 + 音效点 + 音乐进出点",
+      "fallback": "纯旁白无音效版",
+      "rationale": "不靠字幕兜底，声音本身要交代空间与动作；上下文清楚"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512 封面；字体授权",
+      "primary": "Qwen-Image 2512 原创章节封面 + 统一版式",
+      "fallback": "纯文字/几何封面",
+      "rationale": "封面不冒充真人作者或演员；儿童/恐怖题材年龄标识清晰"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B/1.7B；VoxCPM2；CosyVoice 3；ACE-Step 1.5；FFmpeg",
+      "primary": "Qwen3-TTS 0.6B CustomVoice 多音色 + 分层混音 + loudnorm",
+      "fallback": "单人音色；VoxCPM2/CosyVoice 3 替换",
+      "rationale": "音色与角色绑定后不随意换；ASR 回核；不模仿真人声线"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "不生成视频；封面图 + 章节卡",
+      "primary": "音频为主，封面/章节卡/字幕视频作为附加",
+      "fallback": "纯音频 + 文本",
+      "rationale": "不用 AI 视频假造真人作者访谈；所有合成音显著标注"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg/音频剪辑工具；时间线脚本",
+      "primary": "按章节粗剪 + 语速/停顿人工修正 + 场景音效",
+      "fallback": "单轨朗读版",
+      "rationale": "对话不压过旁白；留自然呼吸；剪掉明显机械停顿和错读"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg loudnorm；M4B/MP3；VTT/文本",
+      "primary": "每章音频 + 合集 M4B/MP3 + VTT/文本 + 封面",
+      "fallback": "独立章节 MP3",
+      "rationale": "响度按有声书/播客标准；章节标记/元数据齐全；无爆音削波"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "章节清单；ASR 回核表；许可台账；SHA-256",
+      "primary": "音频、封面、章节稿、VTT、节目说明、QC 与 AI 标识",
+      "fallback": "播客 RSS 章节文件",
+      "rationale": "记录音色来源和合成范围；不把 AI 合成说成真人录制"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Text rights sheet; voice rights sheet; Qwen3 gap check",
+      "primary": "Human confirms text rights, chapter count, cast list and voice origins",
+      "fallback": "Single-narrator version",
+      "rationale": "No unclear text/voice rights; keep children content gentle and age-appropriate"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Source text; human chapter map; Qwen3 14B",
+      "primary": "Human chaptering: 5-15 minutes each with hook and close",
+      "fallback": "Follow original chapters",
+      "rationale": "Do not distort meaning; flag age-appropriate adaptations for kids"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Source text; cast list; Qwen3 14B; human proof",
+      "primary": "Line-level speaker/emotion/pause tags; proof polyphones and numbers",
+      "fallback": "Single narrator reading dialogue",
+      "rationale": "Distinct characters; clear narration/dialogue layers; no added facts"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Chapter map; rough timing; SFX sheet",
+      "primary": "Scene/emotion curve + SFX points + music in/out per chapter",
+      "fallback": "Narration without SFX",
+      "rationale": "Sound alone must convey space and action; keep context clear"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512 covers; licensed fonts",
+      "primary": "Qwen-Image 2512 original chapter covers + consistent layout",
+      "fallback": "Text/geometric covers",
+      "rationale": "Never fake real authors/actors; clear age labels for kids or horror"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Qwen3-TTS 0.6B/1.7B; VoxCPM2; CosyVoice 3; ACE-Step 1.5; FFmpeg",
+      "primary": "Qwen3-TTS 0.6B CustomVoice multi-voice + layered mix + loudnorm",
+      "fallback": "Single voice; VoxCPM2/CosyVoice 3 swap",
+      "rationale": "Lock voice-to-character mapping; ASR back-check; never imitate real voices"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "No video generation; cover and chapter cards",
+      "primary": "Audio leads; cover/chapter cards/caption video optional",
+      "fallback": "Audio + text only",
+      "rationale": "No AI video faking author interviews; label all synthetic voices"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg/audio editor; timeline script",
+      "primary": "Chapter rough cut + manual pace/pause fixes + scene SFX",
+      "fallback": "Single-track reading",
+      "rationale": "Dialogue never drowns narration; keep breathing; remove mechanical pauses and misreads"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg loudnorm; M4B/MP3; VTT/script",
+      "primary": "Per-chapter audio + collection M4B/MP3 + VTT/script + cover",
+      "fallback": "Per-chapter MP3",
+      "rationale": "Audiobook/podcast loudness target; chapter markers/metadata complete; no clipping"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Chapter list; ASR check sheet; licence ledger; SHA-256",
+      "primary": "Audio, cover, script, VTT, show notes, QC and AI disclosure",
+      "fallback": "Podcast RSS chapter file",
+      "rationale": "Log voice origins and synthetic scope; never claim human recording"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

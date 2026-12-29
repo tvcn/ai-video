@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P17",
+  "slug": "localization-dubbing",
+  "status": "ready",
+  "titleZh": "《渡口的灯》英语配音版",
+  "titleEn": "The Ferry Lamp — English Dub",
+  "loglineZh": "把自有 64 秒 AI 短片《渡口的灯》第二结局做成英文配音 + 英文字幕本地化样片（Qwen3-TTS Aiden）；无口型同步，仅英文一门外语已实测。",
+  "loglineEn": "TVCN’s own 64-second AI short The Ferry Lamp (alternate ending) localised with English dubbing and subtitles (Qwen3-TTS Aiden); no lip-sync, and only English is tested.",
+  "primaryVideoModel": "Qwen3 + Qwen3-TTS + Qwen3-ForcedAligner + FFmpeg",
+  "compareNoteZh": "本地化：Qwen3-TTS 英配 + SRT/VTT/ASS 字幕 + FFmpeg 重封；不做口型驱动，不宣称其他语种已测。",
+  "compareNoteEn": "Localisation: Qwen3-TTS English dub, SRT/VTT/ASS captions and FFmpeg remux; no lip-sync re-driving and no claim that other languages are tested.",
+  "licenseNoteZh": "原片/字幕/配音/肖像授权必须覆盖本地化与再分发；不克隆未授权真人；合成配音显著标注；只承诺已实测语种。",
+  "licenseNoteEn": "Source, script, dubbing and portrait rights must cover localisation and redistribution; no cloning real voices; label synthetic dubbing; only promise tested languages.",
+  "durationSec": 64,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4",
+    "bytes": 18216910
+  },
+  "masterEn": null,
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--poster.jpg",
+    "bytes": 101305
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--anchor.png",
+    "bytes": 1784376
+  },
+  "branches": [
+    "main"
+  ],
+  "branchesCount": 1,
+  "comparisonPath": "/pipelines/comparisons/P17-localization-dubbing/comparison.json",
+  "generatedAt": "2026-12-29",
+  "honestyZh": "多语言本地化演示：以 TVCN 自有 64 秒 AI 短片《渡口的灯》第二结局为源片，英文旁白由 Qwen3-TTS 0.6B（Aiden）合成，英文 SRT/VTT 与 ASS 字幕由 FFmpeg 烧录；不承诺口型同步（未做人脸口型改驱动），仅交付已实测的英文一门外语，其他语种不宣称支持。",
+  "honestyEn": "Localisation demo: TVCN’s own 64-second AI short The Ferry Lamp (alternate ending) is the source. English narration is synthesised with Qwen3-TTS 0.6B (Aiden); English SRT/VTT/ASS captions are burned in via FFmpeg. No lip-sync is claimed (no face re-driving was run); only English is tested — other languages are not claimed."
+}

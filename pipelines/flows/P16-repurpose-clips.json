@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P16",
+  "slug": "repurpose-clips",
+  "titleZh": "长视频切条 / 直播切片：本地 AI 视频管线（P16）",
+  "titleEn": "Long-Video & Livestream Recuts: Local AI Video Pipeline (P16)",
+  "sourceZh": "pipelines/zh/repurpose-clips.md",
+  "sourceEn": "pipelines/en/repurpose-clips.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "源片授权表；平台规格表；Qwen3 查漏",
+      "primary": "人工确认版权/肖像/音乐与目标平台",
+      "fallback": "仅做横屏切条；批量模板",
+      "rationale": "没有切片授权不做；记录源文件 SHA-256 与许可依据"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工章节表；Qwen3 14B/8B 选高光",
+      "primary": "人工定义 5 类高光：观点/冲突/方法/故事/金句",
+      "fallback": "规则评分 + 人工复选",
+      "rationale": "高光必须能独立成立且保留上下文，不制造低俗标题党"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "转写稿；标题模板；Qwen3",
+      "primary": "人工写“上下文句 + 钩子 + 结论”三句卡片",
+      "fallback": "Qwen3 8B 给 3 个备选标题",
+      "rationale": "标题不夸大、不虚构数据；数字与人名逐条核对"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "章节表；主体轨迹表；竖屏安全区",
+      "primary": "横竖双版分镜：原画幅 + 主体居中 + 字幕安全区",
+      "fallback": "纯动态字幕版；固定中景裁切",
+      "rationale": "入出点按完整句；不在单词中间切断，不切掉主体头部"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；SVG 封面模板",
+      "primary": "Qwen-Image 2512 生成封面底图 + 固定字体排版",
+      "fallback": "源片高光帧 + 粗体标题",
+      "rationale": "封面不冒充未发生的场面；不使用未授权明星/品牌 logo"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "原片音轨；FFmpeg loudnorm；faster-whisper",
+      "primary": "保留原声并做降噪/响度统一；必要时加授权 BGM",
+      "fallback": "纯字幕无 BGM；环境声保留",
+      "rationale": "原声不被替换或伪造；背景音乐必须有商用授权；响度统一"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "FFmpeg；OpenCV；不调用视频扩散",
+      "primary": "原片裁切 + 竖屏追踪 + 动态字幕 + 定格片头",
+      "fallback": "静态背景 + 字幕卡",
+      "rationale": "不生成假原片镜头；不改口型、不造表情、不加假证言"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut",
+      "primary": "批量粗切 + 人工节奏微调 + 横竖版对照",
+      "fallback": "纯手工剪 3 条精品",
+      "rationale": "每条切片独立可懂；节奏快但不截断论证；保留完整结尾"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg；字幕烧录/软字幕；封面导出",
+      "primary": "1080×1920 竖屏 + 16:9 横屏 + SRT + 封面 + 标题",
+      "fallback": "仅竖屏或仅横屏",
+      "rationale": "字幕在安全区、不遮脸；帧率/码率/音频按平台规格"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "批量命名脚本；CSV 清单；SHA-256",
+      "primary": "源片时间码对照表 + 切片包 + 封面 + 许可台账",
+      "fallback": "发布排期表",
+      "rationale": "每条切片回链源时间码；标注人工复核人与 AI 辅助环节"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Source rights sheet; platform specs; Qwen3 gap check",
+      "primary": "Human confirms copyright, portrait, music and target platforms",
+      "fallback": "Landscape clips only; batch template",
+      "rationale": "No recut rights means no work; record source SHA-256 and rights basis"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human chapter map; Qwen3 14B/8B highlight proposals",
+      "primary": "Human defines five highlight types: opinion, conflict, method, story, quote",
+      "fallback": "Rule scoring + human selection",
+      "rationale": "Highlights must stand alone with context; no clickbait or distortion"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Transcript; title template; Qwen3",
+      "primary": "Human writes context sentence, hook and conclusion cards",
+      "fallback": "Qwen3 8B suggests three titles",
+      "rationale": "Titles never exaggerate or invent data; check names and numbers"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Chapter map; subject track; vertical safe zones",
+      "primary": "Landscape and vertical shot plan: source frame, subject centring, caption safe area",
+      "fallback": "Animated captions only; fixed medium crop",
+      "rationale": "In/out on full sentences; never cut mid-word or crop heads"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; SVG cover templates",
+      "primary": "Qwen-Image 2512 cover background + fixed typography",
+      "fallback": "Source highlight frame + bold title",
+      "rationale": "Covers never imply scenes that did not happen; no unlicensed celebrity/brand logos"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Source audio; FFmpeg loudnorm; faster-whisper",
+      "primary": "Keep original voice, denoise and normalise loudness; licensed BGM if needed",
+      "fallback": "No BGM, captions only; keep ambience",
+      "rationale": "Never replace or fake original voice; BGM needs commercial rights; unify loudness"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "FFmpeg; OpenCV; no video diffusion",
+      "primary": "Source crop + vertical tracker + animated captions + title card",
+      "fallback": "Static background + caption card",
+      "rationale": "No generated fake source shots; no lip changes, fake reactions or testimony"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut",
+      "primary": "Batch rough cuts + human pacing polish + landscape/vertical comparison",
+      "fallback": "Three hand-finished hero clips",
+      "rationale": "Every clip understandable alone; fast pacing never truncates the argument; keep ending"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg; burned-in or soft subtitles; cover export",
+      "primary": "1080x1920 vertical + 16:9 landscape + SRT + cover + title",
+      "fallback": "Vertical-only or landscape-only",
+      "rationale": "Captions in safe area, never over faces; frame rate, bitrate and audio to spec"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Batch naming; CSV manifest; SHA-256",
+      "primary": "Source timecode table + clip pack + covers + rights ledger",
+      "fallback": "Release calendar",
+      "rationale": "Link every clip back to source timecode; log human reviewer and AI assistance"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

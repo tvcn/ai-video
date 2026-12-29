@@ -12,7 +12,7 @@
     "modelB": "MiniMax H3",
     "status": "ready",
     "fileA": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--compare--ltx.mp4",
-    "fileB": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--compare--h3.mp4",
+    "fileB": "/pipelines/assets/P10-documentary-archive/compare/h3.mp4",
     "noteZh": "同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。",
     "noteEn": "Same first frame, same brief, 5-second golden test clip; A/B on theme, composition, motion, face/text stability and native audio; samples do not double-run the entire film."
   },
@@ -63,5 +63,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

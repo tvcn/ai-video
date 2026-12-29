@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>多语言配音 / 出海本地化：本地 AI 视频管线（P17） · TVCN AI 做视频</title>
+<meta name="description" content="把自有成片做成多语字幕、配音音轨和可选口型版本：术语表、时轴重排、文化改写、TTS 配音与分地区许可检查一条龙，只承诺已实测的语种。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/pipelines/localization-dubbing/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="多语言配音 / 出海本地化：本地 AI 视频管线（P17） · TVCN AI 做视频">
+<meta property="og:description" content="把自有成片做成多语字幕、配音音轨和可选口型版本：术语表、时轴重排、文化改写、TTS 配音与分地区许可检查一条龙，只承诺已实测的语种。">
+<meta property="og:url" content="https://ai.tvcn.org/pipelines/localization-dubbing/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"多语言配音 / 出海本地化：本地 AI 视频管线（P17）","description":"把自有成片做成多语字幕、配音音轨和可选口型版本：术语表、时轴重排、文化改写、TTS 配音与分地区许可检查一条龙，只承诺已实测的语种。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/localization-dubbing/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/localization-dubbing/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../assets/v5.css?v=7297b4aa">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/pipelines/localization-dubbing/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../pipelines/">← 视频管线</a>
+  <span class="v5-tag">P17 · 存量与活动</span>
+  <span class="v5-small v5-muted">10 工位逐站选型 · 许可第一门槛：可免费商用</span>
+</div>
+<nav class="pl-crumb" aria-label="管线导航">
+  <a href="../../pipelines/">全部管线</a>
+  <a href="https://tvcn.org/formats/localization-dubbing/">所属片型页：多语言配音</a>
+  <a href="https://tvcn.org/stages/initiation/">所属工位页：立项</a>
+  <a href="../../pipelines/#selector">选型器</a>
+  <a href="../../studio/">Studio</a>
+  <a href="../../models/">模型与许可</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">管线 P17 · 多语言配音 / 出海本地化</p>
+  <h1>多语言配音 / 出海本地化：本地 AI 视频管线（P17）</h1>
+  <p class="article-deck">把自有成片做成多语字幕、配音音轨和可选口型版本：术语表、时轴重排、文化改写、TTS 配音与分地区许可检查一条龙，只承诺已实测的语种。</p>
+  <div class="article-meta"><span class="pl-meta-id">P17</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-29</span><span>复核 2027-06-29</span><span>约 14 分钟</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
+  <span class="pl-station-strip-label">配套 Studio 通用教材</span>
+  <div><a href="../../studio/brief/"><b>00</b>立项</a><a href="../../studio/story/"><b>01</b>故事</a><a href="../../studio/script/"><b>02</b>剧本</a><a href="../../studio/storyboard/"><b>03</b>分镜</a><a href="../../studio/keyframes/"><b>04</b>定妆与关键帧</a><a href="../../studio/voice/"><b>05</b>声音</a><a href="../../studio/video/"><b>06</b>镜头生成</a><a href="../../studio/edit/"><b>07</b>剪辑</a><a href="../../studio/finish/"><b>08</b>字幕混音导出</a><a href="../../studio/deliver/"><b>09</b>交付与归档</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P17">
+  <div class="pl-section-head"><div><p class="eyebrow">实跑证据 · EVIDENCE</p><h2 id="pl-evidence-title-P17">先看样片与分支，再看每站为什么这样选</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>2026-12-29 许可口径更新</b>：
+  免费提供不等于豁免附条件许可：营收门槛看发布主体，地域排除约束发布、展示或许可使用的市场。带地域排除的模型（如 MiniMax H3、HunyuanVideo 1.5）不进入全球公开默认页与 CC BY 4.0 免费素材库；全球公开发行优先用 LTX-2.5（无地域排除，<US$10M、非直接竞争、AI 披露）或 Wan 2.2 5B 等零条件栈。现有 H3 历史样片已列入阶段 0 复核与替换清单。</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">实跑样片</span></span>
+    <span>Qwen3 + Qwen3-TTS + Qwen3-ForcedAligner + FFmpeg</span>
+    <span>1920×1080 · 24fps</span>
+    <span>64s</span>
+    <span>10/10 工位选型已解构</span>
+    <span>全站许可登记 54 个模型 + 6 个工具</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4">
+      你的浏览器不支持内嵌视频，请下载样片 MP4。
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>《一封寄往海外的信》</b> · 把自有 64 秒 AI 短片《渡口的灯》第二结局做成英文配音 + 英文字幕本地化样片（Qwen3-TTS Aiden）；无口型同步，仅英文一门外语已实测。</p>
+      <p class="pl-small">多语言本地化演示：以 TVCN 自有 64 秒 AI 短片《渡口的灯》第二结局为源片，英文旁白由 Qwen3-TTS 0.6B（Aiden）合成，英文 SRT/VTT 与 ASS 字幕由 FFmpeg 烧录；不承诺口型同步（未做人脸口型改驱动），仅交付已实测的英文一门外语，其他语种不宣称支持。</p>
+      <p class="pl-small"><b>许可与署名</b>：原片/字幕/配音/肖像授权必须覆盖本地化与再分发；不克隆未授权真人；合成配音显著标注；只承诺已实测语种。</p>
+    </div>
+  </div>
+  <p class="pl-small">逐工位结构化数据：已解构 10/10 个工位；完整候选差异、主选与落选原因见本页下方 10 工位表与 <a href="../../pipelines/flows/P17-localization-dubbing.json">flows JSON</a>。</p>
+  <h3>同一项目的多分支版本</h3>
+  <p>同一条管线不只给一个答案：主样片之外还有 1 个真实分支（双旗舰切换、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>《渡口的灯》英语配音版 · 主样片</b><span>Qwen3-TTS 0.6B Aiden / FFmpeg (source: TVCN own P0 alternate ending)</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4"></video>
+      </div>
+      <p>多语言本地化演示：以 TVCN 自有 64 秒 AI 短片《渡口的灯》第二结局为源片，英文旁白由 Qwen3-TTS 0.6B（Aiden）合成，英文 SRT/VTT 与 ASS 字幕由 FFmpeg 烧录；不承诺口型同步（未做人脸口型改驱动），仅交付已实测的英文一门外语，其他语种不宣称支持。</p>
+      <p class="pl-small">16:9 · 1280×720 · 64s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4" download>下载 MP4</a></p>
+    </article></div>
+  
+  <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
+  <p>视频对照只做代表性锚点镜头（5 秒），不整片翻倍重跑；分支样片另按完整清单制作。图像对照已就绪的列出真实样图，缺权重的明确标注，不用替代模型冒名。</p>
+  <p class="pl-small">视频 A/B 正在收口。</p>
+  <div class="pl-img-grid"><figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>待补跑</b><span>不伪造样图</span></div>
+      <figcaption><b>Qwen-Image 2512</b> · 待补跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>待补跑</b><span>不伪造样图</span></div>
+      <figcaption><b>Z-Image Turbo</b> · 待补跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>待补跑</b><span>不伪造样图</span></div>
+      <figcaption><b>MOSS-Image</b> · 待补跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · 权重未就绪<br><span class="pl-small">附条件可商用；本机未安装 21GB DiT / 1.2GB 图像 VAE 权重，列为待补，不伪造样图。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · 权重未就绪<br><span class="pl-small">附条件可商用（&lt;US$5M）；本机未安装权重且 HF 仓库受限，列为待补。</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
+      <figcaption><b>Z-Image Base</b> · 权重未就绪<br><span class="pl-small">Apache-2.0；本机安装的是 Z-Image Turbo，Base 权重未安装，单列不混用。</span></figcaption>
+    </figure></div>
+  <p class="pl-small">本管线视频对照：待补 · 图像对照就绪 1/6（缺权重：MiniMax H3-Image、FLUX 3 Klein、Z-Image Base）。 <a href="../../pipelines/compare/#P17-localization-dubbing">打开全站对照中心 →</a></p>
+</section>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：多语言配音 / 出海本地化怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例：怎样判断这条管线做对了</a></li><li><a href="#section-5">常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">参考来源与下一步</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">先看结论：多语言配音 / 出海本地化怎么从立项走到交付</h2>
+<p>本地化不是把字幕丢进翻译器。先确认原片与配音/声音授权，再按字幕、配音、口型三层做：字幕可直译但术语统一，配音要按画面时轴重写，口型版需要额外授权和实测，不能宣称“支持所有语种”。</p>
+<ul>
+<li><strong>A 档主选（满足条件）</strong>：Qwen3 14B/8B 翻译与术语约束 + Qwen3-ForcedAligner 0.6B 时轴对齐 + Qwen3-TTS 0.6B/1.7B（已就绪音色）+ CosyVoice 3/VoxCPM2 备选 + faster-whisper/Qwen3-ASR 回核 + FFmpeg。</li>
+<li><strong>零条件降级</strong>：上述全部为 Apache-2.0/MIT 或可商用工具；口型版仅在必要且合规时使用已授权的零条件/附条件方案，未就绪则不交付口型。</li>
+<li><strong>B / C 档路线</strong>：B 档仅做多语字幕 + 稿件校对；C 档只出翻译稿/字幕，不做配音与口型。</li>
+<li><strong>许可与市场提醒</strong>：原片、字幕文本、出镜人与声音必须有本地化与再分发授权；合成配音不得模仿真人声线；MiniMax H3 等有地域排除模型若用于口型，只在允许市场发布并结清许可，不进入全球素材库；只标注已实测语种。</li>
+</ul>
+<p><strong>适合</strong>：自有品牌片、课程、访谈、产品视频的英文字幕/配音与已实测第二语种。<strong>不适合</strong>：未获授权影视/直播；不经验证就承诺小语种口型；把配音冒充原发言人。<strong>前提</strong>：原片与人物/声音授权齐全；翻译必须母语审校或明确标注 AI 初译；未实测语种写成「待验证」。</p>
+<h2 id="section-2">开工顺序：5 步走到第一条可审片</h2>
+<ol>
+<li>填本地化单：源片路径、语种、目标平台、术语表、原片与人物/声音授权、是否要求口型；未测语种先做 10 秒样。</li>
+<li>用 Qwen3 按术语表和时轴做字幕翻译，标出双关/文化梗/敏感内容，母语审校或明确 AI 初译。</li>
+<li>对配音层做口语化改写：按目标语言语速重排句子，数字/专名/单位逐条核对，生成配音稿。</li>
+<li>用 Qwen3-TTS 0.6B/1.7B 或授权音色合成，Qwen3-ForcedAligner 对齐时轴，ASR 回核漏字/错音；口型版单独测试。</li>
+<li>用 FFmpeg 合成多语字幕/音轨，检查响度与字幕长度，输出语种对照表、许可说明与未测语种清单。</li>
+</ol>
+<h2 id="section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</h2>
+<blockquote class="v5-quote"><p>读法：主选前提默认是发布主体年营收与分发市场满足该模型的附条件许可；不满足就直接走备选/降级，不要先出片再补授权。每个工位结束后，用最后一列写清“什么算过关”再进入下一站。</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">工位</th><th scope="col">候选短名单</th><th scope="col">本管线主选</th><th scope="col">备选 / 降级</th><th scope="col">理由与验收</th></tr>
+</thead>
+<tbody>
+<tr><td>00 立项</td><td>本地化单；Qwen3 8B 查漏；许可清单</td><td>人工确认源片授权、目标语种/市场与术语表</td><td>只做字幕；只做已测语种</td><td>口型/声音授权未确认不做；说明原模型的地域限制与替换路径</td></tr>
+<tr><td>01 故事</td><td>人工语义拆解；Qwen3 14B</td><td>人工标出卖点、文化梗与禁忌，确定可改范围</td><td>Qwen3 8B 提示歧义点</td><td>不改变事实、价格、安全提示和品牌承诺；不擅自加卖点</td></tr>
+<tr><td>02 剧本</td><td>字幕转写；术语表；Qwen3；母语校对</td><td>机器初译 + 人工/母语审校字数与语气</td><td>仅 AI 初译并显著标注</td><td>数字、专名、单位、免责声明逐条回核；无审校不自称母语级</td></tr>
+<tr><td>03 分镜</td><td>时轴表；字幕行宽表；Qwen3-ForcedAligner</td><td>每句时间码 + 配音语速 + 字幕行宽/安全区</td><td>仅字幕时轴版</td><td>不把长句硬压进 2 秒；字幕不遮关键画面；保留阅读时间</td></tr>
+<tr><td>04 关键帧</td><td>源片画面；Qwen-Image 2512 标题卡</td><td>沿用已授权源画面；必要处换标题卡/数据卡</td><td>纯字幕/黑底字卡</td><td>不重绘品牌 logo；AI 画面若替换源片须明确标注</td></tr>
+<tr><td>05 声音</td><td>Qwen3-TTS 0.6B/1.7B；CosyVoice 3；VoxCPM2；faster-whisper 回核</td><td>已就绪音色 + 分句合成 + ASR 回核</td><td>授权真人重配；保留原声 + 字幕</td><td>不克隆未授权真人；合成音轨显著标注；保持角色音色一致</td></tr>
+<tr><td>06 镜头生成</td><td>不生成画面；必要口型仅用已就绪且许可允许模型</td><td>原片画面 + 字幕/音轨替换</td><td>无口型版直接交付</td><td>口型候选须先核对就绪与目标市场；未实测不交付、不宣称</td></tr>
+<tr><td>07 剪辑</td><td>FFmpeg；字幕/音轨多版本合成</td><td>中英双语及已测第三语种版本，逐帧对齐</td><td>仅字幕版</td><td>语速过快则改写句子，不加速到失真；保留音乐/音效层合法</td></tr>
+<tr><td>08 导出</td><td>FFmpeg 多轨；loudnorm；SRT/VTT</td><td>各语种独立字幕文件 + 混音音轨 + 可选成片</td><td>字幕包（SRT/VTT）+ 配音稿</td><td>检查目标语种响度、字幕行数、编码与平台兼容</td></tr>
+<tr><td>09 交付</td><td>语种对照表；许可台账；SHA-256</td><td>源片/译稿/配音/字幕版本、QC、未测语种清单</td><td>持续更新术语表</td><td>所有交付附带 AI 合成标识与审校状态；不夸大语种覆盖</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">真实样例：怎样判断这条管线做对了</h2>
+<p>假设一条 45 秒自有人物专访，先做英文字幕（母语审校 1 轮），再用已就绪的 Qwen3-TTS 英文音色配旁白版（不替换原嘉宾声，另出一条标注“AI 英文旁白”的版本）；如客户要求口型版，先做 5 秒测试并核对模型就绪与地区许可，不通过就只交字幕+配音版。</p>
+<h2 id="section-5">常见失败、错误与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
+</thead>
+<tbody>
+<tr><td>翻译语法没错但人物说话像纸片</td><td>逐字直译，不适配目标语语速和口语</td><td>按配音稿做口语化改写 + 分句合成</td><td>用 ASR 回核并做母语盲听，必要时重写整句</td></tr>
+<tr><td>字幕一闪而过根本读不完</td><td>从句太长或时间码太短</td><td>按目标语阅读速度拆分/压缩字幕</td><td>优先保留实义，不删否定词和数字</td></tr>
+<tr><td>口型版嘴部抽动或音色中途变了</td><td>口型模型未实测、分句温度/音色不稳</td><td>先做 5–10 秒小样，锁定音色参数</td><td>不通过就撤掉口型，只交付字幕/配音并标注</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>源片/字幕/配音/肖像授权与目标语种清单齐全</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>字幕由母语或人工审校，数字/专名/免责声明零错</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>配音时轴对齐、音色一致、ASR 回核通过</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>合成配音与 AI 口型明确标注，不冒充原发言人</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>只交付已实测语种；未测语种有明确待验证标记</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>输出多语 SRT/VTT、音轨/成片、术语表、对照表与许可台账</span></label></li>
+</ul>
+<h2 id="section-7">参考来源与下一步</h2>
+<ul>
+<li>Qwen3 仓库：https://github.com/QwenLM/Qwen3</li>
+<li>Qwen3-TTS 仓库：https://github.com/QwenLM/Qwen3-TTS</li>
+<li>Qwen3-ForcedAligner：https://github.com/QwenLM/Qwen3-ForcedAligner</li>
+<li>FFmpeg 官网：https://ffmpeg.org/</li>
+<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">23 条管线与选型器</a></li>
+</ul>
+<blockquote class="v5-quote"><p>状态说明：本页已补本地实跑的英文配音 + 英文字幕本地化样片（64 秒，2026-12-29），状态由规范稿升为 evidence；源片为 TVCN 自有 AI 短片《渡口的灯》第二结局，英文旁白 Qwen3-TTS Aiden；未做口型同步，仅英文一门外语已实测，其他语种不宣称支持。</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/repurpose-clips/"><small>← 上一条管线 P16</small>长视频切条 / 直播切片：本地 AI 视频管线（P16） →</a><a class="is-next" href="../../pipelines/event-highlight/"><small>下一条管线 P18 →</small>活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18） →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/repurpose-clips/">长视频切条 / 直播切片：本地 AI 视频管线（P16） →</a> <a href="../../pipelines/event-highlight/">活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18） →</a></div>
+<div class="v5-ai-foot" data-repro-pack>
+  <a class="v5-btn v5-btn-sm" href="../../repro/P17-localization-dubbing-repro-pack.zip" download>📦 下载一键复现包（文本包） · 42 KB</a>
+  <span class="v5-small v5-muted">含 README、plan、提示词、流程、分镜、许可与 checksums.sha256（不含大视频） · SHA-256 <code>958b8d3e821a996f…</code></span>
+</div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/localization-dubbing.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P17%20%E5%A4%9A%E8%AF%AD%E8%A8%80%E9%85%8D%E9%9F%B3%20%2F%20%E5%87%BA%E6%B5%B7%E6%9C%AC%E5%9C%B0%E5%8C%96%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P17%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../pipelines/">回管线总入口与选型器 →</a>
+</div>
+<section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>看完这一页，下一步可以做什么</h2><p>按你当前的位置推荐，每条都说明为什么值得点开；覆盖 2 个以上站点。</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/localization-dubbing/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">多语言配音：片型策展页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到所属片型页「多语言配音」：先判断这个片型适不适合你、要准备什么。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">立项：工位页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">所属工位页「立项」：去学这一工位的目标、完成标准与至少 3 篇课程。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/subtitles/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">字幕：让观众读完，不是逐字抄</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">去学这一工位/片型的基础课：“字幕：让观众读完，不是逐字抄”。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/ai-generated-assets/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">素材 · 选材指南</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">AI 生成素材许可指南：画面、配音与配乐能不能商用</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">找对应素材：按素材包核对选材与许可。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/article/china-dubbing/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">影像史 · 来路</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">中国译制片与配音简史：从翻译片组到 AI 声音</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">看同类历史：这个片型的来路与代表作品。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+  </div>
+</section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（38 成片场景 · 9 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（23 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 学视频课程</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI 做视频（本地实战片场）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 看视频指南与直播/短剧数据</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频素材与许可</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-29 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../assets/pipelines.js?v=706e743b" defer></script>
+</body>
+</html>

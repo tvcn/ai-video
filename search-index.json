@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28",
-  "total": 152,
+  "generatedAt": "2026-12-29",
+  "total": 168,
   "items": [
     {
-      "title": "关于与编辑标准",
-      "summary": "TVCN AI 视频工作库怎么写、怎么复核、AI 使用边界和更正规则。",
+      "title": "关于与编辑标准：我们怎样写 AI 视频教程",
+      "summary": "AI 做视频站的编辑原则：先过免费商用门槛，再比质量；实跑、规划与示意分开标注；每个数字尽量可复核；英语页面经 AI 辅助编辑但不是母语人工终审。本页公开我们的结构、来源与纠错方式。",
       "basePath": "/about/",
       "url": "https://ai.tvcn.org/about/",
       "lang": "zh",
@@ -18,8 +18,8 @@
       ]
     },
     {
-      "title": "全部页面",
-      "summary": "按任务线分组的全部 AI 视频页面。",
+      "title": "全部页面：从哪里开始读",
+      "summary": "AI 做视频站的完整导航：先看 6 支完整成片与 15 条本地管线，再按 16 个栏目进深读。每篇旧栏目文章都已挂片型/工位标签，并回链到对应管线与模型许可登记。",
       "basePath": "/articles/",
       "url": "https://ai.tvcn.org/articles/",
       "lang": "zh",
@@ -34,7 +34,7 @@
     },
     {
       "title": "品牌/氛围片：空镜、B-roll、统一色调",
-      "summary": "没有对白，没有人物，只有 5–8 个空镜和一条音乐。看起来最简单，实际上最考验\\\"统一\\\"：色调、运镜、质感、节奏，缺一个就像素材拼盘。",
+      "summary": "无对白的品牌片不靠台词撑场，靠 5 个视觉参数、6 条空镜结构和一条声音轨。本页把 mood board、镜头顺序、本地模型栈与《渡口冷萃茶》38 秒成片案例拆开，给可照抄的参数、步骤与验收表。",
       "basePath": "/brand/",
       "url": "https://ai.tvcn.org/brand/",
       "lang": "zh",
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "title": "导出/平台规格/QC：能上传，才算完成",
-      "summary": "成片在剪辑软件里好看没用，要能上传、手机外放清楚、字幕不挡脸、码率不被平台压糊。导出前跑 12 项 QC，不要直接传原始文件。",
+      "title": "交付与导出：平台规格、压缩参数与文件命名",
+      "summary": "成片做完只是半步，交付还要过平台规格、编码、字幕、命名和版权五道关。本页给 2026-12-18 核对的平台规格、本地 FFmpeg 实跑参数、双语 VTT 交付流程和 6 支完整成片案例。",
       "basePath": "/deliver/export/",
       "url": "https://ai.tvcn.org/deliver/export/",
       "lang": "zh",
@@ -198,8 +198,8 @@
       ]
     },
     {
-      "title": "About and editorial standards",
-      "summary": "How the TVCN AI Video Field Guide writes, reviews, limits AI and corrects errors.",
+      "title": "About and editorial standards: how we write AI video guides",
+      "summary": "Editorial rules behind AI Video: free commercial use comes first, quality second; local runs, plans and illustrations are labelled separately; numbers are traceable. English pages are AI-assisted edited, not signed off by a native-speaker human editor.",
       "basePath": "/en/about/",
       "url": "https://ai.tvcn.org/en/about/",
       "lang": "en",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "All pages",
-      "summary": "Every AI video page, grouped by task line.",
+      "title": "All pages: where to start reading",
+      "summary": "A complete map of AI Video: watch six full films and 15 local pipelines first, then dive into 16 columns. Every older column article now carries format and station tags and links back to its pipeline and licence register.",
       "basePath": "/en/articles/",
       "url": "https://ai.tvcn.org/en/articles/",
       "lang": "en",
@@ -228,8 +228,8 @@
       ]
     },
     {
-      "title": "Export, platform specs and 12-point QC",
-      "summary": "A video is not done when it looks good in the editor. It is done when it uploads, reads on a phone, and the captions do not cover a face. Run 12 checks before you publish.",
+      "title": "Delivery and export: platform specs, encoding settings and file naming",
+      "summary": "Finishing the cut is half the job; delivery still has to clear platform specs, encoding, subtitles, naming and rights. This page gives checked platform specs, real local FFmpeg settings, a bilingual VTT workflow and six full-film examples.",
       "basePath": "/en/deliver/export/",
       "url": "https://ai.tvcn.org/en/deliver/export/",
       "lang": "en",
@@ -453,8 +453,8 @@
       ]
     },
     {
-      "title": "AI lab: three demo recipes + a 10-second tool picker",
-      "summary": "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task.",
+      "title": "AI Lab: three tested recipes and a ten-second route picker",
+      "summary": "The lab is not a showreel of tricks; it breaks real local runs into timing, shot size, models, sound and gates. Three recipes ran on this machine on 29 December 2026: a 38-second commercial, a 48-second MV and a 36-second vertical episode.",
       "basePath": "/en/lab/",
       "url": "https://ai.tvcn.org/en/lab/",
       "lang": "en",
@@ -708,8 +708,8 @@
       ]
     },
     {
-      "title": "教程/解说：录屏 + AI 插入 + 旁白",
-      "summary": "教程片的主角是信息，不是画面。录屏保证准确，AI 只做插入镜头和比喻画面，旁白和字幕保证可懂。",
+      "title": "教程/解说：录屏 + 比喻插入 + 旁白字幕",
+      "summary": "教程片最怕画面漂亮却讲不清。本页给一条可照做的本地栈：60%–70% 录屏保真、20%–30% AI 比喻插入、10% 图卡，再用 Qwen3-TTS 与 ForcedAligner 把旁白和字幕对齐到 0.3 秒内。",
       "basePath": "/explainer/",
       "url": "https://ai.tvcn.org/explainer/",
       "lang": "zh",
@@ -798,8 +798,8 @@
       ]
     },
     {
-      "title": "AI 实验室：3 条 Demo 配方 + 10 秒选工具",
-      "summary": "Demo 不是一支假成片，而是一张能照着跑的镜头表。这里把短剧、产品、口播拆成时间轴，再用四个问题给出工具组合。没有真实素材，就不放装饰图。",
+      "title": "AI 实验室：3 条已实跑配方 + 10 秒选工具",
+      "summary": "实验室不是放炫技 Demo，而是把真实跑通的配方拆成时间、景别、模型、声音和验收门槛。本页用 2026-12-29 本机实跑的三条配方——38 秒广告、48 秒 MV、36 秒竖屏短剧——教你在 10 秒内选对路线。",
       "basePath": "/lab/",
       "url": "https://ai.tvcn.org/lab/",
       "lang": "zh",
@@ -873,8 +873,8 @@
       ]
     },
     {
-      "title": "MV/概念片：节拍、风格、转场",
-      "summary": "MV 不是\\\"给视频配一首歌\\\"，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。",
+      "title": "MV 音乐视频：先定歌，再做画面",
+      "summary": "MV 不是“给歌配素材”，而是先写歌、量小节、锁角色和场景，再按 5 个段落做 6–8 条 5 秒镜头。本页用 48 秒原创 MV《末班电车》的真实链路，拆开歌曲结构、分镜、双引擎和字幕边界。",
       "basePath": "/music-video/",
       "url": "https://ai.tvcn.org/music-video/",
       "lang": "zh",
@@ -1083,8 +1083,8 @@
       ]
     },
     {
-      "title": "旅拍/空间：场景板、光线、空间不跳",
-      "summary": "旅拍 AI 片最容易被识破的不是人脸，是空间：门朝向变了、窗户外景不对、家具位置跳。先做场景板，再谈美。",
+      "title": "旅行/空间：地点感、路线逻辑与 6 镜头结构",
+      "summary": "旅行空间片最贵的不是画质，而是可信度：同一地点要在 6 个镜头里保持建筑、光线和方向一致。本页给一套 6 镜头空间结构、锚点地图法、本地模型栈和可执行的验收清单。",
       "basePath": "/travel/",
       "url": "https://ai.tvcn.org/travel/",
       "lang": "zh",
@@ -1129,7 +1129,7 @@
     },
     {
       "title": "Brand / mood film: empty shots, B-roll and one unified grade",
-      "summary": "No dialogue, no people — just 5–8 empty shots and one music track. It looks like the easiest format, yet it depends entirely on unity: colour, camera movement, texture and rhythm. Miss one and it becomes a stock-footage collage.",
+      "summary": "A dialogue-free brand film stands on five visual parameters, a six-shot structure and one sound bed. This page breaks down the mood board, shot order, local model stack and a real 38-second Ferry Cold Brew Tea case, with copyable settings, steps and checks.",
       "basePath": "/en/brand/",
       "url": "https://ai.tvcn.org/en/brand/",
       "lang": "en",
@@ -1143,8 +1143,8 @@
       ]
     },
     {
-      "title": "Tutorial / explainer: screen capture + AI inserts + voice-over",
-      "summary": "An explainer is led by information, not by beauty shots. Screen capture keeps it accurate; AI only provides inserts and metaphors; voice-over and captions keep it clear.",
+      "title": "Explainer / tutorial: screen capture, analogy inserts and synced voice-over",
+      "summary": "A tutorial fails when it looks pretty but explains nothing. This page gives a local-first recipe: 60–70% faithful screen capture, 20–30% AI analogy inserts and 10% cards, with Qwen3-TTS and ForcedAligner keeping subtitles within 0.3s of the voice.",
       "basePath": "/en/explainer/",
       "url": "https://ai.tvcn.org/en/explainer/",
       "lang": "en",
@@ -1158,8 +1158,8 @@
       ]
     },
     {
-      "title": "Music video / concept piece: beats, style and transitions",
-      "summary": "A music video is not 'a song slapped onto footage' — the picture follows the beat. Build a beat map first, then 4–8 shots; every cut needs a musical reason.",
+      "title": "Music video: write the song first, then the shots",
+      "summary": "An MV is not stock footage laid over a track. Write and generate the song first, cut it into verse, chorus and bridge, lock character and location anchors, then build six to eight five-second shots. A real 48-second Last Tram case shows the whole chain and its subtitle limits.",
       "basePath": "/en/music-video/",
       "url": "https://ai.tvcn.org/en/music-video/",
       "lang": "en",
@@ -1173,8 +1173,8 @@
       ]
     },
     {
-      "title": "Travel / space: location board, light and spatial continuity",
-      "summary": "What gives away an AI travel film is rarely the face — it is the space: a door flips sides, the view outside changes, furniture jumps. Draw the floor plan before you chase beauty.",
+      "title": "Travel and space: place identity, route logic and a six-shot structure",
+      "summary": "Travel films are not judged by sharpness alone; credibility depends on six shots sharing one building, light direction and route. This page gives a six-shot spatial structure, an anchor-map method, local model choices and a practical acceptance checklist.",
       "basePath": "/en/travel/",
       "url": "https://ai.tvcn.org/en/travel/",
       "lang": "en",
@@ -2030,7 +2030,7 @@
     },
     {
       "title": "竖屏微短剧 / 连载：本地 AI 视频管线（P5）",
-      "summary": "90 秒一集、角色一致性与集尾钩子优先：从角色圣经、五段剧本、16 镜竖屏分镜到对白口型路线，讲清 H3 亚洲主体默认可用（<US$20M、署名）与 Kandinsky/LTX/Wan 零条件替代。",
+      "summary": "90 秒一集、角色一致性与集尾钩子优先：从角色圣经、五段剧本、16 镜竖屏分镜到对白口型路线，讲清 H3 仅限非美欧英韩限定发行（<US$20M、署名；全球公开页不使用）与 Kandinsky/LTX/Wan 零条件替代。",
       "basePath": "/pipelines/vertical-drama/",
       "url": "https://ai.tvcn.org/pipelines/vertical-drama/",
       "lang": "zh",
@@ -2050,7 +2050,7 @@
     },
     {
       "title": "Vertical Micro-Drama Series: Local AI Video Pipeline (P5)",
-      "summary": "A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 applies to the Shanghai-based operator (under US$20M, with credit).",
+      "summary": "A 90-second-per-episode vertical drama pipeline built on character bibles, five-part scripts, 16-shot boards and a dual-flagship dialogue strategy: when MiniMax H3 is limited to a release outside the US/EU/UK/KR (under US$20M, with credit).",
       "basePath": "/en/pipelines/vertical-drama/",
       "url": "https://ai.tvcn.org/en/pipelines/vertical-drama/",
       "lang": "en",
@@ -2142,7 +2142,7 @@
     },
     {
       "title": "MV / 音乐视觉：本地 AI 视频管线（P8）",
-      "summary": "音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，亚洲主体默认可用、<US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 词级对齐为规划（本机未装，样片以 ACE-Step 自带动拍点+人工卡点替代）。",
+      "summary": "音乐与画面全部本地自生成：先用 ACE-Step 1.5 XL（MIT）在本地做原创歌曲，再用 Qwen-Image 2512 定视觉、LTX-2.5（氛围）与 MiniMax H3（表演/同步 A/B，仅限非美欧英韩限定发行（全球公开页不使用）、<US$20M、署名）生成镜头，FFmpeg 完成卡点剪辑与中英字幕；Qwen3-ForcedAligner 0.6B 已在本机安装并实测：对旁白/对白人声有效（10 条 VO 语音跨度已量用），对 48 秒演唱人声退化，因此成片歌词字幕采用 5 段段落块并如实标注，不冒充逐句同步；另已完成 48 秒完整 MV《末班电车》（6 条 LTX-2.5 + 2 条 MiniMax H3）。",
       "basePath": "/pipelines/music-video/",
       "url": "https://ai.tvcn.org/pipelines/music-video/",
       "lang": "zh",
@@ -2162,7 +2162,7 @@
     },
     {
       "title": "Music Video & Music Visuals: Local AI Video Pipeline (P8)",
-      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; Shanghai-operator default, under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner word timing is a plan only (not installed locally; the sample uses ACE-Step beat timing plus manual cuts). No ready-made MV or outside licensed track is required.",
+      "summary": "Sound and picture are generated locally end to end: compose the original song with MIT-licensed ACE-Step 1.5 XL, design the look with Qwen-Image 2512, generate shots with LTX-2.5 (atmosphere) and MiniMax H3 (performance/sync A/B; limited non-US/EU/UK/KR route (never on global public pages), under US$20M, credit), and finish with FFmpeg beat cuts and bilingual lyric subtitles. Qwen3-ForcedAligner 0.6B is now installed and was run locally: it works on spoken voice-over (speech spans for 10 VO lines were measured) but degenerated on the 48-second sung vocal, so the film uses five section-block lyric subtitles and says so explicitly. A 48-second full MV, Last Tram, is also finished (six LTX-2.5 shots plus two MiniMax H3 shots). No ready-made MV or outside licensed track is required.",
       "basePath": "/en/pipelines/music-video/",
       "url": "https://ai.tvcn.org/en/pipelines/music-video/",
       "lang": "en",
@@ -2326,7 +2326,7 @@
     },
     {
       "title": "游戏 / App / 科技概念预告：本地 AI 视频管线（P13）",
-      "summary": "实机录屏与真实 UI 是主角，AI 概念镜头只做世界观与氛围，并全程标“概念演示”：30–90 秒预告以 MiniMax H3 概念镜头主选（亚洲主体默认可用、<US$20M、署名）+ LTX-2.5 氛围 A/B + Wan Animate 角色动作，实机 UI 全部真实采集并做卖点核对。",
+      "summary": "实机录屏与真实 UI 是主角，AI 概念镜头只做世界观与氛围，并全程标“概念演示”：30–90 秒预告以 MiniMax H3 概念镜头主选（仅限非美欧英韩限定发行（全球公开页不使用）、<US$20M、署名）+ LTX-2.5 氛围 A/B + Wan Animate 角色动作，实机 UI 全部真实采集并做卖点核对。",
       "basePath": "/pipelines/game-tech-trailer/",
       "url": "https://ai.tvcn.org/pipelines/game-tech-trailer/",
       "lang": "zh",
@@ -2344,7 +2344,7 @@
     },
     {
       "title": "Game, App & Tech Concept Trailer: Local AI Video Pipeline (P13)",
-      "summary": "A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the Shanghai-based operator (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.",
+      "summary": "A 30-90 second trailer pipeline where real gameplay capture and actual UI lead, and AI concept shots exist only for world-building and atmosphere with a persistent concept-demo label. MiniMax H3 leads concept shots by default for the limited non-US/EU/UK/KR operator (never on global public pages) (under US$20M, credit), with LTX-2.5 atmosphere A/B and Wan Animate character action; all UI is real capture and every launch claim is verified.",
       "basePath": "/en/pipelines/game-tech-trailer/",
       "url": "https://ai.tvcn.org/en/pipelines/game-tech-trailer/",
       "lang": "en",
@@ -2394,6 +2394,294 @@
         "P14",
         "public-service",
         "visual"
+      ]
+    },
+    {
+      "title": "播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）",
+      "summary": "把多人录音或访谈实拍做成可听的音频节目、可看的字幕视频和可传播的竖屏切片：先保住真实说话人的语气与上下文，再用本地转写、章节、配音与包装补全。",
+      "basePath": "/pipelines/podcast-interview/",
+      "url": "https://ai.tvcn.org/pipelines/podcast-interview/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-podcast-interview",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-podcast-interview",
+        "P15",
+        "podcast-interview",
+        "dialogue"
+      ]
+    },
+    {
+      "title": "Podcast, Interview & Roundtable: Local AI Video Pipeline (P15)",
+      "summary": "Turn multi-person recordings or filmed interviews into a listenable audio episode, a subtitled video and vertical clips: protect the real speakers and context first, then add local transcription, chapters, dubbing and packaging.",
+      "basePath": "/en/pipelines/podcast-interview/",
+      "url": "https://ai.tvcn.org/en/pipelines/podcast-interview/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-podcast-interview",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-podcast-interview",
+        "P15",
+        "podcast-interview",
+        "dialogue"
+      ]
+    },
+    {
+      "title": "长视频切条 / 直播切片：本地 AI 视频管线（P16）",
+      "summary": "把自有长视频、课程或直播回放拆成 3–30 条 15–45 秒竖屏切片：用本地 ASR 与 LLM 找高光，人工复核上下文，再自动重构竖屏、字幕安全区与封面。",
+      "basePath": "/pipelines/repurpose-clips/",
+      "url": "https://ai.tvcn.org/pipelines/repurpose-clips/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-repurpose-clips",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-repurpose-clips",
+        "P16",
+        "repurpose-clips",
+        "repurpose"
+      ]
+    },
+    {
+      "title": "Long-Video & Livestream Recuts: Local AI Video Pipeline (P16)",
+      "summary": "Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect context, then automated vertical recomposition, caption safe areas and covers finish the set.",
+      "basePath": "/en/pipelines/repurpose-clips/",
+      "url": "https://ai.tvcn.org/en/pipelines/repurpose-clips/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-repurpose-clips",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-repurpose-clips",
+        "P16",
+        "repurpose-clips",
+        "repurpose"
+      ]
+    },
+    {
+      "title": "多语言配音 / 出海本地化：本地 AI 视频管线（P17）",
+      "summary": "把自有成片做成多语字幕、配音音轨和可选口型版本：术语表、时轴重排、文化改写、TTS 配音与分地区许可检查一条龙，只承诺已实测的语种。",
+      "basePath": "/pipelines/localization-dubbing/",
+      "url": "https://ai.tvcn.org/pipelines/localization-dubbing/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-localization-dubbing",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-localization-dubbing",
+        "P17",
+        "localization-dubbing",
+        "repurpose"
+      ]
+    },
+    {
+      "title": "Multilingual Dubbing & Localisation: Local AI Video Pipeline (P17)",
+      "summary": "Turn owned films into multilingual subtitles, dubbing tracks and optional lip-sync versions: terminology, timing, cultural adaptation, TTS dubbing and market-licence checks in one route, promising only languages actually tested.",
+      "basePath": "/en/pipelines/localization-dubbing/",
+      "url": "https://ai.tvcn.org/en/pipelines/localization-dubbing/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-localization-dubbing",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-localization-dubbing",
+        "P17",
+        "localization-dubbing",
+        "repurpose"
+      ]
+    },
+    {
+      "title": "活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18）",
+      "summary": "真实多机位/手机素材 + 版权清晰音乐，做 45–90 秒活动、婚礼或演出快剪：先同步和选片，再用 AI 做转写、字幕、调色与包装，不拿 AI 画面假造现场。",
+      "basePath": "/pipelines/event-highlight/",
+      "url": "https://ai.tvcn.org/pipelines/event-highlight/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-event-highlight",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-event-highlight",
+        "P18",
+        "event-highlight",
+        "repurpose"
+      ]
+    },
+    {
+      "title": "Event, Wedding & Performance Highlights: Local AI Video Pipeline (P18)",
+      "summary": "Real multi-camera or phone footage with cleared music becomes a 45-90 second event, wedding or performance highlight: sync and select first, then use AI for transcription, captions, colour and packaging, never to fake the event.",
+      "basePath": "/en/pipelines/event-highlight/",
+      "url": "https://ai.tvcn.org/en/pipelines/event-highlight/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-event-highlight",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-event-highlight",
+        "P18",
+        "event-highlight",
+        "repurpose"
+      ]
+    },
+    {
+      "title": "本地生活 / 美食 / 探店：本地 AI 视频管线（P19）",
+      "summary": "门店/菜品实拍为主，AI 只补无法拍到的氛围空镜与信息动效：做 15–60 秒探店、团购或食谱片，价格、地址、套餐与食物特写逐项可核验。",
+      "basePath": "/pipelines/local-life-food/",
+      "url": "https://ai.tvcn.org/pipelines/local-life-food/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-local-life-food",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-local-life-food",
+        "P19",
+        "local-life-food",
+        "local"
+      ]
+    },
+    {
+      "title": "Local Life, Food & Store Visits: Local AI Video Pipeline (P19)",
+      "summary": "Real store and dish footage leads, with AI only filling unfilmable atmosphere and information graphics: 15-60 second store visits, group-buy ads or recipes with every price, address, deal and food shot verifiable.",
+      "basePath": "/en/pipelines/local-life-food/",
+      "url": "https://ai.tvcn.org/en/pipelines/local-life-food/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-local-life-food",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-local-life-food",
+        "P19",
+        "local-life-food",
+        "local"
+      ]
+    },
+    {
+      "title": "家装 / 房产 / 空间漫游：本地 AI 视频管线（P20）",
+      "summary": "以真实户型、房源或自拍空间为骨架，做 30–60 秒连续空间漫游与前后改造对照：尺寸、朝向、面积与价格逐项可核验，AI 改造镜头永远标“示意”。",
+      "basePath": "/pipelines/property-interior/",
+      "url": "https://ai.tvcn.org/pipelines/property-interior/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-property-interior",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-property-interior",
+        "P20",
+        "property-interior",
+        "local"
+      ]
+    },
+    {
+      "title": "Interior, Property & Space Tours: Local AI Video Pipeline (P20)",
+      "summary": "Use real floor plans, listings or self-shot spaces as the backbone for a 30-60 second continuous tour and before/after comparison: dimensions, orientation, area and price stay verifiable, and AI renovation shots are always labelled illustrative.",
+      "basePath": "/en/pipelines/property-interior/",
+      "url": "https://ai.tvcn.org/en/pipelines/property-interior/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-property-interior",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-property-interior",
+        "P20",
+        "property-interior",
+        "local"
+      ]
+    },
+    {
+      "title": "有声书 / 广播剧 / 音频故事：本地 AI 视频管线（P21）",
+      "summary": "把原创或公版文本做成 5–20 分钟多角色音频章节：分章、选角、多音色合成、音效/BGM、响度统一与 ASR 回核，交付封面、章节 MP3/M4B 与 VTT。",
+      "basePath": "/pipelines/audiobook-audio-drama/",
+      "url": "https://ai.tvcn.org/pipelines/audiobook-audio-drama/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-audiobook-audio-drama",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-audiobook-audio-drama",
+        "P21",
+        "audiobook-audio-drama",
+        "live-audio"
+      ]
+    },
+    {
+      "title": "Audiobook & Audio Drama: Local AI Video Pipeline (P21)",
+      "summary": "Turn original or public-domain text into 5-20 minute multi-character audio chapters: chaptering, casting, multi-voice synthesis, SFX/score, loudness and ASR back-check, delivered with cover, chapter MP3/M4B and VTT.",
+      "basePath": "/en/pipelines/audiobook-audio-drama/",
+      "url": "https://ai.tvcn.org/en/pipelines/audiobook-audio-drama/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-audiobook-audio-drama",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-audiobook-audio-drama",
+        "P21",
+        "audiobook-audio-drama",
+        "live-audio"
+      ]
+    },
+    {
+      "title": "游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22）",
+      "summary": "以自有或授权录屏/直播回放为主，剪 30–90 秒高光或口播段：本地 ASR 字幕、事件/高光辅助选片、竖屏追踪裁切与虚拟形象包装；绝不伪造实机、战绩或真实主播。",
+      "basePath": "/pipelines/game-stream-vtuber/",
+      "url": "https://ai.tvcn.org/pipelines/game-stream-vtuber/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-game-stream-vtuber",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-game-stream-vtuber",
+        "P22",
+        "game-stream-vtuber",
+        "live-audio"
+      ]
+    },
+    {
+      "title": "Game Highlights, Streams & Virtual Presenters: Local AI Video Pipeline (P22)",
+      "summary": "Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight selection assists, vertical tracking crops and virtual-avatar packaging; never fake gameplay, records or real streamers.",
+      "basePath": "/en/pipelines/game-stream-vtuber/",
+      "url": "https://ai.tvcn.org/en/pipelines/game-stream-vtuber/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-game-stream-vtuber",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-game-stream-vtuber",
+        "P22",
+        "game-stream-vtuber",
+        "live-audio"
       ]
     }
   ]

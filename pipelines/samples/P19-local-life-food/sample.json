@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P19",
+  "slug": "local-life-food",
+  "status": "ready",
+  "titleZh": "《巷口晨光烘焙房》概念示意",
+  "titleEn": "Dawn Bakery on the Corner — Concept Demo",
+  "loglineZh": "虚构门店“巷口晨光烘焙房”30 秒概念示意 + 14 秒竖屏团购概念切片：虚构店名/套餐/价格全部显著标注，画面全为 Qwen-Image 原创 AI 示意，不冒充实拍。",
+  "loglineEn": "A 30-second concept demo for a fictional shop, Dawn Bakery on the Corner, plus a 14-second vertical deal-concept slice: shop name, set and price are labelled fictional; every visual is original Qwen-Image AI illustration, not real footage.",
+  "primaryVideoModel": "Qwen-Image 2512 + Wan 2.2 5B + Qwen3-TTS + FFmpeg",
+  "compareNoteZh": "混合管线概念版：Qwen-Image + Qwen3-TTS + FFmpeg；AI 画面/价格均标明虚构示意；真实门店实拍与菜单核验待商家授权后补跑。",
+  "compareNoteEn": "Hybrid concept version: Qwen-Image, Qwen3-TTS and FFmpeg; AI visuals and prices are labelled fictional; a real store shoot and menu verification await merchant licensing.",
+  "licenseNoteZh": "门店/菜单/价格/套餐/商标与音乐需商家确认或授权；AI 仅做清晰标注的示意镜头与原创配乐；价格和地址逐项核验。",
+  "licenseNoteEn": "Merchant confirms or licenses store, menu, prices, deal, trademarks and music; AI only makes labelled illustrative inserts and original score; verify price and address line by line.",
+  "durationSec": 27.650000000000002,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--main.mp4",
+    "bytes": 4826652
+  },
+  "masterEn": null,
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--poster.jpg",
+    "bytes": 203989
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--anchor.png",
+    "bytes": 1362883
+  },
+  "branches": [
+    "main",
+    "branch-vertical"
+  ],
+  "branchesCount": 2,
+  "comparisonPath": "/pipelines/comparisons/P19-local-life-food/comparison.json",
+  "generatedAt": "2026-12-29",
+  "honestyZh": "本地生活管线的概念示意样片：因未取得真实门店/菜单/价格授权，本片把门店名“巷口晨光烘焙房”、36 小时酸种、拿铁配可颂套餐全部标为虚构示例，画面全为 Qwen-Image 2512 AI 原创示意（非实拍菜品/门店），每帧带“AI 概念示意”水印，旁白中明确提示“以门店实际菜单为准”。不冒充真实探店、不伪造排队或功效，也不作任何消费依据；真实门店版待商家授权实拍后补跑。",
+  "honestyEn": "Concept demo for the local-life pipeline: no licensed real store, menu or pricing was available, so the shop name, 36-hour sourdough and latte-plus-croissant deal are all explicitly fictional examples. Every visual is Qwen-Image 2512 AI illustration (not real dishes or storefront), every frame carries an “AI concept” watermark, and the voiceover says to rely on the real store menu. It does not impersonate a real visit, queue or health claim and is not a purchase basis; a real store version awaits merchant-licensed footage."
+}

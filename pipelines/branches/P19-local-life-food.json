@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P19",
+  "slug": "local-life-food",
+  "status": "ready",
+  "branches": [
+    {
+      "id": "main",
+      "labelZh": "《巷口晨光烘焙房》概念示意 · 主样片",
+      "labelEn": "Dawn Bakery on the Corner — Concept Demo · main sample",
+      "model": "Qwen-Image 2512 / Qwen3-TTS 0.6B / FFmpeg",
+      "format": "16:9 · 1280×720",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--main.mp4",
+      "durationSec": 27.650000000000002,
+      "notesZh": "本地生活管线的概念示意样片：因未取得真实门店/菜单/价格授权，本片把门店名“巷口晨光烘焙房”、36 小时酸种、拿铁配可颂套餐全部标为虚构示例，画面全为 Qwen-Image 2512 AI 原创示意（非实拍菜品/门店），每帧带“AI 概念示意”水印，旁白中明确提示“以门店实际菜单为准”。不冒充真实探店、不伪造排队或功效，也不作任何消费依据；真实门店版待商家授权实拍后补跑。",
+      "notesEn": "Concept demo for the local-life pipeline: no licensed real store, menu or pricing was available, so the shop name, 36-hour sourdough and latte-plus-croissant deal are all explicitly fictional examples. Every visual is Qwen-Image 2512 AI illustration (not real dishes or storefront), every frame carries an “AI concept” watermark, and the voiceover says to rely on the real store menu. It does not impersonate a real visit, queue or health claim and is not a purchase basis; a real store version awaits merchant-licensed footage."
+    },
+    {
+      "id": "branch-vertical",
+      "labelZh": "竖屏切片",
+      "labelEn": "Vertical slice",
+      "model": "Qwen-Image 2512 / Qwen3-TTS 0.6B / FFmpeg",
+      "format": "9:16 · 720×1280",
+      "status": "ready",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--branch-vertical.mp4",
+      "durationSec": null,
+      "notesZh": "9:16 竖屏重构切片",
+      "notesEn": "9:16 vertical recomposition slice"
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}

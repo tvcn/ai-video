@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16) · TVCN AI Video</title>
+<meta name="description" content="Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect…">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/pipelines/repurpose-clips/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16) · TVCN AI Video">
+<meta property="og:description" content="Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect…">
+<meta property="og:url" content="https://ai.tvcn.org/en/pipelines/repurpose-clips/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Long-Video & Livestream Recuts: Local AI Video Pipeline (P16)","description":"Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect context, then automated vertical recomposition, caption safe areas and covers finish the set.","inLanguage":"en","url":"https://ai.tvcn.org/en/pipelines/repurpose-clips/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"Video pipelines","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/pipelines/repurpose-clips/","about":{"@type":"Thing","name":"Local AI video production"}}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../pipelines/repurpose-clips/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/pipelines/">← Video pipelines</a>
+  <span class="v5-tag">P16 · Repurpose &amp; events</span>
+  <span class="v5-small v5-muted">Ten-station selection · first gate: free commercial use</span>
+</div>
+<nav class="pl-crumb" aria-label="Pipeline navigation">
+  <a href="../../../en/pipelines/">All pipelines</a>
+  <a href="https://tvcn.org/en/formats/repurpose-clips/">Format: Long-video Recuts</a>
+  <a href="https://tvcn.org/en/stages/initiation/">Stage: Initiation</a>
+  <a href="../../../en/pipelines/#selector">Selector</a>
+  <a href="../../../en/studio/">Studio</a>
+  <a href="../../../en/models/">Models</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">PIPELINE P16 · LONG-VIDEO &amp; LIVESTREAM RECUTS</p>
+  <h1>Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16)</h1>
+  <p class="article-deck">Turn owned long videos, courses or livestream replays into 3-30 vertical clips of 15-45 seconds: local ASR and LLMs propose highlights, humans protect context, then automated vertical recomposition, caption safe areas and covers finish the set.</p>
+  <div class="article-meta"><span class="pl-meta-id">P16</span><span class="pl-badge is-live">Sample run ready</span><span>10 stations</span><span>Hardware A/B/C</span><span>Licence: check each item</span><span>Updated 2026-12-29</span><span>Review due 2027-06-29</span><span>~14 min read</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="Studio guides for the ten stations">
+  <span class="pl-station-strip-label">Studio station guides</span>
+  <div><a href="../../../en/studio/brief/"><b>00</b>Brief</a><a href="../../../en/studio/story/"><b>01</b>Story</a><a href="../../../en/studio/script/"><b>02</b>Script</a><a href="../../../en/studio/storyboard/"><b>03</b>Storyboard</a><a href="../../../en/studio/keyframes/"><b>04</b>Keyframes</a><a href="../../../en/studio/voice/"><b>05</b>Voice</a><a href="../../../en/studio/video/"><b>06</b>Video</a><a href="../../../en/studio/edit/"><b>07</b>Edit</a><a href="../../../en/studio/finish/"><b>08</b>Finish</a><a href="../../../en/studio/deliver/"><b>09</b>Deliver</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P16">
+  <div class="pl-section-head"><div><p class="eyebrow">RUN EVIDENCE</p><h2 id="pl-evidence-title-P16">See the sample and branches, then why each station was chosen</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>29 Dec 2026 licence update</b>: 
+  Free access never waives conditional licences: revenue caps apply to the publishing entity and regional exclusions restrict where output may be published, displayed or licensed. Models with regional exclusions (such as MiniMax H3 and HunyuanVideo 1.5) stay out of global public defaults and the CC BY 4.0 free asset library; global public releases prefer LTX-2.5 (no regional exclusion, under US$10M, non-competing, AI disclosure) or the zero-condition Wan 2.2 5B stack. Legacy H3 sample shots are on the stage-0 review and replacement list.</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">Sample run</span></span>
+    <span>faster-whisper + Qwen3 + FFmpeg/OpenCV</span>
+    <span>1920×1080 · 24fps</span>
+    <span>28s</span>
+    <span>10/10 stations mapped</span>
+    <span>54 registered models + 6 tools</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4">
+      Your browser cannot play this video; download the sample MP4.
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>Three Clips from One Stream</b> · Three 28-second vertical hook clips recut from TVCN’s own AI short films (different hooks, end cards and posters) to demonstrate vertical recomposition and batch export; the source is our own film library, not a 15-minute livestream.</p>
+      <p class="pl-small">Vertical recut tool demo: source clips are TVCN’s own AI-generated short films (The Ferry Lamp alternate ending and Echo Post Office episodes 1–2), not a 15-minute livestream. FFmpeg performs vertical recomposition, hook titles and end cards; no ASR auto-transcription is claimed, and captions are hook cards only.</p>
+      <p class="pl-small"><b>Licence & credit</b>: Own the source or hold recut/adaptation rights; portrait and music rights also required; ASR/Qwen3 are permissive; never clip unauthorised films, sports or paid courses.</p>
+    </div>
+  </div>
+  <p class="pl-small">Structured station data: 10/10 stations mapped; full candidate differences, picks and rejection reasons are in the ten-station table below and the <a href="../../../pipelines/flows/P16-repurpose-clips.json">flows JSON</a>.</p>
+  <h3>Multiple branches of the same project</h3>
+  <p>Each pipeline gives more than one answer: 4 real branches beyond the main cut (dual-flagship switch, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>Three Clips from Our Own Film Library · main sample</b><span>FFmpeg (source: TVCN own P0/P3/P5 films)</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4"></video>
+      </div>
+      <p>Vertical recut tool demo: source clips are TVCN’s own AI-generated short films (The Ferry Lamp alternate ending and Echo Post Office episodes 1–2), not a 15-minute livestream. FFmpeg performs vertical recomposition, hook titles and end cards; no ASR auto-transcription is claimed, and captions are hook cards only.</p>
+      <p class="pl-small">9:16 · 720×1280 · 28s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="clip-1">
+      <div class="pl-branch-head"><b>HOOK 1 - Is the last lamp still lit?</b><span>FFmpeg (source: TVCN own P0/P5 films)</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-1.mp4"></video>
+      </div>
+      <p>Source: P0 The Ferry Lamp (alternate ending) 00:05–00:33; From TVCN's original AI short The Ferry Lamp (alternate ending). Vertical recomposition + hook/end cards only; not a livestream and no auto-highlight detection is claimed.</p>
+      <p class="pl-small">9:16 · 720×1280 · 28s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-1.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="clip-2">
+      <div class="pl-branch-head"><b>HOOK 2 - Who sent the unsigned letter?</b><span>FFmpeg (source: TVCN own P0/P5 films)</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-2.mp4"></video>
+      </div>
+      <p>Source: P5 Echo Post Office ep.1 00:04–00:32; From TVCN's original AI short Echo Post Office episode 1. Vertical recomposition + hook/end cards only; not a livestream and no auto-highlight detection is claimed.</p>
+      <p class="pl-small">9:16 · 720×1280 · 28s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-2.mp4" download>Download MP4</a></p>
+    </article>
+<article class="pl-branch-card" data-branch="clip-3">
+      <div class="pl-branch-head"><b>HOOK 3 - What if he never opened it?</b><span>FFmpeg (source: TVCN own P0/P5 films)</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-3.mp4"></video>
+      </div>
+      <p>Source: P5 Echo Post Office ep.2 00:05–00:33; From TVCN's original AI short Echo Post Office episode 2. Vertical recomposition + hook/end cards only; not a livestream and no auto-highlight detection is claimed.</p>
+      <p class="pl-small">9:16 · 720×1280 · 28s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-3.mp4" download>Download MP4</a></p>
+    </article></div>
+  
+  <h3 id="compare">Dual-flagship video A/B and image-model storyboard comparison</h3>
+  <p>Video comparison covers one representative 5-second anchor shot, not a doubled full film; branch samples are produced separately. Image comparisons show real outputs where run-ready, and label missing weights honestly.</p>
+  <p class="pl-small">Video A/B is being finalised.</p>
+  <div class="pl-img-grid"><figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>Qwen-Image 2512</b> · Pending<br><span class="pl-small">Apache-2.0; primary anchor model in our runs.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Turbo</b> · Pending<br><span class="pl-small">Apache-2.0; 8-step Turbo, fast for sketches and style exploration.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>MOSS-Image</b> · Pending<br><span class="pl-small">Apache-2.0; texture and composition candidate.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · Weights missing<br><span class="pl-small">Conditional; 21 GB DiT / 1.2 GB image VAE weights are not installed locally — pending, not fabricated.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · Weights missing<br><span class="pl-small">Conditional (&lt;US$5M); weights are not installed and the HF repo is gated — pending.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Base</b> · Weights missing<br><span class="pl-small">Apache-2.0; only Z-Image Turbo is installed; Base weights are not installed and not conflated.</span></figcaption>
+    </figure></div>
+  <p class="pl-small">Video comparison: pending · image comparison ready 1/6 (missing weights: MiniMax H3-Image, FLUX 3 Klein, Z-Image Base). <a href="../../../en/pipelines/compare/#P16-repurpose-clips">Open the comparison centre →</a></p>
+</section>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer: how the long-video &amp; livestream recuts pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example: what good looks like</a></li><li><a href="#section-5">What goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">Start with the answer: how the long-video &amp; livestream recuts pipeline runs from brief to delivery</h2>
+<p>Clipping is not cutting an arbitrary 30 seconds. The valuable workflow is: confirm you own or are licensed to recut the source, find highlights by complete semantic units rather than keywords, preserve context, track the subject without cutting faces, then unify subtitles, covers and title rules.</p>
+<ul>
+<li><strong>Tier A primary (when conditions fit)</strong>: faster-whisper small / Qwen3-ASR 0.6B + Qwen3 14B/8B highlight and hook proposals + FFmpeg/OpenCV vertical tracking and cropping + Qwen-Image 2512 covers + rule-based title templates.</li>
+<li><strong>Zero-condition fallback</strong>: The entire stack uses permissive tools and models with no video diffusion; covers can be pure SVG/FFmpeg.</li>
+<li><strong>Tier B / C route</strong>: Tier B uses rule-based scoring (chapters, pauses, laughs, keywords) plus human selection without an LLM; tier C uses manual in/out marks and batch FFmpeg cuts.</li>
+<li><strong>Licence and market note</strong>: Own the source or hold explicit recut/adaptation rights; on-camera releases and background music must also be cleared. OpenCV and FFmpeg follow their licences; models are Apache-2.0/MIT. Never commercially redistribute unauthorised third-party streams or films.</li>
+</ul>
+<p><strong>Use it for</strong>: owned courses, interviews, livestream replays and podcast video for redistribution. <strong>Do not use it for</strong>: films, sports, paid courses or third-party streams without clipping rights; never distort news or current affairs. <strong>Prerequisite</strong>: clear source copyright and on-camera releases; every clip must be checked against the transcript for context; no clickbait or misrepresentation.</p>
+<h2 id="section-2">Five steps to a reviewable first cut</h2>
+<ol>
+<li>Confirm source copyright, on-camera releases, platform reuse rules and target duration/aspect specs; record source checksums.</li>
+<li>Transcribe with faster-whisper and Qwen3-ASR, human-proof names, then propose highlights by chapter, pauses, emotion and information density.</li>
+<li>Write a context sentence, hook and conclusion for each candidate; humans reject clips that distort meaning, lack a conclusion or depend on missing setup.</li>
+<li>Batch rough-cut with FFmpeg, track the subject or crop safely for vertical, wrap captions automatically and keep them clear of platform UI safe zones.</li>
+<li>Unify cover, title, captions and end card; inspect three frames and audio against the source; export a landscape/vertical comparison sheet and release list.</li>
+</ol>
+<h2 id="section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</h2>
+<blockquote class="v5-quote"><p>How to read this: the primary pick assumes the publisher revenue tier and release market satisfy its conditional licence. If not, go straight to the fallback rather than shipping first and fixing rights later. Do not leave a station until the last column says what passing looks like.</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Candidate shortlist</th><th scope="col">Primary for this pipeline</th><th scope="col">Fallback / downgrade</th><th scope="col">Why, and what to accept</th></tr>
+</thead>
+<tbody>
+<tr><td>00 Brief</td><td>Source rights sheet; platform specs; Qwen3 gap check</td><td>Human confirms copyright, portrait, music and target platforms</td><td>Landscape clips only; batch template</td><td>No recut rights means no work; record source SHA-256 and rights basis</td></tr>
+<tr><td>01 Story</td><td>Human chapter map; Qwen3 14B/8B highlight proposals</td><td>Human defines five highlight types: opinion, conflict, method, story, quote</td><td>Rule scoring + human selection</td><td>Highlights must stand alone with context; no clickbait or distortion</td></tr>
+<tr><td>02 Script</td><td>Transcript; title template; Qwen3</td><td>Human writes context sentence, hook and conclusion cards</td><td>Qwen3 8B suggests three titles</td><td>Titles never exaggerate or invent data; check names and numbers</td></tr>
+<tr><td>03 Storyboard</td><td>Chapter map; subject track; vertical safe zones</td><td>Landscape and vertical shot plan: source frame, subject centring, caption safe area</td><td>Animated captions only; fixed medium crop</td><td>In/out on full sentences; never cut mid-word or crop heads</td></tr>
+<tr><td>04 Keyframes</td><td>Qwen-Image 2512; SVG cover templates</td><td>Qwen-Image 2512 cover background + fixed typography</td><td>Source highlight frame + bold title</td><td>Covers never imply scenes that did not happen; no unlicensed celebrity/brand logos</td></tr>
+<tr><td>05 Sound</td><td>Source audio; FFmpeg loudnorm; faster-whisper</td><td>Keep original voice, denoise and normalise loudness; licensed BGM if needed</td><td>No BGM, captions only; keep ambience</td><td>Never replace or fake original voice; BGM needs commercial rights; unify loudness</td></tr>
+<tr><td>06 Shots</td><td>FFmpeg; OpenCV; no video diffusion</td><td>Source crop + vertical tracker + animated captions + title card</td><td>Static background + caption card</td><td>No generated fake source shots; no lip changes, fake reactions or testimony</td></tr>
+<tr><td>07 Edit</td><td>FFmpeg; Kdenlive/Shotcut</td><td>Batch rough cuts + human pacing polish + landscape/vertical comparison</td><td>Three hand-finished hero clips</td><td>Every clip understandable alone; fast pacing never truncates the argument; keep ending</td></tr>
+<tr><td>08 Finish</td><td>FFmpeg; burned-in or soft subtitles; cover export</td><td>1080x1920 vertical + 16:9 landscape + SRT + cover + title</td><td>Vertical-only or landscape-only</td><td>Captions in safe area, never over faces; frame rate, bitrate and audio to spec</td></tr>
+<tr><td>09 Delivery</td><td>Batch naming; CSV manifest; SHA-256</td><td>Source timecode table + clip pack + covers + rights ledger</td><td>Release calendar</td><td>Link every clip back to source timecode; log human reviewer and AI assistance</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Worked example: what good looks like</h2>
+<p>For an 18-minute replay with four chapters: generate 30 candidate windows of 20-45 seconds, score for standalone clarity, conclusion and context, keep eight, then human-select five. Export 1080x1920 vertical and 16:9 source framing, keep captions clear of the bottom 12% platform UI, use one cover template and deliver a title-to-transcript comparison sheet.</p>
+<h2 id="section-5">What goes wrong and how to fix it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Clip travels but comments call it out of context</td><td>Only cutting the conflict, dropping setup and conclusion</td><td>Keep context sentence and check transcript; add on-screen context or drop the clip</td><td>Anything ambiguous gets a context card or is dropped</td></tr>
+<tr><td>Vertical crop cuts faces or platform UI hides captions</td><td>Centre crop without subject tracking</td><td>Track subject and lay out to platform safe areas</td><td>Reserve bottom 12-15% as no-go and inspect three frames</td></tr>
+<tr><td>Batch export has wrong characters and drifting timing</td><td>Unproofed ASR or mismatched frame rates</td><td>Proof a section table before batch export</td><td>Unify 25/30 fps and loudness; inspect beginning, middle and end</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Source copyright, portrait and music rights plus platform rules confirmed</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every clip keeps complete context; titles match the transcript without exaggeration</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Vertical subject never cut, captions inside safe areas</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Original voice preserved; loudness and captions proofed</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Batch delivers landscape/vertical, SRT, covers and source-timecode sheet</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All hero clips or at least three sampled clips pass cut and text checks</span></label></li>
+</ul>
+<h2 id="section-7">Sources and next step</h2>
+<ul>
+<li>faster-whisper repository: https://github.com/SYSTRAN/faster-whisper</li>
+<li>Qwen3-ASR repository: https://github.com/QwenLM/Qwen3-ASR</li>
+<li>FFmpeg official site: https://ffmpeg.org/</li>
+<li>OpenCV official site: https://opencv.org/</li>
+<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">23 pipelines</a></li>
+</ul>
+<blockquote class="v5-quote"><p>Status note: this pipeline now ships a local vertical recut demo (three 28s vertical hook clips with posters/cards, 2026-12-29), upgraded from spec to evidence. Sources are TVCN’s own AI short films (The Ferry Lamp alternate ending and Echo Post Office episodes 1–2), not a 15-minute livestream; no ASR auto-transcription or automatic highlight detection was run.</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="Previous and next pipeline"><a class="is-prev" href="../../../en/pipelines/podcast-interview/"><small>← Previous pipeline P15</small>Podcast, Interview &amp; Roundtable: Local AI Video Pipeline (P15) →</a><a class="is-next" href="../../../en/pipelines/localization-dubbing/"><small>Next pipeline P17 →</small>Multilingual Dubbing &amp; Localisation: Local AI Video Pipeline (P17) →</a></nav>
+
+<div class="v5-ai-foot" data-repro-pack>
+  <a class="v5-btn v5-btn-sm" href="../../../repro/P16-repurpose-clips-repro-pack.zip" download>📦 Download one-click repro pack (text) · 46 KB</a>
+  <span class="v5-small v5-muted">README, plan, prompts, workflow, storyboard, licences and checksums.sha256 (no big video) · SHA-256 <code>2214cfd34d7d40df…</code></span>
+</div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/en/repurpose-clips.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BPipeline%20feedback%5D%20P16%20Long-Video%20%26%20Livestream%20Recuts%3A%20Local%20AI%20Video%20Pipeline%20(P16)" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/pipelines/">Back to the pipeline hub and selector →</a>
+</div>
+<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · NEXT STEPS</p><h2>Where to go after this page</h2><p>Tailored to where you are now — every card says why it is worth opening, across at least two sub-sites.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/formats/repurpose-clips/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Format guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Long-video Recuts: format guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Back to the parent format page “Long-video Recuts”: decide whether it fits and what to prepare.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Stage guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Initiation: stage guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Parent stage “Initiation”: goal, done criteria and three-plus lessons.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/subtitles/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · Lesson</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Subtitles: Help Them Read, Not Just Transcribe</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Learn the foundation behind this pipeline: “Subtitles: Help Them Read, Not Just Transcribe”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/en/guides/ai-generated-assets/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">Resources · Sourcing guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">AI-generated assets licence guide: can you use the output commercially?</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Find the matching assets: work through the sourcing pack and licences.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/en/article/short-video-history/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">Image History · Lineage</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Short-video platform history: how vertical video became mainstream</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">See the lineage: where this format came from.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+  </div>
+</section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Learn Video course</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI video production (local-first)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 Watch guides, live & short-drama data</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & licences</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../../assets/pipelines.js?v=706e743b" defer></script>
+</body>
+</html>

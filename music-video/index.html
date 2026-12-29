@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
-<title>MV/概念片：节拍、风格、转场 · TVCN AI 做视频</title>
-<meta name="description" content="MV 不是&quot;给视频配一首歌&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。">
+<title>MV 音乐视频：先定歌，再做画面 · TVCN AI 做视频</title>
+<meta name="description" content="MV 不是“给歌配素材”，而是先写歌、量小节、锁角色和场景，再按 5 个段落做 6–8 条 5 秒镜头。本页用 48 秒原创 MV《末班电车》的真实链路，拆开歌曲结构、分镜、双引擎和字幕边界。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -14,14 +14,14 @@
 <link rel="canonical" href="https://ai.tvcn.org/music-video/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
-<meta property="og:title" content="MV/概念片：节拍、风格、转场 · TVCN AI 做视频">
-<meta property="og:description" content="MV 不是&quot;给视频配一首歌&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。">
+<meta property="og:title" content="MV 音乐视频：先定歌，再做画面 · TVCN AI 做视频">
+<meta property="og:description" content="MV 不是“给歌配素材”，而是先写歌、量小节、锁角色和场景，再按 5 个段落做 6–8 条 5 秒镜头。本页用 48 秒原创 MV《末班电车》的真实链路，拆开歌曲结构、分镜、双引擎和字幕边界。">
 <meta property="og:url" content="https://ai.tvcn.org/music-video/">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"MV/概念片：节拍、风格、转场","description":"MV 不是\"给视频配一首歌\"，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/music-video/","datePublished":"2026-11-28","dateModified":"2026-12-18","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/music-video/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"MV 音乐视频：先定歌，再做画面","description":"MV 不是“给歌配素材”，而是先写歌、量小节、锁角色和场景，再按 5 个段落做 6–8 条 5 秒镜头。本页用 48 秒原创 MV《末班电车》的真实链路，拆开歌曲结构、分镜、双引擎和字幕边界。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/music-video/","datePublished":"2026-11-28","dateModified":"2026-12-29","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/music-video/"}</script>
 <link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="../assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -49,68 +49,91 @@
 <div class="v5-lesson-bar" data-v5-lesson>
   <a href="../">← AI 做视频</a>
   <span class="v5-tag">专业进阶</span>
-  <span class="v5-small v5-muted">音乐与实验片 · 约 8 分钟</span>
+  <span class="v5-small v5-muted">音乐与实验片 · 约 12 分钟</span>
 </div>
-<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>对应管线（先看处方）</span><b><a href="../pipelines/music-video/">P8 MV/音乐视觉 →</a> · <a href="../pipelines/">全部 15 条管线与选型器 →</a></b></div></aside>
+<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>对应管线（先看处方）</span><b><a href="../pipelines/music-video/">P8 MV/音乐视觉 →</a> · <a href="../pipelines/">全部 23 条管线与选型器 →</a></b></div></aside>
 <header class="article-hero">
-  <p class="eyebrow">短视频 / 扩展任务页</p>
-  <h1>MV/概念片：节拍、风格、转场</h1>
-  <p class="article-deck">MV 不是&quot;给视频配一首歌&quot;，是画面跟着节拍走。先做 beat map，再做 4–8 个镜头；每个切点都要有音乐理由。</p>
-  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>15–60 秒 9:16 成片 + beat map + 风格板。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 天</b></div><div class="v5-ai-task-item"><span>花费</span><b>¥50–200</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想做完整歌曲 MV/多人舞蹈的人；首版只做 15–60 秒概念段。</b></div></div>
-  <div class="article-meta"><span>音乐与实验片</span><span>TVCN AI Desk</span><span>编辑 2026-12-18</span><span>价格/版本核对 2026-12-18 · 下次 2027-01-01</span></div>
+  <p class="eyebrow">音乐视频 / 扩展任务页</p>
+  <h1>MV 音乐视频：先定歌，再做画面</h1>
+  <p class="article-deck">MV 不是“给歌配素材”，而是先写歌、量小节、锁角色和场景，再按 5 个段落做 6–8 条 5 秒镜头。本页用 48 秒原创 MV《末班电车》的真实链路，拆开歌曲结构、分镜、双引擎和字幕边界。</p>
+  <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>45–60 秒原创 MV MP4 + 歌曲文件 + 分镜表 + 中英歌词字幕 + 许可表。</b></div><div class="v5-ai-task-item"><span>时间</span><b>1–2 天</b></div><div class="v5-ai-task-item"><span>花费</span><b>本地 ¥0–100；云端备选 ¥100–400。</b></div><div class="v5-ai-task-item"><span>难度</span><b>进阶</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>只想给现成歌配素材但不确认歌曲商用版权；先核对音乐授权。</b></div></div>
+  <div class="article-meta"><span>音乐与实验片</span><span>TVCN AI Desk</span><span>编辑 2026-12-29</span><span>价格/版本核对 2026-12-18 · 下次 2027-01-01</span></div>
 </header>
 <figure class="article-photo v5-ai-photo">
   <img src="../assets/media/photos/photo-061.jpg" alt="舞台与现场演出：真实记录照片（非 AI 生成）。" width="1100" height="733" loading="lazy" decoding="async">
   <figcaption>舞台与现场演出：真实记录照片（非 AI 生成）。 · <a href="https://commons.wikimedia.org/wiki/File:%22Unity_through_Arts%22_-_a_special_concert_United_Nations_New_York_Sep_22%2C_2024.jpg" target="_blank" rel="noopener">Sammyviet</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/photos/#photo-061">图片台账</a><br><span class="media-credit">《&quot;Unity through Arts&quot; - a special concert United Nations New York Sep 22, 2024.jpg》，作者：Sammyviet，许可：CC0（无需署名，仍保留来源）</span></figcaption>
 </figure>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">beat map：先听歌，不先写画面</a></li><li><a href="#s2">风格锁定：一个词 + 三个参数</a></li><li><a href="#s3">镜头类型：动作/对口型/空镜/转场</a></li><li><a href="#s4">剪辑：切点对拍，画面不抢歌</a></li><li><a href="#s5">先决条件</a></li><li><a href="#s6">这一步用什么工具</a></li><li><a href="#s7">这一步用什么模型</a></li><li><a href="#s8">操作步骤</a></li><li><a href="#s9">可复制提示词 / 参数</a></li><li><a href="#s10">验收清单</a></li><li><a href="#s11">卡住了怎么查</a></li><li><a href="#s12">时间与成本</a></li><li><a href="#s13">本页口径</a></li><li><a href="#s14">本页下载物</a></li><li><a href="#s15">下一步</a></li></ol></nav>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#s1">先说结论：MV 的顺序是“歌 → 段落 → 镜头”，不是反过来</a></li><li><a href="#s2">第一步：给歌曲一张“可执行”的规格单</a></li><li><a href="#s3">第二步：把 48 秒切成 5 个音乐段落</a></li><li><a href="#s4">第三步：镜头怎么选、怎么对</a></li><li><a href="#s5">第四步：模型与许可条件（2026-12-29）</a></li><li><a href="#s6">歌词字幕：为什么这里不用“逐句同步”</a></li><li><a href="#s7">操作步骤：做一支 48 秒 MV</a></li><li><a href="#s8">验收清单</a></li><li><a href="#s9">常见失败与排障</a></li><li><a href="#s10">时间与成本</a></li><li><a href="#s11">参考来源</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="s1">beat map：先听歌，不先写画面</h2>
-<p>把音乐切成 4–8 个段落：intro/verse/chorus/bridge/outro。每个段落标重拍时间点（0.0s、2.4s、5.1s…）。切点只落在重拍/军鼓/人声进入，不落在随机帧。</p>
-<p>15 秒概念片通常 4–6 个镜头；60 秒 8–12 个。镜头数量由节拍决定，不由&quot;想拍几个&quot;决定。</p>
-<h2 id="s2">风格锁定：一个词 + 三个参数</h2>
-<p>&quot;霓虹&quot;不是风格，是灯。把风格拆成：色板（2 主色+1 点缀）、材质（湿/金属/胶片）、运动（手持/机械/慢门）。三个参数写死，所有镜头共用。</p>
-<p>例：&quot;青蓝+洋红、湿地面、手持微晃、低饱和。&quot;这比&quot;赛博朋克&quot;可执行。</p>
-<h2 id="s3">镜头类型：动作/对口型/空镜/转场</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>类型</th><th>模型</th><th>注意</th></tr></thead><tbody><tr><td>舞蹈/动作</td><td>Kling 4.0</td><td>手/脚/多人易崩，拆短</td></tr><tr><td>对口型</td><td>Kling/Seedance</td><td>正面近景，一句一镜头</td></tr><tr><td>空镜/氛围</td><td>LTX/Veo</td><td>统一色板</td></tr><tr><td>转场/液态</td><td>Runway/LTX</td><td>不要滥用</td></tr></tbody></table></div>
-<h2 id="s4">剪辑：切点对拍，画面不抢歌</h2>
-<p>MV 的第一层是音乐，第二层是画面。切点对拍，画面不要每帧都塞满；留 1–2 个空镜/慢镜，让歌呼吸。转场只在段落变化时用，不要每个切点都炫技。</p>
-<h2 id="s5">先决条件</h2>
-<ul><li>一首已授权音乐，或免版权 beat。</li><li>一个风格词：霓虹/胶片/黑白/液态/故障，只选一个。</li><li>4–8 个镜头清单，按节拍分配。</li><li>Kling/Seedance/LTX 任一；剪映/DaVinci。</li></ul>
-<h2 id="s6">这一步用什么工具</h2>
-<ul><li><strong>可灵 AI</strong>（云） — Kling 视频、动作、对口型、续拍 价格: 积分/会员；限制: 积分贵；地区限制；4K分版本 <a href="../tools/#tool-tool.kling">工具卡</a> used_in P08, P09, P23</li><li><strong>即梦 AI</strong>（云） — Seedance 视频、图片、分镜、角色库 价格: 积分/会员；限制: 积分；高分辨率贵；功能随版本变 <a href="../tools/#tool-tool.jimeng">工具卡</a> used_in P12, P13, P07, P23</li><li><strong>剪映专业版</strong>（桌面） — 剪辑、字幕、音频、AI文字成片、智能粗剪、长改短 价格: 免费+会员；限制: 高级AI/素材会员；复杂调色弱 <a href="../tools/#tool-tool.jianying">工具卡</a> used_in P10, P12, P13, P25, P27</li></ul>
-<h2 id="s7">这一步用什么模型</h2>
-<ul><li><strong>Kling 4.0</strong>（云） — 动作、人物、30s叙事、口型 长度: 3-30s；4K模式3-15s；分辨率: 720/1080；4K模式3-15s；音频: 有；参考: 10图+5视频+7主体 <a href="../models/#model.kling4">模型卡</a> ¥0.9-1.2/秒1080；4K ¥3/秒</li><li><strong>Seedance 2.5</strong>（云） — 30s单段、多参考、短剧、可编辑 长度: 4-30s；分辨率: 480/720/1080；4K部分渠道；音频: 有；参考: 30图+10视频+10音频 <a href="../models/#model.seedance25">模型卡</a> 约$0.20-0.30/秒720p</li><li><strong>LTX-2.5</strong>（云+本地） — 4K、长镜头、多镜头、本地 长度: 20s 1080；10s 4K；分辨率: 720/1080/1440/4K,24-50fps；音频: 有；参考: 多关键帧、多输入、LoRA <a href="../models/#model.ltx25">模型卡</a> API $0.04-0.16/秒</li></ul>
-<h2 id="s8">操作步骤</h2>
-<ol><li>选一首 15–60 秒的授权音乐/beat。</li><li>做 beat map：段落 + 重拍时间点。</li><li>定风格：一个词 + 色板/材质/运动三参数。</li><li>按节拍分 4–8 个镜头，写清类型。</li><li>先做关键帧/角色参考；风格统一再生成。</li><li>每镜头 2–3 条，选动作/构图成立的。</li><li>剪辑：切点落重拍；先硬切，段落变化再用转场。</li><li>统一调色；音乐不削高频。</li><li>导出 9:16，手机外放跟拍检查。</li></ol>
-<h2 id="s9">可复制提示词 / 参数</h2>
-<p><strong>MV 镜头提示词</strong></p>
-<pre class="v5-code"><code class="language-text">风格：____（一个词）+ 色板____ + 材质____ + 运动____。
-主体：____，动作____，服装____。
-镜头：中景/近景，____（手持/机械/慢门），时长____秒。
-光：____，统一色温。
-负面：不要换脸、不要多手、不要文字、不要风格突变。</code></pre>
-<h2 id="s10">验收清单</h2>
-<ul><li>15–60 秒；切点落在重拍。</li><li>4–8 个镜头，风格统一。</li><li>动作/对口型没有明显崩。</li><li>音乐授权；AI 标注。</li><li>手机外放节奏成立。</li></ul>
-<h2 id="s11">卡住了怎么查</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>症状</th><th>原因</th><th>先改</th><th>再改</th></tr></thead><tbody><tr><td>切点对不上</td><td>先剪后听歌</td><td>重做 beat map</td><td>按重拍重切</td></tr><tr><td>风格突变</td><td>每个镜头单独写提示</td><td>固定三参数</td><td>统一调色</td></tr><tr><td>动作崩</td><td>长动作/多人</td><td>拆短/单人</td><td>换 Kling</td></tr><tr><td>转场太花</td><td>每切点都加</td><td>只留段落转场</td><td>硬切</td></tr></tbody></table></div>
-<h2 id="s12">时间与成本</h2>
-<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>项目</th><th>口径</th><th>说明</th></tr></thead><tbody><tr><td>音乐</td><td>¥0–50</td><td>授权/免版税</td></tr><tr><td>镜头 8×2</td><td>¥30–120</td><td>Kling/Seedance/LTX</td></tr><tr><td>剪辑</td><td>1–2 天</td><td>剪映/DaVinci</td></tr><tr><td>合计</td><td>¥50–200</td><td></td></tr></tbody></table></div>
-<h2 id="s13">本页口径</h2>
-<ul><li>版本与日期：本页“MV/概念片：节拍、风格、转场”的工具/模型参数依据 2026-12-18 复核的官方公开页与页面卡片；价格、额度、排队及地区可用性会变，执行前请查官方页（下次复核 2027-01-01）。</li><li>许可：工具与模型的许可及商用条款以官方页为准；“免费/开源/按官方”仅是检索标签，不构成授权结论。</li><li>复现：步骤、提示词、参数与验收清单可以复现；平台队列、模型版本和账号额度不可复现，结果按失败表复测。</li><li>素材标识：标注“非 AI 生成”为实拍样片，标注“官方公开页”为官方截图；未标注图片为示意，不是本页实测输出。</li></ul>
-<h2 id="s14">本页下载物</h2>
-<ul><li><a href="../assets/templates/prompt-pack.md">提示词包.md</a> MV 镜头骨架</li><li><a href="../assets/templates/platform-specs.csv">平台导出规格.csv</a> 9:16 参数</li></ul>
-<h2 id="s15">下一步</h2>
-<p>MV 稳定后，去 <a href="../brand/">/brand/</a> 做无对白氛围，或去 <a href="../travel/">/travel/</a> 做空间连贯。</p>
-<p><strong>相关阅读</strong></p>
-<ul><li><a href="../brand/">品牌/氛围 →</a></li><li><a href="../travel/">旅拍/空间 →</a></li><li><a href="../drama/edit/">短剧剪辑 →</a></li><li><a href="../models/">模型矩阵 →</a></li></ul>
-<p><strong>参考来源</strong>（官方链接供复核，价格与可用性以官方发布为准。）</p>
-<ul><li><a href="https://help.aliyun.com/zh/model-studio/kling-video-generation-api-reference/" target="_blank" rel="noopener">Kling API</a></li><li><a href="https://www.seedance.tv/zh/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5</a></li></ul>
+<h2 id="s1">先说结论：MV 的顺序是“歌 → 段落 → 镜头”，不是反过来</h2>
+<p>先做画面再找歌，90% 会变成慢镜头拼贴：镜头没有落点，歌曲情绪也接不上。正确顺序是：先写完整歌词与曲风标签，用 ACE-Step 生成 45–60 秒原创歌；把歌切成 verse / chorus / bridge 段落；每个段落只做一个视觉母题，再用 6–8 条 5 秒镜头拼成成片。</p>
+<p>本页以 2026-12-29 本机完成的《末班电车》48 秒原创 MV 为例；它与 <a href="https://ai.tvcn.org/pipelines/music-video/" target="_blank" rel="noopener">P8 MV 管线</a> 配套，管线页管 10 工位选型，本页管歌曲结构、分镜表与字幕边界。</p>
+<h2 id="s2">第一步：给歌曲一张“可执行”的规格单</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>字段</th><th>《末班电车》实际值</th><th>怎么写才有用</th></tr></thead><tbody><tr><td>时长</td><td>48.0 秒</td><td>先定总长，再算段落；AI 音乐短于 35 秒很难完整主副歌</td></tr><tr><td>情绪标签</td><td>dream pop, city pop, rain-night synth pads, mellow bass, nostalgic</td><td>用具体乐器+场景词，不写“好听、高级”</td></tr><tr><td>人声</td><td>warm female vocal</td><td>明确性别/音色；需要纯音乐就写 instrumental, no vocals</td></tr><tr><td>BPM / 调性</td><td>82 bpm / E minor</td><td>有 BPM 才能在剪辑时把镜头切点卡在小节上</td></tr><tr><td>歌词结构</td><td>verse ×2 + chorus ×2 + bridge（共 18 句）</td><td>每句 7–14 字，副歌每句更短、更重复</td></tr><tr><td>Seed</td><td>20261288</td><td>记下 seed，方便复现或做局部重生成</td></tr></tbody></table></div>
+<p>本机实测 ACE-Step 1.5 XL 生成这首 48 秒 MP3 为 1,299 KB，生成耗时约 20 秒；不同显卡耗时会有差异。词曲、编曲与人声均为本机真实生成，没有使用外部歌曲或采样。</p>
+<h2 id="s3">第二步：把 48 秒切成 5 个音乐段落</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>段落</th><th>时间（约）</th><th>歌词句数</th><th>情绪与画面母题</th></tr></thead><tbody><tr><td>Verse 1</td><td>4.2–11.8 秒</td><td>4 句</td><td>雨把站牌擦亮：站台进站、雨窗建立</td></tr><tr><td>Verse 2</td><td>12.0–20.0 秒</td><td>4 句</td><td>风吹过空车厢：空车厢吊环、旧票根</td></tr><tr><td>Chorus 1</td><td>20.2–27.6 秒</td><td>4 句</td><td>末班电车慢一点开：车窗侧影、望向霓虹</td></tr><tr><td>Bridge</td><td>27.8–33.2 秒</td><td>2 句</td><td>如果终点不是别离：角色回望、情绪停顿</td></tr><tr><td>Chorus 2</td><td>33.4–43.2 秒</td><td>4 句</td><td>副歌重复：雨窗与侧影收束，片尾卡</td></tr></tbody></table></div>
+<p>片头 3.5 秒 + 8 条 5 秒镜头 + 片尾 4.5 秒 = 48 秒。不要拿 8 条镜头平均切 48 秒成 6 秒一条：AI 视频镜头 5 秒稳定性更好，多出的时间用片头/片尾卡和 1–2 条黑场停顿吸收。</p>
+<h2 id="s4">第三步：镜头怎么选、怎么对</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>镜号</th><th>首帧来源</th><th>生成引擎</th><th>画面任务</th></tr></thead><tbody><tr><td>1</td><td>新锚点 P8_B</td><td>LTX-2.5</td><td>雨夜终点站，末班电车驶入停稳</td></tr><tr><td>2</td><td>新锚点 P8_C</td><td>LTX-2.5</td><td>雨滴沿车窗滑落，霓虹光斑流动</td></tr><tr><td>3</td><td>原 MV 角色锚点</td><td>LTX-2.5</td><td>车窗外霓虹，女子轻轻转头</td></tr><tr><td>4</td><td>原 MV 角色锚点</td><td>MiniMax H3</td><td>角色近景表演镜头（表演/氛围对照）</td></tr><tr><td>5</td><td>新锚点 P8_D</td><td>LTX-2.5</td><td>空车厢吊环晃动，暖黄顶灯稳定</td></tr><tr><td>6</td><td>原 MV 角色锚点</td><td>MiniMax H3</td><td>角色回望镜头（第二表演镜头）</td></tr><tr><td>7</td><td>新锚点 P8_C</td><td>LTX-2.5</td><td>雨窗与侧影收束</td></tr><tr><td>8</td><td>原 MV 角色锚点</td><td>LTX-2.5</td><td>女子安静望向窗外，镜头收尾</td></tr></tbody></table></div>
+<p><strong>锚点返工实例</strong>：P8_C 初版车窗里意外出现另一名白人女性，与主角不一致，已移入 rejected 并换种子重生成纯空车厢雨窗锚点；重生成后才进入第 2、7 镜。锚点没验收过就批量生成，后面 8 条都会返工。</p>
+<h2 id="s5">第四步：模型与许可条件（2026-12-29）</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>模型</th><th>用途</th><th>许可/条件</th><th>降级</th></tr></thead><tbody><tr><td>ACE-Step 1.5 XL turbo</td><td>原创歌曲（词曲/编曲/人声）</td><td>MIT（登记表口径，旧页 Apache-2.0 以登记为准）</td><td>无歌版纯配乐</td></tr><tr><td>Qwen-Image 2512 Lightning 4-step</td><td>3 个新 MV 锚点</td><td>Apache-2.0，无条件</td><td>复用已有角色锚点</td></tr><tr><td>LTX-2.5 distilled nvfp4</td><td>6 条镜头</td><td>附条件：主体年营收 &lt; US$10M、非竞争、AI 披露</td><td>Wan 2.2 5B（Apache-2.0）</td></tr><tr><td>MiniMax H3 4-step turbo</td><td>2 条表演镜头</td><td>附条件：年营收 &lt; US$20M、排除美欧英韩运营主体、标注 Powered by MiniMax H3</td><td>Wan 2.2 5B</td></tr><tr><td>Qwen3-ForcedAligner 0.6B</td><td>字幕对齐测试</td><td>Apache-2.0；本机检测到演唱人声退化</td><td>段落块字幕或人工听点</td></tr></tbody></table></div>
+<p>发布前按主体营收与地域逐项核对附条件许可；不满足时整片切 LTX 换成 Wan 2.2 5B，或去掉 H3 两条表演镜头改用 LTX 重生成。</p>
+<h2 id="s6">歌词字幕：为什么这里不用“逐句同步”</h2>
+<p>本机实测 Qwen3-ForcedAligner 0.6B 对人声旁白有效，但对 48 秒演唱人声退化：整首 48 秒、20 秒截段和 20–40 秒分窗测试都出现全 0 或单字跨 11 秒的时间戳。继续拿它做逐句字幕会得到完全错位的时间轴，所以《末班电车》的成片与 VTT 采用 5 段歌词块字幕（每段显示 2–4 句），并在 <a href="https://ai.tvcn.org/films/#p8-mv" target="_blank" rel="noopener">完整成片页</a> 明确标注“段落块，非逐句同步”。如果你必须逐句，请用人工听点或换支持演唱对齐的工具，并在交付里如实写明。</p>
+<h2 id="s7">操作步骤：做一支 48 秒 MV</h2>
+<ol><li>写 16–20 句歌词，标出 2 段主歌、2 段副歌、1 段桥段；把曲风、人声、BPM、调性和 seed 写进规格单。</li><li>用 ACE-Step 生成完整歌曲，导出 MP3/WAV；核对时长、静音头尾与是否有人声。</li><li>按波形或乐句切出 5 个段落时间，填入分段表；先不要生成画面。</li><li>准备 3–4 个新锚点与 1 个角色锚点，逐张人工查看人物、构图、文字与雨夜光色。</li><li>写 8 条 5 秒镜头提示词，每条只留一个动作；分别指定 LTX-2.5 或 MiniMax H3 引擎并记录 seed。</li><li>生成 8 条镜头，抽首帧检查是否与锚点一致；失败镜头换种子重生成并保留 rejected 记录。</li><li>用统一参数合成：片头/片尾卡 + 8×5 秒镜头，H.264 CRF19、AAC 192k 48kHz、24fps、faststart。</li><li>做中英文字幕（逐句或段落块，按实际能力标注），导出 VTT、poster 与生成台账。</li><li>抽 5 个时间点核对：歌曲起唱、副歌进入、桥段停顿、片尾收束、字幕无遮挡。</li></ol>
+<h2 id="s8">验收清单</h2>
+<ul><li>[ ] 歌曲为本机真实生成或已取得明确商用授权的原创/外部音乐，记下时长、BPM、seed 与许可。</li><li>[ ] 8 条镜头全部有锚点、seed、模型、prompt 与生成日志；废稿已移入 rejected。</li><li>[ ] 角色一致性经 3 帧抽查：侧脸、服装、雨夜色调不跳变。</li><li>[ ] 字幕与歌曲实际可对齐程度一致；若是段落块已在片尾/页面说明。</li><li>[ ] 附条件模型（LTX-2.5 / MiniMax H3）满足营收、地域、署名与 AI 披露，或已切换零条件栈。</li><li>[ ] 成片 48 秒，音画同步，片尾完整披露模型与 AI 生成。</li></ul>
+<h2 id="s9">常见失败与排障</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>现象</th><th>原因</th><th>处理</th></tr></thead><tbody><tr><td>歌曲有旋律但没人声</td><td>曲风标签没写 vocal，或歌词格式不对</td><td>明确 warm female vocal / male vocal，歌词分段标注 [verse]/[chorus]</td></tr><tr><td>镜头像幻灯片，没有 MV 感</td><td>每镜都固定机位，没有运动母题</td><td>每段只留一个运动词：雨滴滑落、吊环晃动、缓慢转头</td></tr><tr><td>第 2 镜突然出现陌生人</td><td>车窗锚点自带多余人物，未逐张验收</td><td>锚点重生成，空车厢/纯雨窗后再批量生镜头</td></tr><tr><td>字幕时间全乱</td><td>把语音对齐模型用于演唱人声</td><td>改段落块或人工听点，页面和交付注明非逐句同步</td></tr><tr><td>发布后被要求补署名</td><td>用了 H3 却漏写 Powered by MiniMax H3</td><td>片尾、简介、页面三处统一核对许可条件</td></tr></tbody></table></div>
+<h2 id="s10">时间与成本</h2>
+<div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>环节</th><th>本机耗时</th><th>现金成本</th><th>备注</th></tr></thead><tbody><tr><td>写词 + 生成歌曲</td><td>约 1 小时</td><td>¥0</td><td>48 秒歌曲本机生成约 20 秒</td></tr><tr><td>锚点 + 8 条 5 秒镜头</td><td>约 3–4 小时</td><td>¥0–60 电费</td><td>单条约 70–80 秒，含失败重生成余量</td></tr><tr><td>字幕 + 合成 + 抽检</td><td>约 1 小时</td><td>¥0</td><td>FFmpeg 本地合成</td></tr><tr><td>云端备选（若不用本地）</td><td>半天</td><td>¥100–400 按秒计费</td><td>下单前核对各服务商用条款</td></tr></tbody></table></div>
+<p>价格基线沿用 2026-12-18 核对值；生成耗时与文件大小来自 2026-12-29 本机实跑。</p>
+<h2 id="s11">参考来源</h2>
+<ul><li><a href="https://github.com/ace-step/ACE-Step" target="_blank" rel="noopener">ACE-Step 官方仓库（MIT）</a></li><li><a href="https://ltx.io/model/license" target="_blank" rel="noopener">LTX 模型许可</a></li><li><a href="https://platform.minimaxi.com/docs/guides/pricing-paygo" target="_blank" rel="noopener">MiniMax H3 开放平台计费与条款</a></li><li><a href="https://github.com/QwenLM/Qwen-Image" target="_blank" rel="noopener">Qwen-Image 官方仓库（Apache-2.0）</a></li><li><a href="https://github.com/QwenLM/Qwen3-ASR" target="_blank" rel="noopener">Qwen3-ForcedAligner 官方仓库</a></li></ul>
+<p>完整 MV 可直接观看：<a href="https://ai.tvcn.org/films/#p8-mv" target="_blank" rel="noopener">完整成片页 · 末班电车</a>；模型与许可以 <a href="https://ai.tvcn.org/models/" target="_blank" rel="noopener">模型全景</a> 和本地许可登记表为准。</p>
 </article>
-<div class="related v5-ai-related" aria-label="相关阅读"><a href="../start/route/">路线与条件：先判断你该走云还是本地 →</a> <a href="../models/">模型矩阵：按镜头选，不按排行榜选 →</a> <a href="../deliver/export/">导出/平台规格/QC：能上传，才算完成 →</a></div>
+<div class="related v5-ai-related" aria-label="相关阅读"><a href="../start/route/">路线与条件：先判断你该走云还是本地 →</a> <a href="../models/">模型矩阵：按镜头选，不按排行榜选 →</a> <a href="../deliver/export/">交付与导出：平台规格、压缩参数与文件命名 →</a></div>
+<section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>看完这一页，下一步可以做什么</h2><p>按你当前的位置推荐，每条都说明为什么值得点开；覆盖 2 个以上站点。</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/music-video/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">音乐 MV：片型策展页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">把这篇放回「音乐 MV」片型策展页：先看判断、样片、来路与验收清单。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/story/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">故事：工位页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到「故事」工位页：看这一站的交付标准、至少 3 篇课程与常见错误。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/pipelines/music-video/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI 做视频 · 管线</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">MV / 音乐视觉：本地 AI 视频管线（P8）</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">想直接照着做成片：走 P8 本地管线，逐站选型与验收。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/deep-music-video/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">MV：模板、结构、拆解</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">补一门配套基础课：“MV：模板、结构、拆解”。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/music-content-id-guide/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">素材 · 选材指南</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">音乐授权、Content ID 与平台申诉</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">动手前按素材包核对许可与署名。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+  </div>
+</section>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/music-video/zh/index.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20%E7%BA%A0%E9%94%99%5D%20MV%2F%E6%A6%82%E5%BF%B5%E7%89%87%EF%BC%9A%E8%8A%82%E6%8B%8D%E3%80%81%E9%A3%8E%E6%A0%BC%E3%80%81%E8%BD%AC%E5%9C%BA" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20%E7%BA%A0%E9%94%99%5D%20MV%20%E9%9F%B3%E4%B9%90%E8%A7%86%E9%A2%91%EF%BC%9A%E5%85%88%E5%AE%9A%E6%AD%8C%EF%BC%8C%E5%86%8D%E5%81%9A%E7%94%BB%E9%9D%A2" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
   <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../">回 AI 做视频首页 →</a>
 </div>
@@ -125,6 +148,10 @@
     </div>
     <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
     <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（38 成片场景 · 9 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（23 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
       <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
       <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
       <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
@@ -153,7 +180,7 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-28 · TVCN V5</span>
+    <span>更新 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>

@@ -37,7 +37,7 @@
     },
     {
       "station": "04 关键帧",
-      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Turbo；MOSS-Image；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（亚洲主体默认可用地区）",
+      "candidates": "Qwen-Image 2512；Qwen-Image-Edit 2511；Z-Image Turbo；MOSS-Image；FLUX 3 Klein（<$5M）；MiniMax-H3-Image（非美欧英韩限定地区）",
       "primary": "Qwen-Image 2512 做形象/场景锚点；Qwen-Image-Edit 2511 统一服装/环境",
       "fallback": "Z-Image Turbo 草图；FLUX 3 Klein（<$5M）多参考",
       "rationale": "数字人形象先锁脸/服装/背景 5–8 张；不得未经授权用真人照片当参考；画面不做假证言"
@@ -52,7 +52,7 @@
     {
       "station": "06 镜头生成",
       "candidates": "H3（原生对白/口型）；Wan 2.2 S2V-14B；Kandinsky 6.0；LatentSync 1.6；MuseTalk；MultiTalk；EchoMimicV3；Wan 2.2 5B（B-roll）；LTX-2.5（B-roll）",
-      "primary": "A 档：H3（亚洲运营主体默认可用，不作美欧英韩定向发行；<US$20M、署名）或 Wan 2.2 S2V-14B（Apache，授权真人/形象）；B 档：Kandinsky 6.0（MIT 口型）；真实口播视频重配音用 LatentSync 1.6/MuseTalk",
+      "primary": "A 档：H3（非美欧英韩限定发行可用（全球公开页不使用），不作美欧英韩定向发行；<US$20M、署名）或 Wan 2.2 S2V-14B（Apache，授权真人/形象）；B 档：Kandinsky 6.0（MIT 口型）；真实口播视频重配音用 LatentSync 1.6/MuseTalk",
       "fallback": "Wan 2.2 5B + 旁白 + 实拍/素材 B-roll（零条件）；C 档不跑生成，真人实拍+剪辑",
       "rationale": "口型/对白优先选原生音画双旗舰 H3；定向美欧英韩时用 Wan 2.2 S2V/Kandinsky 零条件兜底；纯 B-roll 用 LTX/Wan；数字人表演/手部/口型逐条验；不使用 InfiniteTalk 等待核模型"
     },
@@ -109,7 +109,7 @@
     },
     {
       "station": "04 Keyframes",
-      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo; MOSS-Image; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default Shanghai-operator regions)",
+      "candidates": "Qwen-Image 2512; Qwen-Image-Edit 2511; Z-Image Turbo; MOSS-Image; FLUX 3 Klein (under US$5M); MiniMax-H3-Image (default non-US/EU/UK/KR limited regions)",
       "primary": "Qwen-Image 2512 avatar/scene anchors; Qwen-Image-Edit 2511 locks wardrobe and lighting",
       "fallback": "Z-Image Turbo drafts; FLUX 3 Klein under US$5M multi-reference",
       "rationale": "Lock five to eight consistent face, wardrobe and background anchors. Never use a real person photo without permission, and never script fake testimony."
@@ -144,5 +144,5 @@
     }
   ],
   "stationsCount": 10,
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

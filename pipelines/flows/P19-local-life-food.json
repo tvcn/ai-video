@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P19",
+  "slug": "local-life-food",
+  "titleZh": "本地生活 / 美食 / 探店：本地 AI 视频管线（P19）",
+  "titleEn": "Local Life, Food & Store Visits: Local AI Video Pipeline (P19)",
+  "sourceZh": "pipelines/zh/local-life-food.md",
+  "sourceEn": "pipelines/en/local-life-food.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "商家核验表；授权清单；Qwen3 8B 查漏",
+      "primary": "人工确认门店、菜单、价格、套餐规则与授权",
+      "fallback": "仅做食谱步骤版",
+      "rationale": "价格/套餐/地址必须可核验；医疗功效/虚假排队直接拒绝"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工结构；Qwen3 14B/8B 建议",
+      "primary": "15 秒团购：钩子→实拍菜品→套餐卡→行动；60 秒探店加门店/环境",
+      "fallback": "纯菜品特写集",
+      "rationale": "不编造“必吃榜/销量第一”；不给食品安全/保健功效承诺"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "核验表；Qwen3；TTS 试读",
+      "primary": "人工写 3–5 句短旁白，数字与规则按核验表",
+      "fallback": "无旁白纯现场声 + 字幕",
+      "rationale": "不使用绝对化用语；价格/份量/有效期按商家确认版本"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "实拍清单；信息卡模板；Qwen3 8B",
+      "primary": "门店定场→招牌菜→价格卡→试吃/环境→到店信息",
+      "fallback": "9 宫格菜品展示",
+      "rationale": "真实菜品与 AI 示意镜头分开编号，AI 不超过必要补位"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "Qwen-Image 2512；真实菜品图；SVG 信息卡",
+      "primary": "Qwen-Image 2512 做抽象氛围/节气卡 + 真实菜品图",
+      "fallback": "纯 SVG 价目卡与实拍拼贴",
+      "rationale": "不得用 AI 生成菜品替代真实菜品；菜单/价格字逐条核对"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "现场声；Qwen3-TTS 0.6B；ACE-Step 1.5；FFmpeg",
+      "primary": "真实环境声 + 轻旁白 + 轻配乐",
+      "fallback": "纯现场声 + 字幕",
+      "rationale": "不伪造厨师/顾客评价；配乐不盖环境与旁白；响度统一"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "Wan 2.2 5B；LTX-2.5 仅条件允许时可选；FFmpeg",
+      "primary": "Wan 2.2 5B 做 2–4 个标“AI 示意”的氛围空镜",
+      "fallback": "全部使用真实/授权实拍",
+      "rationale": "不生成假菜品/假门店/假排队；LTX 若用须满足主体条件与披露"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut",
+      "primary": "按钩子→实拍→套餐→行动剪 15/60 秒",
+      "fallback": "竖屏 9:16 团购模板",
+      "rationale": "镜头停留够看清菜品与价格；信息卡至少 2 秒可读"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg；字幕；矢量价目卡",
+      "primary": "横 16:9 + 竖 9:16 + 封面 + SRT",
+      "fallback": "仅竖屏团购版",
+      "rationale": "字幕不遮菜品/价格；价格单位、有效期、使用条件完整"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "核验表；许可台账；SHA-256",
+      "primary": "成片、竖版、封面、字幕、门店核验表、授权与 QC",
+      "fallback": "多门店模板",
+      "rationale": "保留商家确认版本；标注 AI 示意镜头与素材来源"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Merchant verification sheet; rights list; Qwen3 8B gap check",
+      "primary": "Human confirms store, menu, prices, deal rules and permission",
+      "fallback": "Recipe-step version only",
+      "rationale": "Prices/deals/address must be verifiable; reject health claims or fake queues"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human structure; Qwen3 14B/8B suggestions",
+      "primary": "15-second deal: hook, real dishes, deal card, CTA; 60-second visit adds storefront/room",
+      "fallback": "Dish montage only",
+      "rationale": "No invented rankings/sales records; no food-safety or health promises"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Verification sheet; Qwen3; TTS test read",
+      "primary": "Human writes 3-5 short lines; numbers and rules from the sheet",
+      "fallback": "No narration, live sound + captions",
+      "rationale": "No absolute ad language; price/portion/validity follow merchant-approved copy"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Live-shot list; info-card templates; Qwen3 8B",
+      "primary": "Storefront, signature dish, price card, taste/room, visit info",
+      "fallback": "Nine-grid dish display",
+      "rationale": "Separate real dishes and AI illustrative shots; keep AI to true gaps"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Qwen-Image 2512; real dish photos; SVG info cards",
+      "primary": "Qwen-Image 2512 abstract atmosphere/seasonal cards + real dish photos",
+      "fallback": "Pure SVG price cards with real collages",
+      "rationale": "Never replace real dishes with AI dishes; proof every menu price character"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Live ambience; Qwen3-TTS 0.6B; ACE-Step 1.5; FFmpeg",
+      "primary": "Real ambience + light narration + light score",
+      "fallback": "Live sound + captions only",
+      "rationale": "No fake chef/customer quotes; music never buries ambience or narration; unify loudness"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "Wan 2.2 5B; LTX-2.5 optional only if eligible; FFmpeg",
+      "primary": "Wan 2.2 5B for 2-4 atmosphere shots labelled AI illustrative",
+      "fallback": "All real/licensed footage",
+      "rationale": "No fake dishes/store/queues; LTX only with eligible publisher and disclosure"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut",
+      "primary": "Cut 15/60-second versions: hook, real footage, deal, CTA",
+      "fallback": "Vertical 9:16 deal template",
+      "rationale": "Hold shots long enough to read dish/price; info cards stay at least two seconds"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg; captions; vector price card",
+      "primary": "16:9 landscape + 9:16 vertical + cover + SRT",
+      "fallback": "Vertical deal cut only",
+      "rationale": "Captions never cover food/price; keep units, validity and conditions complete"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Verification sheet; licence ledger; SHA-256",
+      "primary": "Film, vertical, cover, captions, store sheet, releases and QC",
+      "fallback": "Multi-store template",
+      "rationale": "Keep merchant-approved version; tag AI illustrative shots and asset sources"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

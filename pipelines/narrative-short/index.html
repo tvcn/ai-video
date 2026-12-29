@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"叙事短片：本地 AI 视频管线（P0 实跑基线）","description":"以《渡口的灯》50 秒横屏短片为实跑基线，把三幕故事、10 镜 × 5 秒、5 句旁白、零对白从立项推到交付：每一步写清候选、主选、零条件降级、取舍理由与验收证据。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/narrative-short/","datePublished":"2026-12-28","dateModified":"2026-12-28","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/narrative-short/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/pipelines.css?v=93fe22de">
-<link rel="stylesheet" href="../../assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="../../assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -54,6 +54,8 @@
 </div>
 <nav class="pl-crumb" aria-label="管线导航">
   <a href="../../pipelines/">全部管线</a>
+  <a href="https://tvcn.org/formats/narrative-short/">所属片型页：叙事短片</a>
+  <a href="https://tvcn.org/stages/initiation/">所属工位页：立项</a>
   <a href="../../pipelines/#selector">选型器</a>
   <a href="../../studio/">Studio</a>
   <a href="../../models/">模型与许可</a>
@@ -71,8 +73,8 @@
 <section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P0">
   <div class="pl-section-head"><div><p class="eyebrow">实跑证据 · EVIDENCE</p><h2 id="pl-evidence-title-P0">先看样片与分支，再看每站为什么这样选</h2></div></div>
   <div class="pl-route-note" role="note">
-  <b>2026-12-28 口径更新</b>：
-  运营主体位于亚洲（中国上海），不触发 MiniMax H3 的美欧英韩地域排除；MiniMax H3 与 LTX-2.5 并列为质量第一梯队双旗舰，按工位适配度与同场景 A/B 取舍。四步选型器与许可登记表均按此口径编写。</div>
+  <b>2026-12-29 许可口径更新</b>：
+  免费提供不等于豁免附条件许可：营收门槛看发布主体，地域排除约束发布、展示或许可使用的市场。带地域排除的模型（如 MiniMax H3、HunyuanVideo 1.5）不进入全球公开默认页与 CC BY 4.0 免费素材库；全球公开发行优先用 LTX-2.5（无地域排除，<US$10M、非直接竞争、AI 披露）或 Wan 2.2 5B 等零条件栈。现有 H3 历史样片已列入阶段 0 复核与替换清单。</div>
   <div class="pl-evidence-meta">
     <span><span class="pl-badge is-live">实跑样片</span></span>
     <span>LTX-2.5</span>
@@ -110,14 +112,6 @@
       <p>独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。</p>
       <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4" download>下载 MP4</a></p>
     </article>
-<article class="pl-branch-card" data-branch="alt-model">
-      <div class="pl-branch-head"><b>双旗舰对照分支</b><span>MiniMax H3</span></div>
-      <div class="pl-branch-media ">
-        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4"></video>
-      </div>
-      <p>同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。</p>
-      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4" download>下载 MP4</a></p>
-    </article>
 <article class="pl-branch-card" data-branch="vertical">
       <div class="pl-branch-head"><b>竖屏 9:16 分支</b><span>LTX-2.5 + FFmpeg 竖屏重构</span></div>
       <div class="pl-branch-media is-vertical">
@@ -134,11 +128,12 @@
       <p>不依赖任何附条件模型的 12 秒降级路线：Qwen-Image 锚点静帧 + FFmpeg 2.5D Ken Burns 动效 + ACE-Step 配乐 + Qwen3-TTS 旁白，无视频扩散模型。</p>
       <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-zero.mp4" download>下载 MP4</a></p>
     </article></div>
+  <p class="pl-note">1 个历史分支含 MiniMax H3 镜头（双旗舰交换或 H3 主样片分支），已按地域排除口径从全球公开页下线，原件仅留作本地许可记录；待用无地域排除模型重跑后上架。</p>
   <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
   <p>视频对照只做代表性锚点镜头（5 秒），不整片翻倍重跑；分支样片另按完整清单制作。图像对照已就绪的列出真实样图，缺权重的明确标注，不用替代模型冒名。</p>
   <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--ltx.mp4"></video></figure>
-        <figure><figcaption><b>MiniMax H3</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--h3.mp4"></video></figure>
+        <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页；待用无地域排除模型重跑同场景。</span></div></figure>
       </div>
   <div class="pl-img-grid"><figure class="pl-img-compare ">
       <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--qwen-image-2512.png" alt="Qwen-Image 2512 同 brief 分镜对照" loading="lazy" width="640" height="360">
@@ -166,6 +161,11 @@
     </figure></div>
   <p class="pl-small">本管线视频对照：已就绪 · 图像对照就绪 3/6（缺权重：MiniMax H3-Image、FLUX 3 Klein、Z-Image Base）。 <a href="../../pipelines/compare/#P0-narrative-short">打开全站对照中心 →</a></p>
 </section>
+<div class="v5-card" id="full-films" style="margin:14px 0;background:var(--v5-paper-2)">
+  <span class="v5-sticker" style="background:#FFE08A">完整成片 · 1 支</span>
+  <ul style="margin:10px 0 0;padding-left:20px;line-height:1.8"><li><a href="../../films/#p0-alt"><b>渡口的灯 · 第二结局「守灯」</b></a>（64s · 16:9 横屏）— 64 秒完整叙事成片（原 50 秒 + 新增 14 秒）</li></ul>
+  <div class="v5-row" style="margin-top:10px"><a class="v5-btn v5-btn-sm" href="../../films/#p0-alt">观看完整成片 →</a></div>
+</div>
 <nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：叙事短片怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例：怎样判断这条管线做对了</a></li><li><a href="#section-5">常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">参考来源与下一步</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="section-1">先看结论：叙事短片怎么从立项走到交付</h2>
@@ -232,17 +232,56 @@
 <li>Wan 2.2 官方仓库：https://github.com/Wan-Video/Wan2.2</li>
 <li>Qwen-Image 官方仓库：https://github.com/QwenLM/Qwen-Image</li>
 <li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
-<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">15 条管线与选型器</a></li>
+<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">23 条管线与选型器</a></li>
 </ul>
 <blockquote class="v5-quote"><p>状态说明：本页基于参考机（RTX 5090 Laptop 24GB）2026-12-27 整片实跑记录整理，实测数字来自 Studio 实跑日志；后续模型或许可变化时须重测并更新 <code>last_verified</code>。</p></blockquote>
 </article>
 <nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-next" href="../../pipelines/scenery-atmosphere/"><small>下一条管线 P1 →</small>风景 / 氛围 / 旅拍：本地 AI 视频管线（P1） →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/scenery-atmosphere/">风景 / 氛围 / 旅拍：本地 AI 视频管线（P1） →</a></div>
+<div class="v5-ai-foot" data-repro-pack>
+  <a class="v5-btn v5-btn-sm" href="../../repro/P0-narrative-short-repro-pack.zip" download>📦 下载一键复现包（文本包） · 60 KB</a>
+  <span class="v5-small v5-muted">含 README、plan、提示词、流程、分镜、许可与 checksums.sha256（不含大视频） · SHA-256 <code>348572893cd6000d…</code></span>
+</div>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/narrative-short.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P0%20%E5%8F%99%E4%BA%8B%E7%9F%AD%E7%89%87%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P0%20%E5%AE%9E%E8%B7%91%E5%9F%BA%E7%BA%BF%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../pipelines/">回管线总入口与选型器 →</a>
 </div>
+<section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>看完这一页，下一步可以做什么</h2><p>按你当前的位置推荐，每条都说明为什么值得点开；覆盖 2 个以上站点。</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/narrative-short/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">叙事短片：片型策展页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到所属片型页「叙事短片」：先判断这个片型适不适合你、要准备什么。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">立项：工位页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">所属工位页「立项」：去学这一工位的目标、完成标准与至少 3 篇课程。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/logline/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">一句话故事：谁想要什么，被什么挡住</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">去学这一工位/片型的基础课：“一句话故事：谁想要什么，被什么挡住”。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/short-story-32s/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">素材 · 选材指南</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">32 秒竖屏短故事素材包</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">找对应素材：按素材包核对选材与许可。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/article/lumiere/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">影像史 · 来路</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">卢米埃尔：火车进站吓到观众</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">看同类历史：这个片型的来路与代表作品。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+  </div>
+</section>
 </div>
 </main>
 <footer class="static-footer v5-footer">
@@ -254,6 +293,10 @@
     </div>
     <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
     <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（38 成片场景 · 9 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（23 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
       <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
       <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
       <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
@@ -282,11 +325,11 @@
   </div>
   <div class="v5-footer-note">
     <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
-    <span>更新 2026-12-28 · TVCN V5</span>
+    <span>更新 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
 <script src="../../assets/v5.js?v=e59b7b65" defer></script>
-<script src="../../assets/pipelines.js?v=0ea3033a" defer></script>
+<script src="../../assets/pipelines.js?v=706e743b" defer></script>
 </body>
 </html>

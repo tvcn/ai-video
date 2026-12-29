@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Game Highlights, Streams &amp; Virtual Presenters: Local AI Video Pipeline (P22) · TVCN AI Video</title>
+<meta name="description" content="Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight…">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/pipelines/game-stream-vtuber/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Game Highlights, Streams &amp; Virtual Presenters: Local AI Video Pipeline (P22) · TVCN AI Video">
+<meta property="og:description" content="Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight…">
+<meta property="og:url" content="https://ai.tvcn.org/en/pipelines/game-stream-vtuber/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Game Highlights, Streams & Virtual Presenters: Local AI Video Pipeline (P22)","description":"Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight selection assists, vertical tracking crops and virtual-avatar packaging; never fake gameplay, records or real streamers.","inLanguage":"en","url":"https://ai.tvcn.org/en/pipelines/game-stream-vtuber/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"Video pipelines","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/pipelines/game-stream-vtuber/","about":{"@type":"Thing","name":"Local AI video production"}}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../pipelines/game-stream-vtuber/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/pipelines/">← Video pipelines</a>
+  <span class="v5-tag">P22 · Audio &amp; live</span>
+  <span class="v5-small v5-muted">Ten-station selection · first gate: free commercial use</span>
+</div>
+<nav class="pl-crumb" aria-label="Pipeline navigation">
+  <a href="../../../en/pipelines/">All pipelines</a>
+  <a href="https://tvcn.org/en/formats/game-stream-vtuber/">Format: Game Stream &amp; VTuber</a>
+  <a href="https://tvcn.org/en/stages/initiation/">Stage: Initiation</a>
+  <a href="../../../en/pipelines/#selector">Selector</a>
+  <a href="../../../en/studio/">Studio</a>
+  <a href="../../../en/models/">Models</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">PIPELINE P22 · GAME HIGHLIGHTS, STREAMS &amp; VIRTUAL PRESENTERS</p>
+  <h1>Game Highlights, Streams &amp; Virtual Presenters: Local AI Video Pipeline (P22)</h1>
+  <p class="article-deck">Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight selection assists, vertical tracking crops and virtual-avatar packaging; never fake gameplay, records or real streamers.</p>
+  <div class="article-meta"><span class="pl-meta-id">P22</span><span class="pl-badge is-live">Sample run ready</span><span>10 stations</span><span>Hardware A/B/C</span><span>Licence: check each item</span><span>Updated 2026-12-29</span><span>Review due 2027-06-29</span><span>~14 min read</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="Studio guides for the ten stations">
+  <span class="pl-station-strip-label">Studio station guides</span>
+  <div><a href="../../../en/studio/brief/"><b>00</b>Brief</a><a href="../../../en/studio/story/"><b>01</b>Story</a><a href="../../../en/studio/script/"><b>02</b>Script</a><a href="../../../en/studio/storyboard/"><b>03</b>Storyboard</a><a href="../../../en/studio/keyframes/"><b>04</b>Keyframes</a><a href="../../../en/studio/voice/"><b>05</b>Voice</a><a href="../../../en/studio/video/"><b>06</b>Video</a><a href="../../../en/studio/edit/"><b>07</b>Edit</a><a href="../../../en/studio/finish/"><b>08</b>Finish</a><a href="../../../en/studio/deliver/"><b>09</b>Deliver</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P22">
+  <div class="pl-section-head"><div><p class="eyebrow">RUN EVIDENCE</p><h2 id="pl-evidence-title-P22">See the sample and branches, then why each station was chosen</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>29 Dec 2026 licence update</b>: 
+  Free access never waives conditional licences: revenue caps apply to the publishing entity and regional exclusions restrict where output may be published, displayed or licensed. Models with regional exclusions (such as MiniMax H3 and HunyuanVideo 1.5) stay out of global public defaults and the CC BY 4.0 free asset library; global public releases prefer LTX-2.5 (no regional exclusion, under US$10M, non-competing, AI disclosure) or the zero-condition Wan 2.2 5B stack. Legacy H3 sample shots are on the stage-0 review and replacement list.</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">Sample run</span></span>
+    <span>FFmpeg + Qwen3-ASR + Qwen3-TTS + ACE-Step 1.5</span>
+    <span>1920×1080 · 24fps</span>
+    <span>34.78s</span>
+    <span>10/10 stations mapped</span>
+    <span>54 registered models + 6 tools</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4">
+      Your browser cannot play this video; download the sample MP4.
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>A Three-Second Turnaround</b> · A 35-second concept presenter segment with original AI avatar Mira (Qwen-Image original character + Qwen3-TTS Vivian): only presenting, captions and packaging are shown, with no gameplay footage or fabricated records; the 45-second highlight awaits owned capture.</p>
+      <p class="pl-small">Virtual presenter sample (about 30 seconds): the avatar Mira is an original fictional character generated for this run with Qwen-Image 2512 (not based on any existing work or real person); voice is built-in Qwen3-TTS 0.6B Vivian. It demonstrates presenting, captions and packaging only, explicitly stating there is no gameplay footage and no fabricated game records. Per plan we do not generate fake gameplay; the 45-second highlight half awaits owned capture, so this is an evidence-level partial sample.</p>
+      <p class="pl-small"><b>Licence & credit</b>: Gameplay, music, stream and avatar must be owned or licensed and follow publisher policy; AI only handles captions, titles, covers, original score and licensed avatar speech; no impersonation or official-affiliation claims.</p>
+    </div>
+  </div>
+  <p class="pl-small">Structured station data: 10/10 stations mapped; full candidate differences, picks and rejection reasons are in the ten-station table below and the <a href="../../../pipelines/flows/P22-game-stream-vtuber.json">flows JSON</a>.</p>
+  <h3>Multiple branches of the same project</h3>
+  <p>Each pipeline gives more than one answer: 1 real branches beyond the main cut (dual-flagship switch, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>A Three-Second Turnaround — Virtual Presenter Segment · main sample</b><span>Qwen-Image 2512 (original avatar) / Qwen3-TTS 0.6B Vivian / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4"></video>
+      </div>
+      <p>Virtual presenter sample (about 30 seconds): the avatar Mira is an original fictional character generated for this run with Qwen-Image 2512 (not based on any existing work or real person); voice is built-in Qwen3-TTS 0.6B Vivian. It demonstrates presenting, captions and packaging only, explicitly stating there is no gameplay footage and no fabricated game records. Per plan we do not generate fake gameplay; the 45-second highlight half awaits owned capture, so this is an evidence-level partial sample.</p>
+      <p class="pl-small">16:9 · 1280×720 · 34.78s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4" download>Download MP4</a></p>
+    </article></div>
+  
+  <h3 id="compare">Dual-flagship video A/B and image-model storyboard comparison</h3>
+  <p>Video comparison covers one representative 5-second anchor shot, not a doubled full film; branch samples are produced separately. Image comparisons show real outputs where run-ready, and label missing weights honestly.</p>
+  <p class="pl-small">Video A/B is being finalised.</p>
+  <div class="pl-img-grid"><figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>Qwen-Image 2512</b> · Pending<br><span class="pl-small">Apache-2.0; primary anchor model in our runs.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Turbo</b> · Pending<br><span class="pl-small">Apache-2.0; 8-step Turbo, fast for sketches and style exploration.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Pending</b><span>No fabricated image</span></div>
+      <figcaption><b>MOSS-Image</b> · Pending<br><span class="pl-small">Apache-2.0; texture and composition candidate.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>MiniMax H3-Image</b> · Weights missing<br><span class="pl-small">Conditional; 21 GB DiT / 1.2 GB image VAE weights are not installed locally — pending, not fabricated.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>FLUX 3 Klein</b> · Weights missing<br><span class="pl-small">Conditional (&lt;US$5M); weights are not installed and the HF repo is gated — pending.</span></figcaption>
+    </figure>
+<figure class="pl-img-compare is-pending">
+      <div class="pl-img-placeholder"><b>Weights missing</b><span>No fabricated image</span></div>
+      <figcaption><b>Z-Image Base</b> · Weights missing<br><span class="pl-small">Apache-2.0; only Z-Image Turbo is installed; Base weights are not installed and not conflated.</span></figcaption>
+    </figure></div>
+  <p class="pl-small">Video comparison: pending · image comparison ready 1/6 (missing weights: MiniMax H3-Image, FLUX 3 Klein, Z-Image Base). <a href="../../../en/pipelines/compare/#P22-game-stream-vtuber">Open the comparison centre →</a></p>
+</section>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer: how the game highlights, streams &amp; virtual presenters pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example: what good looks like</a></li><li><a href="#section-5">What goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Sources and next step</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">Start with the answer: how the game highlights, streams &amp; virtual presenters pipeline runs from brief to delivery</h2>
+<p>Game highlights persuade through real play and real reactions. Clear gameplay/music/stream rights first, locate highlight windows from event logs or audio peaks, human-check play and context, then finish with fast cutting, captions, vertical tracking and virtual-presenter packaging.</p>
+<ul>
+<li><strong>Tier A primary (when conditions fit)</strong>: Real screen capture/replay + FFmpeg editing and vertical tracking + Qwen3-ASR/faster-whisper captions + Qwen3 14B/8B highlight candidates and titles + Qwen-Image 2512 covers/title cards + ACE-Step 1.5 original intro (or licensed game audio).</li>
+<li><strong>Zero-condition fallback</strong>: Editing, captions, covers and score are permissively licensed; avatar lip-sync only with ready, cleared models such as LongCat-Video-Avatar 1.6, otherwise no lip-sync is promised.</li>
+<li><strong>Tier B / C route</strong>: Tier B uses clip cuts with static captions/covers; tier C is basic gameplay curation and editing without avatar commentary or motion graphics.</li>
+<li><strong>Licence and market note</strong>: Gameplay, stream footage, music and avatar need ownership or permission and must follow publisher content policy; never fake gameplay/records; AI only handles captions, titles, covers, original music and licensed avatar speech; regional-excluded models such as H3 stay off global defaults and the free asset library; label AI/concept shots.</li>
+</ul>
+<p><strong>Use it for</strong>: owned gameplay capture, licensed replay and owned/licensed virtual-avatar commentary and highlights. <strong>Do not use it for</strong>: unlicensed game cinematics/music/events, fake gameplay, stats, ranks or gacha results, impersonating streamers/players, or donation fraud. <strong>Prerequisite</strong>: check game/music rights and platform policy; avatar copyright/trademark clearance; label concept footage; mark AI visuals clearly.</p>
+<h2 id="section-2">Five steps to a reviewable first cut</h2>
+<ol>
+<li>Confirm capture source, game/music/stream rights, avatar permission and platform rules; build an asset ledger and a do-not-publish list.</li>
+<li>Find 5-10 highlight candidates from event logs, audio peaks, chat timestamps; human-review play and context; keep three.</li>
+<li>Write titles/commentary: facts first (game, mode, action), then hook; never exaggerate rank, win rate or gacha results.</li>
+<li>Cut 30-90 seconds in FFmpeg, track/zoom the subject for vertical and keep caption safe areas; covers/title cards from Qwen-Image 2512 or real keyframes.</li>
+<li>Make virtual-presenter segments separately: licensed avatar + ready lip-sync/motion or static illustration + voice; check captions, sync, rights and AI labels before delivery.</li>
+</ol>
+<h2 id="section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</h2>
+<blockquote class="v5-quote"><p>How to read this: the primary pick assumes the publisher revenue tier and release market satisfy its conditional licence. If not, go straight to the fallback rather than shipping first and fixing rights later. Do not leave a station until the last column says what passing looks like.</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Station</th><th scope="col">Candidate shortlist</th><th scope="col">Primary for this pipeline</th><th scope="col">Fallback / downgrade</th><th scope="col">Why, and what to accept</th></tr>
+</thead>
+<tbody>
+<tr><td>00 Brief</td><td>Rights sheet; platform policy; Qwen3 8B gap check</td><td>Human confirms game/music/capture/avatar rights and release scope</td><td>Owned capture only, no avatar</td><td>No unlicensed esports/game cinematics; never fake gameplay or records</td></tr>
+<tr><td>01 Story</td><td>Event logs/timecodes; Qwen3 14B/8B highlight candidates</td><td>Human picks three highlights: action, reaction, result in 30-90 seconds</td><td>Chronological best-of</td><td>Highlights must be real; no fabricated causality or win rates</td></tr>
+<tr><td>02 Script</td><td>Capture; title template; Qwen3; VO template</td><td>Human writes factual title + one or two commentary lines; no invented ranks/data</td><td>Captions only, no voice</td><td>Never impersonate pros/streamers; no gacha/rank promises</td></tr>
+<tr><td>03 Storyboard</td><td>Highlight timecode sheet; vertical framing sheet; event list</td><td>Landscape highlight + vertical subject tracking/zoom + caption safe zones</td><td>Landscape source only</td><td>Keep key UI/health/actions visible; cropping never fakes results</td></tr>
+<tr><td>04 Keyframes</td><td>Real gameplay keyframes; Qwen-Image 2512 covers</td><td>Real highlight frame or Qwen-Image 2512 concept cover + title</td><td>Solid title card + game name</td><td>Covers never pretend to be in-game screenshots; no unlicensed characters/logos</td></tr>
+<tr><td>05 Sound</td><td>Game audio (licensed/policy-compliant); Qwen3-TTS; ACE-Step 1.5; FFmpeg</td><td>Game audio/licensed music + Qwen3-TTS VO + ACE-Step original intro</td><td>Muted + captions; keep original commentary</td><td>Game audio/music must comply; VO never impersonates a real streamer; unify loudness</td></tr>
+<tr><td>06 Shots</td><td>Real capture leads; licensed avatar; ready Avatar model optional</td><td>Real highlight edit + licensed avatar still/motion/VO segment</td><td>No avatar, gameplay only</td><td>No fake gameplay/gacha/records; disclose AI avatar and never pass as a real person</td></tr>
+<tr><td>07 Edit</td><td>FFmpeg; Kdenlive/Shotcut; vertical tracking script</td><td>Fast highlight cutting + vertical reframing + captions/SFX beats</td><td>Full replay clip</td><td>Never cut to imply false causality; keep context and real outcome</td></tr>
+<tr><td>08 Finish</td><td>FFmpeg; captions; cover; loudnorm</td><td>16:9 + 9:16 + cover + SRT + release copy</td><td>Vertical short only</td><td>Captions clear of action/UI; platform bitrate and loudness; state capture/licence source</td></tr>
+<tr><td>09 Delivery</td><td>Rights ledger; highlight timecodes; SHA-256; QC</td><td>Film, vertical, cover, captions, VO script, sources and AI label</td><td>Multi-platform pack</td><td>Pack game/music/avatar permissions; never claim official partnership without authorisation</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Worked example: what good looks like</h2>
+<p>For a 40-minute owned replay with event logs: mark six kill/turnaround windows, human-select three 20-35 second highlights. Each gets three factual lines (what happened, why it matters, result) plus a three-second hook. Vertical crops keep health bars and key UI; avatar segment uses an owned illustration with Qwen3-TTS voice only, no fake gameplay/gacha animation, and an end card crediting the game publisher for gameplay footage.</p>
+<h2 id="section-5">What goes wrong and how to fix it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
+</thead>
+<tbody>
+<tr><td>Concept shots feel like fake gameplay</td><td>AI concept footage mixed into gameplay without labels</td><td>Number real capture separately and add AI concept corner label</td><td>Shot-check before release and list which shots are concept</td></tr>
+<tr><td>Only wins remain, viewers call it fake</td><td>Jump cuts hide prerequisites or losses</td><td>Keep setup and outcome; never manufacture causality</td><td>Let key moments play continuously; no jump-cut fake hits or wins</td></tr>
+<tr><td>Game music/audio gets copyright-struck</td><td>Using unlicensed commercial music or publisher audio</td><td>Follow platform/publisher policy or replace with ACE-Step original</td><td>Keep policy evidence and run platform music checks before release</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Gameplay, music, stream and avatar permissions/policy basis filed</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Highlights are real and continuous; no fake gameplay, records, gacha or causality</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Vertical keeps key UI/action; captions never cover game info</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>AI concept shots and virtual presenter clearly labelled, never impersonating a real streamer</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Music/game audio balanced; copyright and platform policy checked</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Landscape/vertical, cover, SRT, VO script, rights ledger and QC delivered</span></label></li>
+</ul>
+<h2 id="section-7">Sources and next step</h2>
+<ul>
+<li>FFmpeg official site: https://ffmpeg.org/</li>
+<li>Qwen3-ASR repository: https://github.com/QwenLM/Qwen3-ASR</li>
+<li>Qwen-Image repository: https://github.com/QwenLM/Qwen-Image</li>
+<li>ACE-Step repository: https://github.com/ace-step/ACE-Step</li>
+<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">23 pipelines</a></li>
+</ul>
+<blockquote class="v5-quote"><p>Status note: this pipeline now ships a local ~35s concept presenter segment with original avatar Mira (2026-12-29), upgraded from spec to evidence. The avatar is an original Qwen-Image fictional character and the voice is built-in Vivian; it demonstrates presenting, captions and packaging only, with no gameplay footage and no fabricated records. We do not generate fake gameplay; the 45s highlight awaits owned capture.</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="Previous and next pipeline"><a class="is-prev" href="../../../en/pipelines/audiobook-audio-drama/"><small>← Previous pipeline P21</small>Audiobook &amp; Audio Drama: Local AI Video Pipeline (P21) →</a></nav>
+
+<div class="v5-ai-foot" data-repro-pack>
+  <a class="v5-btn v5-btn-sm" href="../../../repro/P22-game-stream-vtuber-repro-pack.zip" download>📦 Download one-click repro pack (text) · 45 KB</a>
+  <span class="v5-small v5-muted">README, plan, prompts, workflow, storyboard, licences and checksums.sha256 (no big video) · SHA-256 <code>88894233e0973109…</code></span>
+</div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/en/game-stream-vtuber.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BPipeline%20feedback%5D%20P22%20Game%20Highlights%2C%20Streams%20%26%20Virtual%20Presenters%3A%20Local%20AI%20Video%20Pipeline%20(P22)" target="_blank" rel="noopener">✍️ Report an issue</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../en/pipelines/">Back to the pipeline hub and selector →</a>
+</div>
+<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · NEXT STEPS</p><h2>Where to go after this page</h2><p>Tailored to where you are now — every card says why it is worth opening, across at least two sub-sites.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/formats/game-stream-vtuber/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Format guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Game Stream &amp; VTuber: format guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Back to the parent format page “Game Stream &amp; VTuber”: decide whether it fits and what to prepare.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Stage guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Initiation: stage guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Parent stage “Initiation”: goal, done criteria and three-plus lessons.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/gameplay-highlight/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · Lesson</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Gameplay highlight: conflict in 3 seconds, payoff in 30</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Learn the foundation behind this pipeline: “Gameplay highlight: conflict in 3 seconds, payoff in 30”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/en/guides/ai-generated-assets/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">Resources · Sourcing guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">AI-generated assets licence guide: can you use the output commercially?</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Find the matching assets: work through the sourcing pack and licences.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/en/article/game-engine-cinema/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">Image History · Lineage</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Game engines and virtual production: how real-time rendering reached set</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">See the lineage: where this format came from.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+  </div>
+</section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent updates</a></li>
+      <li><a href="https://tvcn.org/en/articles/">All articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Learn Video course</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI video production (local-first)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 Watch guides, live & short-drama data</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & licences</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../../assets/pipelines.js?v=706e743b" defer></script>
+</body>
+</html>

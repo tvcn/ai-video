@@ -10,15 +10,15 @@
   "primaryVideoModel": "MiniMax H3",
   "compareNoteZh": "高能量概念预告以 H3 为主，利用原生音频与强运动；LTX-2.5 为同场景氛围对照。",
   "compareNoteEn": "High-energy concept trailers lead with H3 for native audio and strong motion; LTX-2.5 is the same-scene atmosphere comparison.",
-  "licenseNoteZh": "MiniMax H3（亚洲主体不触发地域排除；<US$20M；署名）；LTX-2.5（<US$10M、非竞争、AI 披露）。",
-  "licenseNoteEn": "MiniMax H3 (Asian operator; under US$20M; credit); LTX-2.5 (under US$10M, non-competing, AI disclosure).",
+  "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用，全球公开默认页与免费素材库不纳入其输出，历史样片列入复核/替换清单）；LTX-2.5（<US$10M、非竞争、AI 披露）。",
+  "licenseNoteEn": "MiniMax H3 (under US$20M; credit; no publication, display or licensing in the US, EU, UK or South Korea; excluded from global public defaults and the free asset library; legacy sample enters audit/replacement list); LTX-2.5 (under US$10M, non-competing, AI disclosure).",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--main.mp4",
+    "path": "/pipelines/assets/P13-game-tech-trailer/main.mp4",
     "bytes": 11455886
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--main-en.mp4",
+    "path": "/pipelines/assets/P13-game-tech-trailer/main-en.mp4",
     "bytes": 11433678
   },
   "poster": {
@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P13-game-tech-trailer/comparison.json",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
   "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
 }

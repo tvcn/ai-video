@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P22",
+  "slug": "game-stream-vtuber",
+  "titleZh": "游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22）",
+  "titleEn": "Game Highlights, Streams & Virtual Presenters: Local AI Video Pipeline (P22)",
+  "sourceZh": "pipelines/zh/game-stream-vtuber.md",
+  "sourceEn": "pipelines/en/game-stream-vtuber.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "素材授权表；平台规则；Qwen3 8B 查漏",
+      "primary": "人工确认游戏/音乐/录屏/虚拟形象授权与发布范围",
+      "fallback": "仅自有录屏、无虚拟形象版",
+      "rationale": "不碰未授权赛事/商业游戏过场；不伪造实机与战绩"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "事件日志/时间戳；Qwen3 14B/8B 高光候选",
+      "primary": "人工定 3 个高光：操作→反应→结果，30–90 秒",
+      "fallback": "按时间线精选集",
+      "rationale": "高光必须真实发生；不剪辑伪造因果或胜率"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "录屏；标题模板；Qwen3；口播稿模板",
+      "primary": "人工写事实标题 + 1–2 句口播，不虚构段位/数据",
+      "fallback": "纯字幕无口播",
+      "rationale": "不冒充职业选手/真实主播；不承诺抽卡/上分结果"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "高光时间码表；竖屏构图表；事件表",
+      "primary": "横屏高光 + 竖屏主体追踪/放大构图 + 字幕安全区",
+      "fallback": "纯横屏原比例版",
+      "rationale": "保留关键 UI/血条/操作画面；不以裁切制造假结果"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "录屏关键帧；Qwen-Image 2512 封面",
+      "primary": "真实高光帧或 Qwen-Image 2512 概念封面 + 标题字",
+      "fallback": "纯色标题卡 + 游戏名",
+      "rationale": "封面不冒充实机截图；不伪造未授权游戏角色/商标"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "游戏原声（授权/政策允许）；Qwen3-TTS；ACE-Step 1.5；FFmpeg",
+      "primary": "原声/已授权音乐 + Qwen3-TTS 口播 + ACE-Step 原创片头",
+      "fallback": "静音 + 字幕；保留原声解说",
+      "rationale": "音乐/游戏原声需合规；口播不冒充真人主播；响度统一"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "真实录屏为主；授权虚拟形象；已就绪 Avatar 模型可选",
+      "primary": "真实高光剪辑 + 授权虚拟主播静态/Motion/口播段",
+      "fallback": "无虚拟形象，仅录屏高光",
+      "rationale": "不生成假实机/假抽卡/假战绩；AI 虚拟形象须披露且不冒充真人"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；Kdenlive/Shotcut；竖屏追踪脚本",
+      "primary": "快节奏高光剪切 + 竖屏重构 + 字幕/音效点",
+      "fallback": "完整直播回放切片",
+      "rationale": "不靠乱剪制造假因果；保留上下文和真实结果"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg；字幕；封面；loudnorm",
+      "primary": "横 16:9 + 竖 9:16 + 封面 + SRT + 发布文案",
+      "fallback": "仅竖屏短视频版",
+      "rationale": "字幕在安全区不遮操作/UI；响度与码率按平台；标注录屏/授权来源"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "授权台账；高光时间码表；SHA-256；QC",
+      "primary": "成片、竖版、封面、字幕、口播稿、素材来源与 AI 标识",
+      "fallback": "多平台分发包",
+      "rationale": "游戏/音乐/虚拟形象授权入包；不声称未授权的官方合作"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Rights sheet; platform policy; Qwen3 8B gap check",
+      "primary": "Human confirms game/music/capture/avatar rights and release scope",
+      "fallback": "Owned capture only, no avatar",
+      "rationale": "No unlicensed esports/game cinematics; never fake gameplay or records"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Event logs/timecodes; Qwen3 14B/8B highlight candidates",
+      "primary": "Human picks three highlights: action, reaction, result in 30-90 seconds",
+      "fallback": "Chronological best-of",
+      "rationale": "Highlights must be real; no fabricated causality or win rates"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Capture; title template; Qwen3; VO template",
+      "primary": "Human writes factual title + one or two commentary lines; no invented ranks/data",
+      "fallback": "Captions only, no voice",
+      "rationale": "Never impersonate pros/streamers; no gacha/rank promises"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Highlight timecode sheet; vertical framing sheet; event list",
+      "primary": "Landscape highlight + vertical subject tracking/zoom + caption safe zones",
+      "fallback": "Landscape source only",
+      "rationale": "Keep key UI/health/actions visible; cropping never fakes results"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Real gameplay keyframes; Qwen-Image 2512 covers",
+      "primary": "Real highlight frame or Qwen-Image 2512 concept cover + title",
+      "fallback": "Solid title card + game name",
+      "rationale": "Covers never pretend to be in-game screenshots; no unlicensed characters/logos"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Game audio (licensed/policy-compliant); Qwen3-TTS; ACE-Step 1.5; FFmpeg",
+      "primary": "Game audio/licensed music + Qwen3-TTS VO + ACE-Step original intro",
+      "fallback": "Muted + captions; keep original commentary",
+      "rationale": "Game audio/music must comply; VO never impersonates a real streamer; unify loudness"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "Real capture leads; licensed avatar; ready Avatar model optional",
+      "primary": "Real highlight edit + licensed avatar still/motion/VO segment",
+      "fallback": "No avatar, gameplay only",
+      "rationale": "No fake gameplay/gacha/records; disclose AI avatar and never pass as a real person"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; Kdenlive/Shotcut; vertical tracking script",
+      "primary": "Fast highlight cutting + vertical reframing + captions/SFX beats",
+      "fallback": "Full replay clip",
+      "rationale": "Never cut to imply false causality; keep context and real outcome"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg; captions; cover; loudnorm",
+      "primary": "16:9 + 9:16 + cover + SRT + release copy",
+      "fallback": "Vertical short only",
+      "rationale": "Captions clear of action/UI; platform bitrate and loudness; state capture/licence source"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Rights ledger; highlight timecodes; SHA-256; QC",
+      "primary": "Film, vertical, cover, captions, VO script, sources and AI label",
+      "fallback": "Multi-platform pack",
+      "rationale": "Pack game/music/avatar permissions; never claim official partnership without authorisation"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

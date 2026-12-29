@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "policy": "本地 AI 视频/图像/音频生产模型第一门槛是“可免费商用”：允许年营收、地域、署名、AI 标识、注册等附条件，但必须逐项登记并在成片前核对；在可免费商用范围内按画质/效果优先；同档画质再按具体管线适配度与社区口碑取舍，并公开候选、取舍与落选原因。完全无附加条件的 Apache-2.0/MIT/BSD/CC0 优先作零条件降级；非商用/研究许可禁用，许可不明或条款冲突暂缓入库。工具软件（FFmpeg、Blender、Inkscape 等）单列为工具桶，不按模型条款管理。",
   "counts": {
-    "pipelines": 15,
-    "samplesReady": 15,
+    "pipelines": 23,
+    "samplesReady": 23,
     "specsPending": 0,
-    "branchesReady": 75,
+    "branchesReady": 89,
     "videoComparisonsReady": 15,
-    "flows": 15,
-    "imagesReady": 45,
+    "flows": 23,
+    "imagesReady": 53,
     "modelsTotal": 54,
     "allowed": 33,
     "conditional": 9,
@@ -156,7 +156,7 @@
       "pathZh": "/pipelines/talking-head-ugc/",
       "pathEn": "/en/pipelines/talking-head-ugc/",
       "sampleReady": true,
-      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--main.mp4",
+      "samplePath": "/pipelines/assets/P4-talking-head-ugc/main.mp4",
       "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--poster.jpg",
       "branchesCount": 5,
       "comparisonVideoStatus": "ready",
@@ -170,8 +170,8 @@
         "FLUX 3 Klein",
         "Z-Image Base"
       ],
-      "licenseNoteZh": "MiniMax H3（运营主体在中国上海，不触发美欧英韩排除；<US$20M；显著署名 “Powered by MiniMax H3”）；Qwen3-TTS 0.6B Apache-2.0。",
-      "licenseNoteEn": "MiniMax H3 (operator in Shanghai, China — US/EU/UK/KR exclusion not triggered; under US$20M; visible “Powered by MiniMax H3” credit); Qwen3-TTS 0.6B Apache-2.0."
+      "licenseNoteZh": "MiniMax H3（<US$20M；显著署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布、展示或许可使用——与是否收费无关，全球公开页面/免费素材库不使用其输出）；Qwen3-TTS 0.6B Apache-2.0。",
+      "licenseNoteEn": "MiniMax H3 (under US$20M; visible “Powered by MiniMax H3” credit; must not be published, displayed or licensed in the US, EU, UK or South Korea — regardless of whether access is free; excluded from global public pages and the free asset library); Qwen3-TTS 0.6B Apache-2.0."
     },
     {
       "id": "P5",
@@ -187,7 +187,7 @@
       "pathZh": "/pipelines/vertical-drama/",
       "pathEn": "/en/pipelines/vertical-drama/",
       "sampleReady": true,
-      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--main.mp4",
+      "samplePath": "/pipelines/assets/P5-vertical-drama/main.mp4",
       "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--poster.jpg",
       "branchesCount": 5,
       "comparisonVideoStatus": "ready",
@@ -201,8 +201,8 @@
         "FLUX 3 Klein",
         "Z-Image Base"
       ],
-      "licenseNoteZh": "MiniMax H3（亚洲主体不触发地域排除；<US$20M；署名）；配音为 Qwen3-TTS 生成的虚构角色音。",
-      "licenseNoteEn": "MiniMax H3 (Asian operator not subject to regional exclusion; under US$20M; credit); voice is Qwen3-TTS for a fictional character."
+      "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用——免费也不豁免，全球公开默认页与免费素材库不纳入其输出；历史样片列入阶段 0 复核与替换清单）；配音为 Qwen3-TTS 生成的虚构角色音。",
+      "licenseNoteEn": "MiniMax H3 (under US$20M; “Powered by MiniMax H3” credit; not to be published, displayed or licensed in the US, EU, UK or South Korea — free access does not exempt it; excluded from global public defaults and the free asset library; legacy sample enters stage-0 audit and replacement list); voice is Qwen3-TTS for a fictional character."
     },
     {
       "id": "P6",
@@ -435,7 +435,7 @@
       "pathZh": "/pipelines/game-tech-trailer/",
       "pathEn": "/en/pipelines/game-tech-trailer/",
       "sampleReady": true,
-      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--main.mp4",
+      "samplePath": "/pipelines/assets/P13-game-tech-trailer/main.mp4",
       "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--poster.jpg",
       "branchesCount": 5,
       "comparisonVideoStatus": "ready",
@@ -449,8 +449,8 @@
         "FLUX 3 Klein",
         "Z-Image Base"
       ],
-      "licenseNoteZh": "MiniMax H3（亚洲主体不触发地域排除；<US$20M；署名）；LTX-2.5（<US$10M、非竞争、AI 披露）。",
-      "licenseNoteEn": "MiniMax H3 (Asian operator; under US$20M; credit); LTX-2.5 (under US$10M, non-competing, AI disclosure)."
+      "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用，全球公开默认页与免费素材库不纳入其输出，历史样片列入复核/替换清单）；LTX-2.5（<US$10M、非竞争、AI 披露）。",
+      "licenseNoteEn": "MiniMax H3 (under US$20M; credit; no publication, display or licensing in the US, EU, UK or South Korea; excluded from global public defaults and the free asset library; legacy sample enters audit/replacement list); LTX-2.5 (under US$10M, non-competing, AI disclosure)."
     },
     {
       "id": "P14",
@@ -482,6 +482,238 @@
       ],
       "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；内容为一般安全示意，不替代当地消防指引。",
       "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); general safety illustration only, not a substitute for local fire guidance."
+    },
+    {
+      "id": "P15",
+      "order": 15,
+      "slug": "podcast-interview",
+      "group": "dialogue",
+      "nameZh": "播客 / 访谈 / 圆桌",
+      "nameEn": "Podcast & interview",
+      "titleZh": "《圆桌上的三句话》",
+      "titleEn": "Three Lines at the Roundtable",
+      "status": "sample_ready",
+      "primaryVideo": "Qwen3-ASR + Qwen3-TTS + FFmpeg",
+      "pathZh": "/pipelines/podcast-interview/",
+      "pathEn": "/en/pipelines/podcast-interview/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg",
+      "branchesCount": 2,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "Qwen3-ASR / Qwen3 / Qwen3-TTS / ACE-Step 1.5 / Qwen-Image 2512 均为 Apache-2.0 或 MIT；嘉宾肖像与录音必须书面授权；合成分支与真实录音分开标注。",
+      "licenseNoteEn": "Qwen3-ASR, Qwen3, Qwen3-TTS, ACE-Step 1.5 and Qwen-Image 2512 are Apache-2.0 or MIT; guest portraits and recordings need written releases; synthetic branches are labelled and kept separate from real audio."
+    },
+    {
+      "id": "P16",
+      "order": 16,
+      "slug": "repurpose-clips",
+      "group": "repurpose",
+      "nameZh": "长视频切条 / 直播切片",
+      "nameEn": "Long-video & livestream recuts",
+      "titleZh": "《一场自有片库的三条切片》",
+      "titleEn": "Three Clips from Our Own Film Library",
+      "status": "sample_ready",
+      "primaryVideo": "faster-whisper + Qwen3 + FFmpeg/OpenCV",
+      "pathZh": "/pipelines/repurpose-clips/",
+      "pathEn": "/en/pipelines/repurpose-clips/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg",
+      "branchesCount": 4,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "原片必须自有或取得切片/改编授权；出镜人肖像与背景音乐也要清权；ASR/Qwen3 为宽松许可；不得切未授权影视/赛事/付费课程。",
+      "licenseNoteEn": "Own the source or hold recut/adaptation rights; portrait and music rights also required; ASR/Qwen3 are permissive; never clip unauthorised films, sports or paid courses."
+    },
+    {
+      "id": "P17",
+      "order": 17,
+      "slug": "localization-dubbing",
+      "group": "repurpose",
+      "nameZh": "多语言配音 / 出海本地化",
+      "nameEn": "Multilingual dubbing & localisation",
+      "titleZh": "《渡口的灯》英语配音版",
+      "titleEn": "The Ferry Lamp — English Dub",
+      "status": "sample_ready",
+      "primaryVideo": "Qwen3 + Qwen3-TTS + Qwen3-ForcedAligner + FFmpeg",
+      "pathZh": "/pipelines/localization-dubbing/",
+      "pathEn": "/en/pipelines/localization-dubbing/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--poster.jpg",
+      "branchesCount": 1,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "原片/字幕/配音/肖像授权必须覆盖本地化与再分发；不克隆未授权真人；合成配音显著标注；只承诺已实测语种。",
+      "licenseNoteEn": "Source, script, dubbing and portrait rights must cover localisation and redistribution; no cloning real voices; label synthetic dubbing; only promise tested languages."
+    },
+    {
+      "id": "P18",
+      "order": 18,
+      "slug": "event-highlight",
+      "group": "repurpose",
+      "nameZh": "活动 / 婚礼 / 演出快剪",
+      "nameEn": "Event, wedding & performance highlights",
+      "titleZh": "《雨停之后》快剪结构演示",
+      "titleEn": "After the Rain — Structure Demo",
+      "status": "sample_ready",
+      "primaryVideo": "FFmpeg + Qwen3-ASR + ACE-Step 1.5",
+      "pathZh": "/pipelines/event-highlight/",
+      "pathEn": "/en/pipelines/event-highlight/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--poster.jpg",
+      "branchesCount": 1,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "活动/场地/宾客/未成年人肖像与演出授权；音乐用 ACE-Step 1.5 原创或已购商用授权；AI 仅做转写、字幕、标题卡与原创配乐。",
+      "licenseNoteEn": "Venue, guest, minor and performer releases; music is ACE-Step 1.5 original or commercially licensed; AI is limited to transcription, captions, title cards and original score."
+    },
+    {
+      "id": "P19",
+      "order": 19,
+      "slug": "local-life-food",
+      "group": "local",
+      "nameZh": "本地生活 / 美食 / 探店",
+      "nameEn": "Local life, food & store visits",
+      "titleZh": "《巷口晨光烘焙房》概念示意",
+      "titleEn": "Dawn Bakery on the Corner — Concept Demo",
+      "status": "sample_ready",
+      "primaryVideo": "Qwen-Image 2512 + Wan 2.2 5B + Qwen3-TTS + FFmpeg",
+      "pathZh": "/pipelines/local-life-food/",
+      "pathEn": "/en/pipelines/local-life-food/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--poster.jpg",
+      "branchesCount": 2,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "门店/菜单/价格/套餐/商标与音乐需商家确认或授权；AI 仅做清晰标注的示意镜头与原创配乐；价格和地址逐项核验。",
+      "licenseNoteEn": "Merchant confirms or licenses store, menu, prices, deal, trademarks and music; AI only makes labelled illustrative inserts and original score; verify price and address line by line."
+    },
+    {
+      "id": "P20",
+      "order": 20,
+      "slug": "property-interior",
+      "group": "local",
+      "nameZh": "家装 / 房产 / 空间漫游",
+      "nameEn": "Interior, property & space tours",
+      "titleZh": "《68㎡ 的两居晨光》概念示意",
+      "titleEn": "Morning Light in a 68 sqm Flat — Concept Demo",
+      "status": "sample_ready",
+      "primaryVideo": "Blender + Qwen-Image 2512 + Wan 2.2 5B + FFmpeg",
+      "pathZh": "/pipelines/property-interior/",
+      "pathEn": "/en/pipelines/property-interior/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--poster.jpg",
+      "branchesCount": 1,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "业主/经纪人授权户型与实景，不盗用平台图；AI 改造必须标“AI 概念示意·非实景”；面积/朝向/价格可核验；不得作购房依据。",
+      "licenseNoteEn": "Owner/agent licenses plan and footage, no platform scraping; AI renovation must say AI concept, not real space; area/orientation/price verifiable; not buying evidence."
+    },
+    {
+      "id": "P21",
+      "order": 21,
+      "slug": "audiobook-audio-drama",
+      "group": "live-audio",
+      "nameZh": "有声书 / 广播剧 / 音频故事",
+      "nameEn": "Audiobook & audio drama",
+      "titleZh": "《灯塔看守人的信》第一章（原创多角色样章）",
+      "titleEn": "The Lighthouse Keeper’s Letter — Chapter 1 (Original Audio Drama Sample)",
+      "status": "sample_ready",
+      "primaryVideo": "Qwen3-TTS + Qwen3 + ACE-Step 1.5 + FFmpeg",
+      "pathZh": "/pipelines/audiobook-audio-drama/",
+      "pathEn": "/en/pipelines/audiobook-audio-drama/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--poster.jpg",
+      "branchesCount": 2,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "原文须原创/公版/授权；音色仅用内置或书面授权克隆，不模仿真人；音乐/音效自制或商用授权；AI 合成声音在节目说明与封面标注。",
+      "licenseNoteEn": "Text must be original/public-domain/licensed; only built-in or written-consent voices, no real-voice imitation; original or licensed music/SFX; AI voice disclosed in notes and cover."
+    },
+    {
+      "id": "P22",
+      "order": 22,
+      "slug": "game-stream-vtuber",
+      "group": "live-audio",
+      "nameZh": "游戏实况 / 直播高光 / 虚拟主播",
+      "nameEn": "Game highlights & virtual presenters",
+      "titleZh": "《最后一局的三秒反转》虚拟主播口播段",
+      "titleEn": "A Three-Second Turnaround — Virtual Presenter Segment",
+      "status": "sample_ready",
+      "primaryVideo": "FFmpeg + Qwen3-ASR + Qwen3-TTS + ACE-Step 1.5",
+      "pathZh": "/pipelines/game-stream-vtuber/",
+      "pathEn": "/en/pipelines/game-stream-vtuber/",
+      "sampleReady": true,
+      "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4",
+      "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--poster.jpg",
+      "branchesCount": 1,
+      "comparisonVideoStatus": "pending",
+      "comparisonImageReady": [
+        "Qwen-Image 2512"
+      ],
+      "comparisonImageMissing": [
+        "MiniMax H3-Image",
+        "FLUX 3 Klein",
+        "Z-Image Base"
+      ],
+      "licenseNoteZh": "游戏录屏/音乐/直播/虚拟形象须自有或授权并遵守厂商政策；AI 仅做字幕、标题、封面、原创配乐与授权形象口播；不冒充真人或官方合作。",
+      "licenseNoteEn": "Gameplay, music, stream and avatar must be owned or licensed and follow publisher policy; AI only handles captions, titles, covers, original score and licensed avatar speech; no impersonation or official-affiliation claims."
     }
   ],
   "models": [
@@ -840,10 +1072,10 @@
       "officialUrl": "https://github.com/QwenLM/Qwen3-ASR",
       "conditions": null,
       "regionExclusions": null,
-      "note": "P8/P5 歌词与字幕强制对齐必需项；与 Qwen3-ASR 同仓 Apache-2.0",
-      "localReadiness": "missing",
-      "localNoteZh": "未安装；P8 歌词时间码本轮以人工/固定节拍对齐，未冒充实跑该模型。",
-      "localNoteEn": "Not installed; P8 lyric timing used manual/beat alignment and does not claim a model run."
+      "note": "P3/P5/P0 字幕与旁白起点对齐已实跑（10 条 VO 语音跨度量测有效）；P8 48 秒演唱人声实测退化，成片回退 5 段歌词块并如实标注，不宣称逐句同步；与 Qwen3-ASR 同仓 Apache-2.0",
+      "localReadiness": "verified",
+      "localNoteZh": "已下载并安装（D:/aigc/models/Qwen3-ForcedAligner-0.6B，1.75GB，Apache-2.0；D:/aigc/tts-venv qwen-asr 0.0.6 可 CPU float32 运行）。2026-12-29 实测：10 条旁白/对白 VO 语音跨度全部量出（如 0.16–4.56s）并用于成片字幕与旁白起点核对；P3/P5/P0 成片有效。P8 48 秒演唱人声退化：整首、20 秒截段与分窗测试均出现全 0 或单字跨 11 秒，成片改用 5 段歌词块字幕并如实标注，不冒充逐句同步。",
+      "localNoteEn": "Downloaded and installed (D:/aigc/models/Qwen3-ForcedAligner-0.6B, 1.75GB, Apache-2.0; runs on CPU float32 via qwen-asr 0.0.6 in D:/aigc/tts-venv). Tested 29 Dec 2026: speech spans measured for all 10 spoken VO lines (e.g. 0.16–4.56s) and used to check subtitle/VO entry points; works for P3/P5/P0 finished films. Degenerated on P8 48s sung vocal: full-length, 20s excerpt and windowed runs produced all-zero or an 11s span for one character, so the film uses five section-block lyric subtitles and labels them as not line-synced."
     },
     {
       "name": "MOSS-SoundEffect v2.0",

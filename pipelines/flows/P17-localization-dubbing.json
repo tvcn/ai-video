@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P17",
+  "slug": "localization-dubbing",
+  "titleZh": "多语言配音 / 出海本地化：本地 AI 视频管线（P17）",
+  "titleEn": "Multilingual Dubbing & Localisation: Local AI Video Pipeline (P17)",
+  "sourceZh": "pipelines/zh/localization-dubbing.md",
+  "sourceEn": "pipelines/en/localization-dubbing.md",
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "candidates": "本地化单；Qwen3 8B 查漏；许可清单",
+      "primary": "人工确认源片授权、目标语种/市场与术语表",
+      "fallback": "只做字幕；只做已测语种",
+      "rationale": "口型/声音授权未确认不做；说明原模型的地域限制与替换路径"
+    },
+    {
+      "station": "01 故事",
+      "candidates": "人工语义拆解；Qwen3 14B",
+      "primary": "人工标出卖点、文化梗与禁忌，确定可改范围",
+      "fallback": "Qwen3 8B 提示歧义点",
+      "rationale": "不改变事实、价格、安全提示和品牌承诺；不擅自加卖点"
+    },
+    {
+      "station": "02 剧本",
+      "candidates": "字幕转写；术语表；Qwen3；母语校对",
+      "primary": "机器初译 + 人工/母语审校字数与语气",
+      "fallback": "仅 AI 初译并显著标注",
+      "rationale": "数字、专名、单位、免责声明逐条回核；无审校不自称母语级"
+    },
+    {
+      "station": "03 分镜",
+      "candidates": "时轴表；字幕行宽表；Qwen3-ForcedAligner",
+      "primary": "每句时间码 + 配音语速 + 字幕行宽/安全区",
+      "fallback": "仅字幕时轴版",
+      "rationale": "不把长句硬压进 2 秒；字幕不遮关键画面；保留阅读时间"
+    },
+    {
+      "station": "04 关键帧",
+      "candidates": "源片画面；Qwen-Image 2512 标题卡",
+      "primary": "沿用已授权源画面；必要处换标题卡/数据卡",
+      "fallback": "纯字幕/黑底字卡",
+      "rationale": "不重绘品牌 logo；AI 画面若替换源片须明确标注"
+    },
+    {
+      "station": "05 声音",
+      "candidates": "Qwen3-TTS 0.6B/1.7B；CosyVoice 3；VoxCPM2；faster-whisper 回核",
+      "primary": "已就绪音色 + 分句合成 + ASR 回核",
+      "fallback": "授权真人重配；保留原声 + 字幕",
+      "rationale": "不克隆未授权真人；合成音轨显著标注；保持角色音色一致"
+    },
+    {
+      "station": "06 镜头生成",
+      "candidates": "不生成画面；必要口型仅用已就绪且许可允许模型",
+      "primary": "原片画面 + 字幕/音轨替换",
+      "fallback": "无口型版直接交付",
+      "rationale": "口型候选须先核对就绪与目标市场；未实测不交付、不宣称"
+    },
+    {
+      "station": "07 剪辑",
+      "candidates": "FFmpeg；字幕/音轨多版本合成",
+      "primary": "中英双语及已测第三语种版本，逐帧对齐",
+      "fallback": "仅字幕版",
+      "rationale": "语速过快则改写句子，不加速到失真；保留音乐/音效层合法"
+    },
+    {
+      "station": "08 导出",
+      "candidates": "FFmpeg 多轨；loudnorm；SRT/VTT",
+      "primary": "各语种独立字幕文件 + 混音音轨 + 可选成片",
+      "fallback": "字幕包（SRT/VTT）+ 配音稿",
+      "rationale": "检查目标语种响度、字幕行数、编码与平台兼容"
+    },
+    {
+      "station": "09 交付",
+      "candidates": "语种对照表；许可台账；SHA-256",
+      "primary": "源片/译稿/配音/字幕版本、QC、未测语种清单",
+      "fallback": "持续更新术语表",
+      "rationale": "所有交付附带 AI 合成标识与审校状态；不夸大语种覆盖"
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Brief",
+      "candidates": "Localisation brief; Qwen3 8B gap check; rights checklist",
+      "primary": "Human confirms source rights, target languages/markets and glossary",
+      "fallback": "Subtitles only; tested languages only",
+      "rationale": "No lip-sync or voice rights means reject; document model market limits and fallback"
+    },
+    {
+      "station": "01 Story",
+      "candidates": "Human meaning breakdown; Qwen3 14B",
+      "primary": "Human marks selling points, cultural jokes and taboos; sets rewrite bounds",
+      "fallback": "Qwen3 8B flags ambiguity",
+      "rationale": "Never change facts, prices, safety notes or brand promises; no new claims"
+    },
+    {
+      "station": "02 Script",
+      "candidates": "Transcript; glossary; Qwen3; native review",
+      "primary": "Machine draft plus human/native review for length and tone",
+      "fallback": "AI draft only with prominent label",
+      "rationale": "Check numbers, names, units and disclaimers; no native-level claim without review"
+    },
+    {
+      "station": "03 Storyboard",
+      "candidates": "Timing sheet; caption width sheet; Qwen3-ForcedAligner",
+      "primary": "Timestamp, speech rate and caption line width/safe area per line",
+      "fallback": "Subtitle timing only",
+      "rationale": "No cramming long lines into two seconds; captions clear of key action; keep reading time"
+    },
+    {
+      "station": "04 Keyframes",
+      "candidates": "Source frames; Qwen-Image 2512 title cards",
+      "primary": "Licensed source frames; title/data cards where needed",
+      "fallback": "Subtitles on black cards",
+      "rationale": "Never redraw brand logos; label any AI replacement frames"
+    },
+    {
+      "station": "05 Sound",
+      "candidates": "Qwen3-TTS 0.6B/1.7B; CosyVoice 3; VoxCPM2; faster-whisper back-check",
+      "primary": "Ready voices + line-by-line synthesis + ASR back-check",
+      "fallback": "Licensed human re-record; original audio with subtitles",
+      "rationale": "No cloning real voices without consent; label synthetic tracks; keep character voice consistent"
+    },
+    {
+      "station": "06 Shots",
+      "candidates": "No generation; lip-sync only if a ready licensed model exists",
+      "primary": "Source picture + subtitle/audio replacement",
+      "fallback": "Ship without lip-sync",
+      "rationale": "Check readiness and release market for lip-sync models; no claim if untested"
+    },
+    {
+      "station": "07 Edit",
+      "candidates": "FFmpeg; multi-version subtitle/audio compositing",
+      "primary": "Chinese, English and one tested third language, frame-aligned",
+      "fallback": "Subtitles only",
+      "rationale": "Rewrite rather than speed-up to distortion; keep legal music/SFX beds"
+    },
+    {
+      "station": "08 Finish",
+      "candidates": "FFmpeg multitrack; loudnorm; SRT/VTT",
+      "primary": "Per-language subtitle files + mix tracks + optional video",
+      "fallback": "Subtitle pack + dubbing script",
+      "rationale": "Check target loudness, caption line count, encoding and platform compatibility"
+    },
+    {
+      "station": "09 Delivery",
+      "candidates": "Language sheet; licence ledger; SHA-256",
+      "primary": "Source/script/voice/subtitle versions, QC and untested list",
+      "fallback": "Living glossary",
+      "rationale": "Attach AI-synthesis labels and review status; never overstate language coverage"
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

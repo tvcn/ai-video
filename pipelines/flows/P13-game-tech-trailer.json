@@ -52,7 +52,7 @@
     {
       "station": "06 镜头生成",
       "candidates": "MiniMax H3（原生音频/强运动概念镜）；LTX-2.5（氛围 A/B）；Wan 2.2 5B；Wan 2.2 Animate-2-14B（角色）；Kandinsky 6.0",
-      "primary": "概念镜头：MiniMax H3（亚洲主体默认可用，<US$20M、署名）；氛围 A/B：LTX-2.5（A，<$10M）；角色动作：Wan Animate-2-14B（A 高配）；B 档：Wan 2.2 5B；定向美欧英韩时改 LTX-2.5 主选",
+      "primary": "概念镜头：MiniMax H3（仅限非美欧英韩限定发行（全球公开页不使用），<US$20M、署名）；氛围 A/B：LTX-2.5（A，<$10M）；角色动作：Wan Animate-2-14B（A 高配）；B 档：Wan 2.2 5B；定向美欧英韩时改 LTX-2.5 主选",
       "fallback": "Kandinsky 6.0（MIT）；不使用闭源游戏 CG 片段",
       "rationale": "实机录屏为主角，AI 概念镜头只做“世界观/氛围/角色”；双旗舰按工位取舍：高能量概念镜与原生音效用 H3，克制氛围镜用 LTX-2.5；概念镜头和实机分色标注；不伪造实机画面"
     },
@@ -124,7 +124,7 @@
     {
       "station": "06 Shot generation",
       "candidates": "MiniMax H3 native-audio, strong-motion concept shots; LTX-2.5 atmosphere A/B; Wan 2.2 5B; Wan 2.2 Animate-2-14B character action; Kandinsky 6.0",
-      "primary": "Concept shots: MiniMax H3 (Shanghai-operator default, under US$20M, credit); atmosphere A/B: LTX-2.5 on tier A under US$10M; character action: Wan Animate-2-14B on high-tier A; tier B: Wan 2.2 5B; for US/EU/UK/KR-targeted releases lead with LTX-2.5",
+      "primary": "Concept shots: MiniMax H3 (limited non-US/EU/UK/KR route (never on global public pages), under US$20M, credit); atmosphere A/B: LTX-2.5 on tier A under US$10M; character action: Wan Animate-2-14B on high-tier A; tier B: Wan 2.2 5B; for US/EU/UK/KR-targeted releases lead with LTX-2.5",
       "fallback": "Kandinsky 6.0 MIT; never closed-source game CG clips",
       "rationale": "Real capture is the star. AI concept shots cover world, atmosphere and characters only, are colour-tagged against gameplay and never fake gameplay. Dual flagships are chosen by station fit: H3 for high-energy concept shots and native audio, LTX-2.5 for restrained atmosphere."
     },
@@ -151,5 +151,5 @@
     }
   ],
   "stationsCount": 10,
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

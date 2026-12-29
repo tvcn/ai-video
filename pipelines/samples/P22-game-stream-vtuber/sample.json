@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P22",
+  "slug": "game-stream-vtuber",
+  "status": "ready",
+  "titleZh": "《最后一局的三秒反转》虚拟主播口播段",
+  "titleEn": "A Three-Second Turnaround — Virtual Presenter Segment",
+  "loglineZh": "原创虚拟主播“米拉”约 35 秒概念口播段（Qwen-Image 原创形象 + Qwen3-TTS Vivian）：只演示口播/字幕/包装流程，不含游戏实机、不编造战绩；45 秒实况高光待自有录屏。",
+  "loglineEn": "A 35-second concept presenter segment with original AI avatar Mira (Qwen-Image original character + Qwen3-TTS Vivian): only presenting, captions and packaging are shown, with no gameplay footage or fabricated records; the 45-second highlight awaits owned capture.",
+  "primaryVideoModel": "FFmpeg + Qwen3-ASR + Qwen3-TTS + ACE-Step 1.5",
+  "compareNoteZh": "真实素材优先的概念部分样片：不生成假游戏录屏；原创虚拟形象与声音可演示口播包装，实况高光待自有录屏后补跑。",
+  "compareNoteEn": "Concept partial sample for a real-footage-first pipeline: no fake gameplay is generated; the original avatar and voice demonstrate presenting/packaging, while highlight cutting awaits owned capture.",
+  "licenseNoteZh": "游戏录屏/音乐/直播/虚拟形象须自有或授权并遵守厂商政策；AI 仅做字幕、标题、封面、原创配乐与授权形象口播；不冒充真人或官方合作。",
+  "licenseNoteEn": "Gameplay, music, stream and avatar must be owned or licensed and follow publisher policy; AI only handles captions, titles, covers, original score and licensed avatar speech; no impersonation or official-affiliation claims.",
+  "durationSec": 34.78,
+  "master": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4",
+    "bytes": 4942894
+  },
+  "masterEn": null,
+  "poster": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--poster.jpg",
+    "bytes": 155918
+  },
+  "anchor": {
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--anchor.png",
+    "bytes": 1168553
+  },
+  "branches": [
+    "main"
+  ],
+  "branchesCount": 1,
+  "comparisonPath": "/pipelines/comparisons/P22-game-stream-vtuber/comparison.json",
+  "generatedAt": "2026-12-29",
+  "honestyZh": "虚拟主播口播段样片（约 30 秒）：形象“米拉”为 Qwen-Image 2512 本次生成的原创虚构角色（不指向任何既有作品/真人），声音为 Qwen3-TTS 0.6B 内置 Vivian；内容只演示口播、字幕与包装流程，明确声明不含实机画面、不编造战绩。按计划不生成假游戏录屏，45 秒实况高光片段待自有录屏后补跑，因此本样片为 evidence 级部分样片。",
+  "honestyEn": "Virtual presenter sample (about 30 seconds): the avatar Mira is an original fictional character generated for this run with Qwen-Image 2512 (not based on any existing work or real person); voice is built-in Qwen3-TTS 0.6B Vivian. It demonstrates presenting, captions and packaging only, explicitly stating there is no gameplay footage and no fabricated game records. Per plan we do not generate fake gameplay; the 45-second highlight half awaits owned capture, so this is an evidence-level partial sample."
+}

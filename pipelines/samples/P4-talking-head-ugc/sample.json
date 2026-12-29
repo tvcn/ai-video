@@ -10,15 +10,15 @@
   "primaryVideoModel": "MiniMax H3",
   "compareNoteZh": "口播出镜以 H3 为首选；Wan 2.2 S2V-14B 为授权真人/零条件兜底，不克隆真人。",
   "compareNoteEn": "Talking heads prefer H3; Wan 2.2 S2V-14B is the licensed/zero-condition fallback, with no real-person cloning.",
-  "licenseNoteZh": "MiniMax H3（运营主体在中国上海，不触发美欧英韩排除；<US$20M；显著署名 “Powered by MiniMax H3”）；Qwen3-TTS 0.6B Apache-2.0。",
-  "licenseNoteEn": "MiniMax H3 (operator in Shanghai, China — US/EU/UK/KR exclusion not triggered; under US$20M; visible “Powered by MiniMax H3” credit); Qwen3-TTS 0.6B Apache-2.0.",
+  "licenseNoteZh": "MiniMax H3（<US$20M；显著署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布、展示或许可使用——与是否收费无关，全球公开页面/免费素材库不使用其输出）；Qwen3-TTS 0.6B Apache-2.0。",
+  "licenseNoteEn": "MiniMax H3 (under US$20M; visible “Powered by MiniMax H3” credit; must not be published, displayed or licensed in the US, EU, UK or South Korea — regardless of whether access is free; excluded from global public pages and the free asset library); Qwen3-TTS 0.6B Apache-2.0.",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--main.mp4",
+    "path": "/pipelines/assets/P4-talking-head-ugc/main.mp4",
     "bytes": 6018009
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--main-en.mp4",
+    "path": "/pipelines/assets/P4-talking-head-ugc/main-en.mp4",
     "bytes": 6030046
   },
   "poster": {
@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P4-talking-head-ugc/comparison.json",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
   "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
 }

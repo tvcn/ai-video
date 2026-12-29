@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
 <title>ComfyUI for video: install order, first 5s, and when to stop · TVCN AI Video</title>
-<meta name="description" content="ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.">
+<meta name="description" content="ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If…">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
@@ -15,13 +15,13 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="ComfyUI for video: install order, first 5s, and when to stop · TVCN AI Video">
-<meta property="og:description" content="ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.">
+<meta property="og:description" content="ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If…">
 <meta property="og:url" content="https://ai.tvcn.org/en/tools/comfyui/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ComfyUI for video: install order, first 5s, and when to stop","description":"ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.","inLanguage":"en","url":"https://ai.tvcn.org/en/tools/comfyui/","datePublished":"2026-11-28","dateModified":"2026-12-18","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/tools/comfyui/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ComfyUI for video: install order, first 5s, and when to stop","description":"ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.","inLanguage":"en","url":"https://ai.tvcn.org/en/tools/comfyui/","datePublished":"2026-11-28","dateModified":"2026-12-29","author":{"@type":"Organization","name":"TVCN AI Desk","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/tools/comfyui/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -48,22 +48,22 @@
 <div class="v5-wrap v5-prose v5-ai-page">
 <div class="v5-lesson-bar" data-v5-lesson>
   <a href="../../../">← AI Video</a>
-  <span class="v5-tag">进阶</span>
+  <span class="v5-tag">Intermediate</span>
   <span class="v5-small v5-muted">Tools · ~10 min read</span>
 </div>
-<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>Parent pipelines (start here)</span><b><a href="../../../en/pipelines/narrative-short/">P0 叙事短片 →</a> · <a href="../../../en/pipelines/">All 15 pipelines & selector →</a></b></div></aside>
+<aside class="v5-ai-task" style="margin-top:14px"><div class="v5-ai-task-item is-wide"><span>Parent pipelines (start here)</span><b><a href="../../../en/pipelines/narrative-short/">P0 Narrative short →</a> · <a href="../../../en/pipelines/">All 23 pipelines & selector →</a></b></div></aside>
 <header class="article-hero">
   <p class="eyebrow">Tools &amp; models / Tool guide</p>
   <h1>ComfyUI for video: install order, first 5s, and when to stop</h1>
   <p class="article-deck">ComfyUI is a node-based local studio. It is not required to make AI video; it is required when you want repeatability, privacy, or no per-second cost. If you have less than 16GB VRAM, do not start here.</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>Output</span><b>One local 5s clip + a hardware limit note + a decision: local or cloud.</b></div><div class="v5-ai-task-item"><span>Time</span><b>2–4 hours</b></div><div class="v5-ai-task-item"><span>Cost</span><b>¥0 + electricity</b></div><div class="v5-ai-task-item"><span>Level</span><b>Intermediate</b></div><div class="v5-ai-task-item is-wide"><span>Not for</span><b>8GB laptop, no NVIDIA GPU, or a deadline today.</b></div></div>
-  <div class="article-meta"><span>Tools</span><span>TVCN AI Desk</span><span>Updated 2026-12-18</span><span>Price/version check 2026-12-18 · next 2027-01-01</span></div>
+  <div class="article-meta"><span>Tools</span><span>TVCN AI Desk</span><span>Updated 2026-12-29</span><span>Price/version check 2026-12-18 · next 2027-01-01</span></div>
 </header>
 <figure class="article-photo v5-ai-photo">
   <img src="../../../assets/media/photos/photo-035.jpg" alt="Clapperboards &amp; production tools: documentary photograph (not AI-generated)." width="1100" height="880" loading="lazy" decoding="async">
   <figcaption>Clapperboards &amp; production tools: documentary photograph (not AI-generated). · <a href="https://commons.wikimedia.org/wiki/File:CMX-IMG_9561.JPG" target="_blank" rel="noopener">. Telecineguy at en.wikipedia</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://tvcn.org/en/photos/#photo-035">photo ledger</a><br><span class="media-credit">&quot;CMX-IMG 9561.JPG&quot; by . Telecineguy at en.wikipedia, CC0 via Wikimedia Commons (no attribution required; source retained)</span></figcaption>
 </figure>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Install order</a></li><li><a href="#s2">First run settings</a></li><li><a href="#s3">When to stop using local</a></li><li><a href="#s4">Stop conditions</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page basis</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li><li><a href="#s14">Common failures and misconceptions</a></li><li><a href="#s15">Worked example</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#s1">Install order</a></li><li><a href="#s2">First run settings</a></li><li><a href="#s3">When to stop using local</a></li><li><a href="#s4">Stop conditions</a></li><li><a href="#s5">Prerequisites</a></li><li><a href="#s6">Steps</a></li><li><a href="#s7">Copy-ready prompts / settings</a></li><li><a href="#s8">Checks</a></li><li><a href="#s9">Troubleshooting</a></li><li><a href="#s10">Time and cost</a></li><li><a href="#s11">Page scope</a></li><li><a href="#s12">Downloads</a></li><li><a href="#s13">Next</a></li><li><a href="#s14">Common failures and misconceptions</a></li><li><a href="#s15">Worked example</a></li></ol></nav>
 <article class="article-body v5-ai-body">
 <h2 id="s1">Install order</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Step</th><th>Do</th><th>Check</th></tr></thead><tbody><tr><td>1</td><td>Install Python 3.11/3.12 + Git</td><td>python --version works</td></tr><tr><td>2</td><td>Clone ComfyUI, create venv</td><td>No global package conflicts</td></tr><tr><td>3</td><td>Install PyTorch CUDA build</td><td>torch.cuda.is_available() True</td></tr><tr><td>4</td><td>Install requirements</td><td>No red errors</td></tr><tr><td>5</td><td>Install ComfyUI-Manager</td><td>Manager button appears</td></tr><tr><td>6</td><td>Download Wan 2.2 5B + text encoder + VAE</td><td>Files in correct folders</td></tr><tr><td>7</td><td>Load official workflow</td><td>No missing nodes</td></tr><tr><td>8</td><td>Run 480p / 5s / batch 1</td><td>One clip exports</td></tr></tbody></table></div>
@@ -90,26 +90,61 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Symptom</th><th>Cause</th><th>First fix</th><th>Then</th></tr></thead><tbody><tr><td>CUDA not available</td><td>CPU PyTorch</td><td>Reinstall CUDA build</td><td>Check driver</td></tr><tr><td>Missing nodes</td><td>Workflow/custom nodes</td><td>Install Manager</td><td>Use official workflow</td></tr><tr><td>OOM</td><td>Resolution/batch</td><td>480p batch 1</td><td>FP8/offload</td></tr></tbody></table></div>
 <h2 id="s10">Time and cost</h2>
 <div class="v5-table-scroll"><table class="v5-table"><thead><tr><th>Item</th><th>Basis</th><th>Note</th></tr></thead><tbody><tr><td>Install</td><td>2–4h</td><td>One time</td></tr><tr><td>5s 480p</td><td>electricity</td><td>8GB+ offload</td></tr><tr><td>5s 720p</td><td>electricity</td><td>16GB+</td></tr></tbody></table></div>
-<h2 id="s11">Page basis</h2>
-<ul><li>Date and version: tool and model parameters for “ComfyUI for video: install order, first 5s, and when to stop” rest on official public pages and the cards here, checked 2026-12-18; prices, quotas, queues and regional availability change, so re-check the official page before use (next review 2027-01-01).</li><li>License: the official page sets the licence and commercial terms for each tool or model; “free / open source / see official” is a finding label, not a licensing conclusion.</li><li>Reproducibility: the steps, prompts, settings and acceptance checks are reproducible; platform queues, model versions and account quotas are not, so retest against the fix table.</li><li>Asset labels: “not AI-generated” means real-shot sample, “official public page” means official screenshot, and images without a label are illustrative, not outputs tested on this page.</li></ul>
+<h2 id="s11">Page scope</h2>
+<p>Scope (ComfyUI for video: install order, first 5s, and when to stop): this page focuses on local ComfyUI workflows, model folders and VRAM housekeeping. Editorially updated on 29 December 2026. When checking prices, quotas or queues for “ComfyUI for video: install order, first 5s, and when to stop”, use the 18 December 2026 check as a baseline and the official page as the live source; commercial licences and local run status for “ComfyUI for video: install order, first 5s, and when to stop” follow the Model Atlas and the local model licence register as the single source of truth.</p>
 <h2 id="s12">Downloads</h2>
 <ul><li><a href="../../../assets/templates/en/comfyui-setup.md">ComfyUI setup log</a> Version/VRAM/time</li></ul>
 <h2 id="s13">Next</h2>
 <p>Run Wan/LTX in <a href="../../../models/wan-ltx/">/models/wan-ltx/</a>, or go back to <a href="../../../en/tools/">/en/tools/</a> to compare cloud tools.</p>
-<p><strong>相关阅读</strong></p>
+<p><strong>Related reading</strong></p>
 <ul><li><a href="../../../en/models/">Model matrix →</a></li><li><a href="../../../en/models/h3/">H3 →</a></li><li><a href="../../../start/budget/">Budget →</a></li></ul>
 <h2 id="s14">Common failures and misconceptions</h2>
 <p>Common failures are VRAM out-of-memory errors, node-version conflicts and model files in the wrong folder; the misconception is assuming another user screenshot means your machine can run it. Record 1 minimal reproduction before installing dozens of plugins.</p>
 <h2 id="s15">Worked example</h2>
 <p>For example, on an 8GB laptop install ComfyUI plus one video node pack, render one 3-second 768p clip from a still image, and watch VRAM peak and runtime; if peak exceeds 7GB or runtime passes 12 minutes, reduce to 2 seconds or switch to a cloud run before building a batch.</p>
-<p><strong>参考来源</strong>（Sources; prices and availability follow the official page.）</p>
+<p><strong>Sources</strong> (Sources; prices and availability follow the official page.)</p>
 <ul><li><a href="https://docs.comfy.org/" target="_blank" rel="noopener">ComfyUI docs</a></li><li><a href="https://docs.comfy.org/zh/tutorials/video/wan/wan2_2" target="_blank" rel="noopener">Wan 2.2</a></li></ul>
 </article>
 <div class="related v5-ai-related" aria-label="Related guides"><a href="../../../en/tools/">21 AI video tools: what each one is actually for →</a> <a href="../../../en/tools/auto-edit/">AI auto-editing: it removes grunt work, not the director →</a> <a href="../../../en/start/route/">Pick your first AI video route in 10 minutes →</a></div>
+<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · NEXT STEPS</p><h2>Where to go after this page</h2><p>Tailored to where you are now — every card says why it is worth opening, across at least two sub-sites.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/formats/scenery-atmosphere/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Format guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Scenery &amp; Atmosphere: format guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Put this article back into the Scenery &amp; Atmosphere format guide: verdict, sample, lineage and checklist.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/stages/keyframes/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Stage guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Keyframes &amp; Character Lock: stage guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Open the Keyframes &amp; Character Lock stage: done criteria, three-plus lessons and common mistakes.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/pipelines/scenery-atmosphere/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · Pipeline</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Scenery, Atmosphere &amp; Travel: Local AI Video Pipeline (P1)</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Make a film end to end: walk pipeline P1 station by station.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/vlog-structure/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · Lesson</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Vlog Structure: Give the Place a Reason</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Pair this with the foundation lesson “Vlog Structure: Give the Place a Reason”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/en/guides/travel-vlog-3min/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">Resources · Sourcing guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">3-minute travel vlog asset pack</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Check licences and credits against the sourcing pack before you start.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+  </div>
+</section>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/tools/en/comfyui.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BAI%20feedback%5D%20ComfyUI%20for%20video%3A%20install%20order%2C%20first%205s%2C%20and%20when%20to%20stop" target="_blank" rel="noopener">✍️ Report an issue</a>
-  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/en/search/">🔍 Site search</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../">AI Video home →</a>
 </div>
 </div>
@@ -123,6 +158,10 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
     </div>
     <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
     <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
       <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
       <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
       <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
@@ -151,7 +190,7 @@ Negative: no people, no text, no camera roll, no overexposure, no plastic look.<
   </div>
   <div class="v5-footer-note">
     <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
-    <span>Updated 2026-12-28 · TVCN V5</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>

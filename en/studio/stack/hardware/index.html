@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
 <title>Local hardware and systems: three tiers, three operating systems, one read-only check · TVCN AI Video</title>
-<meta name="description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.">
+<meta name="description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with…">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Local hardware and systems: three tiers, three operating systems, one read-only check · TVCN AI Video">
-<meta property="og:description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.">
+<meta property="og:description" content="The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/stack/hardware/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Local hardware and systems: three tiers, three operating systems, one read-only check","description":"The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/stack/hardware/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/stack/hardware/"}</script>
 <link rel="stylesheet" href="../../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../../../assets/v5.css?v=70fc3258">
+<link rel="stylesheet" href="../../../../assets/v5.css?v=7297b4aa">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -58,7 +58,7 @@
   <h1>Local hardware and systems: three tiers, three operating systems, one read-only check</h1>
   <p class="article-deck">The hardware and OS foundation for local AI filmmaking: tier A, B and C builds, how Windows, macOS and Linux differ, a VRAM-to-model cheat sheet with measured peaks (Qwen-Image 2512 at 23,678 MiB, LTX-2.5 at 23,936 MiB, ACE-Step 1.5 at 14,600 MiB, Wan 2.2 5B as the zero-condition fallback), read-only check commands and the real log from a 24 GB RTX 5090 Laptop reference machine on 2026-12-27.</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>A filled-in hardware-log.md: tier, GPU, VRAM, RAM, disk and tool versions</b></div><div class="v5-ai-task-item"><span>time</span><b>5–10 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner: copy a command, paste the output</b></div><div class="v5-ai-task-item"><span>not_for</span><b>People who have already decided to stay in the cloud</b></div></div>
-  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-03-27</span><span>Hardware：A/B/C</span><span>Licence: no risk item</span><span>~9 min read</span></div>
+  <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-03-27</span><span>Hardware: A/B/C</span><span>Licence: no risk item</span><span>~9 min read</span></div>
 </header>
 <nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: 24GB VRAM is the line for a full 50-second landscape film</a></li><li><a href="#section-2">Tier stacks</a></li><li><a href="#section-3">Operating systems</a></li><li><a href="#section-4">Read-only check</a></li><li><a href="#section-5">Worked example: reference machine readings (2026-12-27)</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
 <article class="article-body v5-ai-body">
@@ -96,6 +96,7 @@
 <tr><td>24GB</td><td>Qwen2.5 14B Q4_K_M</td><td>Qwen-Image 2512 (peak ~23.7GB)</td><td>LTX-2.5 (peak ~23.9GB) or Wan 2.2 5B</td><td>Tier A; one video workflow at a time</td></tr>
 </tbody>
 </table></div>
+<blockquote class="v5-quote"><p><strong>What has actually been measured (2026-12-28)</strong>: only tier A on the RTX 5090 Laptop 24GB reference machine has full run readings (peak VRAM and timings are in “reference machine readings” below). <strong>The 8GB, 12GB, 16GB and Apple unified-memory tiers have not been run and are explicitly “pending measurement — selection advice only”</strong>: the model stacks, resolutions and “try / not advised” labels above are recommendations based on VRAM budgets and licence terms, not measured results. We publish no timing or peak-VRAM figures for tiers we have not run, and do not estimate them. When that hardware is available, run the read-only check and one shortest test clip first, add <code>peak_vram_mib</code> and timing to <code>hardware-log.md</code>, and only then treat the tier as measured.</p></blockquote>
 <h2 id="section-3">Operating systems</h2>
 <ul>
 <li><strong>Windows 11 + NVIDIA</strong>: tutorial main line, fullest CUDA support. Reference: driver 621.47, FFmpeg 9.0.1, ComfyUI 0.50.0, Node v26.8.1.</li>
@@ -181,9 +182,44 @@ df -h / &amp;&amp; ffmpeg -version | head -n 1 &amp;&amp; node -v</code></pre>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/studio/en/hardware.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5BStudio%20feedback%5D%20Local%20hardware%20and%20systems%3A%20three%20tiers%2C%20three%20operating%20systems%2C%20one%20read-only%20check" target="_blank" rel="noopener">✍️ Report an issue</a>
-  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 Site search</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/en/search/">🔍 Site search</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../../en/studio/">Studio hub →</a>
 </div>
+<section class="v5-section v5-next-steps" aria-label="Next steps" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · NEXT STEPS</p><h2>Where to go after this page</h2><p>Tailored to where you are now — every card says why it is worth opening, across at least two sub-sites.</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/stages/generation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Stage guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Shot Generation: stage guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Back to the portal stage page “Shot Generation”: goal, criteria, case and mistakes.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/en/formats/narrative-short/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Portal · Format guide</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Narrative Short: format guide</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">One of the formats this station serves: the full Narrative Short guide.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/en/article/ai-video-tool/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">Learn Video · Lesson</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">AI Video Tool: Controllability First</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Companion lesson: “AI Video Tool: Controllability First”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/en/pipelines/narrative-short/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#8B6CFF33">AI Video · Pipeline</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Narrative Short Film: Local AI Video Pipeline (P0 Baseline)</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">Connect the stations in pipeline P0.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/en/article/lumiere/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">Image History · Lineage</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">Lumière: The Train That Made People Flinch</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">See the lineage: “Lumière: The Train That Made People Flinch”.</p>
+  <span class="v5-go" style="margin-top:10px">Open →</span>
+</a>
+  </div>
+</section>
 </div>
 </main>
 <footer class="static-footer v5-footer">
@@ -195,6 +231,10 @@ df -h / &amp;&amp; ffmpeg -version | head -n 1 &amp;&amp; node -v</code></pre>
     </div>
     <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
     <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
       <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
       <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
       <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
@@ -223,7 +263,7 @@ df -h / &amp;&amp; ffmpeg -version | head -n 1 &amp;&amp; node -v</code></pre>
   </div>
   <div class="v5-footer-note">
     <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
-    <span>Updated 2026-12-28 · TVCN V5</span>
+    <span>Updated 2026-12-29 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>

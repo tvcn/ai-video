@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P21",
+  "slug": "audiobook-audio-drama",
+  "anchor": {
+    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--anchor.png",
+    "promptZh": "原创/公版短篇做成 8 分钟多角色音频章节：旁白 + 2 个角色 + 轻环境声，交付 MP3/M4B/VTT；待文本与实跑。",
+    "promptEn": "An original/public-domain short story as an 8-minute multi-voice chapter with narration, two roles and light ambience, delivered as MP3/M4B/VTT; run pending text and production."
+  },
+  "video": {
+    "modelA": "LTX-2.5",
+    "modelB": "MiniMax H3",
+    "status": "pending",
+    "fileA": null,
+    "fileB": null,
+    "noteZh": "本管线不依赖 LTX-2.5 / MiniMax H3 双旗舰视频对照；以自有素材、Qwen-Image 静帧、Qwen3-TTS 与 FFmpeg 组装真实样片，不伪造视频模型 A/B。",
+    "noteEn": "This pipeline does not rely on an LTX-2.5 / MiniMax H3 flagship video A/B; its real sample uses owned material, Qwen-Image stills, Qwen3-TTS and FFmpeg. No video-model A/B is fabricated."
+  },
+  "images": {
+    "status": "partial",
+    "models": [
+      {
+        "name": "Qwen-Image 2512",
+        "status": "ready",
+        "file": null,
+        "noteZh": "Apache-2.0；实跑栈主视觉/锚点模型。",
+        "noteEn": "Apache-2.0; primary anchor model in our runs."
+      },
+      {
+        "name": "Z-Image Turbo",
+        "status": "pending",
+        "file": null,
+        "noteZh": "Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。",
+        "noteEn": "Apache-2.0; 8-step Turbo, fast for sketches and style exploration."
+      },
+      {
+        "name": "MOSS-Image",
+        "status": "pending",
+        "file": null,
+        "noteZh": "Apache-2.0；质感与构图候选。",
+        "noteEn": "Apache-2.0; texture and composition candidate."
+      },
+      {
+        "name": "MiniMax H3-Image",
+        "status": "weight_missing",
+        "file": null,
+        "noteZh": "附条件可商用；本机未安装 21GB DiT / 1.2GB 图像 VAE 权重，列为待补，不伪造样图。",
+        "noteEn": "Conditional; 21 GB DiT / 1.2 GB image VAE weights are not installed locally — pending, not fabricated."
+      },
+      {
+        "name": "FLUX 3 Klein",
+        "status": "weight_missing",
+        "file": null,
+        "noteZh": "附条件可商用（<US$5M）；本机未安装权重且 HF 仓库受限，列为待补。",
+        "noteEn": "Conditional (<US$5M); weights are not installed and the HF repo is gated — pending."
+      },
+      {
+        "name": "Z-Image Base",
+        "status": "weight_missing",
+        "file": null,
+        "noteZh": "Apache-2.0；本机安装的是 Z-Image Turbo，Base 权重未安装，单列不混用。",
+        "noteEn": "Apache-2.0; only Z-Image Turbo is installed; Base weights are not installed and not conflated."
+      }
+    ]
+  },
+  "updatedAt": "2026-12-29"
+}
