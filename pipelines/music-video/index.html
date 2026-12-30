@@ -21,8 +21,8 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"MV / 音乐视觉：本地 AI 视频管线（P8）","description":"音乐与画面全部本地自生成：演唱歌曲用 ① ACE-Step 1.5 XL Turbo、② MiniMax Music 3、③ ACE Music V1 Flash 三模型同词曲各生成候选供对比（P8 有人声三模型；Stable Audio 3 Medium 仅做无人声，不参与人声）；随后用 Qwen3-ForcedAligner 0.6B（已装本机实测：旁白/念白有效，48 秒演唱人声退化，成片回退 5 段歌词块并如实标注）、Qwen-Image 2512/Edit 2511 定视觉、LTX-2.5 或零条件栈按拍点生成镜头，FFmpeg 完成卡点剪辑与中英字幕；不依赖现成 MV 或外部授权歌曲。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/music-video/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/music-video/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../assets/pipelines.css?v=5648c969">
-<link rel="stylesheet" href="../../assets/v5.css?v=0cc4b1fd">
+<link rel="stylesheet" href="../../assets/pipelines.css?v=ad914118">
+<link rel="stylesheet" href="../../assets/v5.css?v=8c1d15de">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -64,7 +64,7 @@
 <header class="article-hero pl-article-hero">
   <p class="eyebrow">管线 P8 · MV / 音乐视觉</p>
   <h1>MV / 音乐视觉：本地 AI 视频管线（P8）</h1>
-  <p class="article-deck">音乐与画面全部本地自生成：演唱歌曲用 ① ACE-Step 1.5 XL Turbo、② MiniMax Music 3、③ ACE Music V1 Flash 三模型同词曲各生成候选供对比（P8 有人声三模型；Stable Audio 3 Medium 仅做无人声，不参与人声）；随后用 Qwen3-ForcedAligner 0.6B（已装本机实测：旁白/念白有效，48 秒演唱人声退化，成片回退 5 段歌词块并如实标注）、Qwen-Image 2512/Edit 2511 定视觉、LTX-2.5 或零条件栈按拍点生成镜头，FFmpeg 完成卡点剪辑与中英字幕；不依赖现成 MV 或外部授权歌曲。</p>
+  <p class="article-deck">音乐与画面全部本地自生成：演唱歌曲用 ① ACE-Step 1.5 XL Turbo、② MiniMax Music 3。</p>
   <div class="article-meta"><span class="pl-meta-id">P8</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-29</span><span>复核 2027-06-28</span><span>约 14 分钟</span></div>
 </header>
 <nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
@@ -302,40 +302,40 @@
 <nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/animation-comic/"><small>← 上一条管线 P7</small>动画短片 / 动态漫画：本地 AI 视频管线（P7） →</a><a class="is-next" href="../../pipelines/explainer-tutorial/"><small>下一条管线 P9 →</small>知识讲解 / 教程 / 科普：本地 AI 视频管线（P9） →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/animation-comic/">动画短片 / 动态漫画：本地 AI 视频管线（P7） →</a> <a href="../../pipelines/explainer-tutorial/">知识讲解 / 教程 / 科普：本地 AI 视频管线（P9） →</a></div>
 <div class="v5-ai-foot" data-repro-pack>
-  <a class="v5-btn v5-btn-sm" href="../../repro/P8-music-video-repro-pack.zip" download>📦 下载一键复现包（文本包） · 94 KB</a>
+  <a class="v5-btn v5-btn-sm" href="../../repro/P8-music-video-repro-pack.zip" download>下载一键复现包（文本包） · 94 KB</a>
   <span class="v5-small v5-muted">含 README、plan、提示词、流程、分镜、许可与 checksums.sha256（不含大视频） · SHA-256 <code>c93c2995f0399a9a…</code></span>
 </div>
 <div class="v5-ai-foot">
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/music-video.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P8%20MV%20%2F%20%E9%9F%B3%E4%B9%90%E8%A7%86%E8%A7%89%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P8%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/music-video.md" target="_blank" rel="noopener">在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P8%20MV%20%2F%20%E9%9F%B3%E4%B9%90%E8%A7%86%E8%A7%89%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P8%EF%BC%89" target="_blank" rel="noopener">内容纠错 / 反馈</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../pipelines/">回管线总入口与选型器 →</a>
 </div>
 <section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
-  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>下一步可以看什么</h2></div></div>
-  <div class="v5-grid v5-grid-2">
-<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/music-video/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">音乐 MV：片型策展页</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到所属片型页「音乐 MV」：先判断这个片型适不适合你、要准备什么。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS</p><h2>下一步</h2></div></div>
+  <div class="v5-next-grid">
+<a class="v5-next-card" href="https://tvcn.org/formats/music-video/">
+  <span class="v5-next-tag">主站 · 片型策展页</span>
+  <h3>音乐 MV：片型策展页</h3>
+  <p>看这个片型适不适合你、要准备什么。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
-<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">立项：工位页</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">所属工位页「立项」：去学这一工位的目标、完成标准与至少 3 篇课程。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+<a class="v5-next-card" href="https://tvcn.org/stages/initiation/">
+  <span class="v5-next-tag">主站 · 工位页</span>
+  <h3>立项：工位页</h3>
+  <p>看这一站的目标、标准与课程。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
-<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/deep-music-video/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">MV：模板、结构、拆解</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">去学这一工位/片型的基础课：“MV：模板、结构、拆解”。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+<a class="v5-next-card" href="https://learn.tvcn.org/article/deep-music-video/">
+  <span class="v5-next-tag">学视频 · 课程</span>
+  <h3>MV：模板、结构、拆解</h3>
+  <p>补这条管线背后的基础课。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
-<a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/music-content-id-guide/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#36C98E33">素材 · 选材指南</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">音乐授权、Content ID 与平台申诉</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">找对应素材：按素材包核对选材与许可。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+<a class="v5-next-card" href="https://res.tvcn.org/guides/music-content-id-guide/">
+  <span class="v5-next-tag">素材 · 选材指南</span>
+  <h3>音乐授权、Content ID 与平台申诉</h3>
+  <p>按素材包配齐选材与许可。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
   </div>
 </section>
@@ -381,7 +381,6 @@
   </div>
   <div class="v5-footer-note">
     <span>文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT · <a href="https://tvcn.org/legal/">许可与隐私</a></span>
-    <span>更新 2026-12-30 · TVCN</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>

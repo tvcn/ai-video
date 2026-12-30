@@ -21,8 +21,8 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效","description":"实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/voice/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/voice/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../assets/studio.css?v=fa04a8a8">
-<link rel="stylesheet" href="../../assets/v5.css?v=0cc4b1fd">
+<link rel="stylesheet" href="../../assets/studio.css?v=f870ad85">
+<link rel="stylesheet" href="../../assets/v5.css?v=8c1d15de">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -57,7 +57,7 @@
 <header class="article-hero">
   <p class="eyebrow">工位 05 · 声音</p>
   <h1>工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效</h1>
-  <p class="article-deck">实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0，CPU）为 5 句旁白各出 3 条 take 选优；ACE-Step 1.5 turbo（MIT）出 2 条 50 秒配乐选 1；用 numpy/scipy 自制 50 秒动态环境声与 10 个动作音效，全部 48 kHz / 24 bit WAV 分轨保存。含时间码对齐表、音色授权登记、ASR 回听、可复制提示词与验收清单。</p>
+  <p class="article-deck">实战片场第 5 站：用 Qwen3-TTS 0.6B CustomVoice（Apache-2.0。</p>
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>vo.wav（5 句）、bgm.wav（50s）、amb_weather.wav（50s）、10 个 sfx wav 与 audio-cue.md</b></div><div class="v5-ai-task-item"><span>时间</span><b>30–45 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元（全本地生成 + 自制合成）</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：要处理音色授权、分轨与电平</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>想克隆明星或主播声音的人</b></div></div>
   <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：旁白与 ASR 纯 CPU 可跑；配乐生成需要 14GB 级显存（参考机峰值 14,600 MiB）</span><span>许可：需逐项核对</span><span>约 10 分钟</span></div>
 </header>
@@ -209,37 +209,37 @@
 <nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/keyframes/"><small>← 上一站 · 工位 04</small>工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧 →</a><a class="is-next" href="../../studio/video/"><small>下一站 · 工位 06 →</small>工位 06 镜头生成：10 镜 × 2–3 条 take，先合规再选片 →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/keyframes/">工位 04 定妆与关键帧：先锁老周、阿海和渡口，再出 10 张首帧 →</a> <a href="../../studio/edit/">工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪 →</a> <a href="../../studio/finish/">工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md →</a> <a href="../../studio/stack/licenses/">许可与合规：模型、字体、音乐、音效四本台账怎么记 →</a></div>
 <div class="v5-ai-foot">
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/studio/zh/voice.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
-  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%B7%A5%E4%BD%8D%2005%20%E5%A3%B0%E9%9F%B3%EF%BC%9A5%20%E5%8F%A5%E6%97%81%E7%99%BD%E3%80%8150%20%E7%A7%92%E9%85%8D%E4%B9%90%E3%80%81%E5%8A%A8%E6%80%81%E7%8E%AF%E5%A2%83%E5%A3%B0%E4%B8%8E%2010%20%E4%B8%AA%E5%8A%A8%E4%BD%9C%E9%9F%B3%E6%95%88" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
-  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">🔍 全站搜索</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/studio/zh/voice.md" target="_blank" rel="noopener">在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E5%AE%9E%E6%88%98%E7%89%87%E5%9C%BA%E7%BA%A0%E9%94%99%5D%20%E5%B7%A5%E4%BD%8D%2005%20%E5%A3%B0%E9%9F%B3%EF%BC%9A5%20%E5%8F%A5%E6%97%81%E7%99%BD%E3%80%8150%20%E7%A7%92%E9%85%8D%E4%B9%90%E3%80%81%E5%8A%A8%E6%80%81%E7%8E%AF%E5%A2%83%E5%A3%B0%E4%B8%8E%2010%20%E4%B8%AA%E5%8A%A8%E4%BD%9C%E9%9F%B3%E6%95%88" target="_blank" rel="noopener">内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm" href="https://tvcn.org/search/">全站搜索</a>
   <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../studio/">回实战片场总入口 →</a>
 </div>
 <section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
-  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>下一步可以看什么</h2></div></div>
-  <div class="v5-grid v5-grid-2">
-<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/sound/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">声音：工位页</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到主站工位页「声音」：看这一站的目标、完成标准、案例与常见错误。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS</p><h2>下一步</h2></div></div>
+  <div class="v5-next-grid">
+<a class="v5-next-card" href="https://tvcn.org/stages/sound/">
+  <span class="v5-next-tag">主站 · 工位页</span>
+  <h3>声音：工位页</h3>
+  <p>看这一站的目标、标准与常见错。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
-<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/narrative-short/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">叙事短片：片型策展页</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">这个工位服务的片型之一：「叙事短片」完整策展页。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+<a class="v5-next-card" href="https://tvcn.org/formats/narrative-short/">
+  <span class="v5-next-tag">主站 · 片型策展页</span>
+  <h3>叙事短片：片型策展页</h3>
+  <p>看这个片型的完整策展页。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
-<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/voice-over/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">旁白：别替观众总结</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">配套课程：“旁白：别替观众总结”。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+<a class="v5-next-card" href="https://learn.tvcn.org/article/voice-over/">
+  <span class="v5-next-tag">学视频 · 课程</span>
+  <h3>旁白：别替观众总结</h3>
+  <p>补这门配套课程。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
-<a class="v5-card v5-card-hover" href="https://ai.tvcn.org/pipelines/narrative-short/" style="text-decoration:none;color:inherit;display:block">
-  <span class="v5-sticker" style="background:#8B6CFF33">AI 做视频 · 管线</span>
-  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">叙事短片：本地 AI 视频管线（P0 实跑基线）</h3>
-  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">用这条本地管线把工位串起来：P0，逐站选型与验收。</p>
-  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+<a class="v5-next-card" href="https://ai.tvcn.org/pipelines/narrative-short/">
+  <span class="v5-next-tag">AI 做视频 · 管线</span>
+  <h3>叙事短片：本地 AI 视频管线（P0 实跑基线）</h3>
+  <p>用 P0 管线把工位串起来。</p>
+  <span class="v5-next-go" aria-hidden="true">→</span>
 </a>
   </div>
 </section>
@@ -285,7 +285,6 @@
   </div>
   <div class="v5-footer-note">
     <span>文字 CC BY-SA 4.0 · AI 素材 CC BY 4.0 · 代码 MIT · <a href="https://tvcn.org/legal/">许可与隐私</a></span>
-    <span>更新 2026-12-30 · TVCN</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
