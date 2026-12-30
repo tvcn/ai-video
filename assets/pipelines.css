@@ -271,3 +271,34 @@
  .pl-branch-media.is-vertical video{max-height:360px}
  .pl-compare-head h2{font-size:19px}
 }
+
+/* V6：管线库 hub 统一为纸底编辑风（无粗描边、无彩底渐变、无偏移阴影） */
+.v5-pipelines-page .pl-hero { margin: 0 0 18px; padding: 24px 0 4px; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.v5-pipelines-page .pl-hero h1 { font-family: var(--font-serif); font-weight: 500; }
+.v5-pipelines-page .pl-hero .eyebrow { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--site-ink, var(--v5-coral)); }
+.v5-pipelines-page .pl-hero .article-deck { max-width: 68ch; color: var(--v5-ink-2); }
+.v5-pipelines-page .pl-hero-actions { margin: 4px 0 18px; }
+.v5-pipelines-page .pl-stats { gap: 0; padding: 0; border-top: 1px solid var(--v5-line); border-bottom: 1px solid var(--v5-line); }
+.v5-pipelines-page .pl-stats > div { padding: 14px 12px; border: 0; border-right: 1px solid var(--v5-line); border-radius: 0; background: transparent; }
+.v5-pipelines-page .pl-stats > div:last-child { border-right: 0; }
+.v5-pipelines-page .pl-stats b { font-family: var(--font-mono); font-weight: 600; letter-spacing: -.03em; }
+.v5-pipelines-page .pl-section { margin: 28px 0; }
+.v5-pipelines-page .pl-section h2, .v5-pipelines-page .pl-section-head h2 { font-family: var(--font-serif); font-weight: 500; }
+.v5-pipelines-page .pl-howto-grid > div { border: 1px solid var(--v5-line); border-radius: 12px; }
+.v5-pipelines-page .pl-howto-grid span { border-radius: 6px; font-family: var(--font-mono); font-weight: 600; }
+.v5-pipelines-page .pl-selector { border: 1px solid var(--v5-line); border-radius: 12px; box-shadow: none; }
+.v5-pipelines-page .pl-field { min-width: 0; }
+.v5-pipelines-page .pl-field select { min-width: 0; max-width: 100%; border: 1px solid var(--v5-line); border-radius: 8px; background: var(--v5-paper); }
+.v5-pipelines-page .pl-search input { border: 1px solid var(--v5-line); border-radius: 8px; box-shadow: none; }
+.v5-pipelines-page .pl-card { padding: 18px; border: 1px solid var(--v5-line); border-radius: 12px; box-shadow: none; }
+.v5-pipelines-page .pl-card:hover { transform: none; box-shadow: none; border-color: var(--v5-ink); }
+.v5-pipelines-page .pl-card-poster { margin: -18px -18px 12px; border-radius: 11px 11px 0 0; }
+.v5-pipelines-page .pl-id { border-radius: 5px; background: var(--site-ink, var(--v5-ink)); font-family: var(--font-mono); font-weight: 600; }
+@media (max-width: 720px) {
+  .v5-pipelines-page .pl-selector-grid { grid-template-columns: minmax(0, 1fr); }
+  .v5-pipelines-page .pl-card { padding: 14px; }
+  .v5-pipelines-page .pl-card-poster { margin: -14px -14px 12px; border-radius: 11px 11px 0 0; }
+  .v5-pipelines-page .pl-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v5-pipelines-page .pl-stats > div:nth-child(2) { border-right: 0; }
+  .v5-pipelines-page .pl-stats > div:nth-child(-n+2) { border-bottom: 1px solid var(--v5-line); }
+}

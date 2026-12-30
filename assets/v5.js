@@ -13,7 +13,7 @@
   };
   var toggles = [].slice.call(document.querySelectorAll('[data-theme-toggle]'));
   var themeMetas = document.querySelectorAll('meta[name="theme-color"]');
-  var THEME_COLORS = { light: '#FFF8E8', dark: '#0B0A16' };
+  var THEME_COLORS = { light: '#F6F3EB', dark: '#0F1014' };
 
   function readCookieTheme() {
     var m = document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);
@@ -38,8 +38,6 @@
     toggles.forEach(function (b) {
       b.setAttribute('aria-label', dark ? T.toLight : T.toDark);
       b.setAttribute('title', dark ? T.toLight : T.toDark);
-      var s = b.querySelector('.v5-theme-icon');
-      if (s) s.textContent = dark ? '☀️' : '🌙';
     });
   }
 
