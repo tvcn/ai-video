@@ -619,3 +619,20 @@ body.v5-page .article-toc[data-collapsed="true"] { padding-bottom: 10px; }
 .v5-lightbox-close { position: fixed; top: 14px; right: 14px; z-index: 201; width: 44px; height: 44px; border-radius: 999px; border: 2px solid #FFF8E8; background: #25213B; color: #FFF8E8; font-size: 20px; font-weight: 900; cursor: pointer; }
 img.is-zoomable { cursor: zoom-in; }
 img.is-zoomable:focus-visible { outline: 3px solid var(--v5-coral); outline-offset: 3px; }
+
+/* 音频对比页：逐 brief 试听块（build-audio-pages.mjs 生成） */
+.audio-demo{margin:10px 0 14px;padding:10px 12px;border:1px solid var(--line,#e5e5e5);border-radius:10px;background:var(--card,#fafafa);line-height:1.7}
+.audio-demo audio{display:block;width:100%;max-width:540px;height:36px;margin-top:4px}
+
+
+/* 需求查找器场景卡：共享样式（避免 98 张卡逐卡内联样式重复，控制 HTML 体积） */
+.finder-card{display:flex;flex-direction:column;gap:8px}
+.finder-card h3{margin:0;font-size:19px;line-height:1.45}
+.finder-card h3 a{color:inherit;text-decoration:none}
+.finder-card .finder-io,.finder-card .finder-guard{margin:0;color:var(--v5-ink-2);line-height:1.6}
+.finder-card .finder-io{font-size:14px}
+.finder-card .finder-guard{font-size:13px}
+.finder-card .v5-chip{padding:3px 8px;font-size:11px}
+.finder-card .v5-tag{font-size:11px}
+.finder-card .v5-go{margin-top:auto}
+

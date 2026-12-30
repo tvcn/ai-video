@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P23",
+  "slug": "instrumental-score",
+  "titleZh": "纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23）",
+  "titleEn": "Instrumental Score / BGM / LOOP: Local AI Video Pipeline (P23)",
+  "sourceZh": "pipelines/zh/instrumental-score.md",
+  "sourceEn": "pipelines/en/instrumental-score.md",
+  "tableSchema": [
+    "station",
+    "input",
+    "candidates",
+    "primary",
+    "deliverables",
+    "acceptance",
+    "pitfalls"
+  ],
+  "stationsZh": [
+    {
+      "station": "00 立项",
+      "input": "用途、时长、发布范围",
+      "candidates": "人工 + 许可登记表",
+      "primary": "确认无人声、是否循环、是否可进免费素材包；查模型许可与署名",
+      "deliverables": "一页 brief + 模型候选表",
+      "acceptance": "用途/时长/禁止项齐全；附条件模型只用于自产样片",
+      "pitfalls": "先跑再问许可导致返工：先过许可门禁",
+      "rationale": "用途/时长/禁止项齐全；附条件模型只用于自产样片",
+      "fallback": ""
+    },
+    {
+      "station": "01 故事/结构",
+      "input": "brief",
+      "candidates": "人工 + Qwen3 14B/8B 仅做结构脑暴",
+      "primary": "写 3 段或 8 小节结构、情绪曲线、卡点",
+      "deliverables": "结构表（秒点/小节）",
+      "acceptance": "时长与结构匹配；循环版首尾状态一致",
+      "pitfalls": "结构写成散文：必须落到秒点",
+      "rationale": "时长与结构匹配；循环版首尾状态一致",
+      "fallback": ""
+    },
+    {
+      "station": "02 剧本/brief",
+      "input": "结构表",
+      "candidates": "人工",
+      "primary": "写中英双语 brief：风格、乐器、BPM、调性、混音、禁止项",
+      "deliverables": "`briefs.json` 一条",
+      "acceptance": "中英同义；明写 instrumental only / no vocals / no lyrics / no speech",
+      "pitfalls": "只写“史诗感”没有乐器与 BPM：重写",
+      "rationale": "中英同义；明写 instrumental only / no vocals / no lyrics / no speech",
+      "fallback": ""
+    },
+    {
+      "station": "03 分镜/cue",
+      "input": "brief",
+      "candidates": "人工 + 表格",
+      "primary": "标出各段意图（intro/build/peak/outro）与剪辑可用区间",
+      "deliverables": "cue sheet",
+      "acceptance": "每段有入点/出点/用途",
+      "pitfalls": "只给整曲：必须给可剪辑点",
+      "rationale": "每段有入点/出点/用途",
+      "fallback": ""
+    },
+    {
+      "station": "04 关键帧/参数",
+      "input": "brief、模型清单",
+      "candidates": "ComfyUI 工作流",
+      "primary": "固定四个工作流：ACE-Step 8 步 euler；MiniMax 30 步 euler cfg1.7；ACE Flash 15 步 ab3；Stable Audio 3 Medium 8 步 lcm cfg1",
+      "deliverables": "参数与 seed 表",
+      "acceptance": "参数来自官方模板/实测，可复现",
+      "pitfalls": "混用参数导致崩溃：回官方推荐",
+      "rationale": "参数来自官方模板/实测，可复现",
+      "fallback": ""
+    },
+    {
+      "station": "05 声音生成",
+      "input": "brief、seed",
+      "candidates": "ACE-Step 1.5 XL / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3 Medium",
+      "primary": "每模型同 brief 至少 3 seed；记录耗时、请求时长、输出文件",
+      "deliverables": "候选 FLAC + `runs.json`",
+      "acceptance": "四模型均有候选或如实标失败；seed 固定记录",
+      "pitfalls": "显存不足/节点报错：串行单任务、释放显存、查 `/history` 错误",
+      "rationale": "四模型均有候选或如实标失败；seed 固定记录",
+      "fallback": ""
+    },
+    {
+      "station": "06 候选筛选",
+      "input": "候选音频",
+      "candidates": "faster-whisper small / ffmpeg / Python 频谱",
+      "primary": "ASR 回核无语音；检查时长、峰值、削波、静音、循环接缝",
+      "deliverables": "`audio-analysis.json`",
+      "acceptance": "ASR 无 speech；母带无削波（raw 峰值/削波另记）；时长误差在容差内（短曲 ±1s、长曲 ±3s）",
+      "pitfalls": "ASR 把音乐误判成人声：人工听/频谱复核并记“疑似”不直接采用",
+      "rationale": "ASR 无 speech；母带无削波（raw 峰值/削波另记）；时长误差在容差内（短曲 ±1s、长曲 ±3s）",
+      "fallback": ""
+    },
+    {
+      "station": "07 剪辑与循环",
+      "input": "入选候选",
+      "candidates": "FFmpeg",
+      "primary": "裁切、淡入/淡出 50–300ms、循环交叉淡化 80ms、统一响度",
+      "deliverables": "WAV + MP3 + 循环版",
+      "acceptance": "首尾无爆音；循环接缝 RMS 突变 < 0.5 dB；响度达标",
+      "pitfalls": "直接硬切产生咔哒：用短交叉淡化并重测接缝",
+      "rationale": "首尾无爆音；循环接缝 RMS 突变 < 0.5 dB；响度达标",
+      "fallback": ""
+    },
+    {
+      "station": "08 响度/格式",
+      "input": "剪辑后音频",
+      "candidates": "FFmpeg loudnorm、ffprobe",
+      "primary": "统一到目标 LUFS、真峰值 ≤ −1 dBTP；48 kHz WAV 母带 + 320k MP3 预览",
+      "deliverables": "交付音频",
+      "acceptance": "响度/峰值/采样率/声道实测记录",
+      "pitfalls": "单遍 loudnorm 不准：两遍测量再线性归一",
+      "rationale": "响度/峰值/采样率/声道实测记录",
+      "fallback": ""
+    },
+    {
+      "station": "09 盲测/交付",
+      "input": "全部候选与检测",
+      "candidates": "静态盲测页 + 评分表 + 许可模板",
+      "primary": "匿名 A/B/C/D 8 维评分；写选型矩阵、署名、AI 披露、归档",
+      "deliverables": "盲测报告 + cue sheet + 复现包",
+      "acceptance": "每 brief 有择一理由；附条件模型未进免费包；页面署名齐全",
+      "pitfalls": "只看总冠军：按用途分开推荐，不评单一总冠军",
+      "rationale": "每 brief 有择一理由；附条件模型未进免费包；页面署名齐全",
+      "fallback": ""
+    }
+  ],
+  "stationsEn": [
+    {
+      "station": "00 Initiation",
+      "input": "Use, duration, release scope",
+      "candidates": "Human + licence registry",
+      "primary": "Confirm no-vocal, loop need, whether eligible for free packs; check model licence/credit",
+      "deliverables": "One-page brief + model candidate table",
+      "acceptance": "Use/duration/exclusions complete; conditional models only for TVCN samples",
+      "pitfalls": "Running before checking licence: gate first",
+      "rationale": "Use/duration/exclusions complete; conditional models only for TVCN samples",
+      "fallback": ""
+    },
+    {
+      "station": "01 Story/structure",
+      "input": "Brief",
+      "candidates": "Human + Qwen3 14B/8B for structure brainstorm only",
+      "primary": "Write 3-part or 8-bar structure, emotion curve, sync points",
+      "deliverables": "Structure sheet (seconds/bars)",
+      "acceptance": "Duration matches structure; loop ends in the same state",
+      "pitfalls": "Vague prose: force second-level timestamps",
+      "rationale": "Duration matches structure; loop ends in the same state",
+      "fallback": ""
+    },
+    {
+      "station": "02 Script/brief",
+      "input": "Structure sheet",
+      "candidates": "Human",
+      "primary": "Write bilingual brief: style, instruments, BPM, key, mix, exclusions",
+      "deliverables": "One entry in `briefs.json`",
+      "acceptance": "Chinese/English equivalent; explicitly instrumental only / no vocals / no lyrics / no speech",
+      "pitfalls": "“Epic” without instruments or BPM: rewrite",
+      "rationale": "Chinese/English equivalent; explicitly instrumental only / no vocals / no lyrics / no speech",
+      "fallback": ""
+    },
+    {
+      "station": "03 Storyboard/cue",
+      "input": "Brief",
+      "candidates": "Human + spreadsheet",
+      "primary": "Mark section intent (intro/build/peak/outro) and usable edit ranges",
+      "deliverables": "Cue sheet",
+      "acceptance": "Every section has in/out/use",
+      "pitfalls": "Whole-track only: must provide edit points",
+      "rationale": "Every section has in/out/use",
+      "fallback": ""
+    },
+    {
+      "station": "04 Keyframes/params",
+      "input": "Brief, model list",
+      "candidates": "ComfyUI workflows",
+      "primary": "Fix four workflows: ACE-Step 8-step euler; MiniMax 30-step euler cfg1.7; ACE Flash 15-step ab3; Stable Audio 3 Medium 8-step lcm cfg1",
+      "deliverables": "Param and seed sheet",
+      "acceptance": "Parameters from official templates or local tests; reproducible",
+      "pitfalls": "Mixed params crash: return to official defaults",
+      "rationale": "Parameters from official templates or local tests; reproducible",
+      "fallback": ""
+    },
+    {
+      "station": "05 Audio generation",
+      "input": "Brief, seed",
+      "candidates": "ACE-Step 1.5 XL / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3 Medium",
+      "primary": "At least 3 seeds per model on the same brief; record runtime and files",
+      "deliverables": "Candidate FLAC + `runs.json`",
+      "acceptance": "Every model has candidates or an honest failure note; seeds fixed",
+      "pitfalls": "OOM/node errors: run one task at a time, free VRAM, inspect `/history`",
+      "rationale": "Every model has candidates or an honest failure note; seeds fixed",
+      "fallback": ""
+    },
+    {
+      "station": "06 Candidate screening",
+      "input": "Candidate audio",
+      "candidates": "faster-whisper small / ffmpeg / spectrum checks",
+      "primary": "ASR must find no speech; check duration, peak, clipping, silence, loop seam",
+      "deliverables": "`audio-benchmark.json`",
+      "acceptance": "ASR reports no speech; no clipping; duration tolerance ±1s short / ±3s long",
+      "pitfalls": "ASR flags music as speech: listen/check spectrum, mark uncertain, do not ship blindly",
+      "rationale": "ASR reports no speech; no clipping; duration tolerance ±1s short / ±3s long",
+      "fallback": ""
+    },
+    {
+      "station": "07 Editing & looping",
+      "input": "Selected candidates",
+      "candidates": "FFmpeg",
+      "primary": "Trim, 50–300ms fades, 80ms loop crossfade, loudness normalisation",
+      "deliverables": "WAV + MP3 + loop version",
+      "acceptance": "No edge clicks; loop-seam RMS jump < 0.5 dB; loudness on target",
+      "pitfalls": "Hard cuts click: crossfade briefly and retest seam",
+      "rationale": "No edge clicks; loop-seam RMS jump < 0.5 dB; loudness on target",
+      "fallback": ""
+    },
+    {
+      "station": "08 Loudness/format",
+      "input": "Edited audio",
+      "candidates": "FFmpeg loudnorm, ffprobe",
+      "primary": "Normalise to target LUFS, true peak ≤ −1 dBTP; 48 kHz WAV master + 320k MP3 preview",
+      "deliverables": "Delivery audio",
+      "acceptance": "Measured loudness/peak/sample-rate/channels logged",
+      "pitfalls": "Single-pass loudnorm drifts: two-pass measure then linear normalise",
+      "rationale": "Measured loudness/peak/sample-rate/channels logged",
+      "fallback": ""
+    },
+    {
+      "station": "09 Blind test/delivery",
+      "input": "Candidates and checks",
+      "candidates": "Static blind-test page + score sheet + licence template",
+      "primary": "Anonymous A/B/C/D eight-dimension scoring; routing matrix, credits, AI disclosure, archive",
+      "deliverables": "Blind-test report + cue sheet + repro pack",
+      "acceptance": "Reason for each brief pick; zero conditional output in free packs; page credits complete",
+      "pitfalls": "Chasing one overall winner: recommend per use instead",
+      "rationale": "Reason for each brief pick; zero conditional output in free packs; page credits complete",
+      "fallback": ""
+    }
+  ],
+  "stationsCount": 10,
+  "updatedAt": "2026-12-29"
+}

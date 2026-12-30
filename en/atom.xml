@@ -594,4 +594,18 @@
     <updated>2026-12-18T00:00:00+08:00</updated>
     <summary>Use owned or licensed screen recordings and livestream replays to cut 30-90 second highlights or presenter segments: local ASR captions, event/highlight selection assists, vertical tracking crops and virtual-avatar packaging; never fake gameplay, records or real streamers.</summary>
   </entry>
+  <entry>
+    <title>Instrumental Score / BGM / LOOP: Local AI Video Pipeline (P23)</title>
+    <id>https://ai.tvcn.org/en/pipelines/instrumental-score/</id>
+    <link href="https://ai.tvcn.org/en/pipelines/instrumental-score/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>For music without vocals: score, background beds, sonic idents and looping BGM. One bilingual brief runs through four local models — ACE-Step 1.5 XL Turbo, MiniMax Music 3, ACE Music V1 Flash and Stable Audio 3 Medium Base — with at least three seeds each, then passes no-vocal checks, loudness normalisation, edge/loop tests and a scored blind comparison.</summary>
+  </entry>
+  <entry>
+    <title>Audio models &amp; four-way instrumental comparison: ACE-Step / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3</title>
+    <id>https://ai.tvcn.org/en/models/audio/</id>
+    <link href="https://ai.tvcn.org/en/models/audio/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Four local music models on the same 10 instrumental briefs × 3 seeds: model cards, licence/credit conditions, per-brief listening, 8-dimension automated scoring, selection matrix and free-pack boundary.</summary>
+  </entry>
 </feed>

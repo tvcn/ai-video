@@ -592,6 +592,20 @@
       "title": "游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22）",
       "summary": "以自有或授权录屏/直播回放为主，剪 30–90 秒高光或口播段：本地 ASR 字幕、事件/高光辅助选片、竖屏追踪裁切与虚拟形象包装；绝不伪造实机、战绩或真实主播。",
       "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/pipelines/instrumental-score/",
+      "url": "https://ai.tvcn.org/pipelines/instrumental-score/",
+      "title": "纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23）",
+      "summary": "面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium Base 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://ai.tvcn.org/models/audio/",
+      "url": "https://ai.tvcn.org/models/audio/",
+      "title": "音频模型与四模型无人声纯音乐对比：ACE-Step / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3",
+      "summary": "四套本地音乐模型同一 10 个无人声 brief × 3 seed 盲测实跑：模型卡、许可/署名条件、逐 brief 试听、8 维 AI 自动评分、选型矩阵与免费素材边界。",
+      "date_published": "2026-12-18T00:00:00+08:00"
     }
   ]
 }

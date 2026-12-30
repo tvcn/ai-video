@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.0",
+  "pipelineId": "P23",
+  "status": "audio-benchmark",
+  "noteZh": "P23 不做双旗舰视频锚点 A/B；四模型同 brief 音频对照见 /models/audio/ 与 audio-benchmark.json（第 4 模型 Stable Audio 3 Medium，不使用 Medium Base）。",
+  "noteEn": "P23 has no dual-flagship video anchor A/B; see /models/audio/ and audio-benchmark.json for the four-model audio comparison (4th model Stable Audio 3 Medium, not Medium Base).",
+  "updatedAt": "2026-12-30"
+}

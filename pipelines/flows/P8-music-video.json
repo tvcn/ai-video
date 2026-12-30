@@ -44,10 +44,10 @@
     },
     {
       "station": "05 声音",
-      "candidates": "ACE-Step 1.5/XL；HeartMuLa 3B；MiniMax Music 3（<$20M）；Stable Audio 3（<$1M）；MOSS-SoundEffect；Qwen3-ASR/ForcedAligner；Qwen3-TTS（少量念白）",
-      "primary": "**全原创**：ACE-Step 1.5 XL（MIT）生成本地原创歌曲与分轨；音效 MOSS/自制；旁白/念白用 ForcedAligner 量跨度，演唱歌词按段落块或人工听点",
-      "fallback": "HeartMuLa 3B（Apache-2.0）；MiniMax Music 3（满足条件且要整歌）；Qwen3-TTS 少量念白",
-      "rationale": "不要外部授权歌曲；歌曲、人声、伴奏全部本地生成并留存提示词/种子/分轨；若需整歌人声且 <$20M + 署名，可考虑 Music 3；必须留生成记录与许可台账"
+      "candidates": "ACE-Step 1.5/XL；MiniMax Music 3（<$20M）；ACE Music V1 Flash（<$500K）；Stable Audio 3 Medium（仅无人声器乐，<$1M）；HeartMuLa 3B；MOSS-SoundEffect；Qwen3-ASR/ForcedAligner；Qwen3-TTS（少量念白）",
+      "primary": "全原创：ACE-Step 1.5 XL（MIT）生成本地原创歌曲与分轨；有人声歌曲用 ACE-Step 1.5 XL Turbo / MiniMax Music 3 / ACE Music V1 Flash 三模型同词曲生成候选对比；音效 MOSS/自制；旁白/念白用 ForcedAligner 量跨度",
+      "fallback": "HeartMuLa 3B（Apache-2.0）；MiniMax Music 3 或 ACE Music V1 Flash（满足条件且要整歌）；Qwen3-TTS 少量念白",
+      "rationale": "不要外部授权歌曲；歌曲、人声、伴奏全部本地生成并留存提示词/种子/分轨；三模型同词曲跑 3 seed 对比（见 /models/audio/），Stable Audio 3 Medium 仅无人声；必须留生成记录与许可台账"
     },
     {
       "station": "06 镜头生成",
@@ -116,10 +116,10 @@
     },
     {
       "station": "05 Voice and sound",
-      "candidates": "ACE-Step 1.5/XL; HeartMuLa 3B; MiniMax Music 3 (under US$20M); Stable Audio 3 (under US$1M); MOSS-SoundEffect; Qwen3-ASR/ForcedAligner; Qwen3-TTS for spoken lines",
-      "primary": "Original song and stems generated locally with ACE-Step 1.5 XL (MIT); MOSS or procedural effects",
-      "fallback": "HeartMuLa 3B (Apache-2.0); MiniMax Music 3 when conditions fit and a full vocal song is needed; Qwen3-ForcedAligner; Qwen3-TTS for short spoken lines",
-      "rationale": "No outside track: generate music, vocals and backing locally and keep prompts, seeds and stems. Use Music 3 for full vocal songs only under US$20M with credit; log every generation and licence."
+      "candidates": "ACE-Step 1.5/XL; MiniMax Music 3 (under US$20M); ACE Music V1 Flash (under US$500K); Stable Audio 3 Medium (instrumental only, under US$1M); HeartMuLa 3B; MOSS-SoundEffect; Qwen3-ASR/ForcedAligner; Qwen3-TTS for spoken lines",
+      "primary": "Original song and stems generated locally with ACE-Step 1.5 XL (MIT); MOSS or procedural effects; for sung songs compare ACE-Step / MiniMax Music 3 / ACE Music V1 Flash on the same lyrics",
+      "fallback": "HeartMuLa 3B (Apache-2.0); MiniMax Music 3 or ACE Music V1 Flash when conditions fit and a full vocal song is needed; Qwen3-ForcedAligner; Qwen3-TTS for short spoken lines",
+      "rationale": "No outside track: generate music, vocals and backing locally and keep prompts, seeds and stems. Run all three vocal models on the same original lyrics for comparison; Stable Audio 3 Medium is instrumental only. Log every generation and licence."
     },
     {
       "station": "06 Shot generation",
@@ -151,5 +151,5 @@
     }
   ],
   "stationsCount": 10,
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }

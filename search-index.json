@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29",
-  "total": 168,
+  "generatedAt": "2026-12-30",
+  "total": 172,
   "items": [
     {
       "title": "关于与编辑标准：我们怎样写 AI 视频教程",
@@ -2682,6 +2682,72 @@
         "P22",
         "game-stream-vtuber",
         "live-audio"
+      ]
+    },
+    {
+      "title": "纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23）",
+      "summary": "面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium Base 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。",
+      "basePath": "/pipelines/instrumental-score/",
+      "url": "https://ai.tvcn.org/pipelines/instrumental-score/",
+      "lang": "zh",
+      "section": "pipelines",
+      "sectionName": "视频管线",
+      "slug": "pipeline-instrumental-score",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-instrumental-score",
+        "P23",
+        "instrumental-score",
+        "live-audio"
+      ]
+    },
+    {
+      "title": "Instrumental Score / BGM / LOOP: Local AI Video Pipeline (P23)",
+      "summary": "For music without vocals: score, background beds, sonic idents and looping BGM. One bilingual brief runs through four local models — ACE-Step 1.5 XL Turbo, MiniMax Music 3, ACE Music V1 Flash and Stable Audio 3 Medium Base — with at least three seeds each, then passes no-vocal checks, loudness normalisation, edge/loop tests and a scored blind comparison.",
+      "basePath": "/en/pipelines/instrumental-score/",
+      "url": "https://ai.tvcn.org/en/pipelines/instrumental-score/",
+      "lang": "en",
+      "section": "pipelines",
+      "sectionName": "Pipelines",
+      "slug": "pipeline-instrumental-score",
+      "tags": [
+        "pipelines",
+        "intermediate",
+        "pipeline-instrumental-score",
+        "P23",
+        "instrumental-score",
+        "live-audio"
+      ]
+    },
+    {
+      "title": "音频模型与四模型无人声纯音乐对比：ACE-Step / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3",
+      "summary": "四套本地音乐模型同一 10 个无人声 brief × 3 seed 盲测实跑：模型卡、许可/署名条件、逐 brief 试听、8 维 AI 自动评分、选型矩阵与免费素材边界。",
+      "basePath": "/models/audio/",
+      "url": "https://ai.tvcn.org/models/audio/",
+      "lang": "zh",
+      "section": "models",
+      "sectionName": "模型",
+      "slug": "models-audio",
+      "tags": [
+        "models",
+        "advanced",
+        "models-audio"
+      ]
+    },
+    {
+      "title": "Audio models & four-way instrumental comparison: ACE-Step / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3",
+      "summary": "Four local music models on the same 10 instrumental briefs × 3 seeds: model cards, licence/credit conditions, per-brief listening, 8-dimension automated scoring, selection matrix and free-pack boundary.",
+      "basePath": "/en/models/audio/",
+      "url": "https://ai.tvcn.org/en/models/audio/",
+      "lang": "en",
+      "section": "models",
+      "sectionName": "Models",
+      "slug": "models-audio",
+      "tags": [
+        "models",
+        "advanced",
+        "models-audio"
       ]
     }
   ]

@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Animation Short & Motion Comic: Local AI Video Pipeline (P7)","description":"Limited animation first: a style bible, Qwen-Image-Layered cut-outs, Blender 2.5D parallax and a small amount of low-motion Wan 2.2 5B keep lines stable and faces intact while finishing a real animated short or motion comic.","inLanguage":"en","url":"https://ai.tvcn.org/en/pipelines/animation-comic/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"Video pipelines","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/pipelines/animation-comic/","about":{"@type":"Thing","name":"Local AI video production"}}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../../assets/pipelines.css?v=93fe22de">
-<link rel="stylesheet" href="../../../assets/v5.css?v=7297b4aa">
+<link rel="stylesheet" href="../../../assets/v5.css?v=36bf5b9c">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -161,10 +161,20 @@
     </figure></div>
   <p class="pl-small">Video comparison: ready · image comparison ready 3/6 (missing weights: MiniMax H3-Image, FLUX 3 Klein, Z-Image Base). <a href="../../../en/pipelines/compare/#P7-animation-comic">Open the comparison centre →</a></p>
 </section>
+<section class="v5-section" id="free-assets" data-pipeline-assets="P7" style="margin:26px 0;padding:18px 20px;border:1px solid var(--v5-line,#e5dfd2);border-radius:16px;background:var(--v5-paper,#fbf9f4)">
+  <p class="v5-eyebrow" style="margin:0 0 6px">FREE VISUAL ASSETS · CC BY 4.0 · P7</p>
+  <h2 style="margin:0 0 8px;font-size:22px">Free clips and source stills for the P7 pipeline</h2>
+  <p style="margin:0 0 12px;line-height:1.72;font-size:15px">No dedicated themed pack matches this pipeline yet; the Visual Stock Library still offers 104 themed packs, 528 silent 1080p clips and 692 source keyframes searchable by subject, mood, colour or use — all CC BY 4.0.</p>
+  <div class="v5-filter-bar" style="margin:0">
+    <a class="v5-btn v5-btn-primary v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/">Open the Visual Stock Library →</a>
+    <a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/how-it-works/">How these assets were made & how to reuse →</a>
+    <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/">Visual Stock Library (528 clips / 692 source stills)</a>
+  </div>
+</section>
 
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer: how the animation short &amp; motion comic pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example: what good looks like</a></li><li><a href="#section-5">What goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the animation short &amp; motion comic pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer: how the animation short &amp; motion comic pipeline runs from brief to delivery</h2>
+<h2 id="section-1">Start with the answer (fit and anti-fit): how the animation short &amp; motion comic pipeline runs from brief to delivery</h2>
 <p>Two failures destroy animated shorts: boiling line art and faces that melt on a turn. The stable local route is limited animation rather than asking a video model to perform full-body acrobatics: layered characters, expression swaps, local motion and Blender parallax, with AI used for atmosphere and selected key actions.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: Qwen-Image 2512/Edit 2511 character plates + Qwen-Image-Layered cut-outs + Blender 2.5D compositing + Wan 2.2 5B local motion + Qwen3-TTS + ACE-Step 1.5.</li>
@@ -200,9 +210,9 @@
 <tr><td>09 Delivery</td><td>Archive script; style bible; layered source files; licence ledger; decision-log</td><td>Six deliverables + character boards, layers and action notes + project files</td><td>Multilingual or vertical editions</td><td>Deliver layered source files (PSD, PNG layers, Blender project) with the film. Record what AI animated and never ship copied styles or IP.</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Worked example: what good looks like</h2>
+<h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a 2 minute 30 second motion comic called The Last Bus with three characters, five sets and 36 panels or shots. Qwen-Image 2512 creates eight anchors, Qwen-Image-Edit 2511 unifies six expressions and Qwen-Image-Layered separates foreground, character and background. Blender handles 8-12 layer parallax; Wan 2.2 5B animates six atmosphere shots only. Any shot with boiling lines falls back to layered stills rather than letting the model redraw a face.</p>
-<h2 id="section-5">What goes wrong and how to fix it</h2>
+<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -222,13 +232,43 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Shot rhythm serves action rather than constant transitions</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Character, music and style rights clear with no copied IP</span></label></li>
 </ul>
-<h2 id="section-7">Sources and next step</h2>
+<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<ul>
+<li><strong>Idea and script</strong>: write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Animation Short &amp; Motion Comic: Local AI Video Pipeline (P7).</li>
+<li><strong>References and source assets</strong>: list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
+<li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Qwen-Image 2512/Edit/Layered + Z-Image Base + Blender + FFmpeg + Wan 2.2 5B + Qwen3-TTS + ACE-Step 1.5; zero extra conditions end to end.) so you can switch if the primary stack fails licence or VRAM.</li>
+<li><strong>Hardware and engineering</strong>: hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
+<li><strong>Folders and versions</strong>: <code>animation-comic/brief.md</code>, <code>animation-comic/prompts.csv</code>, <code>animation-comic/audio/</code>, <code>animation-comic/out/</code>; bump v1/v2 on every change and never overwrite a previous cut.</li>
+</ul>
+<h2 id="section-8">Route branch tree: which branch to take</h2>
+<ul>
+<li>See the sample block above and the branch centre for main and alternate branches.</li>
+</ul>
+<h2 id="section-9">Model and licence check table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Tier</th><th scope="col">Model stack</th><th scope="col">When to choose it</th><th scope="col">What to verify</th></tr>
+</thead>
+<tbody>
+<tr><td>Primary (quality first)</td><td>Qwen-Image 2512/Edit 2511 character plates + Qwen-Image-Layered cut-outs + Blender 2.5D compositing + Wan 2.2 5B local motion + Qwen3-TTS + ACE-Step 1.5.</td><td>Default first choice when VRAM and time allow maximum quality</td><td>Check every conditional term: revenue threshold, mandatory credit, AI disclosure, territory/use limits; see <code>generator/v5/data/local-model-license-registry.json</code></td></tr>
+<tr><td>Zero-condition (safest free commercial)</td><td>Qwen-Image 2512/Edit/Layered + Z-Image Base + Blender + FFmpeg + Wan 2.2 5B + Qwen3-TTS + ACE-Step 1.5; zero extra conditions end to end.</td><td>When the publisher/channel fails a conditional term, or for CC BY 4.0 free packs</td><td>MIT/Apache/CC-compatible, public and commercial use allowed; AI disclosure still required</td></tr>
+<tr><td>B / C fallback</td><td>Tier B uses Z-Image Base plus style LoRA, Qwen-Image-Layered and Wan 2.2 5B, with FLUX 3 Klein only under US$5M; tier C builds pure SVG/Blender 2D motion and hand-keyed mouth frames.</td><td>Low VRAM, tight time or fast turnaround</td><td>Never lower the delivery floor: same codec spec, legible captions and compliant loudness</td></tr>
+</tbody>
+</table></div>
+<p><strong>Licence registry text for this pipeline</strong>: Qwen-Image, Z-Image, Wan 2.2 5B and ACE-Step 1.5 (MIT) are zero-condition. FLUX 3 Klein needs under US$5M and AI disclosure; LTX needs under US$10M. Character voices need permission and no unauthorised soundtrack may be reused.</p>
+<h2 id="section-10">Template and repro pack: run it straight away</h2>
+<ul>
+<li>One-click repro pack (text): <code>/repro/P7-animation-comic-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>Real sample and branch files for this page live under <code>/pipelines/assets/P7-animation-comic/</code> (hosted on Release / static assets per plan, not in Git).</li>
+</ul>
+<h2 id="section-11">Related assets and next step (sources included)</h2>
 <ul>
 <li>Qwen-Image repository: https://github.com/QwenLM/Qwen-Image</li>
 <li>Wan 2.2 repository: https://github.com/Wan-Video/Wan2.2</li>
 <li>ACE-Step repository: https://github.com/ace-step/ACE-Step</li>
 <li>FLUX 3 Klein announcement: https://bfl.ai/blog/flux-3-image-klein/</li>
-<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">23 pipelines</a></li>
+<li>Model and licence register: <a href="../../../en/models/">Models</a> · Pipeline hub and selector: <a href="../../../en/pipelines/">24 pipelines</a></li>
 </ul>
 <blockquote class="v5-quote"><p>Status note: this page ships local run records and publicly available samples/branches (where the H3 primary is withheld under regional terms, the public branch and note apply; primary samples are 16.8-second evidence cuts by default, with same-frame 5-second A/B and image-model storyboard comparisons; P8 also has an original song); evidence samples are never presented as live footage or full films; full-film and pending boundaries follow this page and the films library.</p></blockquote>
 </article>
@@ -236,7 +276,7 @@
 
 <div class="v5-ai-foot" data-repro-pack>
   <a class="v5-btn v5-btn-sm" href="../../../repro/P7-animation-comic-repro-pack.zip" download>📦 Download one-click repro pack (text) · 58 KB</a>
-  <span class="v5-small v5-muted">README, plan, prompts, workflow, storyboard, licences and checksums.sha256 (no big video) · SHA-256 <code>ebd9e6fcba01e576…</code></span>
+  <span class="v5-small v5-muted">README, plan, prompts, workflow, storyboard, licences and checksums.sha256 (no big video) · SHA-256 <code>5534b8b27f35a5a6…</code></span>
 </div>
 <div class="v5-ai-foot">
   <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/en/animation-comic.md" target="_blank" rel="noopener">📖 Read this page as Markdown on GitHub</a>
@@ -289,8 +329,8 @@
     </div>
     <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
     <div><h3>Learn & Tools</h3><ul>
-      <li><a href="https://tvcn.org/en/finder/">Needs finder (38 film scenes · 9 asset uses)</a></li>
-      <li><a href="https://tvcn.org/en/formats/">Formats (23)</a></li>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder (98 film scenes · 12 asset uses)</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats (24)</a></li>
       <li><a href="https://tvcn.org/en/stages/">Production stages (10)</a></li>
       <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI original assets (CC BY 4.0)</a></li>
       <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
@@ -321,7 +361,7 @@
   </div>
   <div class="v5-footer-note">
     <span>Content & catalogs CC BY-SA 4.0 (five open content repos) · site code MIT · live & drama links point to official sources</span>
-    <span>Updated 2026-12-29 · TVCN V5</span>
+    <span>Updated 2026-12-30 · TVCN V5</span>
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>

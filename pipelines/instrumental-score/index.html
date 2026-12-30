@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23） · TVCN AI 做视频</title>
+<meta name="description" content="面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/pipelines/instrumental-score/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23） · TVCN AI 做视频">
+<meta property="og:description" content="面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。">
+<meta property="og:url" content="https://ai.tvcn.org/pipelines/instrumental-score/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23）","description":"面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/instrumental-score/","datePublished":"2026-12-28","dateModified":"2026-12-30","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/instrumental-score/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/pipelines.css?v=93fe22de">
+<link rel="stylesheet" href="../../assets/v5.css?v=36bf5b9c">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-pipelines-page v5-pipeline-detail pl-status-sample_ready">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🤖</span>
+      <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品，不是一堆演示片</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/" aria-current="page"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/pipelines/instrumental-score/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page v5-pipeline-detail">
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../pipelines/">← 视频管线</a>
+  <span class="v5-tag">P23 · 音频与直播</span>
+  <span class="v5-small v5-muted">10 工位逐站选型 · 许可第一门槛：可免费商用</span>
+</div>
+<nav class="pl-crumb" aria-label="管线导航">
+  <a href="../../pipelines/">全部管线</a>
+  <a href="https://tvcn.org/formats/instrumental-score/">所属片型页：纯器乐配乐 / BGM / LOOP</a>
+  <a href="https://tvcn.org/stages/initiation/">所属工位页：立项</a>
+  <a href="../../pipelines/#selector">选型器</a>
+  <a href="../../studio/">Studio</a>
+  <a href="../../models/">模型与许可</a>
+</nav>
+<header class="article-hero pl-article-hero">
+  <p class="eyebrow">管线 P23 · 纯器乐配乐 / BGM / LOOP</p>
+  <h1>纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23）</h1>
+  <p class="article-deck">面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。</p>
+  <div class="article-meta"><span class="pl-meta-id">P23</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-30</span><span>复核 2027-06-30</span><span>约 16 分钟</span></div>
+</header>
+<nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
+  <span class="pl-station-strip-label">配套 Studio 通用教材</span>
+  <div><a href="../../studio/brief/"><b>00</b>立项</a><a href="../../studio/story/"><b>01</b>故事</a><a href="../../studio/script/"><b>02</b>剧本</a><a href="../../studio/storyboard/"><b>03</b>分镜</a><a href="../../studio/keyframes/"><b>04</b>定妆与关键帧</a><a href="../../studio/voice/"><b>05</b>声音</a><a href="../../studio/video/"><b>06</b>镜头生成</a><a href="../../studio/edit/"><b>07</b>剪辑</a><a href="../../studio/finish/"><b>08</b>字幕混音导出</a><a href="../../studio/deliver/"><b>09</b>交付与归档</a></div>
+</nav>
+<section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P23">
+  <div class="pl-section-head"><div><p class="eyebrow">实跑证据 · EVIDENCE</p><h2 id="pl-evidence-title-P23">先看样片与分支，再看每站为什么这样选</h2></div></div>
+  <div class="pl-route-note" role="note">
+  <b>2026-12-29 许可口径更新</b>：
+  免费提供不等于豁免附条件许可：营收门槛看发布主体，地域排除约束发布、展示或许可使用的市场。带地域排除的模型（如 MiniMax H3、HunyuanVideo 1.5）不进入全球公开默认页与 CC BY 4.0 免费素材库；全球公开发行优先用 LTX-2.5（无地域排除，<US$10M、非直接竞争、AI 披露）或 Wan 2.2 5B 等零条件栈。现有 H3 历史样片已列入阶段 0 复核与替换清单。</div>
+  <div class="pl-evidence-meta">
+    <span><span class="pl-badge is-live">实跑样片</span></span>
+    <span>ACE-Step 1.5 XL Turbo / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3 Medium</span>
+    <span>1920×1080 · 24fps</span>
+    <span>40.02s</span>
+    <span>10/10 工位选型已解构</span>
+    <span>全站许可登记 54 个模型 + 6 个工具</span>
+  </div>
+  <div class="pl-evidence-player">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--main.mp4">
+      你的浏览器不支持内嵌视频，请下载样片 MP4。
+    </video>
+    <div class="pl-evidence-caption">
+      <p><b>四模型无人声配乐盲测：B04 产品广告配乐四段对照</b> · 40 秒实跑证据样片：同一 B04 30 秒产品广告配乐 brief，四模型各取最佳 seed 的前 10 秒母带片段并排呈现；画面为 Qwen-Image 2512 原创录音棚主视觉，每段标注模型名与许可署名。</p>
+      <p class="pl-small">P23 实跑证据样片（40 秒）：画面为 Qwen-Image 2512 零条件生成的原创录音棚主视觉（无人物/文字/品牌），叠加模型与许可署名文字；音频为四模型 B04 最佳 seed 母带前 10 秒（0.4s 淡入淡出），不是完整 30 秒成曲，也不代表真人听感评分；全部内容标注 AI 生成。</p>
+      <p class="pl-small"><b>许可与署名</b>：ACE-Step 1.5 为 MIT 零条件；MiniMax Music 3 须展示 MiniMax-Music3（年营收 &lt; US$20M）；ACE Music V1 Flash 须展示 ACE Music 并链接 https://acemusic.ai（年营收 &lt; US$500K、不得做生成主服务）；Stable Audio 3 Medium 须展示 Powered by Stability AI、商业注册、年营收 &lt; US$1M 并遵守 Gemma Terms；全部 AI 生成披露，附条件模型不进免费素材包。</p>
+    </div>
+  </div>
+  <p class="pl-small">逐工位结构化数据：已解构 10/10 个工位；完整候选差异、主选与落选原因见本页下方 10 工位表与 <a href="../../pipelines/flows/P23-instrumental-score.json">flows JSON</a>。</p>
+  <h3>同一项目的多分支版本</h3>
+  <p>同一条管线不只给一个答案：主样片之外还有 1 个真实分支（双旗舰切换、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
+  <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
+      <div class="pl-branch-head"><b>四模型 B04 产品广告配乐 · 40 秒实跑证据样片</b><span>ACE-Step 1.5 XL Turbo + MiniMax Music 3 + ACE Music V1 Flash + Stable Audio 3 Medium / Qwen-Image 2512 / FFmpeg</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--main.mp4"></video>
+      </div>
+      <p>P23 实跑证据样片（40 秒）：画面为 Qwen-Image 2512 零条件生成的原创录音棚主视觉（无人物/文字/品牌），叠加模型与许可署名文字；音频为四模型 B04 最佳 seed 母带前 10 秒（0.4s 淡入淡出），不是完整 30 秒成曲，也不代表真人听感评分；全部内容标注 AI 生成。</p>
+      <p class="pl-small">16:9 · 1280×720 · 40s · 40.02s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--main.mp4" download>下载 MP4</a></p>
+    </article></div>
+  
+  <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
+  <p>视频对照只做代表性锚点镜头（5 秒），不整片翻倍重跑；分支样片另按完整清单制作。图像对照已就绪的列出真实样图，缺权重的明确标注，不用替代模型冒名。</p>
+  <p class="pl-small">视频 A/B 正在收口。</p>
+  <div class="pl-img-grid"></div>
+  <p class="pl-small">本管线视频对照：待补 · 图像对照就绪 0/0（缺权重：无）。 <a href="../../pipelines/compare/#P23-instrumental-score">打开全站对照中心 →</a></p>
+</section>
+<section class="v5-section" id="free-assets" data-pipeline-assets="P23" style="margin:26px 0;padding:18px 20px;border:1px solid var(--v5-line,#e5dfd2);border-radius:16px;background:var(--v5-paper,#fbf9f4)">
+  <p class="v5-eyebrow" style="margin:0 0 6px">FREE VISUAL ASSETS · CC BY 4.0 · P23</p>
+  <h2 style="margin:0 0 8px;font-size:22px">P23 这条管线用得上的免费视频素材与源关键帧</h2>
+  <p style="margin:0 0 12px;line-height:1.72;font-size:15px">通用视觉素材库为 P23 匹配 5 个主题包、24 条 1080p 无音轨母镜与 40 张原始源关键帧：成片 MP4 可直接拿来剪，源关键帧 PNG 可作图生视频首帧继续生成，全部 CC BY 4.0 署名可商用。</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 14px"><a class="v5-card v5-card-hover" href="https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/" style="text-decoration:none;color:inherit;display:block;padding:0;overflow:hidden">
+      <img src="https://res.tvcn.org/ai-assets/previews/vl-v14-01-solar-system/V14-01-01-thumb.webp" alt="恒星与太阳系 · 太空、星球与宇宙" loading="lazy" width="480" height="270" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block">
+      <div style="padding:10px 12px 12px"><span class="v5-tag">VL-V14-01</span><b style="display:block;margin:6px 0 3px;font-size:15px;line-height:1.4">恒星与太阳系 · 太空、星球与宇宙</b><span class="v5-small v5-muted">6 条母镜 · 10 张源关键帧 · CC BY 4.0</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/" style="text-decoration:none;color:inherit;display:block;padding:0;overflow:hidden">
+      <img src="https://res.tvcn.org/ai-assets/previews/vl-v14-02-deep-space/V14-02-01-thumb.webp" alt="深空天体 · 太空、星球与宇宙" loading="lazy" width="480" height="270" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block">
+      <div style="padding:10px 12px 12px"><span class="v5-tag">VL-V14-02</span><b style="display:block;margin:6px 0 3px;font-size:15px;line-height:1.4">深空天体 · 太空、星球与宇宙</b><span class="v5-small v5-muted">5 条母镜 · 9 张源关键帧 · CC BY 4.0</span></div>
+    </a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/ai-assets/vl-v14-03-earth-orbit/" style="text-decoration:none;color:inherit;display:block;padding:0;overflow:hidden">
+      <img src="https://res.tvcn.org/ai-assets/previews/vl-v14-03-earth-orbit/V14-03-01-thumb.webp" alt="地球轨道视角 · 太空、星球与宇宙" loading="lazy" width="480" height="270" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block">
+      <div style="padding:10px 12px 12px"><span class="v5-tag">VL-V14-03</span><b style="display:block;margin:6px 0 3px;font-size:15px;line-height:1.4">地球轨道视角 · 太空、星球与宇宙</b><span class="v5-small v5-muted">4 条母镜 · 6 张源关键帧 · CC BY 4.0</span></div>
+    </a></div>
+  <div class="v5-filter-bar" style="margin:0">
+    <a class="v5-btn v5-btn-primary v5-btn-sm" href="https://res.tvcn.org/ai-assets/pipeline/p23/">看本管线全部 5 个主题包 →</a>
+    <a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/how-it-works/">这些素材怎么生成与复用 →</a>
+    <a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://res.tvcn.org/ai-assets/">通用视觉素材库（528 母镜 / 692 源关键帧）</a>
+  </div>
+</section>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">1. 一句话判断：什么情况下走 P23</a></li><li><a href="#section-2">2. 适用与不适用场景</a></li><li><a href="#section-3">3. 输入准备清单</a></li><li><a href="#section-4">4. 路线分支树</a></li><li><a href="#section-5">5. 10 工位生产表</a></li><li><a href="#section-6">6. 模型与许可</a></li><li><a href="#section-7">7. 真实样片与四模型对比</a></li><li><a href="#section-8">8. 完整案例复盘：B03 75 秒讲解背景床</a></li><li><a href="#section-9">9. 失败修复手册</a></li><li><a href="#section-10">10. 质量验收清单</a></li><li><a href="#section-11">11. 模板与复现包</a></li><li><a href="#section-12">12. 相关素材与下一步</a></li><li><a href="#section-13">参考来源与模型许可链接</a></li></ol></nav>
+<article class="article-body v5-ai-body">
+<h2 id="section-1">1. 一句话判断：什么情况下走 P23</h2>
+<p><strong>适合谁</strong>：只要音乐、不要人声的剪辑师、播客主、课程制作者、游戏与直播创作者、活动快剪与公益/纪录短片作者。<strong>解决什么</strong>：把“来一段有科技感但不抢旁白的 75 秒背景床”这种模糊需求，变成可复现的双语 brief、四模型候选、客观检测与盲测评分。<strong>典型输出</strong>：5–15 秒声标、15–180 秒 BGM、180–480 秒长氛围床、15–30 秒可循环 LOOP；48 kHz WAV 母带（按模型实际支持规格转码）、320 kbps MP3 预览、cue sheet、模型/许可/署名记录与盲测分数。</p>
+<p><strong>真实状态徽标</strong>：<code>实跑证据</code>（四模型本机已加载并实跑；10 个 brief × 4 模型 × 3 seed 的盲测数据与公开对比页见 <code>/models/audio/</code> 与 AI 站 P23 页面；第三方模型的具体曲目以实测数据为准，不预设立场）。</p>
+<p><strong>不适合</strong>：需要歌词、真人演唱、说唱、念白或明确歌手音色的场景，改用 P8 音乐 MV 或 P21 有声书/音频剧；需要“像某位真人歌手/某首现有歌曲”的模仿需求直接拒绝；需要在线输入 prompt 实时出曲的服务不适用（本管线只做本地静态生产与教程，不对外提供生成服务）。</p>
+<h2 id="section-2">2. 适用与不适用场景</h2>
+<p><strong>直接挂接场景</strong>：S56 无人声纯音乐 / 配乐 / BGM / LOOP（首选）；S79 心理 / 睡眠 / 正念 / 冥想放松（P23 为配乐分支）；S05 婚礼 / 毕业 / 生日纪念（配乐备选）；S07 儿童绘本（章节配乐备选）；S08 儿歌 / 启蒙动画（纯器乐伴奏备选）；S18 叙事短片、S19 竖屏短剧、S20 动画短片、S21 人文纪录、S22 音乐 MV、S23 有声书、S54 散文诗/实验影像、S55 原创歌曲 demo、S14 产品广告、S16 信息流广告、S24 活动快剪、S35 科技发布 LOOP、S36 公益宣传、S94 旗舰店大促、S95 新品上市。</p>
+<p><strong>不要用它</strong>：S12 播客/访谈需要真人对话；S15 开箱测评需要现场口播；S29 多语言配音需要人声；S74 健康科普需要旁白讲解。需要“人声 + 音乐”的整曲，走 P8 并单独核对词曲/演唱/声音克隆授权。</p>
+<h2 id="section-3">3. 输入准备清单</h2>
+<ul>
+<li><strong>必需</strong>：用途（声标 / 播客片头 / 讲解床 / 活动快剪 / 循环 BGM / 纪录配乐 / 章节床）、目标时长、情绪与风格（3–5 个形容词）、是否要求无缝循环、发布范围（TVCN 自产样片 / 客户商用 / 免费素材包）。</li>
+<li><strong>推荐</strong>：BPM 范围、调性、乐器编制、结构（intro / build / loop / outro）、参考禁令（不得出现人声、歌词、念白、合唱、哼唱、模仿真人歌手、现有版权旋律）、旁白是否有中频留白需求。</li>
+<li><strong>可选</strong>：现有品牌声标动机、剪好的画面时间线、旁白音轨（用于判断 200 Hz–4 kHz 留白）、平台响度目标（默认 −16 LUFS，短视频平台可到 −14 LUFS）。</li>
+<li><strong>缺少时先做什么</strong>：只有一句想法时，先填“音乐 brief 六格表”（用途/时长/情绪/乐器/结构/禁止项）；没有画面时先做 15 秒静帧或文字分镜；没有明确循环需求时不要默认做 LOOP。</li>
+</ul>
+<h2 id="section-4">4. 路线分支树</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">分支</th><th scope="col">适用场景</th><th scope="col">时长</th><th scope="col">结构要求</th><th scope="col">首选模型口径</th><th scope="col">样例</th></tr>
+</thead>
+<tbody>
+<tr><td><code>sting-opener</code> 片头/声标</td><td>S14、S16、S35、S56、S94</td><td>5–15 秒</td><td>2 秒内亮动机、中段轻推、干净收束</td><td>按四模型盲测短结构得分</td><td>B01 品牌片头声标</td></tr>
+<tr><td><code>brand-cue</code> 品牌/产品配乐</td><td>S05、S14、S18、S55、S56</td><td>30–60 秒</td><td>起承转合 + 明确落点</td><td>按盲测商业完成度与卡点</td><td>B04 产品广告配乐</td></tr>
+<tr><td><code>explainer-bed</code> 讲解/课程床</td><td>S10、S11、S47、S56</td><td>60–180 秒</td><td>低干扰、稳定动态、中频留白</td><td>低干扰/可剪辑测试胜出模型</td><td>B03 讲解背景床</td></tr>
+<tr><td><code>loop-bgm</code> 无缝循环 BGM</td><td>S07、S08、S19、S20、S35、S56</td><td>15–30 秒</td><td>首尾同和声/同节奏态，8 小节闭环</td><td>循环接缝与耐听测试胜出模型</td><td>B06 游戏循环 BGM</td></tr>
+<tr><td><code>narrative-score</code> 纪录/剧情配乐</td><td>S18、S19、S20、S21、S54、S56</td><td>40–300 秒</td><td>三幕情绪弧线，留白，不抢旁白</td><td>盲测情绪弧线与动态范围</td><td>B05、B10</td></tr>
+<tr><td><code>chapter-bed</code> 有声书/冥想章节床</td><td>S23、S79、S56</td><td>180–480 秒</td><td>无强旋律、无脉冲、稳定长时</td><td>长时稳定与低疲劳测试</td><td>B09 长氛围床</td></tr>
+<tr><td><code>event-cue</code> 活动快剪配乐</td><td>S24、S57、S58、S59、S90</td><td>45–90 秒</td><td>清晰节拍、每 4 小节卡点、能量递进</td><td>节拍清晰度与卡点测试</td><td>B07 活动快剪</td></tr>
+<tr><td><code>free-pack-bgm</code> 免费素材 BGM</td><td>M03、M05、M07、M10</td><td>6–30 秒</td><td>干净首尾、可循环、零条件许可</td><td><strong>仅 ACE-Step 1.5 XL Turbo</strong></td><td>FA09–FA12 配套 BGM</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-5">5. 10 工位生产表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">工位</th><th scope="col">输入</th><th scope="col">本地工具 / 模型</th><th scope="col">动作</th><th scope="col">输出</th><th scope="col">通过标准</th><th scope="col">常见失败与返工</th></tr>
+</thead>
+<tbody>
+<tr><td>00 立项</td><td>用途、时长、发布范围</td><td>人工 + 许可登记表</td><td>确认无人声、是否循环、是否可进免费素材包；查模型许可与署名</td><td>一页 brief + 模型候选表</td><td>用途/时长/禁止项齐全；附条件模型只用于自产样片</td><td>先跑再问许可导致返工：先过许可门禁</td></tr>
+<tr><td>01 故事/结构</td><td>brief</td><td>人工 + Qwen3 14B/8B 仅做结构脑暴</td><td>写 3 段或 8 小节结构、情绪曲线、卡点</td><td>结构表（秒点/小节）</td><td>时长与结构匹配；循环版首尾状态一致</td><td>结构写成散文：必须落到秒点</td></tr>
+<tr><td>02 剧本/brief</td><td>结构表</td><td>人工</td><td>写中英双语 brief：风格、乐器、BPM、调性、混音、禁止项</td><td><code>briefs.json</code> 一条</td><td>中英同义；明写 instrumental only / no vocals / no lyrics / no speech</td><td>只写“史诗感”没有乐器与 BPM：重写</td></tr>
+<tr><td>03 分镜/cue</td><td>brief</td><td>人工 + 表格</td><td>标出各段意图（intro/build/peak/outro）与剪辑可用区间</td><td>cue sheet</td><td>每段有入点/出点/用途</td><td>只给整曲：必须给可剪辑点</td></tr>
+<tr><td>04 关键帧/参数</td><td>brief、模型清单</td><td>ComfyUI 工作流</td><td>固定四个工作流：ACE-Step 8 步 euler；MiniMax 30 步 euler cfg1.7；ACE Flash 15 步 ab3；Stable Audio 3 Medium 8 步 lcm cfg1</td><td>参数与 seed 表</td><td>参数来自官方模板/实测，可复现</td><td>混用参数导致崩溃：回官方推荐</td></tr>
+<tr><td>05 声音生成</td><td>brief、seed</td><td>ACE-Step 1.5 XL / MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3 Medium</td><td>每模型同 brief 至少 3 seed；记录耗时、请求时长、输出文件</td><td>候选 FLAC + <code>runs.json</code></td><td>四模型均有候选或如实标失败；seed 固定记录</td><td>显存不足/节点报错：串行单任务、释放显存、查 <code>/history</code> 错误</td></tr>
+<tr><td>06 候选筛选</td><td>候选音频</td><td>faster-whisper small / ffmpeg / Python 频谱</td><td>ASR 回核无语音；检查时长、峰值、削波、静音、循环接缝</td><td><code>audio-analysis.json</code></td><td>ASR 无 speech；母带无削波（raw 峰值/削波另记）；时长误差在容差内（短曲 ±1s、长曲 ±3s）</td><td>ASR 把音乐误判成人声：人工听/频谱复核并记“疑似”不直接采用</td></tr>
+<tr><td>07 剪辑与循环</td><td>入选候选</td><td>FFmpeg</td><td>裁切、淡入/淡出 50–300ms、循环交叉淡化 80ms、统一响度</td><td>WAV + MP3 + 循环版</td><td>首尾无爆音；循环接缝 RMS 突变 &lt; 0.5 dB；响度达标</td><td>直接硬切产生咔哒：用短交叉淡化并重测接缝</td></tr>
+<tr><td>08 响度/格式</td><td>剪辑后音频</td><td>FFmpeg loudnorm、ffprobe</td><td>统一到目标 LUFS、真峰值 ≤ −1 dBTP；48 kHz WAV 母带 + 320k MP3 预览</td><td>交付音频</td><td>响度/峰值/采样率/声道实测记录</td><td>单遍 loudnorm 不准：两遍测量再线性归一</td></tr>
+<tr><td>09 盲测/交付</td><td>全部候选与检测</td><td>静态盲测页 + 评分表 + 许可模板</td><td>匿名 A/B/C/D 8 维评分；写选型矩阵、署名、AI 披露、归档</td><td>盲测报告 + cue sheet + 复现包</td><td>每 brief 有择一理由；附条件模型未进免费包；页面署名齐全</td><td>只看总冠军：按用途分开推荐，不评单一总冠军</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6">6. 模型与许可</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">模型</th><th scope="col">许可</th><th scope="col">实测状态</th><th scope="col">营收/地域条件</th><th scope="col">强制署名 / 披露</th><th scope="col">公开范围</th><th scope="col">免费素材包</th></tr>
+</thead>
+<tbody>
+<tr><td>ACE-Step 1.5 XL Turbo (<code>acestep_v1.5_xl_turbo_bf16.safetensors</code>)</td><td>MIT</td><td>本机已验证（ComfyUI 实跑 + 盲测）</td><td>无</td><td>无强制模型署名；仍须披露 AI 生成</td><td>全球公开，可商用</td><td><strong>可进入 CC BY 4.0 免费素材包</strong></td></tr>
+<tr><td>MiniMax Music 3 (<code>minimax_music3_dit_int8_convrot.safetensors</code>)</td><td>MiniMax-Music3 Community License</td><td>本机已验证</td><td>年营收 &lt; US$20M；许可全文无地域排除（旧计划“地域排除”注记已更正）</td><td>显著展示 <code>MiniMax-Music3</code>；公开内容披露 AI 生成；托管生成须防侵权</td><td>仅 TVCN 自产样片与对比页</td><td>禁止</td></tr>
+<tr><td>ACE Music V1 Flash (<code>ace_music_v1_flash_int8_convrot.safetensors</code>)</td><td>ACE Music v1 Flash Community License</td><td>本机已验证</td><td>过去 12 个月营收 &lt; US$500K；超过 30 天内书面通知并另约；无地域排除</td><td>展示 <code>ACE Music</code> 并链接 <code>https://acemusic.ai</code>；AI 披露；不得做音乐生成主服务/API；不得训练其他模型；不得模仿真人歌手</td><td>仅 TVCN 自产样片与对比页</td><td>禁止</td></tr>
+<tr><td>Stable Audio 3 Medium (<code>stable_audio_3_medium.safetensors</code>)</td><td>Stability AI Community License + Gemma Terms</td><td>本机已验证（2026-12-30 按 Medium 重跑；8 步 lcm/simple CFG 1）</td><td>年营收 &lt; US$1M；商业用途须注册；无地域排除</td><td>显著展示 <code>Powered by Stability AI</code>；AI 披露；T5Gemma 文本编码器受 Gemma Terms（含 3.2 限制）约束</td><td>仅 TVCN 自产样片与对比页；只做无人声</td><td>禁止</td></tr>
+</tbody>
+</table></div>
+<p><strong>选型口径</strong>：零条件免费素材 → 只用 ACE-Step 1.5 XL Turbo；TVCN 自产样片/教程对比 → 四模型都跑，按场景盲测数据分别推荐，不预先封“总冠军”。<strong>本机已验证</strong>：四个 checkpoint 与节点均于 2026-12-29 加载并实跑 10 秒 smoke；<code>local-model-readiness.json</code> 已记录。2026-12-30 起固定使用 <code>stable_audio_3_medium.safetensors</code>（8 步 lcm/simple CFG 1）；2026-12-29 的 Medium Base 数据只归档在 <code>legacy-medium-base-2026-12-29/</code> 作为历史，不冒充 Medium。</p>
+<h2 id="section-7">7. 真实样片与四模型对比</h2>
+<ul>
+<li><strong>盲测矩阵</strong>：B01 品牌声标 12s、B02 播客片头 20s、B03 讲解背景床 75s、B04 产品广告 30s、B05 纪录取材 90s、B06 游戏循环 30s、B07 活动快剪 50s、B08 公益配乐 60s、B09 长氛围床 180s、B10 竖屏短剧情绪 40s；每模型每 brief 3 个 seed（4101 / 5203 / 6307）。</li>
+<li><strong>检测与评分</strong>：候选统一转码/归一后做 ASR 无语音核验、时长/峰值/削波/首尾静音检查；8 维评分 0–5 分：音乐性、场景适配、混音制作、无人声纯净度、起止可剪辑、循环/长时稳定、技术合规、许可发布适配。</li>
+<li><strong>数据与页面</strong>：<code>generator/v5/audio-benchmark/audio-benchmark.json</code>（生成后的聚合结果）、<code>/models/audio/</code> 公开对比页、AI 站 P23 页面的“四模型对比”模块；每模型按盲测择优给出 5 个不同 brief 的入围 demo（不凑数），ACE-Step 的入围/达标结果另做免费 BGM 支线。</li>
+<li><strong>边界</strong>：本页只做静态试听与教程，不提供在线生成；附条件模型样本页均标署名与许可，不进免费素材包；若某 brief 的某模型发生人声泄漏或崩坏，在数据中如实标 <code>rejected</code> 与原因。</li>
+</ul>
+<!-- BENCH-RESULTS -->
+<p><strong>2026-12-30 实跑结果回填（无人声四模型：AI 多维自动检测 + 规则评分，不是真人听感评审）</strong>：① ACE-Step 1.5 XL Turbo、② MiniMax Music 3、③ ACE Music V1 Flash、④ <strong>Stable Audio 3 Medium</strong>（<code>stable_audio_3_medium.safetensors</code>，8 步 lcm/simple CFG 1）在 B01–B10 共 10 个无人声 brief × 3 seed = 120 个任务全部实跑；本区第 4 模型不使用 Medium Base，2026-12-29 的 Base 旧数据只归档在 <code>legacy-medium-base-2026-12-29/</code>。raw 先记录峰值/削波，再统一两遍 loudnorm 到目标响度（片头/广告/活动 -14 LUFS，其余 -16 LUFS，真峰值上限 -1.5 dBTP）入 48kHz/24-bit WAV 母带后检测与试听；评分基于母带。</p>
+<ul>
+<li><strong>自动评分总览</strong>：ACE-Step 1.5 XL Turbo（均分 4.74，QC 通过 30/30，ASR 人声命中 0 条）；MiniMax Music 3（均分 4.48，QC 通过 21/30，ASR 人声命中 9 条）；ACE Music V1 Flash（均分 4.51，QC 通过 30/30，ASR 人声命中 0 条）；Stable Audio 3 Medium（均分 4.50，QC 通过 30/30，ASR 人声命中 0 条）。</li>
+<li><strong>逐 brief 最高分推荐（同 brief 四模型对比，不分总冠军）</strong>：B01 品牌片头 / 声标→ACE-Step 1.5 XL Turbo（4.80）；B02 播客片头 / 片尾→ACE-Step 1.5 XL Turbo（4.74）；B03 课程 / 讲解背景床→ACE-Step 1.5 XL Turbo（4.83）；B04 产品广告配乐→ACE-Step 1.5 XL Turbo（4.80）；B05 纪录 / 人文情绪→ACE-Step 1.5 XL Turbo（4.83）；B06 游戏循环 BGM→ACE-Step 1.5 XL Turbo（4.32）；B07 活动快剪配乐→ACE-Step 1.5 XL Turbo（4.76）；B08 公益宣传配乐→ACE-Step 1.5 XL Turbo（4.73）；B09 有声书 / 冥想氛围床→ACE-Step 1.5 XL Turbo（4.79）；B10 竖屏短剧情绪段→ACE-Step 1.5 XL Turbo（4.76）。</li>
+<li><strong>逐 brief 试听、每模型 5 个入围 demo、选型矩阵与许可署名模板</strong>：见 <a href="../../models/audio/">/models/audio/</a>；逐任务指标见 <code>generator/v5/audio-benchmark/audio-benchmark.json</code> 与 <code>audio-analysis.json</code>；母带记录 <code>mastering.json</code>；本地匿名盲测台 <code>generator/v5/audio-benchmark/blind-test.html</code>。</li>
+<li><strong>免费素材边界</strong>：只有 ACE-Step 1.5（MIT）输出可进 CC BY 4.0 免费素材包；MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 三套附条件模型输出仅用于 TVCN 自产样片与对比页，0 次进入免费素材包；本页不提供在线生成服务。</li>
+</ul>
+<!-- /BENCH-RESULTS -->
+<h2 id="section-8">8. 完整案例复盘：B03 75 秒讲解背景床</h2>
+<ul>
+<li><strong>背景</strong>：微课/讲解视频需要 75 秒低干扰背景床，旁白在中景说话，要求无强旋律、无鼓点冲击、可无缝送入下一段。</li>
+<li><strong>输入 brief</strong>：见 <code>generator/v5/audio-benchmark/briefs.json</code> 的 B03；中英同义，明确 86 BPM、C 大调、4/4、极简氛围电子、无主导旋律、中频留白、循环友好。</li>
+<li><strong>候选与参数</strong>：四模型同 brief 各 3 seed：ACE-Step 8 步 euler/simple CFG1，歌词位 <code>[instrumental]</code>；MiniMax 30 步 euler/simple CFG1.7 top_k 50，空歌词；ACE Flash 15 步 ab3/simple CFG1，空歌词；Stable Audio 3 Medium 8 步 lcm/simple CFG1，negative 含 vocals/singing/speech 等。</li>
+<li><strong>失败与否决</strong>：raw 先如实记录峰值与削波；统一母带后仍出现明显人声/哼唱、削波（真峰值高于 −1 dBTP）、时长不足、低频糊成一片或主旋律抢旁白者直接 <code>rejected</code>；具体每模型被否决曲目与原因记录在 <code>audio-benchmark.json</code> 的 <code>tasks</code> 与 <code>scores</code>。</li>
+<li><strong>最终交付</strong>：每模型取该 brief 最高分一曲入对比页；TVCN 自产示例按盲测结果选该用途推荐模型；ACE-Step 若达 QC 标准，截取 15–30 秒干净段落做免费 BGM 候选（单独 QC 后入 M03/M11 包）。</li>
+<li><strong>耗时与硬件</strong>：RTX 5090 Laptop 24GB，ComfyUI 0.50.0，单任务串行；实际每任务耗时写在 <code>runs.json</code> 的 <code>elapsedSec</code>（以实跑为准，不编造）。</li>
+<li><strong>可复用经验</strong>：低干扰床不要写“史诗/燃”，要写“no dominant lead melody, steady dynamics, midrange pocket for narration”；negative 必须包含 humming 与 vocal chops；首尾各留 50–150ms 干净淡入淡出更易剪。</li>
+</ul>
+<h2 id="section-9">9. 失败修复手册</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">症状</th><th scope="col">根因</th><th scope="col">检测方法</th><th scope="col">修复 / 重跑策略</th><th scope="col">何时放弃</th></tr>
+</thead>
+<tbody>
+<tr><td>出现哼唱、la-la、念白或人声切片</td><td>模型默认偏歌曲；prompt 未禁止或歌词位为空不等于无人声</td><td>faster-whisper 回核 + 频谱 300–3400 Hz 共振峰 + 人工/AI 试听</td><td>prompt 强调 instrumental only/no vocals/no lyrics/no speech/no choir/no humming；negative 加 vocals, singing, speech, choir, humming；仍漏则换 seed 或换模型</td><td>同一模型 3 seed 均漏人声则弃用该模型该 brief</td></tr>
+<tr><td>低频糊、旁白进不来</td><td>铺底过厚、200–800 Hz 拥挤</td><td>ffmpeg 频谱图 + 对比旁白试混</td><td>减 pad/ bass 音量，加 “sparse midrange pocket for voice-over”，高通 60–80 Hz 清理次低频</td><td>三次重跑仍浑浊则换极简 brief</td></tr>
+<tr><td>响度忽大忽小或爆音</td><td>多段生成拼接、未统一响度</td><td>ffprobe peak + loudnorm 实测；看削波采样</td><td>先修剪再两遍 loudnorm 到 −16 LUFS，真峰值 ≤ −1 dBTP；WAV 母带另转 320k MP3</td><td>不可修复的重度削波直接弃用</td></tr>
+<tr><td>开头/结尾突然截断</td><td>生成边界未留白</td><td>看波形首尾 100ms</td><td>裁掉首尾异常，加 50–300ms 淡入/淡出</td><td>首尾均截断且无法补则重跑</td></tr>
+<tr><td>LOOP 接缝掉拍/突变</td><td>首尾和声或节奏状态不同</td><td>首尾各 100ms 做 RMS/波形接缝检查；循环播放 3 次</td><td>用 8 小节闭环 prompt；80ms 交叉淡化；必要时剪到同一鼓点循环</td><td>2 次裁切仍不齐则放弃 LOOP 版，只交普通 BGM</td></tr>
+<tr><td>长曲后段漂移/失焦</td><td>长时生成稳定性有限</td><td>每 30 秒抽检能量/主题；ASR 无语音</td><td>截取前 60–120 秒稳定段落；或分段生成后交叉淡化</td><td>后段明显崩坏就只交短版，不冒充完整长曲</td></tr>
+<tr><td>生成被截短或时长不足</td><td>模型最大时长限制或提前结束</td><td>ffprobe 实测时长与请求时长对比</td><td>缩短目标或改模型上限内；交付文档写实测时长不写请求时长</td><td>缺口 &gt; 20% 则重跑</td></tr>
+<tr><td>风格不对（太燃/太甜/太吵）</td><td>prompt 抽象词过多、缺具体乐器与用途</td><td>对照 brief 逐项核</td><td>改写成具体乐器+BPM+调性+结构；negative 加 drums/lead melody 等</td><td>两轮仍偏题则换模型或重写 brief</td></tr>
+<tr><td>附条件模型被误放进免费包</td><td>未按来源模型过滤</td><td>跑 <code>audit-model-license</code> 与 <code>audit-free-assets</code></td><td>免费包只允许 ACE-Step；页面/元数据写明限制并移除</td><td>发现混入立即回滚该包并重发审计</td></tr>
+<tr><td>署名/许可缺项</td><td>发布页漏写</td><td>对照四模型许可表逐项勾</td><td>MiniMax 显示 <code>MiniMax-Music3</code>；ACE Flash 显示 <code>ACE Music</code> 并链接；Stable 显示 <code>Powered by Stability AI</code>；全部披露 AI 生成</td><td>未补齐前不公开该模型样本</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-10">10. 质量验收清单</h2>
+<p><strong>必须过</strong>：四模型登记与就绪状态真实；无人声（ASR 无 speech + 频谱/听感复核）；目标时长实测达标（短曲 ±1s、长曲 ±3s）；峰值 ≤ −1 dBTP、无削波、响度达标；首尾干净（循环版首尾 100ms 接缝通过）；无版权旋律/真人歌手模仿；模型署名、许可与 AI 披露写入页面和元数据；附条件模型 0 次进入免费素材包；盲测数据中每个入选样本有 8 维评分与理由。 <strong>可选优化</strong>：立体声宽度、分轨式结构、额外 9:16 可视化、多语 cue sheet、BGM 情绪变体。<strong>AI 多维审核</strong>：覆盖完整性、许可、无人声、链接与性能由 <code>verify:full</code> 自动检查；试听判断为 AI 走查，不是真人听感测试，页面如实标注。</p>
+<h2 id="section-11">11. 模板与复现包</h2>
+<ul>
+<li><code>generator/v5/audio-benchmark/briefs.json</code>：10 个双语 brief、统一 negative、四模型参数与 seed 表；</li>
+<li><code>generator/v5/audio-benchmark/run-benchmark.mjs</code>：ComfyUI 批量生成与断点续跑脚本；</li>
+<li><code>generator/v5/audio-benchmark/run-benchmark.mjs</code>（四模型 ComfyUI 实跑与断点续跑）、<code>master_audio.py</code>（raw 峰值记录 + 两遍 loudnorm 统一母带）、<code>analyze_audio.py</code>（ffprobe/ebur128/频谱/ASR/8 维 AI 规则评分）、<code>build-audio-pages.mjs</code>（公开对比页、试听转码与本地盲测台）；</li>
+<li>复现包 <code>content/local-ai-video-production/pipelines/repro/instrumental-score/</code>（含 README、brief 模板、ComfyUI 四工作流、cue sheet 模板、许可/署名模板、检查清单）；</li>
+<li>提示：替换 brief 中的用途/时长/BPM/乐器即可复用；模型权重与输出音频不上传 Git，只登记哈希与 Release 清单。</li>
+</ul>
+<h2 id="section-12">12. 相关素材与下一步</h2>
+<ul>
+<li>免费素材用途：M03 知识与课程、M05 有声书与冥想、M07 存量再加工、M10 健康生活方式（只使用 ACE-Step 零条件分支；真实包状态以素材站为准）。</li>
+<li>管线下游：P8 音乐 MV（有人声歌曲）、P21 有声书/音频剧（章节 + 配乐床）、P9 知识教程（背景床）、P18 活动快剪。</li>
+<li>下一步：打开 <code>/models/audio/</code> 看四模型对比与署名；去 <code>/finder/s56/</code> 看 S56 场景页；去 <code>/formats/instrumental-score/</code> 看片型清单；下载复现包后先跑 B01 12 秒 smoke，再跑自己的 brief。</li>
+</ul>
+<h2 id="section-13">参考来源与模型许可链接</h2>
+<ul>
+<li>ACE-Step 1.5 XL Turbo（MIT）：<https://github.com/ace-step/ACE-Step></li>
+<li>MiniMax Music 3（MiniMax-Music3 Community License）：<https://huggingface.co/MiniMaxAI/MiniMax-Music3></li>
+<li>ACE Music V1 Flash（ACE Music v1 Flash Community License）：<https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash> · <https://acemusic.ai></li>
+<li>Stable Audio 3 Medium（Stability AI Community License + Gemma Terms）：<https://huggingface.co/stabilityai/stable-audio-3-medium></li>
+<li>站内四模型对比、逐 brief 试听与许可登记：<a href="../../models/audio/">/models/audio/</a>；模型许可登记表：<code>generator/v5/data/model-license-registry.json</code>。</li>
+</ul>
+<blockquote class="v5-quote"><p>状态说明：四模型均于 2026-12-29 在本机加载并通过 10 秒 smoke；全量盲测与聚合数据随本轮本地工作写入，所有时长、响度、耗时与评分均以生成后的实测数据为准；本页不声称真人试听或母语人工审校。</p></blockquote>
+</article>
+<nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/game-stream-vtuber/"><small>← 上一条管线 P22</small>游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22） →</a></nav>
+<div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/music-video/">MV / 音乐视觉：本地 AI 视频管线（P8） →</a> <a href="../../pipelines/audiobook-audio-drama/">有声书 / 广播剧 / 音频故事：本地 AI 视频管线（P21） →</a></div>
+<div class="v5-ai-foot" data-repro-pack>
+  <a class="v5-btn v5-btn-sm" href="../../repro/P23-instrumental-score-repro-pack.zip" download>📦 下载一键复现包（文本包） · 72 KB</a>
+  <span class="v5-small v5-muted">含 README、plan、提示词、流程、分镜、许可与 checksums.sha256（不含大视频） · SHA-256 <code>f985fb6d2fb5d19d…</code></span>
+</div>
+<div class="v5-ai-foot">
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/blob/main/pipelines/zh/instrumental-score.md" target="_blank" rel="noopener">📖 在 GitHub 阅读本页 Markdown</a>
+  <a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/local-ai-video-production/issues/new?labels=ai-feedback&title=%5B%E7%AE%A1%E7%BA%BF%E7%BA%A0%E9%94%99%5D%20P23%20%E7%BA%AF%E5%99%A8%E4%B9%90%E9%85%8D%E4%B9%90%20%2F%20BGM%20%2F%20LOOP%EF%BC%9A%E6%9C%AC%E5%9C%B0%20AI%20%E8%A7%86%E9%A2%91%E7%AE%A1%E7%BA%BF%EF%BC%88P23%EF%BC%89" target="_blank" rel="noopener">✍️ 内容纠错 / 反馈</a>
+  <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../pipelines/">回管线总入口与选型器 →</a>
+</div>
+<section class="v5-section v5-next-steps" aria-label="下一步" data-next-steps>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">NEXT STEPS · 下一步</p><h2>看完这一页，下一步可以做什么</h2><p>按你当前的位置推荐，每条都说明为什么值得点开；覆盖 2 个以上站点。</p></div></div>
+  <div class="v5-grid v5-grid-2">
+<a class="v5-card v5-card-hover" href="https://tvcn.org/formats/instrumental-score/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 片型策展页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">纯器乐配乐 / BGM / LOOP：片型策展页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">回到所属片型页「纯器乐配乐 / BGM / LOOP」：先判断这个片型适不适合你、要准备什么。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://tvcn.org/stages/initiation/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">主站 · 工位页</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">立项：工位页</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">所属工位页「立项」：去学这一工位的目标、完成标准与至少 3 篇课程。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://learn.tvcn.org/article/deep-music-video/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#F2A93B33">学视频 · 课程</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">MV：模板、结构、拆解</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">去学这一工位/片型的基础课：“MV：模板、结构、拆解”。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://res.tvcn.org/guides/music-content-id-guide/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#36C98E33">素材 · 选材指南</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">音乐授权、Content ID 与平台申诉</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">找对应素材：按素材包核对选材与许可。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+<a class="v5-card v5-card-hover" href="https://his.tvcn.org/article/china-advertising-mv-history/" style="text-decoration:none;color:inherit;display:block">
+  <span class="v5-sticker" style="background:#258B8233">影像史 · 来路</span>
+  <h3 style="margin:10px 0 6px;font-size:19px;line-height:1.45">中国广告与 MV：从电视广告歌到品牌微电影</h3>
+  <p style="margin:0;color:var(--v5-ink-2);font-size:14.5px;line-height:1.65">看同类历史：这个片型的来路与代表作品。</p>
+  <span class="v5-go" style="margin-top:10px">去这一页 →</span>
+</a>
+  </div>
+</section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🤖</span><span>AI 做视频 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">把 AI 视频做成能交付的作品，不是一堆演示片</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（98 成片场景 · 12 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（24 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 学视频课程</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI 做视频（本地实战片场）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 看视频指南与直播/短剧数据</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频素材与许可</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-30 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
+<script src="../../assets/pipelines.js?v=706e743b" defer></script>
+</body>
+</html>
