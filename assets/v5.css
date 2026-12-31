@@ -1454,8 +1454,7 @@ body.v5-page .article-toc { margin: 8px 0 12px; padding: 10px 13px; }
 .v5-watch-sec-head h2 { margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.2; letter-spacing: -.01em; }
 .v5-watch-sec-head a { flex: 0 0 auto; font-size: 13px; font-weight: 700; color: var(--site-ink); text-decoration: none; }
 .v5-watch-sec-head a:hover { text-decoration: underline; text-underline-offset: 2px; }
-.v5-watch-chips { display: flex; flex-wrap: nowrap; gap: 6px; margin: 0 0 9px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
-.v5-watch-chips::-webkit-scrollbar { display: none; }
+.v5-watch-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 9px; padding-bottom: 2px; }
 .v5-watch-chips .v5-chip { flex: 0 0 auto; min-height: 32px; padding: 4px 10px; font-size: 12.5px; }
 .v5-watch-home .v5-live-card { padding: 13px; gap: 5px; border-radius: 11px; box-shadow: 2px 3px 0 rgba(37, 33, 59, .1); }
 .v5-watch-home .v5-live-card h3 { font-size: 17px; }
@@ -1725,3 +1724,14 @@ body.v5-page .article-body p { margin: .56em 0; }
   .v5-watch-home { padding: 10px 0 4px; }
   .v5-watch-sec { padding-top: 11px; }
 }
+
+/* 9) 直播卡状态点：付费订阅与网络受限的视觉区分（2026-12-31） */
+.v5-live-card[data-pay="1"] .v5-live-dot { color: #9A5B00; }
+.v5-live-card[data-pay="1"] .v5-live-dot::before { background: #E08A00; }
+.v5-live-card[data-status="blocked"] .v5-live-dot,
+.v5-live-card[data-status="limited"] .v5-live-dot,
+.v5-live-card[data-status="unreachable"] .v5-live-dot { color: var(--v5-ink-2); }
+.v5-live-card[data-status="blocked"] .v5-live-dot::before,
+.v5-live-card[data-status="limited"] .v5-live-dot::before,
+.v5-live-card[data-status="unreachable"] .v5-live-dot::before { background: #9CA3AF; }
+
