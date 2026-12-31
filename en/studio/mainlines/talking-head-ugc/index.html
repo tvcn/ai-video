@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F3EB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1014" media="(prefers-color-scheme: dark)">
+<title>Mainline C run file: Xiaodu’s Workbench (45.84 s vertical) · TVCN AI Video</title>
+<meta name="description" content="Ten stations from 00 to 09: reuse P4’s Qwen-Image 2512 fictional-host anchor, generate eight new lines with local Qwen3-TTS, lay an ACE-Step bed underneath…">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../../en/manifest.webmanifest">
+<link rel="canonical" href="https://ai.tvcn.org/en/studio/mainlines/talking-head-ugc/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mainline C run file: Xiaodu’s Workbench (45.84 s vertical) · TVCN AI Video">
+<meta property="og:description" content="Ten stations from 00 to 09: reuse P4’s Qwen-Image 2512 fictional-host anchor, generate eight new lines with local Qwen3-TTS, lay an ACE-Step bed underneath…">
+<meta property="og:url" content="https://ai.tvcn.org/en/studio/mainlines/talking-head-ugc/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Mainline C run file: Xiaodu’s Workbench (45.84 s vertical)","description":"Ten stations from 00 to 09: reuse P4’s Qwen-Image 2512 fictional-host anchor, generate eight new lines with local Qwen3-TTS, lay an ACE-Step bed underneath, and use FFmpeg for vertical compositions, captions and the loudness-managed mix.","inLanguage":"en","uploadDate":"2026-12-31","duration":"PT46S","contentUrl":"https://ai.tvcn.org/assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-final.mp4","thumbnailUrl":"https://ai.tvcn.org/assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-poster.jpg","url":"https://ai.tvcn.org/en/studio/mainlines/talking-head-ugc/","isPartOf":{"@type":"WebSite","name":"TVCN AI","url":"https://ai.tvcn.org/"}}</script>
+<link rel="stylesheet" href="../../../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../../assets/v5.css?v=3a9523c4">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://ai.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-ai v5-studio-page studio-dossier-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <svg style="display:none" aria-hidden="true"><symbol id="v5-i-main" viewBox="0 0 256 256"><path fill="currentColor" d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol><symbol id="v5-i-watch" viewBox="0 0 256 256"><path fill="currentColor" d="M216,64H147.31l34.35-34.34a8,8,0,1,0-11.32-11.32L128,60.69,85.66,18.34A8,8,0,0,0,74.34,29.66L108.69,64H40A16,16,0,0,0,24,80V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64ZM40,80H144V200H40ZM216,200H160V80h56V200Zm-16-84a12,12,0,1,1-12-12A12,12,0,0,1,200,116Zm0,48a12,12,0,1,1-12-12A12,12,0,0,1,200,164Z"/></symbol><symbol id="v5-i-learn" viewBox="0 0 256 256"><path fill="currentColor" d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol><symbol id="v5-i-ai" viewBox="0 0 256 256"><path fill="currentColor" d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></symbol><symbol id="v5-i-his" viewBox="0 0 256 256"><path fill="currentColor" d="M24,104H48v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16H208V104h24a8,8,0,0,0,4.19-14.81l-104-64a8,8,0,0,0-8.38,0l-104,64A8,8,0,0,0,24,104Zm40,0H96v64H64Zm80,0v64H112V104Zm48,64H160V104h32ZM128,41.39,203.74,88H52.26ZM248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208Z"/></symbol><symbol id="v5-i-res" viewBox="0 0 256 256"><path fill="currentColor" d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></symbol><symbol id="v5-i-search" viewBox="0 0 256 256"><path fill="currentColor" d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="v5-i-moon" viewBox="0 0 256 256"><path fill="currentColor" d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol></svg><svg hidden><symbol id="v5-sun-studio" viewBox="0 0 64 64"><g class="v5-r"><path d="M54.8 34h5.8M48.2 50.2l4.1 4.1M32 56.6v6M15.8 50.2l-4.1 4.1M9.2 34h-5.8"/></g><circle cx="32" cy="34" r="16.6" fill="#F2B94B" stroke="#171A21" stroke-width="2.2"/>
+    <path d="M19 8.2L45 3.4l1.1 4.8L20.1 13Z" fill="#171A21" stroke="#171A21" stroke-width="1.2" stroke-linejoin="round"/>
+    <rect x="18" y="12.4" width="28" height="6.2" rx="1.8" fill="#171A21"/>
+    <g fill="none" stroke="#FFFEFA" stroke-width="1.75" stroke-linecap="round">
+      <path d="M23 7.8l1.4 2.5M29 6.7l1.4 2.5M35 5.6l1.4 2.5M41 4.6l1.4 2.5"/>
+      <path d="M22.4 14.1l-1.4 2.8M28.4 14.1l-1.4 2.8M34.4 14.1l-1.4 2.8M40.4 14.1l-1.4 2.8"/>
+    </g>
+    <circle cx="26.4" cy="34" r="1.9" fill="#171A21"/><circle cx="37.6" cy="34" r="1.9" fill="#171A21"/><path d="M27.2 40.2Q32 44 36.8 40.2" fill="none" stroke="#171A21" stroke-width="2.1" stroke-linecap="round"/><g fill="#D9694A" opacity=".5"><circle cx="21.8" cy="41" r="2.3"/><circle cx="42.2" cy="41" r="2.3"/></g></symbol></svg>
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://ai.tvcn.org/en/" aria-label="AI Video home">
+      <span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-studio"/></svg></span>
+      <span class="v5-brand-text">AI Video<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/" aria-current="page"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="https://ai.tvcn.org/studio/mainlines/talking-head-ugc/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true"><svg class="v5-ico ic-moon" aria-hidden="true"><use href="#v5-i-moon"/></svg><svg class="v5-ico ic-sun" aria-hidden="true"><use href="#v5-i-main"/></svg></span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-prose v5-ai-page v5-studio-page"><article class="article-body v5-ai-body studio-dossier" data-mainline-dossier="C" data-evidence-grade="L3">
+  <nav class="v5-breadcrumb" aria-label="Breadcrumb" style="margin-bottom:10px"><a href="../../../../en/studio/#mainlines">Studio</a> / <a href="../../../../en/studio/#mainlines">Mainlines</a> / <span>Mainline C</span></nav>
+  <header class="article-hero">
+    <p class="v5-eyebrow">MAINLINE C · TALKING HEAD / UGC · L3 FULL RUN</p>
+    <h1>Mainline C run file: Xiaodu’s Workbench (45.84 s vertical)</h1>
+    <p class="article-lead">Ten stations from 00 to 09: reuse P4’s Qwen-Image 2512 fictional-host anchor, generate eight new lines with local Qwen3-TTS, lay an ACE-Step bed underneath, and use FFmpeg for vertical compositions, captions and the loudness-managed mix.</p>
+    <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag v5-tag-mint">L3 full run</span><span class="v5-tag">P4</span><span class="v5-tag">45.84 s · 8 spoken lines · 1080×1920 vertical · zero video-diffusion stack</span></div>
+  </header>
+  <div class="studio-callout" data-mainline-boundary style="margin:14px 0"><b>Honest boundary</b>: This is a zero-condition talking-head sample: a Qwen-Image still anchor plus FFmpeg 2.5D moves, with no video diffusion and no word-level lip-sync. The host is an original fictional AI character (Xiaodu), not a real-person clone. A separate 12 s zero-condition sample also exists. The H3 version is not published. Tier B/C hardware is not measured and no numbers are claimed.</div>
+  <section id="film" data-mainline-film style="margin:18px 0">
+    <h2>The real film</h2>
+    <video controls preload="metadata" playsinline poster="../../../../assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-poster.jpg" style="width:auto;max-width:100%;max-height:640px;border-radius:12px;background:#000;display:block"><source src="../../../../assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-final.mp4" type="video/mp4"><track kind="subtitles" srclang="zh-CN" label="Chinese" src="../../../../assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-zh.vtt"><track kind="subtitles" srclang="en" label="English" src="../../../../assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-en.vtt"></video>
+    <p class="v5-small v5-muted" style="margin:8px 0 0"><a href="../../../../assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-final.mp4" download>Download MP4</a> · 5,491,609 B · sha256 <code>7d9c444d3632f787…</code> · film and subtitle tracks share a folder</p>
+    <figure style="margin:14px 0 0"><figcaption class="v5-small v5-muted" style="margin-bottom:6px">Existing zero-condition sample (12 s)</figcaption><video controls preload="metadata" playsinline poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--poster.jpg" style="max-width:100%;max-height:520px;border-radius:12px;background:#000"><source src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--branch-zero.mp4" type="video/mp4"></video></figure>
+  </section>
+  <section id="specs"><h2>1 · Specs & measured numbers</h2><div class="studio-table-wrap"><table class="studio-table"><tbody><tr><th scope="row">Duration</th><td>45.84 s (measured 45.841309 s)</td></tr><tr><th scope="row">Resolution / fps</th><td>1080×1920 · 24 fps</td></tr><tr><th scope="row">Aspect</th><td>9:16 vertical</td></tr><tr><th scope="row">Audio</th><td>AAC 192k / 48 kHz · 8 Qwen3-TTS lines (42.64 s) · ACE-Step 1.5 XL bed low in mix</td></tr><tr><th scope="row">Loudness (measured)</th><td>−15.81 LUFS / TP −1.48 dBTP / LRA 3.10 (final measured)</td></tr><tr><th scope="row">Main film file</th><td>5,491,609 B · SHA-256 <code>7d9c444d3632f78789f9f2fc6cd08086…</code></td></tr></tbody></table></div><p class="v5-small v5-muted">Real ledger: tts-log.jsonl has 8 Qwen3-TTS lines (Serena, 42.64 s total), all OK; run-log.json records 11 FFmpeg commands, 8 segments and a 45.84 s final; two frames inspected; measured −15.81 LUFS; final 5,491,609 B.</p></section>
+  <section id="stations" data-mainline-stations><h2>2 · 10-station run log</h2><div class="studio-table-wrap"><table class="studio-table"><thead><tr><th>Station</th><th>Status</th><th>Actual output at this station</th></tr></thead><tbody><tr data-station-row><td><b>00 Brief</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Brief: 45.84 s / 9:16 / 1080×1920 knowledge talking-head for beginners with one computer; original fictional AI host Xiaodu; no real-person cloning</td></tr><tr data-station-row><td><b>01 Story</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Story: greeting → three questions to settle first → one opening / three points / one action → caption test-read → zero-condition route → finish first</td></tr><tr data-station-row><td><b>02 Script</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Script: eight final VO lines (42.64 s measured), each split into captions; longest line 7.2 s on screen</td></tr><tr data-station-row><td><b>03 Storyboard</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Storyboard: eight vertical compositions alternating four blurred-background plates and four close-up push-ins; top kicker + 54 px caption safe area</td></tr><tr data-station-row><td><b>04 Keyframes</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Keyframes: reuse the existing P4 Qwen-Image 2512 host anchor (original fictional Xiaodu); no new diffusion model or LoRA</td></tr><tr data-station-row><td><b>05 Voice</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Voice: local Qwen3-TTS 12Hz 0.6B CustomVoice (Apache-2.0, Serena) for eight lines; ACE-Step 1.5 XL (MIT) b09 bed at 0.16; final −15.81 LUFS / TP −1.48 dBTP</td></tr><tr data-station-row><td><b>06 Video</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Shots: zero video diffusion — FFmpeg still-image 2.5D push-ins and vertical crops across eight segments; H3 avoided so the public route is reproducible</td></tr><tr data-station-row><td><b>07 Edit</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Edit: FFmpeg renders eight audio-synced segments with tail breath, concat into a 45.78 s silent cut, then mix VO and music</td></tr><tr data-station-row><td><b>08 Finish</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Finish: dual subtitle tracks (Chinese burned-in + English translation VTT), poster frame, −16 LUFS-target loudnorm; QC 7/7</td></tr><tr data-station-row><td><b>09 Deliver</b></td><td><span class="v5-tag v5-tag-mint">Done</span></td><td>Deliver: run page linked from the pipeline and /studio/; ZIP pack carries scripts, script text, manifest and notes</td></tr></tbody></table></div></section>
+  <section id="qc" data-mainline-qc><h2>3 · QC 7/7</h2><div class="studio-table-wrap"><table class="studio-table"><thead><tr><th>#</th><th>Check</th><th>Result</th></tr></thead><tbody><tr data-qc-row><td>Q1</td><td>Resolution / aspect</td><td>1080×1920 · 9:16 pass</td></tr><tr data-qc-row><td>Q2</td><td>Frame rate</td><td>24/1 fps pass</td></tr><tr data-qc-row><td>Q3</td><td>Duration</td><td>45.841 s, within the 30–60 s talking-head window — pass</td></tr><tr data-qc-row><td>Q4</td><td>Video codec</td><td>H.264 yuv420p, faststart — pass</td></tr><tr data-qc-row><td>Q5</td><td>Audio params</td><td>AAC stereo 48 kHz 192k — pass</td></tr><tr data-qc-row><td>Q6</td><td>Loudness / true peak</td><td>−15.81 LUFS (−16±1) · TP −1.48 dBTP (≤ −1) — pass</td></tr><tr data-qc-row><td>Q7</td><td>Subtitles / versions</td><td>Chinese burned-in + ZH/EN VTT, eight cues each, continuous non-overlapping timing — pass</td></tr></tbody></table></div></section>
+  <section id="hardware" data-mainline-hardware><h2>4 · Three hardware tiers</h2><div class="studio-table-wrap"><table class="studio-table"><thead><tr><th>Tier</th><th>Run status / note</th></tr></thead><tbody><tr data-hw-row><td><b>Tier A · 24 GB reference machine (run)</b></td><td>This RTX 5090 Laptop 24 GB / Windows 11 machine ran local CPU Qwen3-TTS for eight lines and FFmpeg assembly; all figures come from this run log</td></tr><tr data-hw-row><td><b>Tier B · 12–16 GB (not measured)</b></td><td>Same route should fit (anchor still + CPU TTS + FFmpeg); no unmeasured timing is claimed here</td></tr><tr data-hw-row><td><b>Tier C · no dGPU / phone capture (not measured)</b></td><td>Phone-shot real presenter + local TTS test-read + caption editing works; cloning a real person requires signed likeness and voice consent first</td></tr></tbody></table></div></section>
+  <section id="failures" data-mainline-failures><h2>5 · Failures & fixes</h2><div class="studio-table-wrap"><table class="studio-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Fix / boundary</th></tr></thead><tbody><tr data-fail-row><td><b>First male voice did not match Xiaodu</b></td><td>Audition clashed with the host anchor</td><td>Regenerated all eight lines with Serena; discarded old takes and rebuilt the log from the final run only</td></tr><tr data-fail-row><td><b>FFmpeg filtergraph broke on the Windows drive colon</b></td><td>fontfile/textfile absolute paths with C: parsed as filter options</td><td>Moved font and text files to project-relative paths; all eight segments rendered</td></tr><tr data-fail-row><td><b>Word-level lip-sync would be costly at 43–52 s</b></td><td>No public local lip-sync weights available</td><td>Used the zero-condition 2.5D route and state “no word-level lip-sync” instead of pretending a still anchor is a performance</td></tr></tbody></table></div></section>
+  <section id="pack" data-mainline-pack><h2>6 · Pack & next steps</h2>
+    <p>The pack holds a bilingual README, 10-station run log, QC 7/7, manifest.json and hash index; mainline C pack also includes its reproduce scripts and run logs under reproduce/. The large film is streamed above and not duplicated in the ZIP.</p>
+    <div class="v5-filter-bar" style="gap:8px;flex-wrap:wrap">
+      <a class="v5-btn v5-btn-primary" href="../../../../assets/studio/downloads/mainline-c-talking-head-pack.zip" download>Download run pack ZIP (18,026 B)</a>
+      <a class="v5-btn" href="../../../../assets/studio/downloads/mainline-c-talking-head-pack.zip.sha256" download>.sha256</a>
+      <a class="v5-btn" href="../../../../en/pipelines/talking-head-ugc/">Pipeline page →</a>
+      <a class="v5-btn" href="../../../../en/films/">Film library</a>
+      <a class="v5-btn v5-btn-ghost" href="../../../../en/studio/brief/">Start at 00 Brief</a>
+      <a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/">Free assets</a>
+    </div>
+    <p class="v5-small v5-muted" style="margin-top:10px">Pack SHA-256: <code>98e9dee2641b106c919ea0bf0483392184920c63c8420e3c9edfa12da5e481d0</code></p>
+    <div class="v5-filter-bar" style="gap:6px;flex-wrap:wrap;margin-top:10px"><a class="v5-btn v5-btn-sm" href="../../../../en/studio/mainlines/product-ecommerce/">Mainline A · product-ecommerce</a><a class="v5-btn v5-btn-sm" href="../../../../en/studio/run/">Mainline B · narrative-short</a><a class="v5-btn v5-btn-sm" href="../../../../en/studio/mainlines/vertical-drama/">Mainline D · vertical-drama</a></div>
+  </section>
+</article></div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-studio"/></svg></span><span>AI Video · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0;line-height:1.65;max-width:34ch">One calm place to watch, learn, make and understand video.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://tvcn.org/en/finder/">Needs finder</a></li>
+      <li><a href="https://tvcn.org/en/formats/">Formats</a></li>
+      <li><a href="https://tvcn.org/en/stages/">Stages</a></li>
+      <li><a href="https://res.tvcn.org/en/ai-assets/">Free AI assets</a></li>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About</a></li>
+      <li><a href="https://tvcn.org/en/glossary/">Glossary</a></li>
+      <li><a href="https://tvcn.org/en/topics/">Topics</a></li>
+      <li><a href="https://tvcn.org/en/recent/">Recent</a></li>
+      <li><a href="https://tvcn.org/en/articles/">Articles</a></li>
+      <li><a href="https://tvcn.org/en/search/">Search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Photo library</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy credits</a></li>
+      <li><a href="https://tvcn.org/en/legal/">Licences & privacy</a></li>
+      <li><a href="https://github.com/tvcn/local-ai-video-production/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Five open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">Learn</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">AI Video</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">History</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">Watch</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">Resources</a>
+  </div>
+  <div class="v5-footer-note">
+    <span>Text CC BY-SA 4.0 · AI assets CC BY 4.0 · Code MIT · <a href="https://tvcn.org/en/legal/">Licences & privacy</a></span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>Learn</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/en/" aria-current="page" aria-label="AI Video"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI Video</span></a><a class="v5-tab" href="https://his.tvcn.org/en/" aria-label="History"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>Resources</span></a></nav>
+<script src="../../../../assets/v5.js?v=9ceaef15" defer></script>
+<script src="../../../../assets/studio.js?v=431765b8" defer></script>
+</body>
+</html>

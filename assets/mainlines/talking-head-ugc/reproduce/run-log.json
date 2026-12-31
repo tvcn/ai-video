@@ -1,0 +1,101 @@
+{
+  "startedAt": "2026-12-31T04:39:08.027Z",
+  "commands": [
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l01.wav -filter_complex [0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18:saturation=0.9[bg];[0:v]scale=1080:608:flags=lanczos[fg];[bg][fg]overlay=0:360[base];[base]drawbox=x=0:y=1220:w=1080:h=700:color=black@0.42:t=fill,drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l01.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l01.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1310,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:2.08,afade=t=in:st=0:d=0.06,afade=t=out:st=1.9000000000000001:d=0.18 -t 2.08 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l01.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l02.wav -filter_complex [0:v]scale=1920:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)/2-200:0,zoompan=z='1.0+0.045*on/98':x='iw/2-(iw/zoom/2)':y='ih*0.45-(ih/zoom/2)':d=98:s=1080x1920:fps=24[z];[z]drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawbox=x=0:y=1440:w=1080:h=480:color=black@0.42:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l02.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l02.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1530,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:4.08,afade=t=in:st=0:d=0.06,afade=t=out:st=3.9:d=0.18 -t 4.08 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l02.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l03.wav -filter_complex [0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18:saturation=0.9[bg];[0:v]scale=1080:608:flags=lanczos[fg];[bg][fg]overlay=0:360[base];[base]drawbox=x=0:y=1220:w=1080:h=700:color=black@0.42:t=fill,drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l03.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l03.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1310,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:4.4,afade=t=in:st=0:d=0.06,afade=t=out:st=4.220000000000001:d=0.18 -t 4.4 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l03.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l04.wav -filter_complex [0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18:saturation=0.9[bg];[0:v]scale=1080:608:flags=lanczos[fg];[bg][fg]overlay=0:360[base];[base]drawbox=x=0:y=1220:w=1080:h=700:color=black@0.42:t=fill,drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l04.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l04.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1310,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:7.52,afade=t=in:st=0:d=0.06,afade=t=out:st=7.34:d=0.18 -t 7.52 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l04.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l05.wav -filter_complex [0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18:saturation=0.9[bg];[0:v]scale=1080:608:flags=lanczos[fg];[bg][fg]overlay=0:360[base];[base]drawbox=x=0:y=1220:w=1080:h=700:color=black@0.42:t=fill,drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l05.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l05.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1310,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:6.16,afade=t=in:st=0:d=0.06,afade=t=out:st=5.98:d=0.18 -t 6.16 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l05.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l06.wav -filter_complex [0:v]scale=1920:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)/2-200:0,zoompan=z='1.0+0.045*on/164':x='iw/2-(iw/zoom/2)':y='ih*0.45-(ih/zoom/2)':d=164:s=1080x1920:fps=24[z];[z]drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawbox=x=0:y=1440:w=1080:h=480:color=black@0.42:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l06.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l06.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1530,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:6.8,afade=t=in:st=0:d=0.06,afade=t=out:st=6.62:d=0.18 -t 6.8 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l06.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l07.wav -filter_complex [0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18:saturation=0.9[bg];[0:v]scale=1080:608:flags=lanczos[fg];[bg][fg]overlay=0:360[base];[base]drawbox=x=0:y=1220:w=1080:h=700:color=black@0.42:t=fill,drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l07.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l07.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1310,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.32,atrim=0:7.2,afade=t=in:st=0:d=0.06,afade=t=out:st=7.0200000000000005:d=0.18 -t 7.2 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l07.mp4",
+    "ffmpeg -y -v error -loop 1 -framerate 24 -i content/local-ai-video-production/pipelines/assets/P4-talking-head-ugc/anchor.png -i generator/v5/mainline-c/work/tts/c_l08.wav -filter_complex [0:v]scale=1920:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)/2-200:0,zoompan=z='1.0+0.045*on/181':x='iw/2-(iw/zoom/2)':y='ih*0.45-(ih/zoom/2)':d=181:s=1080x1920:fps=24[z];[z]drawbox=x=0:y=0:w=1080:h=190:color=black@0.30:t=fill,drawbox=x=0:y=1440:w=1080:h=480:color=black@0.42:t=fill,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l08.kicker.txt':fontsize=40:fontcolor=0xFFE08A:x=(w-text_w)/2:y=72,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':textfile='generator/v5/mainline-c/work/c_l08.txt':fontsize=54:line_spacing=16:fontcolor=white:borderw=3:bordercolor=black@0.55:x=(w-text_w)/2:y=1530,drawtext=fontfile='generator/v5/mainline-c/work/font.ttc':text='TVCN · 小渡口播实战':fontsize=30:fontcolor=white@0.78:x=(w-text_w)/2:y=1800,format=yuv420p[v] -map [v] -map 1:a -af aresample=48000,apad=pad_dur=0.9,atrim=0:7.54,afade=t=in:st=0:d=0.06,afade=t=out:st=7.36:d=0.18 -t 7.54 -r 24 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 generator/v5/mainline-c/out/c_l08.mp4",
+    "ffmpeg -y -v error -f concat -safe 0 -i generator/v5/mainline-c/work/concat.txt -c copy generator/v5/mainline-c/out/video-silent.mp4",
+    "ffmpeg -y -v error -i generator/v5/mainline-c/out/video-silent.mp4 -stream_loop -1 -i content/local-ai-video-production/assets/audio-demos/acestep/b09-5203.mp3 -filter_complex [0:a]volume=1.0[vo];[1:a]atrim=0:45.78,volume=0.16,afade=t=in:st=0:d=1.2,afade=t=out:st=44.18:d=1.4[bg];[vo][bg]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-16:TP=-1.5:LRA=11[a] -map 0:v -map [a] -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -shortest -movflags +faststart generator/v5/mainline-c/out/C-talking-head-xiaodu-final.mp4",
+    "ffmpeg -y -v error -ss 1.2 -i generator/v5/mainline-c/out/C-talking-head-xiaodu-final.mp4 -frames:v 1 -q:v 2 generator/v5/mainline-c/out/C-talking-head-xiaodu-poster.jpg"
+  ],
+  "clips": [
+    {
+      "id": "c_l01",
+      "mode": "wide",
+      "audioSec": 1.76,
+      "segSec": 2.08,
+      "startSec": 0,
+      "endSec": 2.08
+    },
+    {
+      "id": "c_l02",
+      "mode": "portrait",
+      "audioSec": 3.76,
+      "segSec": 4.08,
+      "startSec": 2.08,
+      "endSec": 6.16
+    },
+    {
+      "id": "c_l03",
+      "mode": "wide",
+      "audioSec": 4.08,
+      "segSec": 4.4,
+      "startSec": 6.16,
+      "endSec": 10.56
+    },
+    {
+      "id": "c_l04",
+      "mode": "wide",
+      "audioSec": 7.2,
+      "segSec": 7.52,
+      "startSec": 10.56,
+      "endSec": 18.08
+    },
+    {
+      "id": "c_l05",
+      "mode": "wide",
+      "audioSec": 5.84,
+      "segSec": 6.16,
+      "startSec": 18.08,
+      "endSec": 24.24
+    },
+    {
+      "id": "c_l06",
+      "mode": "portrait",
+      "audioSec": 6.48,
+      "segSec": 6.8,
+      "startSec": 24.24,
+      "endSec": 31.04
+    },
+    {
+      "id": "c_l07",
+      "mode": "wide",
+      "audioSec": 6.88,
+      "segSec": 7.2,
+      "startSec": 31.04,
+      "endSec": 38.24
+    },
+    {
+      "id": "c_l08",
+      "mode": "portrait",
+      "audioSec": 6.64,
+      "segSec": 7.54,
+      "startSec": 38.24,
+      "endSec": 45.78
+    }
+  ],
+  "finishedAt": "2026-12-31T04:39:21.510Z",
+  "durationSec": 45.78,
+  "bgm": {
+    "source": "content/local-ai-video-production/assets/audio-demos/acestep/b09-5203.mp3",
+    "model": "ACE-Step 1.5 XL",
+    "license": "MIT",
+    "bgmSec": 180,
+    "mixLevel": 0.16
+  },
+  "outputs": {
+    "final": "generator/v5/mainline-c/out/C-talking-head-xiaodu-final.mp4",
+    "poster": "generator/v5/mainline-c/out/C-talking-head-xiaodu-poster.jpg",
+    "zhVtt": "generator/v5/mainline-c/out/C-talking-head-xiaodu-zh.vtt",
+    "enVtt": "generator/v5/mainline-c/out/C-talking-head-xiaodu-en.vtt"
+  },
+  "sha256": {
+    "C-talking-head-xiaodu-final.mp4": "7d9c444d3632f78789f9f2fc6cd0808659bc1ba7ea9f3519b5b5f596ccada1b2",
+    "C-talking-head-xiaodu-poster.jpg": "7876a9855eb398241a4d83098a74d291f8ffef9b1f3ae9b1e3bd781489c6b2f2"
+  }
+}

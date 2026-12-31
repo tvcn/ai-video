@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0",
+  "mainline": "C",
+  "pipeline": "P4",
+  "slug": "talking-head-ugc",
+  "grade": "L3",
+  "generatedAt": "2026-12-31T05:21:28.400Z",
+  "film": {
+    "src": "/assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-final.mp4",
+    "poster": "/assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-poster.jpg",
+    "tracks": [
+      {
+        "lang": "zh-CN",
+        "label": "中文",
+        "src": "/assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-zh.vtt"
+      },
+      {
+        "lang": "en",
+        "label": "English",
+        "src": "/assets/studio/mainlines/talking-head-ugc/C-talking-head-xiaodu-en.vtt"
+      }
+    ]
+  },
+  "extraFilms": [
+    {
+      "src": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--branch-zero.mp4",
+      "poster": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--poster.jpg",
+      "labelZh": "零条件样片 12s（既有）",
+      "labelEn": "Existing zero-condition sample (12 s)",
+      "track": null
+    }
+  ],
+  "durationSec": 45.84,
+  "resolution": "1080×1920",
+  "fps": 24,
+  "loudness": "−15.81 LUFS / TP −1.48 dBTP / LRA 3.10（成片实测）",
+  "pack": "mainline-c-talking-head-pack.zip",
+  "licenseNotes": [
+    "Qwen-Image 2512: Apache-2.0",
+    "Qwen3-TTS 0.6B CustomVoice: Apache-2.0",
+    "ACE-Step 1.5 XL: MIT (existing b09 demo clip)",
+    "FFmpeg: LGPL/GPL build used as tool",
+    "No video diffusion model; no H3 output; fictional AI host, no real-person cloning"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "mainline": "D",
+  "pipeline": "P5",
+  "slug": "vertical-drama",
+  "grade": "L3",
+  "generatedAt": "2026-12-31T05:21:28.450Z",
+  "film": {
+    "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep1.mp4",
+    "poster": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep1.jpg",
+    "tracks": [
+      {
+        "lang": "zh-CN",
+        "label": "中文",
+        "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep1.zh.vtt"
+      },
+      {
+        "lang": "en",
+        "label": "English",
+        "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep1.en.vtt"
+      }
+    ]
+  },
+  "extraFilms": [
+    {
+      "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep2.mp4",
+      "poster": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep2.jpg",
+      "labelZh": "第 2 集 36s",
+      "labelEn": "Episode 2 · 36 s",
+      "track": {
+        "lang": "zh-CN",
+        "label": "中文",
+        "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P5-echo-post-office-ep2.zh.vtt"
+      }
+    }
+  ],
+  "durationSec": 36,
+  "resolution": "1080×1920",
+  "fps": 24,
+  "loudness": "第1集 −16.60 LUFS / TP −1.51 dBTP；第2集 −16.23 LUFS / TP −1.47 dBTP",
+  "pack": "mainline-d-vertical-drama-pack.zip",
+  "licenseNotes": [
+    "Qwen-Image 2512: Apache-2.0",
+    "Qwen3-TTS 0.6B: Apache-2.0",
+    "ACE-Step 1.5: MIT",
+    "LTX-2.5: conditional free commercial (<US$10M, non-competing, AI disclosure; registered)",
+    "FFmpeg: LGPL/GPL build used as tool"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "mainline": "A",
+  "pipeline": "P3",
+  "slug": "product-ecommerce",
+  "grade": "L3",
+  "generatedAt": "2026-12-31T05:21:28.368Z",
+  "film": {
+    "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P3-ferry-cold-brew-zh.mp4",
+    "poster": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P3-ferry-cold-brew-zh.jpg",
+    "tracks": [
+      {
+        "lang": "zh-CN",
+        "label": "中文",
+        "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P3-ferry-cold-brew-zh.zh.vtt"
+      }
+    ]
+  },
+  "extraFilms": [
+    {
+      "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P3-ferry-cold-brew-en.mp4",
+      "poster": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P3-ferry-cold-brew-en.jpg",
+      "labelZh": "英文旁白版",
+      "labelEn": "English VO cut",
+      "track": {
+        "lang": "en",
+        "label": "English",
+        "src": "https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P3-ferry-cold-brew-en.en.vtt"
+      }
+    }
+  ],
+  "durationSec": 38,
+  "resolution": "1920×1080",
+  "fps": 24,
+  "loudness": "−16.19 LUFS / TP −3.43 dBTP / LRA 7.10（中文版实测）",
+  "pack": "mainline-a-product-ecommerce-pack.zip",
+  "licenseNotes": [
+    "Qwen-Image 2512: Apache-2.0",
+    "Qwen3-TTS 0.6B: Apache-2.0",
+    "ACE-Step 1.5: MIT",
+    "LTX-2.5: conditional free commercial (<US$10M, non-competing, AI disclosure; registered)",
+    "FFmpeg: LGPL/GPL build used as tool"
+  ]
+}
