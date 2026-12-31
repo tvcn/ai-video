@@ -22,11 +22,11 @@
     "bytes": 11433678
   },
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--poster.jpg",
+    "path": "/pipelines/assets/P13-game-tech-trailer/poster.jpg",
     "bytes": 116153
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--anchor.png",
+    "path": "/pipelines/assets/P13-game-tech-trailer/anchor.png",
     "bytes": 1357241
   },
   "branches": [

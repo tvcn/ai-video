@@ -14,16 +14,16 @@
   "licenseNoteEn": "Gameplay, music, stream and avatar must be owned or licensed and follow publisher policy; AI only handles captions, titles, covers, original score and licensed avatar speech; no impersonation or official-affiliation claims.",
   "durationSec": 34.78,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4",
+    "path": "/pipelines/assets/P22-game-stream-vtuber/main.mp4",
     "bytes": 4942894
   },
   "masterEn": null,
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--poster.jpg",
+    "path": "/pipelines/assets/P22-game-stream-vtuber/poster.jpg",
     "bytes": 155918
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--anchor.png",
+    "path": "/pipelines/assets/P22-game-stream-vtuber/anchor.png",
     "bytes": 1168553
   },
   "branches": [

@@ -1,4 +1,4 @@
-const C='tvcn-v5-ai-v1';
+const C='tvcn-v5-ai-v2';
 const SHELL=["/offline.html","/en/offline.html","/en/404.html"];
 const CORE=['/','/offline.html','/en/offline.html','/assets/v5.css','/assets/tokens.css','/assets/v5.js'];
 self.addEventListener('install',e=>{

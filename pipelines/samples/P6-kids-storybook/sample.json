@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); illustration and character are original AI fiction.",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--main.mp4",
+    "path": "/pipelines/assets/P6-kids-storybook/main.mp4",
     "bytes": 8940379
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--main-en.mp4",
+    "path": "/pipelines/assets/P6-kids-storybook/main-en.mp4",
     "bytes": 8984246
   },
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--poster.jpg",
+    "path": "/pipelines/assets/P6-kids-storybook/poster.jpg",
     "bytes": 107452
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--anchor.png",
+    "path": "/pipelines/assets/P6-kids-storybook/anchor.png",
     "bytes": 1371822
   },
   "branches": [

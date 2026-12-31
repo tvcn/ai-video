@@ -14,16 +14,16 @@
   "licenseNoteEn": "Text must be original/public-domain/licensed; only built-in or written-consent voices, no real-voice imitation; original or licensed music/SFX; AI voice disclosed in notes and cover.",
   "durationSec": 57.59,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--main.mp4",
+    "path": "/pipelines/assets/P21-audiobook-audio-drama/main.mp4",
     "bytes": 8142662
   },
   "masterEn": null,
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--poster.jpg",
+    "path": "/pipelines/assets/P21-audiobook-audio-drama/poster.jpg",
     "bytes": 106704
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--anchor.png",
+    "path": "/pipelines/assets/P21-audiobook-audio-drama/anchor.png",
     "bytes": 1059770
   },
   "branches": [

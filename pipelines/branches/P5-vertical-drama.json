@@ -59,7 +59,7 @@
       "model": "Qwen-Image 2512 / ACE-Step 1.5 XL / Qwen3-TTS / FFmpeg",
       "format": "16:9 · 1920×1080",
       "status": "ready",
-      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--branch-zero.mp4",
+      "file": "/pipelines/assets/P5-vertical-drama/branch-zero.mp4",
       "durationSec": 12,
       "notesZh": "不依赖任何附条件模型的 12 秒降级路线：Qwen-Image 锚点静帧 + FFmpeg 2.5D Ken Burns 动效 + ACE-Step 配乐 + Qwen3-TTS 旁白，无视频扩散模型。",
       "notesEn": "A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion."

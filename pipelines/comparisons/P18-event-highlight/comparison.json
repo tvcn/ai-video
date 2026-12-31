@@ -3,7 +3,7 @@
   "pipelineId": "P18",
   "slug": "event-highlight",
   "anchor": {
-    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--anchor.png",
+    "still": "/pipelines/assets/P18-event-highlight/anchor.png",
     "promptZh": "真实多机位婚礼素材做 75 秒情绪快剪，现场声为主 + 原创配乐；待授权实拍后实跑。",
     "promptEn": "A 75-second emotional highlight from real multicam wedding footage, live sound first plus original score; run pending licensed footage."
   },

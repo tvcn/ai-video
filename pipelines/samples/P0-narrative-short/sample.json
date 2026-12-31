@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive.",
   "durationSec": 50,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4",
+    "path": "/pipelines/assets/P0-narrative-short/main.mp4",
     "bytes": 72282965
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4",
+    "path": "/pipelines/assets/P0-narrative-short/main-en.mp4",
     "bytes": 10981875
   },
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg",
+    "path": "/pipelines/assets/P0-narrative-short/poster.jpg",
     "bytes": 193659
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--anchor.png",
+    "path": "/pipelines/assets/P0-narrative-short/anchor.png",
     "bytes": 1109884
   },
   "branches": [

@@ -3,7 +3,7 @@
   "pipelineId": "P19",
   "slug": "local-life-food",
   "anchor": {
-    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--anchor.png",
+    "still": "/pipelines/assets/P19-local-life-food/anchor.png",
     "promptZh": "真实门店/菜品实拍做 15 秒团购与 60 秒探店版，AI 只补标示意图的氛围过场；待授权门店素材。",
     "promptEn": "Real store and dish footage for a 15-second deal and 60-second visit cut; AI only adds labelled atmosphere inserts; run pending licensed store footage."
   },

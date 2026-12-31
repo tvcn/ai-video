@@ -3,7 +3,7 @@
   "pipelineId": "P22",
   "slug": "game-stream-vtuber",
   "anchor": {
-    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--anchor.png",
+    "still": "/pipelines/assets/P22-game-stream-vtuber/anchor.png",
     "promptZh": "自有游戏录屏剪 45 秒真实高光 + 自有虚拟形象静态口播段；不伪造实机、战绩或真实主播；待录屏素材。",
     "promptEn": "A 45-second real highlight from owned gameplay plus an owned avatar commentary segment; no fake gameplay, records or real streamers; run pending capture."
   },

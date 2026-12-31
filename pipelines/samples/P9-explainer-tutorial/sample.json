@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); MOSS-SoundEffect / Qwen3-TTS / FFmpeg are Apache-2.0 or tool licences.",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main.mp4",
+    "path": "/pipelines/assets/P9-explainer-tutorial/main.mp4",
     "bytes": 10112625
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main-en.mp4",
+    "path": "/pipelines/assets/P9-explainer-tutorial/main-en.mp4",
     "bytes": 10156089
   },
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg",
+    "path": "/pipelines/assets/P9-explainer-tutorial/poster.jpg",
     "bytes": 123295
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--anchor.png",
+    "path": "/pipelines/assets/P9-explainer-tutorial/anchor.png",
     "bytes": 1241208
   },
   "branches": [

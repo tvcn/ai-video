@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Microsoft YaHei,42,&H00FFFFFF,&H00FFFFFF,&H00101010,&H66000000,1,0,0,0,100,100,0,0,1,2.5,0,8,60,60,72,1
+Style: Sub,Microsoft YaHei,30,&H00FFFFFF,&H00FFFFFF,&H00141414,&H88000000,1,0,0,0,100,100,0,0,1,2.2,0,2,60,60,48,1
+Style: Chapter,Microsoft YaHei,34,&H00FFE8B0,&H00FFFFFF,&H00101010,&H66000000,1,0,0,0,100,100,0,0,1,2.4,0,8,60,60,190,1
+Style: EndCard,Microsoft YaHei,26,&H00FFFFFF,&H00FFFFFF,&H00101010,&H99000000,1,0,0,0,100,100,0,0,3,6,0,2,60,60,54,1
+Style: Watermark,Microsoft YaHei,19,&H00F0F0F0,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,5,0,7,34,34,18,1
+Style: WatermarkEn,Microsoft YaHei,15,&H00D0D0D0,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,4,0,7,34,34,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:27.65,Watermark,,0,0,0,,AI 概念示意 · 虚构门店/菜品/价格 · 非实拍非真实报价
+Dialogue: 0,0:00:00.00,0:00:27.65,WatermarkEn,,0,0,0,,AI concept · fictional shop, food & prices · not real footage or offers
+Dialogue: 0,0:00:00.00,0:00:03.40,Title,,0,0,0,,《巷口晨光烘焙房》概念示意 · P19
+Dialogue: 0,0:00:00.50,0:00:04.19,Sub,,0,0,0,,清晨六点半，巷口的第一炉面包出炉了。
+Dialogue: 0,0:00:04.49,0:00:08.82,Sub,,0,0,0,,先看这一层酥皮，轻轻一碰，就会掉渣。
+Dialogue: 0,0:00:09.12,0:00:13.21,Sub,,0,0,0,,招牌是慢发酵三十六小时的乡村酸种。
+Dialogue: 0,0:00:13.51,0:00:17.68,Sub,,0,0,0,,今天的概念套餐，是一杯拿铁配两只可颂。
+Dialogue: 0,0:00:17.98,0:00:22.55,Sub,,0,0,0,,套餐是虚构示例，请以门店实际菜单为准。
+Dialogue: 0,0:00:22.85,0:00:26.70,Sub,,0,0,0,,把这份晨间仪式，留给愿意早起的人。
+Dialogue: 0,0:00:24.85,0:00:27.55,EndCard,,0,0,0,,AI 概念示意 · 非真实门店/房源 · 不构成消费或购房依据

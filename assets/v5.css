@@ -806,8 +806,17 @@ body.v5-page .article-hero h1, body.v5-page .article-body h2 {
 .static-header.v5-header { background: color-mix(in srgb, var(--v5-bg) 92%, transparent); backdrop-filter: blur(14px); border-bottom: 1px solid var(--v5-line); box-shadow: none; }
 .v5-header-inner { width: min(1200px, calc(100% - 40px)); gap: 18px; min-height: 64px; padding: 8px 0; }
 .v5-brand { gap: 10px; }
-.v5-brand-badge { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; border: 0; background: var(--v5-ink); color: var(--v5-bg); font-size: 17px; box-shadow: none; transition: none; }
+.v5-brand-badge { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; border: 0; background: #171A21; color: #F3BF52; font-size: 17px; box-shadow: none; transition: none; }
+[data-theme="dark"] .v5-brand-badge { background: #232832; color: #F3BF52; box-shadow: inset 0 0 0 1px rgba(243, 239, 230, .16); }
 .v5-brand-badge .v5-ico { width: 19px; height: 19px; }
+.v5-sun { display: block; width: 100%; height: 100%; flex: none; }
+.v5-r { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+.v5-c { fill: #C94A2E; fill: var(--v5-coral, #C94A2E); }
+.v5-m { fill: #2C8064; fill: var(--v5-mint, #2C8064); }
+.v5-brand-badge > svg { display: block; width: 25px; height: 25px; color: #F3BF52; }
+.v5-mascot { filter: none; animation: none; }
+.v5-mascot .v5-sun { color: var(--v5-ink); }
+.v5-404 .v5-mascot { width: 148px; margin: 0 auto 10px; }
 .v5-brand:hover .v5-brand-badge { transform: none; }
 .v5-brand-text { font-size: 17px; font-weight: 750; letter-spacing: -.01em; }
 .v5-brand-text small { margin-top: 3px; font-size: 10.5px; font-weight: 500; color: var(--v5-muted); letter-spacing: .02em; }
@@ -838,6 +847,7 @@ body.v5-page .article-hero h1, body.v5-page .article-body h2 {
 .v5-footer-brand { gap: 9px; margin-bottom: 9px; font-size: 14px; font-weight: 700; }
 .v5-footer-brand .v5-brand-badge { width: 28px; height: 28px; border-radius: 7px; }
 .v5-footer-brand .v5-brand-badge .v5-ico { width: 15px; height: 15px; }
+.v5-footer-brand .v5-brand-badge > svg { width: 21px; height: 21px; }
 .v5-footer-repos { width: min(1180px, calc(100% - 40px)); margin: 22px auto 0; padding: 16px 0 0; border: 0; border-top: 1px solid var(--v5-line); border-radius: 0; background: transparent; gap: 8px 14px; font-size: 12.5px; }
 .v5-footer-repos strong { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--v5-muted); font-weight: 600; }
 .v5-footer-repos a { padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--v5-ink-2); font-weight: 600; }

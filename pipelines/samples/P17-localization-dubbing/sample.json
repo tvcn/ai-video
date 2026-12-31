@@ -14,16 +14,16 @@
   "licenseNoteEn": "Source, script, dubbing and portrait rights must cover localisation and redistribution; no cloning real voices; label synthetic dubbing; only promise tested languages.",
   "durationSec": 64,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4",
+    "path": "/pipelines/assets/P17-localization-dubbing/main.mp4",
     "bytes": 18216910
   },
   "masterEn": null,
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--poster.jpg",
+    "path": "/pipelines/assets/P17-localization-dubbing/poster.jpg",
     "bytes": 101305
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--anchor.png",
+    "path": "/pipelines/assets/P17-localization-dubbing/anchor.png",
     "bytes": 1784376
   },
   "branches": [

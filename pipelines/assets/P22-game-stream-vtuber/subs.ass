@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Microsoft YaHei,42,&H00FFFFFF,&H00FFFFFF,&H00101010,&H66000000,1,0,0,0,100,100,0,0,1,2.5,0,8,60,60,72,1
+Style: Sub,Microsoft YaHei,30,&H00FFFFFF,&H00FFFFFF,&H00141414,&H88000000,1,0,0,0,100,100,0,0,1,2.2,0,2,60,60,48,1
+Style: Chapter,Microsoft YaHei,34,&H00FFE8B0,&H00FFFFFF,&H00101010,&H66000000,1,0,0,0,100,100,0,0,1,2.4,0,8,60,60,190,1
+Style: EndCard,Microsoft YaHei,26,&H00FFFFFF,&H00FFFFFF,&H00101010,&H99000000,1,0,0,0,100,100,0,0,3,6,0,2,60,60,54,1
+Style: Watermark,Microsoft YaHei,19,&H00F0F0F0,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,5,0,7,34,34,18,1
+Style: WatermarkEn,Microsoft YaHei,15,&H00D0D0D0,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,4,0,7,34,34,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:34.78,Watermark,,0,0,0,,原创 AI 虚拟形象“米拉” · 非真实主播 · 无实机画面/无战绩
+Dialogue: 0,0:00:00.00,0:00:34.78,WatermarkEn,,0,0,0,,Original AI avatar Mira · not a real streamer · no gameplay or game records
+Dialogue: 0,0:00:00.00,0:00:03.40,Title,,0,0,0,,《最后一局的三秒反转》虚拟主播口播段 · P22
+Dialogue: 0,0:00:00.50,0:00:06.03,Sub,,0,0,0,,米拉：嗨，这里是米拉的概念口播测试，不是真人主播哦。
+Dialogue: 0,0:00:06.33,0:00:15.38,Sub,,0,0,0,,米拉：今天只演示流程：录屏粗剪、字幕、标题包装，还有虚拟形象口播。
+Dialogue: 0,0:00:15.68,0:00:21.61,Sub,,0,0,0,,米拉：注意，画面里不会伪造游戏实机，也不会编造战绩。
+Dialogue: 0,0:00:21.91,0:00:27.84,Sub,,0,0,0,,米拉：真正的实况高光，要等你自己的录屏授权之后再剪。
+Dialogue: 0,0:00:28.14,0:00:33.83,Sub,,0,0,0,,米拉：这一段只用于验证声音和形象，我们下期见。

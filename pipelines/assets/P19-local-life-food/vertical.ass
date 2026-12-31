@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Microsoft YaHei,34,&H00FFFFFF,&H00FFFFFF,&H00101010,&H99000000,1,0,0,0,100,100,0,0,1,2.5,0,8,34,34,120,1
+Style: Sub,Microsoft YaHei,30,&H00FFFFFF,&H00FFFFFF,&H00141414,&H88000000,1,0,0,0,100,100,0,0,1,2.4,0,2,34,34,58,1
+Style: Foot,Microsoft YaHei,20,&H00F0F0F0,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,6,0,2,30,30,44,1
+Style: Wm,Microsoft YaHei,19,&H00F0F0F0,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,5,0,7,24,24,24,1
+Style: WmEn,Microsoft YaHei,15,&H00D0D0D0,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,3,4,0,7,24,24,54,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:13.93,Wm,,0,0,0,,AI 概念示意 · 虚构门店/菜品/价格 · 非实拍非真实报价
+Dialogue: 0,0:00:00.00,0:00:13.93,WmEn,,0,0,0,,AI concept · fictional shop, food & prices · not real offers
+Dialogue: 0,0:00:00.00,0:00:03.00,Title,,0,0,0,,《巷口晨光烘焙房》竖屏概念
+Dialogue: 0,0:00:00.35,0:00:04.47,Sub,,0,0,0,,今天的概念套餐，是一杯拿铁配两只可颂。
+Dialogue: 0,0:00:04.69,0:00:09.21,Sub,,0,0,0,,套餐是虚构示例，请以门店实际菜单为准。
+Dialogue: 0,0:00:09.43,0:00:13.23,Sub,,0,0,0,,把这份晨间仪式，留给愿意早起的人。
+Dialogue: 0,0:00:11.73,0:00:13.88,Foot,,0,0,0,,TVCN 原创 AI 样片 · 仅作作品与流程预览

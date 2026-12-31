@@ -3,7 +3,7 @@
   "pipelineId": "P2",
   "slug": "brand-corporate",
   "anchor": {
-    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--anchor.png",
+    "still": "/pipelines/assets/P2-brand-corporate/anchor.png",
     "promptZh": "虚构茶品牌“山岚茶事”：清晨山谷茶室里，一双手唤醒新茶。",
     "promptEn": "An invented tea brand, Mountain Mist Tea: hands wake the new leaves in a mountain tea room at dawn."
   },
@@ -11,7 +11,7 @@
     "modelA": "LTX-2.5",
     "modelB": "MiniMax H3",
     "status": "ready",
-    "fileA": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--ltx.mp4",
+    "fileA": "/pipelines/assets/P2-brand-corporate/compare/ltx.mp4",
     "fileB": "/pipelines/assets/P2-brand-corporate/compare/h3.mp4",
     "noteZh": "同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。",
     "noteEn": "Same first frame, same brief, 5-second golden test clip; A/B on theme, composition, motion, face/text stability and native audio; samples do not double-run the entire film."
@@ -22,21 +22,21 @@
       {
         "name": "Qwen-Image 2512",
         "status": "ready",
-        "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--qwen-image-2512.png",
+        "file": "/pipelines/assets/P2-brand-corporate/compare/qwen-image-2512.png",
         "noteZh": "Apache-2.0；实跑栈主视觉/锚点模型。",
         "noteEn": "Apache-2.0; primary anchor model in our runs."
       },
       {
         "name": "Z-Image Turbo",
         "status": "ready",
-        "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--z-image-turbo.png",
+        "file": "/pipelines/assets/P2-brand-corporate/compare/z-image-turbo.png",
         "noteZh": "Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。",
         "noteEn": "Apache-2.0; 8-step Turbo, fast for sketches and style exploration."
       },
       {
         "name": "MOSS-Image",
         "status": "ready",
-        "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--moss-image.png",
+        "file": "/pipelines/assets/P2-brand-corporate/compare/moss-image.png",
         "noteZh": "Apache-2.0；质感与构图候选。",
         "noteEn": "Apache-2.0; texture and composition candidate."
       },

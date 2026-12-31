@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); 2D style and character are original fiction.",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--main.mp4",
+    "path": "/pipelines/assets/P7-animation-comic/main.mp4",
     "bytes": 12282214
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--main-en.mp4",
+    "path": "/pipelines/assets/P7-animation-comic/main-en.mp4",
     "bytes": 12345477
   },
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--poster.jpg",
+    "path": "/pipelines/assets/P7-animation-comic/poster.jpg",
     "bytes": 172268
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--anchor.png",
+    "path": "/pipelines/assets/P7-animation-comic/anchor.png",
     "bytes": 1443790
   },
   "branches": [

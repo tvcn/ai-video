@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + MiniMax H3 (under US$20M, credit) + ACE-Step 1.5 (MIT) + Qwen-Image 2512 / Qwen3-TTS / Qwen3-ForcedAligner (Apache-2.0).",
   "durationSec": 16.8,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main.mp4",
+    "path": "/pipelines/assets/P8-music-video/main.mp4",
     "bytes": 7941479
   },
   "masterEn": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main-en.mp4",
+    "path": "/pipelines/assets/P8-music-video/main-en.mp4",
     "bytes": 7964080
   },
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg",
+    "path": "/pipelines/assets/P8-music-video/poster.jpg",
     "bytes": 88372
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--anchor.png",
+    "path": "/pipelines/assets/P8-music-video/anchor.png",
     "bytes": 1243605
   },
   "branches": [

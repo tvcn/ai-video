@@ -14,16 +14,16 @@
   "licenseNoteEn": "Own the source or hold recut/adaptation rights; portrait and music rights also required; ASR/Qwen3 are permissive; never clip unauthorised films, sports or paid courses.",
   "durationSec": 28,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4",
+    "path": "/pipelines/assets/P16-repurpose-clips/main.mp4",
     "bytes": 13605731
   },
   "masterEn": null,
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--poster.jpg",
+    "path": "/pipelines/assets/P16-repurpose-clips/poster.jpg",
     "bytes": 110710
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--anchor.png",
+    "path": "/pipelines/assets/P16-repurpose-clips/anchor.png",
     "bytes": 1209717
   },
   "branches": [

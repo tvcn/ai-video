@@ -14,16 +14,16 @@
   "licenseNoteEn": "Owner/agent licenses plan and footage, no platform scraping; AI renovation must say AI concept, not real space; area/orientation/price verifiable; not buying evidence.",
   "durationSec": 30.209999999999997,
   "master": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--main.mp4",
+    "path": "/pipelines/assets/P20-property-interior/main.mp4",
     "bytes": 3958387
   },
   "masterEn": null,
   "poster": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--poster.jpg",
+    "path": "/pipelines/assets/P20-property-interior/poster.jpg",
     "bytes": 113674
   },
   "anchor": {
-    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--anchor.png",
+    "path": "/pipelines/assets/P20-property-interior/anchor.png",
     "bytes": 992591
   },
   "branches": [
