@@ -20,11 +20,16 @@
 <meta property="og:description" content="实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。">
 <meta property="og:url" content="https://ai.tvcn.org/studio/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"实战片场 Studio：本地 AI 出片工作流总入口（50 秒横屏主样片《渡口的灯》）","description":"实战片场 Studio 是 AI 做视频的第三套内容：固定项目《渡口的灯》、10 个工位、本地部署本地出片。覆盖系统与显存选择、Ollama 与 ComfyUI 安装、Qwen-Image 2512 横屏关键帧、LTX-2.5 横屏视频、Qwen3-TTS 与 ACE-Step 声音、FFmpeg 剪辑导出与许可台账；含 2026-12-27 参考机 10 站实跑记录、50 秒横屏主样片《渡口的灯》与可下载样例包。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/","datePublished":"2026-12-27","dateModified":"2026-12-28","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/"}</script>
 <link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -105,6 +110,45 @@
 </div>
 <p class="studio-widget-note">只保存在本机浏览器（<code>tvcn.studio.progress.v1</code>），不登录、不上传；换设备或清缓存会归零，可随时导出 JSON 留档。</p>
 <noscript><p class="studio-widget-note">进度看板需要 JavaScript 才能保存；不开脚本也不影响你按正文走完 10 个工位。</p></noscript>
+</section><section class="studio-widget" id="studio-console" data-studio-console aria-label="任务控制台">
+  <div class="studio-callout"><b>任务控制台</b> · 不知道从哪开始，就按五块顺序走：先做第一支片，再按片型选路线、检查电脑、下载项目包，卡住查排错速查。</div>
+  <div class="v5-grid v5-grid-2" style="margin-top:12px">
+    <article class="v5-card" id="first-film" style="padding:16px 18px"><p class="v5-eyebrow">① 做第一支片</p><h3 style="margin:6px 0">今天就跟完《渡口的灯》50 秒横屏</h3><p class="v5-small v5-muted">唯一有 10 站实跑与 QC 7/7 的主线（L3），首次建议 6–10 小时；先装环境另算 1–2 小时。</p><div class="v5-filter-bar" style="margin-top:8px"><a class="v5-btn v5-btn-primary" href="../studio/brief/">从 00 立项开始 →</a><a class="v5-btn" href="../studio/project/">先看样板项目</a><a class="v5-btn v5-btn-ghost" href="../studio/run/">看成片与实跑记录</a></div></article>
+    <article class="v5-card" id="check-computer" style="padding:16px 18px"><p class="v5-eyebrow">③ 检查电脑</p><h3 style="margin:6px 0">先认档位，再下模型</h3><p class="v5-small v5-muted">24GB 走 A 档；12–16GB 走 B 档（Wan 2.2 5B）；无独显走 C 档云补位。</p><div class="v5-filter-bar" style="margin-top:8px"><a class="v5-btn v5-btn-primary" href="../studio/choose/">5 步选择器 →</a><a class="v5-btn" href="../studio/stack/hardware/">硬件清单</a><a class="v5-btn" href="../studio/stack/install/">本地安装</a><a class="v5-btn v5-btn-ghost" href="../studio/benchmarks/">参考机基准</a></div></article>
+    <article class="v5-card" id="downloads-quick" style="padding:16px 18px"><p class="v5-eyebrow">④ 下载项目包 / 模板</p><h3 style="margin:6px 0">解压即用：资料包 v2.2.0 + 实跑样例包</h3><p class="v5-small v5-muted">资料包有 24 个模板、脚本、工作流基准与 SVG 图解；样例包有《渡口的灯》480p 成片、3 条 take、10 张关键帧与 5 轨 WAV。</p><div class="v5-filter-bar" style="margin-top:8px"><a class="v5-btn v5-btn-primary" href="../assets/studio/downloads/local-ai-film-pack.zip" download>下载资料包 ZIP</a><a class="v5-btn" href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip" download>下载样例包 ZIP</a><a class="v5-btn" href="../assets/studio/downloads/ten-minute-smoke-test.md">10 分钟联调 smoke test</a><a class="v5-btn v5-btn-ghost" href="../studio/downloads/">完整下载页与哈希</a></div></article>
+    <article class="v5-card" id="hub-mistakes" style="padding:16px 18px"><p class="v5-eyebrow">⑤ 排错速查（按症状）</p><div class="studio-table-wrap"><table class="studio-table studio-mistakes" style="margin-top:6px"><tbody><tr><td><b>不知道从哪一步开始</b></td><td>先跑 5 步选择器定档位，再按 00 → 09 顺序过门。 <a href="../studio/choose/">→</a></td></tr><tr><td><b>显存不足 / 出图很慢</b></td><td>看硬件档位，关掉闲置模型；B 档换 Wan 2.2 5B。 <a href="../studio/choose/">→</a></td></tr><tr><td><b>模型能不能商用不确定</b></td><td>先查许可门槛与模型矩阵；非商用/研究许可直接换掉。 <a href="../studio/stack/licenses/">→</a></td></tr><tr><td><b>首帧人物不像 / 换服装</b></td><td>先定角色板再出首帧；同一角色锁定提示词与种子。 <a href="../studio/keyframes/">→</a></td></tr><tr><td><b>旁白口型或时长对不上</b></td><td>旁白按句生成并回核，字幕与旁白同源，混音读 timeline.json。 <a href="../studio/voice/">→</a></td></tr><tr><td><b>成片规格 / 响度不达标</b></td><td>按 08 工位两遍 loudnorm 与 7 项 QC 逐项过。 <a href="../studio/finish/">→</a></td></tr><tr><td><b>下载包打不开或哈希不符</b></td><td>先核对 .sha256 再解压；资料包与样例包分工不同。 <a href="../studio/downloads/">→</a></td></tr></tbody></table></div></article>
+  </div>
+  <div id="mainlines" style="margin-top:18px">
+    <div class="v5-section-head"><div><p class="v5-eyebrow">② 按片型找路线</p><h2 style="margin:4px 0 6px">四条从零到成片主线：A 产品短片 / B 叙事样板 / C 口播 UGC / D 竖屏短剧</h2><p>每张卡列片型规格、证据等级和关键工位直达。只有 B 是 L3 完整实跑；A/C/D 是从对应管线整理的可执行路线，未实跑前不标 L3、不借 B 的数字。</p></div></div>
+    <div class="v5-grid v5-grid-2" data-mainlines><article class="v5-card" data-mainline="A" data-evidence-grade="L1" style="padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag v5-tag-yellow">主线 A</span><span class="v5-tag">P3</span><span class="v5-tag ">L1 路线说明 · 未实跑</span></div>
+      <h3 style="margin:0;font-size:19px">15 秒产品短片</h3>
+      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65;font-size:14px">15–30 秒 · 16:9 横版或 9:16 竖版 · 6–12 镜 · 产品本体优先实拍，AI 只做微动、光影与场景</p>
+      <p class="v5-small v5-muted" style="margin:0">路线按主样板 P3 的逐站选型整理，尚未做 10 站完整实跑；不要引用 B 的耗时和 QC 数字。</p>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:4px"><a class="v5-btn v5-btn-sm" href="../studio/brief/">00 立项</a><a class="v5-btn v5-btn-sm" href="../studio/keyframes/">04 定妆与关键帧</a><a class="v5-btn v5-btn-sm" href="../studio/video/">06 镜头生成</a><a class="v5-btn v5-btn-sm" href="../studio/finish/">08 字幕混音导出</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://ai.tvcn.org/pipelines/product-ecommerce/">看管线 →</a></div>
+    </article>
+<article class="v5-card" data-mainline="B" data-evidence-grade="L3" style="padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag v5-tag-yellow">主线 B</span><span class="v5-tag">P0</span><span class="v5-tag v5-tag-mint">L3 完整实跑</span></div>
+      <h3 style="margin:0;font-size:19px">50 秒叙事短片《渡口的灯》</h3>
+      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65;font-size:14px">50.000 秒 · 1920×1080 · 24fps · 10 镜 × 5 秒 · 5 句旁白 · 零对白 · 参考机 10 站实跑 + QC 7/7</p>
+      <p class="v5-small v5-muted" style="margin:0">唯一 L3 完整实跑主线：先跟这条走通第一支片，再迁移到 A/C/D。</p>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:4px"><a class="v5-btn v5-btn-sm" href="../studio/brief/">00 立项</a><a class="v5-btn v5-btn-sm" href="../studio/storyboard/">03 分镜</a><a class="v5-btn v5-btn-sm" href="../studio/keyframes/">04 定妆与关键帧</a><a class="v5-btn v5-btn-sm" href="../studio/video/">06 镜头生成</a><a class="v5-btn v5-btn-sm" href="../studio/finish/">08 字幕混音导出</a><a class="v5-btn v5-btn-sm" href="../studio/deliver/">09 交付与归档</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://ai.tvcn.org/pipelines/narrative-short/">看管线 →</a></div>
+    </article>
+<article class="v5-card" data-mainline="C" data-evidence-grade="L1" style="padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag v5-tag-yellow">主线 C</span><span class="v5-tag">P4</span><span class="v5-tag ">L1 路线说明 · 未实跑</span></div>
+      <h3 style="margin:0;font-size:19px">口播 / UGC 短视频</h3>
+      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65;font-size:14px">9:16 竖屏 · 30–60 秒 · 1 人说 5–8 句 · 口播真实人脸优先实拍，AI 补背景、字幕与 B-roll</p>
+      <p class="v5-small v5-muted" style="margin:0">路线按 P4 管线整理；尚未做 10 站完整实跑，口播人物必须像本人。</p>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:4px"><a class="v5-btn v5-btn-sm" href="../studio/brief/">00 立项</a><a class="v5-btn v5-btn-sm" href="../studio/script/">02 剧本</a><a class="v5-btn v5-btn-sm" href="../studio/voice/">05 声音</a><a class="v5-btn v5-btn-sm" href="../studio/edit/">07 剪辑</a><a class="v5-btn v5-btn-sm" href="../studio/finish/">08 字幕混音导出</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://ai.tvcn.org/pipelines/talking-head-ugc/">看管线 →</a></div>
+    </article>
+<article class="v5-card" data-mainline="D" data-evidence-grade="L1" style="padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag v5-tag-yellow">主线 D</span><span class="v5-tag">P5</span><span class="v5-tag ">L1 路线说明 · 未实跑</span></div>
+      <h3 style="margin:0;font-size:19px">90 秒竖屏短剧（16 镜 / 集）</h3>
+      <p style="margin:0;color:var(--v5-ink-2);line-height:1.65;font-size:14px">9:16 竖屏 · 每集 90 秒 · 16 镜 / 集 · 3–4 个角色 · 先定角色板，再逐镜生成与剪辑</p>
+      <p class="v5-small v5-muted" style="margin:0">路线按 P5 管线整理；多角色一致性成本更高，尚未做 10 站完整实跑。</p>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:4px"><a class="v5-btn v5-btn-sm" href="../studio/story/">01 故事</a><a class="v5-btn v5-btn-sm" href="../studio/storyboard/">03 分镜</a><a class="v5-btn v5-btn-sm" href="../studio/keyframes/">04 定妆与关键帧</a><a class="v5-btn v5-btn-sm" href="../studio/video/">06 镜头生成</a><a class="v5-btn v5-btn-sm" href="../studio/edit/">07 剪辑</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://ai.tvcn.org/pipelines/vertical-drama/">看管线 →</a></div>
+    </article></div>
+  </div>
 </section>
 <h2 id="section-2">10 个工位总览</h2>
 <div class="table-scroll"><table class="data-table">

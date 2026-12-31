@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); the archive is an invented scenario, not real historical footage.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P10-documentary-archive/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--main.mp4",
     "bytes": 5190111
   },
   "masterEn": {
-    "path": "/pipelines/assets/P10-documentary-archive/main-en.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--main-en.mp4",
     "bytes": 5229358
   },
   "poster": {
-    "path": "/pipelines/assets/P10-documentary-archive/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--poster.jpg",
     "bytes": 80887
   },
   "anchor": {
-    "path": "/pipelines/assets/P10-documentary-archive/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--anchor.png",
     "bytes": 1092025
   },
   "branches": [

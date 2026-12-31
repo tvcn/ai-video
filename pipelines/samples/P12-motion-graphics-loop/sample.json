@@ -14,19 +14,19 @@
   "licenseNoteEn": "FFmpeg / Inkscape / Blender are tool licences; no video diffusion dependency.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P12-motion-graphics-loop/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main.mp4",
     "bytes": 15102000
   },
   "masterEn": {
-    "path": "/pipelines/assets/P12-motion-graphics-loop/main-en.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main-en.mp4",
     "bytes": 15109095
   },
   "poster": {
-    "path": "/pipelines/assets/P12-motion-graphics-loop/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--poster.jpg",
     "bytes": 163002
   },
   "anchor": {
-    "path": "/pipelines/assets/P12-motion-graphics-loop/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--anchor.png",
     "bytes": 1476301
   },
   "branches": [

@@ -20,11 +20,16 @@
 <meta property="og:description" content="Studio station 1: build a 50-second story that actually holds: three acts, ten beats of 5 seconds each and five narration lines that push the plot. Includes…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/story/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 01 Story: turn the brief into three acts, ten beats and five narration lines","description":"Studio station 1: build a 50-second story that actually holds: three acts, ten beats of 5 seconds each and five narration lines that push the plot. Includes the full The Ferry Lamp beat sheet, measured narration durations, copy-ready local LLM prompts for Qwen2.5 in Ollama (optional), and hard checks for timing and story logic. The sample story was written by hand; no LLM was called.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/story/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/story/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>story-beats.md (ten-beat table), logline.txt, five narration lines and timing checks</b></div><div class="v5-ai-task-item"><span>time</span><b>20–30 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner: fill a table and read it aloud</b></div><div class="v5-ai-task-item"><span>not_for</span><b>People who want the model to pick the ending and will not revise its draft</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware: Any tier; tier B/C can use 7B Q4, tier A 14B Q4_K_M</span><span>Licence: no risk item</span><span>~9 min read</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: a 50-second film needs a goal, a barrier and a handover</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable prompt (optional LLM draft)</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">1. Station goal: a 50-second film needs a goal, a barrier and a handover</a></li><li><a href="#section-2">2. Pre-flight check</a></li><li><a href="#section-3">3. Inputs &amp; downloads</a></li><li><a href="#section-4">4. Step-by-step: local route (main path)</a></li><li><a href="#section-5">5. Parameters &amp; prompts: Copyable prompt (optional LLM draft)</a></li><li><a href="#section-6">Worked example: The Ferry Lamp</a></li><li><a href="#section-7">6. Outputs &amp; file tree</a></li><li><a href="#section-8">7. Acceptance checklist</a></li><li><a href="#section-9">8. Common failures and fixes</a></li><li><a href="#section-10">9. Time &amp; resources</a></li><li><a href="#section-11">10. Next steps &amp; links: sources and next step</a></li><li><a href="#section-12">11. Version &amp; evidence</a></li><li><a href="#section-13">12. Download this station’s files</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">The short version: a 50-second film needs a goal, a barrier and a handover</h2>
+<h2 id="section-1">1. Station goal: a 50-second film needs a goal, a barrier and a handover</h2>
 <p>A 50-second film cannot be stretched by adding shots. Compress it into <strong>three acts, ten beats and five narration lines</strong>: each beat does one thing, the five lines only land key information, and the other five shots breathe through picture and sound.</p>
 <ul>
 <li><strong>Three acts</strong>: Keep (0–20 s: a man keeps a lamp) → Light (20–40 s: a boat sees the light) → Handover (40–50 s: the lamp passes to the next person).</li>
@@ -81,7 +86,7 @@
 <li><strong>Keep the sample human-drafted</strong>: <em>The Ferry Lamp</em> story was written and revised by hand; no LLM was called. Ollama + Qwen2.5 is an optional drafting assistant, never the source of truth for timing.</li>
 </ul>
 <p><strong>Not for</strong>: people who expect one prompt to produce a final story, or who will not read it aloud to test timing.</p>
-<h2 id="section-2">Inputs and pre-flight</h2>
+<h2 id="section-2">2. Pre-flight check</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
@@ -93,7 +98,14 @@
 <tr><td>Timing budget</td><td>50 s = 10 × 5 s</td><td>Narration overlaps or runs too long</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Local route (main path)</h2>
+<h2 id="section-3">3. Inputs &amp; downloads</h2>
+<p>Put these inputs in the project folder before starting; templates and the full pack live on <a href="../../../en/studio/downloads/">Downloads</a>. For free B-roll, plates and source keyframes, start from the <a href="https://res.tvcn.org/en/ai-assets/">CC BY 4.0 asset library</a>.</p>
+<ul>
+<li>Spec and licence gate from 00_brief/project-brief.md</li>
+<li>Three-act template 01-story-beats.md</li>
+<li>Reference run: main sample was written by hand, no LLM call</li>
+</ul>
+<h2 id="section-4">4. Step-by-step: local route (main path)</h2>
 <ol>
 <li><strong>Write the logline in one sentence</strong>: who wants what, who or what blocks it, what changes. Sample: on the night before the bridge opens, ferryman Lao Zhou lights the ferry lamp one last time and hands it to young Ahai in the storm.</li>
 <li><strong>Split into three acts and ten beats.</strong> Put time, shot ID, event, audience question and narration in a table. Every beat must be shootable in 5 seconds with one main action.</li>
@@ -102,9 +114,9 @@
 <li><strong>Run the duration check.</strong> Add start + measured duration for every line; make sure it ends inside its shot before the next shot starts. Check that voice-over never overlaps an important action.</li>
 <li><strong>If using an LLM, log it.</strong> Record model, quantisation, temperature 0.6, seed and raw output in <code>story-runs.jsonl</code>; then edit by hand and fix every timing error.</li>
 </ol>
-<h2 id="section-4">Copyable prompt (optional LLM draft)</h2>
+<h2 id="section-5">5. Parameters &amp; prompts: Copyable prompt (optional LLM draft)</h2>
 <pre class="v5-code"><code class="language-text">You are a short-film story editor. Build a 50-second landscape film as three acts, ten beats of 5 seconds each, and five narration lines. Constraints: two characters (Lao Zhou, about 60, ferryman; Ahai, about 22), two docks, one brass kerosene storm lamp, no dialogue. Each narration line must be 14–16 Chinese characters and take under 4 seconds when read slowly. Each beat must contain one visible action. Return a table: shot, time, event, audience question, narration. Then flag any line that exceeds 4 seconds.</code></pre>
-<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<h2 id="section-6">Worked example: The Ferry Lamp</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Beat</th><th scope="col">Time / shot</th><th scope="col">Event</th><th scope="col">Audience question</th><th scope="col">Narration</th></tr>
@@ -139,7 +151,12 @@
 <img src="../../../assets/studio/diagrams/station-story-en.svg" alt="Story structure: three acts Keep, Light and Handover across ten beats and 50 seconds, with five narration lines placed at 0.6, 5.8, 15.5, 30.6 and 45.4 seconds" width="960" height="420" loading="lazy" decoding="async">
 <figcaption>Figure 1 · Fifty seconds is not “a longer short film”: three acts, ten beats, narration only to point the story <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-7">6. Outputs &amp; file tree</h2>
+<p>When this station is done, at least these files should exist in the project folder (same names as the Ferry Lamp project):</p>
+<ul>
+<li><code>01_story/story-beats.md</code>: three acts, ten beats, 5 narration lines, obstacle and handover</li>
+</ul>
+<h2 id="section-8">7. Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Ten beats total exactly 50 seconds and cover three acts</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every beat has one visible action that can be shot in 5 seconds</span></label></li>
@@ -149,7 +166,7 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>If an LLM was used, model, seed and output are logged; the final text was edited by hand</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Timing table checked by arithmetic, not by trusting a summary sentence</span></label></li>
 </ul>
-<h2 id="section-7">Common failures and fixes</h2>
+<h2 id="section-9">8. Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
@@ -162,7 +179,7 @@
 <tr><td>Story test feels generic</td><td>No concrete place and prop</td><td>Anchor it on one dock and one lamp</td><td>Make the last beat change the status of the prop</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Cost and time</h2>
+<h2 id="section-10">9. Time &amp; resources</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
@@ -173,13 +190,59 @@
 <tr><td>Sample</td><td>Hand-drafted; no GPU time</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">Sources and next step</h2>
+<h2 id="section-11">10. Next steps &amp; links: sources and next step</h2>
 <ul>
 <li>Qwen2.5 official repository (Apache-2.0): https://github.com/QwenLM/Qwen2.5</li>
 <li>Ollama official site: https://ollama.com/</li>
 <li>The sample film's reference run: <a href="../../../en/studio/run/">Reference run</a></li>
 </ul>
 <p>Next: <a href="../../../en/studio/script/">Station 02 Script</a> — turn the ten beats into three scenes and five exact VO cues.</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. Version &amp; evidence</h2>
+<ul>
+<li>Reference-machine run 2026-12-27: hand-written in about 30 min with no LLM; all 5 subtitle lines come from this station.</li>
+<li>Templates and pack v2.2.0 (2026-12-27); this page is AI-assisted editing; reference machine RTX 5090 Laptop 24 GB / Windows.</li>
+<li>Evidence on this page comes only from mainline B (The Ferry Lamp) reference run on 2026-12-27 (L3). Mainlines A product spot (P3), C talking-head/UGC (P4) and D vertical drama (P5) have no full 10-station run yet; B’s numbers are never borrowed for them.</li>
+</ul>
+<h2 id="section-13">12. Download this station’s files</h2>
+<p>Download the templates, full pack or matching Ferry Lamp sample files for this station; hashes are noted next to each link.</p>
+<ul>
+<li><a href="../../../assets/studio/templates/en/01-story-beats.md">01-story-beats.md (station template)</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip">ferry-lamp-sample-kit.zip (The Ferry Lamp sample kit)</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="story">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">FREE ASSETS · START NOW</p><h2>115 CC BY 4.0 packs you can use at this station</h2><p>Mapped by shot role and duration across 116 published packs: video ZIPs hold MP4s only, source-keyframe PNGs ship separately for I2V first frames. Six are shown here; open the library for all.</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V01-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v01-01-dawn-dusk/" style="color:inherit;text-decoration:none">Dawn &amp; dusk — Sky, celestial &amp; weather</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v01-01-dawn-dusk/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v01-01-dawn-dusk.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-01-dawn-dusk-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V02-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/" style="color:inherit;text-decoration:none">Glaciers &amp; cold lands — Mountains &amp; landforms</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v02-04-glaciers-cold.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-04-glaciers-cold-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V04-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Insert</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v04-01-forests-groves/" style="color:inherit;text-decoration:none">Forests &amp; groves — Plants, forests &amp; flowers</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v04-01-forests-groves/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v04-01-forests-groves.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v04-01-forests-groves-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V05-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Insert</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/" style="color:inherit;text-decoration:none">Birds — Animals &amp; wildlife</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v05-04-birds.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-04-birds-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V06-05</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Insert</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v06-05-macro-ecology/" style="color:inherit;text-decoration:none">Macro ecology — Macro &amp; micro</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v06-05-macro-ecology/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v06-05-macro-ecology.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v06-05-macro-ecology-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V08-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v08-04-towns-villages/" style="color:inherit;text-decoration:none">Towns &amp; villages — Cities &amp; settlements</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v08-04-towns-villages/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v08-04-towns-villages.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-04-towns-villages-stills.zip" download>Stills ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/en/ai-assets/">See all 115 matching packs →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/license/">CC BY 4.0 licence & attribution →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/brief/"><small>← Previous · Station 00</small>Station 00 Brief: lock the brief, the hardware and the licence in 30 minutes →</a><a class="is-next" href="../../../en/studio/script/"><small>Next · Station 02 →</small>Station 02 Script: turn ten beats into three shootable scenes, timecodes and subtitle cards →</a></nav>
 

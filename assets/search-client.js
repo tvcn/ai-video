@@ -10,10 +10,10 @@
   var form = document.querySelector('[data-search-form]');
   var siteBtns = [].slice.call(document.querySelectorAll('[data-site-filter]'));
   var facetSels = [].slice.call(document.querySelectorAll('[data-facet-filter]'));
-  var FACETS = ['type', 'fmt', 'stg', 'era', 'diff'];
+  var FACETS = ['kind', 'type', 'fmt', 'stg', 'era', 'diff'];
   var SITES = ['main', 'learn', 'watch', 'ai', 'his', 'res'];
   var L = cfg.labels || {};
-  var state = { q: '', site: 'all', page: 1, size: 24, type: 'all', fmt: 'all', stg: 'all', era: 'all', diff: 'all' };
+  var state = { q: '', site: 'all', page: 1, size: 24, kind: 'all', type: 'all', fmt: 'all', stg: 'all', era: 'all', diff: 'all' };
   var manifest = null;
   var shardCache = {};
   var loadToken = 0;
@@ -116,6 +116,7 @@
     }
   }
   function facetMatch(it) {
+    if (state.kind !== 'all' && (it.kind || []).indexOf(state.kind) === -1) return false;
     if (state.type !== 'all' && it.type !== state.type) return false;
     if (state.diff !== 'all' && it.diff !== state.diff) return false;
     var keys = ['fmt', 'stg', 'era'];
@@ -136,6 +137,7 @@
         if (label) { out.push('<span class="v5-tag">' + esc(label) + '</span>'); n++; }
       }
     };
+    push(it.kind, names.kind, 2);
     push(it.fmt, names.fmt, 2);
     push(it.stg, names.stg, 1);
     push(it.era, names.era, 1);

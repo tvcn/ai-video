@@ -20,11 +20,16 @@
 <meta property="og:description" content="Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/brief/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 00 Brief: lock the brief, the hardware and the licence in 30 minutes","description":"Studio station 0: use a one-page brief to fix the delivery spec, scope limits, acceptance gates and budget; run the read-only check script for real hardware numbers; fill in license-ledger.csv before downloading models or recording voice. Finish these three documents before Station 01 Story and save half of the later rework.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/brief/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/brief/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>project-brief.md, hardware-log.md and a first version of license-ledger.csv</b></div><div class="v5-ai-task-item"><span>time</span><b>30 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner</b></div><div class="v5-ai-task-item"><span>not_for</span><b>People who will not write a delivery spec and want to change things as they go</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware: A/B/C</span><span>Licence: check each item</span><span>~8 min read</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: three sheets, one gate</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable template</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Common failures and fixes</a></li><li><a href="#section-7">Cost and time</a></li><li><a href="#section-8">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">1. Station goal: three sheets, one gate</a></li><li><a href="#section-2">2. Pre-flight check</a></li><li><a href="#section-3">3. Inputs &amp; downloads</a></li><li><a href="#section-4">4. Step-by-step: local route (main path)</a></li><li><a href="#section-5">5. Parameters &amp; prompts: Copyable template</a></li><li><a href="#section-6">Worked example: The Ferry Lamp</a></li><li><a href="#section-7">6. Outputs &amp; file tree</a></li><li><a href="#section-8">7. Acceptance checklist</a></li><li><a href="#section-9">8. Common failures and fixes</a></li><li><a href="#section-10">9. Time &amp; resources</a></li><li><a href="#section-11">10. Next steps &amp; links: sources and next step</a></li><li><a href="#section-12">11. Version &amp; evidence</a></li><li><a href="#section-13">12. Download this station’s files</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">The short version: three sheets, one gate</h2>
+<h2 id="section-1">1. Station goal: three sheets, one gate</h2>
 <p>Station 00 is not paperwork. It is the shortest place to prevent rework: write down what the film is, what machine makes it and which licences allow it to be shown. The sample project, <em>The Ferry Lamp</em>, fills all three sheets for you; copy the templates and replace the content when you make your own.</p>
 <ul>
 <li><strong>Sheet 1 — brief</strong>: logline, three acts, audience, hard red lines and acceptance gates. For the sample: the night before a bridge opens, ferryman Lao Zhou lights the ferry lamp one last time and hands it to young Ahai in the storm.</li>
@@ -85,7 +90,7 @@
 <img src="../../../assets/studio/diagrams/station-brief-en.svg" alt="Station 00 brief has three gates: delivery spec, scope red lines, rights and budget; all three sheets must be ready before Station 01 Story" width="960" height="380" loading="lazy" decoding="async">
 <figcaption>Figure 1 · Three gates at Station 00: finish all three sheets before Station 01 <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-2">Inputs and pre-flight</h2>
+<h2 id="section-2">2. Pre-flight check</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
@@ -97,7 +102,14 @@
 <tr><td>Licence sources</td><td>Model cards, LICENSE files, font and voice terms</td><td>Can't declare commercial use</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Local route (main path)</h2>
+<h2 id="section-3">3. Inputs &amp; downloads</h2>
+<p>Put these inputs in the project folder before starting; templates and the full pack live on <a href="../../../en/studio/downloads/">Downloads</a>. For free B-roll, plates and source keyframes, start from the <a href="https://res.tvcn.org/en/ai-assets/">CC BY 4.0 asset library</a>.</p>
+<ul>
+<li>One-line idea, use and distribution channel</li>
+<li>Film spec: duration / aspect / fps / narration needed</li>
+<li>Commercial or not; if commercial, run the licence gate and open a ledger first</li>
+</ul>
+<h2 id="section-4">4. Step-by-step: local route (main path)</h2>
 <ol>
 <li><strong>Fix the spec in one block.</strong> Sample: 16:9 landscape, 1920×1080, 24 fps, 50.000 s, 10 shots × 5 s, five narration lines, no dialogue, three acts Keep (0–20 s) → Light (20–40 s) → Handover (40–50 s).</li>
 <li><strong>Write the three sheets.</strong> <code>project-brief.md</code>: logline, characters, locations, prop, hard red lines, checklist. <code>hardware-log.md</code>: real readings. <code>license-ledger.csv</code>: one row per asset before download.</li>
@@ -105,7 +117,7 @@
 <li><strong>Create the project folder.</strong> Make <code>ferry-lamp-film/</code> with <code>00_brief … 10_logs</code> and <code>timeline.json</code> at the root. The eight-station pages all read that same timeline.</li>
 <li><strong>Check scope before Station 01.</strong> If the script needs more than two characters, two locations or one core prop, cut it now.</li>
 </ol>
-<h2 id="section-4">Copyable template</h2>
+<h2 id="section-5">5. Parameters &amp; prompts: Copyable template</h2>
 <pre class="v5-code"><code class="language-text">Title: The Ferry Lamp / 渡口的灯
 Spec: 16:9 landscape · 1920×1080 · 24 fps · 50.000 s · 10 shots × 5 s · five VO lines · no dialogue
 Logline: On the night before the new bridge opens, ferryman Lao Zhou lights the ferry lamp one last time; in a storm he hands it to young Ahai.
@@ -114,7 +126,7 @@ Locations / props: dusk ferry dock; storm-night dock; one brass kerosene storm l
 Red lines: only one lamp in S04; no people in S03; no readable text; no face shown from behind in S05.
 Gates: 50.000 s ±0.2 s; 1920×1080; QC 7/7; −14 ±1 LUFS; TP ≤ −1 dBTP.
 Licence: free commercial first (conditions logged clause by clause); start from zero-condition Apache-2.0/MIT such as Wan 2.2 5B; LTX-2.5 conditional terms recorded.</code></pre>
-<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<h2 id="section-6">Worked example: The Ferry Lamp</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Sheet</th><th scope="col">What the sample says</th></tr>
@@ -135,7 +147,19 @@ Licence: free commercial first (conditions logged clause by clause); start from 
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>LTX-2.5 conditional terms written down; zero-condition fallback noted</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Folder <code>ferry-lamp-film/</code> and <code>timeline.json</code> created</span></label></li>
 </ul>
-<h2 id="section-6">Common failures and fixes</h2>
+<h2 id="section-7">6. Outputs &amp; file tree</h2>
+<p>When this station is done, at least these files should exist in the project folder (same names as the Ferry Lamp project):</p>
+<ul>
+<li><code>00_brief/project-brief.md</code>: logline, spec, three acts, characters, licence gate</li>
+<li><code>license-ledger.csv</code>: model / tool / licence / conditions / decision</li>
+</ul>
+<h2 id="section-8">7. Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>The next station can start from this station’s outputs without asking for missing context.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Outputs use the file names in section 6 and are stored in the project folder.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Any commercial model or asset has a licence-ledger entry.</span></label></li>
+</ul>
+<h2 id="section-9">8. Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
@@ -147,7 +171,7 @@ Licence: free commercial first (conditions logged clause by clause); start from 
 <tr><td>FFmpeg can't burn Chinese subtitles</td><td>Short build or wrong font</td><td>Install a full build with libx264 and loudnorm</td><td>Use LXGW WenKai (OFL 1.1), not a commercial system font</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-7">Cost and time</h2>
+<h2 id="section-10">9. Time &amp; resources</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
@@ -159,7 +183,7 @@ Licence: free commercial first (conditions logged clause by clause); start from 
 <tr><td>Reference run GPU compute</td><td>1,744.2 s ≈ 29.1 minutes</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Sources and next step</h2>
+<h2 id="section-11">10. Next steps &amp; links: sources and next step</h2>
 <ul>
 <li>Wan 2.2 (Apache-2.0): https://github.com/Wan-Video/Wan2.2</li>
 <li>Qwen-Image (Apache-2.0): https://github.com/QwenLM/Qwen-Image</li>
@@ -167,6 +191,53 @@ Licence: free commercial first (conditions logged clause by clause); start from 
 <li>SIL Open Font License: https://openfontlicense.org/</li>
 </ul>
 <p>Next: <a href="../../../en/studio/story/">Station 01 Story</a> — turn the logline into three acts and ten beats.</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. Version &amp; evidence</h2>
+<ul>
+<li>Reference-machine run 2026-12-27: manual setup about 30 min; outputs are referenced by stations 01–09.</li>
+<li>Templates and pack v2.2.0 (2026-12-27); this page is AI-assisted editing; reference machine RTX 5090 Laptop 24 GB / Windows.</li>
+<li>Evidence on this page comes only from mainline B (The Ferry Lamp) reference run on 2026-12-27 (L3). Mainlines A product spot (P3), C talking-head/UGC (P4) and D vertical drama (P5) have no full 10-station run yet; B’s numbers are never borrowed for them.</li>
+</ul>
+<h2 id="section-13">12. Download this station’s files</h2>
+<p>Download the templates, full pack or matching Ferry Lamp sample files for this station; hashes are noted next to each link.</p>
+<ul>
+<li><a href="../../../assets/studio/templates/en/00-project-brief.md">00-project-brief.md (station template)</a></li>
+<li><a href="../../../assets/studio/downloads/local-ai-film-pack.zip">local-ai-film-pack.zip (pack v2.2.0)</a></li>
+<li><a href="../../../assets/studio/downloads/local-ai-film-pack.zip.sha256">local-ai-film-pack.zip.sha256</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="brief">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">FREE ASSETS · START NOW</p><h2>116 CC BY 4.0 packs you can use at this station</h2><p>Mapped by shot role and duration across 116 published packs: video ZIPs hold MP4s only, source-keyframe PNGs ship separately for I2V first frames. Six are shown here; open the library for all.</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">FA01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Background plate</span><span class="v5-tag">Mood overlay</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/podcast-abstract-light/" style="color:inherit;text-decoration:none">Podcast &amp; interview: golden-blue bokeh and defocused studio</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/podcast-abstract-light/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--podcast-abstract-light-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">FA08</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Mood overlay</span><span class="v5-tag">Transition / texture</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/game-neon-loop/" style="color:inherit;text-decoration:none">Game &amp; VTuber: neon grid horizon and particle light tunnel</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/game-neon-loop/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--game-neon-loop-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V01-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/" style="color:inherit;text-decoration:none">Rain, snow &amp; frost — Sky, celestial &amp; weather</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v01-03-rain-snow-frost.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-03-rain-snow-frost-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V02-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/" style="color:inherit;text-decoration:none">Glaciers &amp; cold lands — Mountains &amp; landforms</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v02-04-glaciers-cold.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-04-glaciers-cold-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V03-05</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v03-05-rivers-wetlands/" style="color:inherit;text-decoration:none">Rivers, wetlands &amp; springs — Ocean, water &amp; hydrology</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v03-05-rivers-wetlands/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v03-05-rivers-wetlands.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v03-05-rivers-wetlands-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V04-06</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Insert</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/" style="color:inherit;text-decoration:none">Seeds, growth &amp; seasons — Plants, forests &amp; flowers</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v04-06-seeds-growth-seasons.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v04-06-seeds-growth-seasons-stills.zip" download>Stills ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/en/ai-assets/">See all 116 matching packs →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/license/">CC BY 4.0 licence & attribution →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/project/"><small>← Start with the project</small>The Ferry Lamp: the 50-second landscape main sample project →</a><a class="is-next" href="../../../en/studio/story/"><small>Next · Station 01 →</small>Station 01 Story: turn the brief into three acts, ten beats and five narration lines →</a></nav>
 

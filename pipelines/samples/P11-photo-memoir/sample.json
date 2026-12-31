@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); people and photos are original AI fiction, with no real family photos.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P11-photo-memoir/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main.mp4",
     "bytes": 11868685
   },
   "masterEn": {
-    "path": "/pipelines/assets/P11-photo-memoir/main-en.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main-en.mp4",
     "bytes": 11903515
   },
   "poster": {
-    "path": "/pipelines/assets/P11-photo-memoir/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg",
     "bytes": 136633
   },
   "anchor": {
-    "path": "/pipelines/assets/P11-photo-memoir/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--anchor.png",
     "bytes": 1454940
   },
   "branches": [

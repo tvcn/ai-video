@@ -20,11 +20,16 @@
 <meta property="og:description" content="实战片场第 8 站：mix-audio.mjs 按 timeline.json 把 5 句旁白、BGM、动态环境声与 10 个动作音效摆位混成 50 秒 48kHz/24bit 立体声；FFmpeg loudnorm 两遍校到 −14 LUFS、真峰值 ≤ −1 dBTP；再按 1920×1080 / 24fps、H.264 High 10–14 Mbps、AAC 192k/48k 导出 final.mp4，做冷青暖黄调色、片头标题与 5 条字幕；qc-report.mjs 一次跑完 7 项 QC。含实测数据与验收清单。">
 <meta property="og:url" content="https://ai.tvcn.org/studio/finish/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 08 字幕、混音与导出：一条命令拿到 final.mp4、final.srt 和 qc.md","description":"实战片场第 8 站：mix-audio.mjs 按 timeline.json 把 5 句旁白、BGM、动态环境声与 10 个动作音效摆位混成 50 秒 48kHz/24bit 立体声；FFmpeg loudnorm 两遍校到 −14 LUFS、真峰值 ≤ −1 dBTP；再按 1920×1080 / 24fps、H.264 High 10–14 Mbps、AAC 192k/48k 导出 final.mp4，做冷青暖黄调色、片头标题与 5 条字幕；qc-report.mjs 一次跑完 7 项 QC。含实测数据与验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/finish/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/finish/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>final.mp4（1920×1080、24fps、50s、−14 LUFS）、final.srt（5 条字幕）、qc.md 与 qc.json</b></div><div class="v5-ai-task-item"><span>时间</span><b>约 25 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>中级：会复制 FFmpeg/Node 命令、看得懂 QC 数字</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>不做响度校正、不看 QC 数据就发布的人</b></div></div>
   <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：A/B/C 通用；CPU 也能做 whisper small 转写与 FFmpeg 导出</span><span>许可：需逐项核对</span><span>约 12 分钟</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：字幕和旁白同源，混音读时间线，响度两遍，QC 脚本验收</a></li><li><a href="#section-2">输入与前置检查</a></li><li><a href="#section-3">本地路线（主栏）</a></li><li><a href="#section-4">可复制提示词 / 模板</a></li><li><a href="#section-5">完整代入例：《渡口的灯》</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">常见失败与修复</a></li><li><a href="#section-8">成本与耗时</a></li><li><a href="#section-9">参考来源与下一步</a></li></ol></nav>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">1. 本工位目标：字幕和旁白同源，混音读时间线，响度两遍，QC 脚本验收</a></li><li><a href="#section-2">2. 开工前检查</a></li><li><a href="#section-3">3. 输入与下载</a></li><li><a href="#section-4">4. 逐步操作：本地路线（主栏）</a></li><li><a href="#section-5">5. 参数与提示词：可复制提示词 / 模板</a></li><li><a href="#section-6">完整代入例：《渡口的灯》</a></li><li><a href="#section-7">6. 输出与文件树</a></li><li><a href="#section-8">7. 验收清单</a></li><li><a href="#section-9">8. 常见失败与修复</a></li><li><a href="#section-10">9. 耗时与资源</a></li><li><a href="#section-11">10. 下一步与关联：参考来源与下一步</a></li><li><a href="#section-12">11. 版本与证据</a></li><li><a href="#section-13">12. 下载本工位文件</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论：字幕和旁白同源，混音读时间线，响度两遍，QC 脚本验收</h2>
+<h2 id="section-1">1. 本工位目标：字幕和旁白同源，混音读时间线，响度两遍，QC 脚本验收</h2>
 <p>08 工位是“把粗剪变成成片”的一次性流水线：<strong>混音 → 两遍 loudnorm → 画面后期 + 标题 + 5 条字幕 → 编码 → 抽海报帧 → QC 7 项</strong>。所有输入都来自 <code>timeline.json</code>，不要手抄数字。</p>
 <ul>
 <li>字幕 5 条 = 5 句旁白，入点同旁白入点，出点 = 旁白尾点 + 0.12 秒；用开源字体 <strong>LXGW WenKai Medium（OFL 1.1）</strong>，不用系统宋体/微软雅黑。</li>
@@ -80,7 +85,7 @@
 <li><code>qc-report.mjs</code> 跑 7 项硬门禁：分辨率、帧率、时长、视频编码/码率、音频参数、响度/真峰值、字幕条数与时间码；任何一项不过，不进 09 交付。</li>
 </ul>
 <p><strong>不适合谁</strong>：不做响度校正、不看 QC 数字、或者把字幕直接写进生成提示词的人。</p>
-<h2 id="section-2">输入与前置检查</h2>
+<h2 id="section-2">2. 开工前检查</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">输入</th><th scope="col">从哪里来</th><th scope="col">没有会怎样</th></tr>
@@ -93,7 +98,14 @@
 <tr><td>字体与磁盘</td><td>LXGW WenKai Medium（OFL 1.1）；剩余 ≥ 5GB</td><td>中文渲染空白或中途写满</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">本地路线（主栏）</h2>
+<h2 id="section-3">3. 输入与下载</h2>
+<p>开工前先把这些输入放进项目目录；模板与整包放在 <a href="../../studio/downloads/">资料包下载</a>，免费素材可先用 <a href="https://res.tvcn.org/ai-assets/">CC BY 4.0 素材库</a> 的空镜、背景底和源关键帧。</p>
+<ul>
+<li>07_edit/edit_v1.mp4 粗剪</li>
+<li>05_audio/ 四轨分轨与 5 句旁白</li>
+<li>final.srt 字幕与 08-qc-checklist.md</li>
+</ul>
+<h2 id="section-4">4. 逐步操作：本地路线（主栏）</h2>
 <ol>
 <li><strong>生成 <code>final.srt</code>（5 条）</strong>：按 <code>timeline.json</code> 的 <code>subtitles</code> 写入：0.600→4.227 / 5.800→9.337 / 15.500→19.505 / 30.600→33.888 / 45.400→48.820 秒，UTF-8 无 BOM，一行一条字幕。</li>
 <li><strong>五轨混音</strong>：<code>mix-audio.mjs</code> 读 <code>timeline.json</code> 的 <code>voice</code>、<code>sfx</code>、<code>beds</code>，把旁白、10 个音效、BGM（+3.0 dB，淡入 1.5s / 淡出 2.0s）、动态环境声（−8.0 dB，淡入 0.6s）混成 50 秒 48kHz 立体声 <code>mix.wav</code>。</li>
@@ -116,7 +128,7 @@ node scripts/qc-report.mjs `
   --timeline timeline.json `
   --srt 08_finish/final.srt `
   --out 08_finish/qc.md</code></pre>
-<h2 id="section-4">可复制提示词 / 模板</h2>
+<h2 id="section-5">5. 参数与提示词：可复制提示词 / 模板</h2>
 <pre class="v5-code"><code class="language-text">[成片字幕 5 条 · final.srt 文本]
 1
 00:00:00,600 --&gt; 00:00:04,227
@@ -150,7 +162,7 @@ fade（首尾淡入淡出）</code></pre>
 <img src="../../assets/studio/diagrams/station-finish.svg" alt="工位 08 成片导出流程：粗剪加五轨混音经两遍 loudnorm，做调色、标题与五条字幕，编码为 1920×1080 24fps H.264，经 QC 七项生成 qc.md 与海报帧" width="960" height="460" loading="lazy" decoding="async">
 <figcaption>图 1 · 08 工位一次流水：字幕与旁白同源、混音读时间线、响度两遍、QC 7 项 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-5">完整代入例：《渡口的灯》</h2>
+<h2 id="section-6">完整代入例：《渡口的灯》</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">项目</th><th scope="col">实测 / 记录</th></tr>
@@ -171,7 +183,14 @@ fade（首尾淡入淡出）</code></pre>
 </table></div>
 <p><strong>踩坑与修复</strong>：本机 FFmpeg 的 <code>drawtext</code> 用 <code>textfile=</code> 读取中文时渲染为空白，改成 <code>text=</code> 内联文本并统一用开源字体 LXGW WenKai 才正常；横屏 16:9 的标题 y 坐标与字幕 y 坐标（<code>h-118</code>）要逐项重排；调色参数逐项实测，避免把黄昏河面压成死黑。</p>
 <figure class="studio-figure"><img src="../../assets/studio/sample/evidence/08-final-poster.jpg" alt="《渡口的灯》成片 32.4 秒海报帧：暴雨夜渡口亮着暖黄煤油灯，远处小船朝灯驶来" width="1280" height="720" loading="lazy" decoding="async"><figcaption>成片 32.4 秒抽帧（1920×1080 原帧缩小到 1280×720，已含调色与颗粒）。 <span class="media-credit">AI 生成 · 参考机实跑主样片</span></figcaption></figure>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-7">6. 输出与文件树</h2>
+<p>本工位结束后，项目目录里应至少出现这些文件（文件名与《渡口的灯》工程一致）：</p>
+<ul>
+<li><code>08_finish/final.mp4</code>：H.264 + AAC，1920×1080，24fps，50.000s</li>
+<li><code>08_finish/final.srt、cover.png、final-poster.jpg</code></li>
+<li><code>08_finish/qc.md、qc.json</code>：7 项 QC</li>
+</ul>
+<h2 id="section-8">7. 验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>final.mp4</code> 时长 50.000 秒 ±1 秒、1920×1080、24fps CFR、H.264 High、10–14 Mbps、AAC 192k/48k 立体声</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>final.srt</code> 5 条，与 5 句旁白逐字一致，时间码误差 ≤ 0.11 秒</span></label></li>
@@ -182,7 +201,7 @@ fade（首尾淡入淡出）</code></pre>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>ASR 回核 5 句旁白可辨（同音字差异可接受，漏字/改字不可接受）</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>字体、音乐、音效、模型许可均登记；成片与海报的字节数、SHA-256 写入 <code>manifest.json</code></span></label></li>
 </ul>
-<h2 id="section-7">常见失败与修复</h2>
+<h2 id="section-9">8. 常见失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -195,7 +214,7 @@ fade（首尾淡入淡出）</code></pre>
 <tr><td>抽帧发现有黑帧/人物崩坏</td><td>粗剪没逐镜检查</td><td>回 07/06 换 take</td><td>重跑 <code>finish-film.mjs</code>，不要只改成片</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">成本与耗时</h2>
+<h2 id="section-10">9. 耗时与资源</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">项</th><th scope="col">参考值</th></tr>
@@ -209,13 +228,62 @@ fade（首尾淡入淡出）</code></pre>
 <tr><td>花费</td><td>0 元</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">参考来源与下一步</h2>
+<h2 id="section-11">10. 下一步与关联：参考来源与下一步</h2>
 <ul>
 <li>FFmpeg 官方 loudnorm 滤镜文档：https://ffmpeg.org/ffmpeg-filters.html#loudnorm</li>
 <li>FFmpeg 官方下载与文档：https://ffmpeg.org/</li>
 <li>faster-whisper 官方仓库：https://github.com/SYSTRAN/faster-whisper</li>
 </ul>
 <p>下一步：<a href="../../studio/deliver/">工位 09 交付与归档</a>，把六件交付物、SHA-256 清单与许可台账装进交付包。</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. 版本与证据</h2>
+<ul>
+<li>参考机 2026-12-27 实跑：两遍 loudnorm + 终版编码 22.09 秒 + QC 2.01 秒；实测 −14.23 LUFS / TP −1.29 dBTP / LRA 6.40，QC 7/7。</li>
+<li>模板与资料包 v2.2.0（2026-12-27）；本页为 AI 辅助编辑，参考机为 RTX 5090 Laptop 24GB / Windows。</li>
+<li>本页证据只来自主线 B《渡口的灯》参考机 2026-12-27 实跑（L3）；主线 A 产品短片（P3）、C 口播/UGC（P4）、D 竖屏短剧（P5）尚无 10 站完整实跑，不把 B 的数据挪用到它们身上。</li>
+</ul>
+<h2 id="section-13">12. 下载本工位文件</h2>
+<p>直接下载本工位用到的模板、整包或《渡口的灯》对应样例文件；哈希写在链接旁的说明里。</p>
+<ul>
+<li><a href="../../assets/studio/templates/zh/08-qc-checklist.md">08-qc-checklist.md（本工位模板）</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4">final.mp4（50 秒成片）</a></li>
+<li><a href="../../assets/studio/sample/final.srt">final.srt（字幕）</a></li>
+<li><a href="../../assets/studio/sample/qc.md">qc.md（QC 报告）</a></li>
+<li><a href="../../assets/studio/sample/final-poster.jpg">final-poster.jpg（成片海报帧）</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="finish">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">免费素材 · 直接开工</p><h2>本工位可用的免费素材：31 个 CC BY 4.0 素材包</h2><p>按镜头角色与时长从 116 个已上架素材包中映射：视频包只含 MP4，源关键帧 PNG 单独成包，可作 I2V 首帧。下面先列 6 个，点进素材库看全部。</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V17-02</span><span class="v5-tag">6–6s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">调性叠加层</span><span class="v5-tag">转场/纹理</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/" style="color:inherit;text-decoration:none">流体与烟雾 · 抽象背景、特效与转场</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v17-02-fluid-smoke.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v17-02-fluid-smoke-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V02-05</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">建立镜头</span><span class="v5-tag">B-roll 空镜</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/" style="color:inherit;text-decoration:none">谷地、洞穴与地质 · 山岳与陆地形貌</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v02-05-caves-geology.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-05-caves-geology-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V13-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">B-roll 空镜</span><span class="v5-tag">背景底</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/" style="color:inherit;text-decoration:none">实验室与未来材料 · 科技、网络与未来</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v13-03-labs-materials.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V17-04</span><span class="v5-tag">6–6s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">调性叠加层</span><span class="v5-tag">转场/纹理</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/" style="color:inherit;text-decoration:none">转场与遮罩层 · 抽象背景、特效与转场</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v17-04-transitions-mattes.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v17-04-transitions-mattes-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V07-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">B-roll 空镜</span><span class="v5-tag">调性叠加层</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/" style="color:inherit;text-decoration:none">四季光谱 · 季节、光影与自然氛围</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v07-01-four-seasons.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V15-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">静物/特写</span><span class="v5-tag">B-roll 空镜</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/" style="color:inherit;text-decoration:none">主食与烹饪 · 食物、饮品与餐桌</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v15-03-staples-cooking.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/ai-assets/">看全部 31 个可用素材包 →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/ai-assets/license/">CC BY 4.0 许可与署名 →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/edit/"><small>← 上一站 · 工位 07</small>工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪 →</a><a class="is-next" href="../../studio/deliver/"><small>下一站 · 工位 09 →</small>工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账 →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/edit/">工位 07 剪辑：用 FFmpeg 脚本把 10 条镜头拼成 50 秒粗剪 →</a> <a href="../../studio/deliver/">工位 09 交付与归档：6 件交付物、SHA-256 清单与许可台账 →</a> <a href="../../studio/benchmarks/">本机基准与质量对比：《渡口的灯》50 秒横屏主样片端到端实测 →</a> <a href="../../studio/voice/">工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 →</a></div>

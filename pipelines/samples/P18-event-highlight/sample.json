@@ -14,16 +14,16 @@
   "licenseNoteEn": "Venue, guest, minor and performer releases; music is ACE-Step 1.5 original or commercially licensed; AI is limited to transcription, captions, title cards and original score.",
   "durationSec": 48,
   "master": {
-    "path": "/pipelines/assets/P18-event-highlight/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--main.mp4",
     "bytes": 7358057
   },
   "masterEn": null,
   "poster": {
-    "path": "/pipelines/assets/P18-event-highlight/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--poster.jpg",
     "bytes": 158716
   },
   "anchor": {
-    "path": "/pipelines/assets/P18-event-highlight/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--anchor.png",
     "bytes": 1261681
   },
   "branches": [

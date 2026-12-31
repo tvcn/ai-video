@@ -11,7 +11,7 @@
       "model": "FFmpeg (source: TVCN own P0/P3/P5 films)",
       "format": "9:16 · 720×1280",
       "status": "ready",
-      "file": "/pipelines/assets/P16-repurpose-clips/main.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4",
       "durationSec": 28,
       "notesZh": "竖屏切条工具演示：源片为 TVCN 自有 AI 原创短片《渡口的灯》第二结局与《回声邮局》第 1/2 集（非 15 分钟直播回放），用 FFmpeg 做竖屏重构、钩子标题与结尾卡；未调用 ASR 自动转写，字幕以钩子/题卡为主，不冒充直播切片或自动高光检测结果。",
       "notesEn": "Vertical recut tool demo: source clips are TVCN’s own AI-generated short films (The Ferry Lamp alternate ending and Echo Post Office episodes 1–2), not a 15-minute livestream. FFmpeg performs vertical recomposition, hook titles and end cards; no ASR auto-transcription is claimed, and captions are hook cards only."
@@ -23,7 +23,7 @@
       "model": "FFmpeg (source: TVCN own P0/P5 films)",
       "format": "9:16 · 720×1280",
       "status": "ready",
-      "file": "/pipelines/assets/P16-repurpose-clips/clips/clip-1.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-1.mp4",
       "durationSec": 28,
       "notesZh": "P0《渡口的灯》第二结局 00:05–00:33；源自 TVCN 原创 AI 短片《渡口的灯》第二结局。仅做竖屏重构与钩子/题卡，不冒充直播回放或自动高光检测。",
       "notesEn": "Source: P0 The Ferry Lamp (alternate ending) 00:05–00:33; From TVCN's original AI short The Ferry Lamp (alternate ending). Vertical recomposition + hook/end cards only; not a livestream and no auto-highlight detection is claimed."
@@ -35,7 +35,7 @@
       "model": "FFmpeg (source: TVCN own P0/P5 films)",
       "format": "9:16 · 720×1280",
       "status": "ready",
-      "file": "/pipelines/assets/P16-repurpose-clips/clips/clip-2.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-2.mp4",
       "durationSec": 28,
       "notesZh": "P5《回声邮局》第 1 集 00:04–00:32；源自 TVCN 原创竖屏微短剧《回声邮局》第 1 集。仅做竖屏重构与钩子/题卡，不冒充直播回放或自动高光检测。",
       "notesEn": "Source: P5 Echo Post Office ep.1 00:04–00:32; From TVCN's original AI short Echo Post Office episode 1. Vertical recomposition + hook/end cards only; not a livestream and no auto-highlight detection is claimed."
@@ -47,7 +47,7 @@
       "model": "FFmpeg (source: TVCN own P0/P5 films)",
       "format": "9:16 · 720×1280",
       "status": "ready",
-      "file": "/pipelines/assets/P16-repurpose-clips/clips/clip-3.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--clips--clip-3.mp4",
       "durationSec": 28,
       "notesZh": "P5《回声邮局》第 2 集 00:05–00:33；源自 TVCN 原创竖屏微短剧《回声邮局》第 2 集。仅做竖屏重构与钩子/题卡，不冒充直播回放或自动高光检测。",
       "notesEn": "Source: P5 Echo Post Office ep.2 00:05–00:33; From TVCN's original AI short Echo Post Office episode 2. Vertical recomposition + hook/end cards only; not a livestream and no auto-highlight detection is claimed."

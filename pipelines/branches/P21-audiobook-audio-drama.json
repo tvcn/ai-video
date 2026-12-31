@@ -11,7 +11,7 @@
       "model": "Qwen3-TTS 0.6B (Serena / Uncle_Fu / Vivian) / Qwen-Image 2512 / FFmpeg",
       "format": "16:9 · 1280×720 + MP3 audio",
       "status": "ready",
-      "file": "/pipelines/assets/P21-audiobook-audio-drama/main.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--main.mp4",
       "durationSec": 57.59,
       "notesZh": "原创短篇《灯塔看守人的信》第一章多角色样章（约 1 分钟，非 8 分钟完整章节）：文本为本次原创虚构，无版权文本；旁白 Serena、看守人林伯 Uncle_Fu、记者沈禾 Vivian 三个内置合成音色，未克隆任何真人声音；Qwen-Image 2512 原创封面与 2.5D 画面、ACE-Step 1.5 原创 BGM。交付 MP4、独立 MP3 与本片中英文字幕；完整 8 分钟多章节版待后续逐章生产。",
       "notesEn": "A multi-voice sample of Chapter 1 of the original short story The Lighthouse Keeper’s Letter (about 1 minute, not a full 8-minute chapter): text is original fiction written for this run. Narrator Serena, keeper Lin Bo (Uncle_Fu) and reporter Shen He (Vivian) use three built-in synthetic voices; no real voice is cloned. Artwork is original Qwen-Image 2512 with 2.5D motion and original ACE-Step 1.5 BGM. Delivers MP4, standalone MP3 and CN/EN subtitles; a full multi-chapter 8-minute edition awaits later production."
@@ -23,7 +23,7 @@
       "model": "Qwen3-TTS 0.6B (Serena / Uncle_Fu / Vivian) / Qwen-Image 2512 / FFmpeg",
       "format": "MP3 · 192 kbps",
       "status": "ready",
-      "file": "/pipelines/assets/P21-audiobook-audio-drama/chapter-01.mp3",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--chapter-01.mp3",
       "durationSec": null,
       "notesZh": "与视频同轨的独立 MP3（含旁白、混音与响度处理）",
       "notesEn": "Standalone MP3 of the same mix (voice, bed and loudness processing)"

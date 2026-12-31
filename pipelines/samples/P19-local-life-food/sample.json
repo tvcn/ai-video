@@ -14,16 +14,16 @@
   "licenseNoteEn": "Merchant confirms or licenses store, menu, prices, deal, trademarks and music; AI only makes labelled illustrative inserts and original score; verify price and address line by line.",
   "durationSec": 27.650000000000002,
   "master": {
-    "path": "/pipelines/assets/P19-local-life-food/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--main.mp4",
     "bytes": 4826652
   },
   "masterEn": null,
   "poster": {
-    "path": "/pipelines/assets/P19-local-life-food/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--poster.jpg",
     "bytes": 203989
   },
   "anchor": {
-    "path": "/pipelines/assets/P19-local-life-food/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--anchor.png",
     "bytes": 1362883
   },
   "branches": [

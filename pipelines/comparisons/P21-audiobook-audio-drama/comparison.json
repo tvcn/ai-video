@@ -3,7 +3,7 @@
   "pipelineId": "P21",
   "slug": "audiobook-audio-drama",
   "anchor": {
-    "still": "/pipelines/assets/P21-audiobook-audio-drama/anchor.png",
+    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--anchor.png",
     "promptZh": "原创/公版短篇做成 8 分钟多角色音频章节：旁白 + 2 个角色 + 轻环境声，交付 MP3/M4B/VTT；待文本与实跑。",
     "promptEn": "An original/public-domain short story as an 8-minute multi-voice chapter with narration, two roles and light ambience, delivered as MP3/M4B/VTT; run pending text and production."
   },

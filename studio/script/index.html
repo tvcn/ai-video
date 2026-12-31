@@ -20,11 +20,16 @@
 <meta property="og:description" content="实战片场第 2 站：把十拍故事落成可拍的剧本与旁白表——三场戏（黄昏渡口 / 暴雨夜 / 清晨）、5 句旁白实测时间码、5 张后期字幕卡、零对白与写作红线。可用本地 Qwen2.5 出初稿再人工定稿；含 3 条可复制提示词、完整代入例《渡口的灯》和验收清单。">
 <meta property="og:url" content="https://ai.tvcn.org/studio/script/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"工位 02 剧本：把十拍写成三场、5 句旁白时间码与 5 张字幕卡","description":"实战片场第 2 站：把十拍故事落成可拍的剧本与旁白表——三场戏（黄昏渡口 / 暴雨夜 / 清晨）、5 句旁白实测时间码、5 张后期字幕卡、零对白与写作红线。可用本地 Qwen2.5 出初稿再人工定稿；含 3 条可复制提示词、完整代入例《渡口的灯》和验收清单。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/script/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/script/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>产出</span><b>script.md（三场分场 + 5 句旁白时间码 + 字幕卡）、narration.md</b></div><div class="v5-ai-task-item"><span>时间</span><b>8–15 分钟</b></div><div class="v5-ai-task-item"><span>花费</span><b>0 元</b></div><div class="v5-ai-task-item"><span>难度</span><b>入门</b></div><div class="v5-ai-task-item is-wide"><span>不适合</span><b>喜欢在剧本里写抽象情绪、写对白的人</b></div></div>
   <div class="article-meta"><span>实战片场 Studio</span><span>TVCN Studio</span><span>编辑 2026-12-27</span><span>复核 2027-06-25</span><span>硬件：B/C 用 7B Q4；A 用 14B Q4_K_M</span><span>许可：无风险项</span><span>约 8 分钟</span></div>
 </header>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论：剧本只写“镜头里看得到、听得到”的东西</a></li><li><a href="#section-2">输入与前置检查</a></li><li><a href="#section-3">本地路线（主栏）</a></li><li><a href="#section-4">完整代入例：《渡口的灯》</a></li><li><a href="#section-5">验收清单</a></li><li><a href="#section-6">常见失败与修复</a></li><li><a href="#section-7">成本与耗时</a></li><li><a href="#section-8">参考来源与下一步</a></li></ol></nav>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">1. 本工位目标：剧本只写“镜头里看得到、听得到”的东西</a></li><li><a href="#section-2">2. 开工前检查</a></li><li><a href="#section-3">3. 输入与下载</a></li><li><a href="#section-4">4. 逐步操作：本地路线（主栏）</a></li><li><a href="#section-5">5. 参数与提示词</a></li><li><a href="#section-6">完整代入例：《渡口的灯》</a></li><li><a href="#section-7">6. 输出与文件树</a></li><li><a href="#section-8">7. 验收清单</a></li><li><a href="#section-9">8. 常见失败与修复</a></li><li><a href="#section-10">9. 耗时与资源</a></li><li><a href="#section-11">10. 下一步与关联：参考来源与下一步</a></li><li><a href="#section-12">11. 版本与证据</a></li><li><a href="#section-13">12. 下载本工位文件</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论：剧本只写“镜头里看得到、听得到”的东西</h2>
+<h2 id="section-1">1. 本工位目标：剧本只写“镜头里看得到、听得到”的东西</h2>
 <p>分镜之前先把两件事写死：<strong>场次怎么切</strong>、<strong>旁白什么时候进</strong>。50 秒的片子写三场就够：黄昏守灯（S01–S03）→ 暴雨等船与交接（S04–S09）→ 清晨余韵（S10）；全片零对白，只有 5 句旁白落在第 1、2、4、7、10 镜。</p>
 <ul>
 <li>旁白<strong>不重复画面已经演出来的动作</strong>（不要写“他伸手点灯”），只给画面补信息或情绪。</li>
@@ -80,7 +85,7 @@
 <li>字幕只在后期加，提示词里永远写“无文字、无字幕、无水印”。</li>
 </ul>
 <p><strong>不适合谁</strong>：想在剧本里写对白做口型、写大段心理独白、或把字幕直接生成进画面的人。</p>
-<h2 id="section-2">输入与前置检查</h2>
+<h2 id="section-2">2. 开工前检查</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">输入</th><th scope="col">从哪里来</th><th scope="col">没有会怎样</th></tr>
@@ -92,7 +97,14 @@
 <tr><td>字幕与字体口径</td><td>后期字幕，开源字体 LXGW WenKai（OFL 1.1）</td><td>用了系统商用字体，交付时有版权风险</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">本地路线（主栏）</h2>
+<h2 id="section-3">3. 输入与下载</h2>
+<p>开工前先把这些输入放进项目目录；模板与整包放在 <a href="../../studio/downloads/">资料包下载</a>，免费素材可先用 <a href="https://res.tvcn.org/ai-assets/">CC BY 4.0 素材库</a> 的空镜、背景底和源关键帧。</p>
+<ul>
+<li>01_story/story-beats.md 十拍与 5 句旁白</li>
+<li>02-script.md 三场剧本模板</li>
+<li>时间线草案：每场目标时长</li>
+</ul>
+<h2 id="section-4">4. 逐步操作：本地路线（主栏）</h2>
 <ol>
 <li><strong>分场</strong>：按时间与地点把十拍并成 3 场——场 1 黄昏渡口（S01–S03）、场 2 暴雨夜渡口（S04–S09）、场 3 清晨渡口（S10）；每场只写“谁、在哪、做什么”。</li>
 <li><strong>把每拍写成可拍动作</strong>：一句一个动作，删掉“内心百感交集”“回忆起三十年”等拍不出来的词；例如把“他下定决心”改成“双手挡风护火，把火柴凑近灯芯”。</li>
@@ -117,7 +129,14 @@
 <img src="../../assets/studio/diagrams/station-script.svg" alt="工位 02 剧本结构图：三场分镜 S01 到 S10，五句旁白分别落在 0.6 秒、5.8 秒、15.5 秒、30.6 秒、45.4 秒，五张后期字幕卡对应 S01、S02、S04、S07、S10" width="960" height="380" loading="lazy" decoding="async">
 <figcaption>图 1 · 三场、10 镜、5 句旁白：旁白只点题，不解释画面 <span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-4">完整代入例：《渡口的灯》</h2>
+<h2 id="section-5">5. 参数与提示词</h2>
+<ul>
+<li>格式：场景头 + 可见画面 + 动作 + 旁白 + 时长</li>
+<li>不写心理活动与摄影机拍不到的解释</li>
+<li>旁白按 01→05 编号，对应镜头区间</li>
+<li>每场至少一个可拍的阻力或选择</li>
+</ul>
+<h2 id="section-6">完整代入例：《渡口的灯》</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">场次</th><th scope="col">时间范围</th><th scope="col">镜号</th><th scope="col">地点 / 时间</th><th scope="col">剧情动作</th></tr>
@@ -154,7 +173,12 @@
 </tbody>
 </table></div>
 <p><strong>写作红线</strong>：旁白不重复画面动作；全片零对白；每句 ≤ 20 字；字幕只出现在后期；不新增角色与道具。</p>
-<h2 id="section-5">验收清单</h2>
+<h2 id="section-7">6. 输出与文件树</h2>
+<p>本工位结束后，项目目录里应至少出现这些文件（文件名与《渡口的灯》工程一致）：</p>
+<ul>
+<li><code>02_script/script.md</code>：三场剧本、旁白表、提示词初稿</li>
+</ul>
+<h2 id="section-8">7. 验收清单</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>三场分场与十拍一一对应，没有多拍也没有漏拍</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每句都是镜头里看得见的动作，没有心理独白与抽象词</span></label></li>
@@ -164,7 +188,7 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>全片零对白，不写口型</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>场次、角色、道具与 Brief 一致；字幕字体注明 LXGW WenKai（OFL 1.1）</span></label></li>
 </ul>
-<h2 id="section-6">常见失败与修复</h2>
+<h2 id="section-9">8. 常见失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -176,7 +200,7 @@
 <tr><td>场 2 塞了 12 件事</td><td>十拍没按 5 秒/拍控制</td><td>回工位 01 压拍</td><td>一镜只拍一个动作，拆不下的删</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-7">成本与耗时</h2>
+<h2 id="section-10">9. 耗时与资源</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">项</th><th scope="col">参考值</th></tr>
@@ -187,12 +211,58 @@
 <tr><td>《渡口的灯》本轮</td><td>未单独计时；旁白实测回写由 05 工位完成</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">参考来源与下一步</h2>
+<h2 id="section-11">10. 下一步与关联：参考来源与下一步</h2>
 <ul>
 <li>Qwen2.5 官方仓库：https://github.com/QwenLM/Qwen2.5</li>
 <li>Ollama 模型库 qwen2.5 页（本地拉取标签与量化体积）：https://ollama.com/library/qwen2.5</li>
 </ul>
 <p>下一步：<a href="../../studio/storyboard/">工位 03 分镜</a>，把剧本变成 10 行分镜表，并给每镜写清景别、运镜、动作与声音。</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. 版本与证据</h2>
+<ul>
+<li>参考机 2026-12-27 实跑：文本模板约 20 分钟，旁白表直接进入 05 声音工位。</li>
+<li>模板与资料包 v2.2.0（2026-12-27）；本页为 AI 辅助编辑，参考机为 RTX 5090 Laptop 24GB / Windows。</li>
+<li>本页证据只来自主线 B《渡口的灯》参考机 2026-12-27 实跑（L3）；主线 A 产品短片（P3）、C 口播/UGC（P4）、D 竖屏短剧（P5）尚无 10 站完整实跑，不把 B 的数据挪用到它们身上。</li>
+</ul>
+<h2 id="section-13">12. 下载本工位文件</h2>
+<p>直接下载本工位用到的模板、整包或《渡口的灯》对应样例文件；哈希写在链接旁的说明里。</p>
+<ul>
+<li><a href="../../assets/studio/templates/zh/02-script.md">02-script.md（本工位模板）</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip">ferry-lamp-sample-kit.zip（《渡口的灯》样例包）</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="script">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">免费素材 · 直接开工</p><h2>本工位可用的免费素材：96 个 CC BY 4.0 素材包</h2><p>按镜头角色与时长从 116 个已上架素材包中映射：视频包只含 MP4，源关键帧 PNG 单独成包，可作 I2V 首帧。下面先列 6 个，点进素材库看全部。</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V03-06</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">建立镜头</span><span class="v5-tag">B-roll 空镜</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/" style="color:inherit;text-decoration:none">微观水与光 · 海洋、水体与水文</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v03-06-water-macro-light.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v03-06-water-macro-light-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V05-05</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">B-roll 空镜</span><span class="v5-tag">静物/特写</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/" style="color:inherit;text-decoration:none">海洋动物 · 动物与野生生态</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v05-05-marine-animals.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-05-marine-animals-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V08-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">建立镜头</span><span class="v5-tag">B-roll 空镜</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/" style="color:inherit;text-decoration:none">街巷与街区 · 城市与聚落</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v08-02-streets-neighborhoods.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-02-streets-neighborhoods-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V10-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">建立镜头</span><span class="v5-tag">B-roll 空镜</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/" style="color:inherit;text-decoration:none">道路与桥梁 · 交通、桥路与基础设施</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v10-01-roads-bridges.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-01-roads-bridges-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V12-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">B-roll 空镜</span><span class="v5-tag">静物/特写</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/" style="color:inherit;text-decoration:none">智能产线 · 工业、能源与制造</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v12-02-smart-production.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V15-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V 源关键帧</span><span class="v5-tag">静物/特写</span><span class="v5-tag">B-roll 空镜</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/" style="color:inherit;text-decoration:none">餐桌与宴席 · 食物、饮品与餐桌</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/">看素材页 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v15-04-dining-tables.zip" download>下载视频 ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-04-dining-tables-stills.zip" download>下载源关键帧 ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/ai-assets/">看全部 96 个可用素材包 →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/ai-assets/license/">CC BY 4.0 许可与署名 →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="上一站与下一站"><a class="is-prev" href="../../studio/story/"><small>← 上一站 · 工位 01</small>工位 01 故事：用十拍和三幕把 50 秒立住 →</a><a class="is-next" href="../../studio/storyboard/"><small>下一站 · 工位 03 →</small>工位 03 分镜：10 行 × 11 列的分镜表，别边生成边想 →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><a href="../../studio/story/">工位 01 故事：用十拍和三幕把 50 秒立住 →</a> <a href="../../studio/storyboard/">工位 03 分镜：10 行 × 11 列的分镜表，别边生成边想 →</a> <a href="../../studio/voice/">工位 05 声音：5 句旁白、50 秒配乐、动态环境声与 10 个动作音效 →</a> <a href="../../studio/brief/">工位 00 立项：30 分钟把 Brief、硬件与授权钉死 →</a></div>

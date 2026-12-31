@@ -20,11 +20,16 @@
 <meta property="og:description" content="面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。">
 <meta property="og:url" content="https://ai.tvcn.org/pipelines/instrumental-score/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"纯器乐配乐 / BGM / LOOP：本地 AI 视频管线（P23）","description":"面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash、Stable Audio 3 Medium 四套本地模型各跑至少 3 个 seed，经无人声抽检、响度归一、首尾/循环检查与盲测评分后择优交付。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/instrumental-score/","datePublished":"2026-12-28","dateModified":"2026-12-30","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/instrumental-score/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/pipelines.css?v=ad914118">
-<link rel="stylesheet" href="../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -76,6 +81,7 @@
   <p class="article-deck">面向不要人声的配乐、背景床、声标与循环 BGM：同一双语 brief 由 ACE-Step 1.5 XL Turbo。</p>
   <div class="article-meta"><span class="pl-meta-id">P23</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-30</span><span>复核 2027-06-30</span><span>约 16 分钟</span></div>
 </header>
+<div class="v5-note" data-evidence-grade="L2" style="margin:10px 0 0"><b>L2</b> · 管线证据等级：L2 已实跑片段/样片：完整成片待补 <span class="v5-small v5-muted">（L3 才可称完整实跑；L2 已实跑片段/样片，完整成片待补；L1 路线说明，未实跑）</span></div>
 <nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
   <span class="pl-station-strip-label">配套 Studio 通用教材</span>
   <div><a href="../../studio/brief/"><b>00</b>立项</a><a href="../../studio/story/"><b>01</b>故事</a><a href="../../studio/script/"><b>02</b>剧本</a><a href="../../studio/storyboard/"><b>03</b>分镜</a><a href="../../studio/keyframes/"><b>04</b>定妆与关键帧</a><a href="../../studio/voice/"><b>05</b>声音</a><a href="../../studio/video/"><b>06</b>镜头生成</a><a href="../../studio/edit/"><b>07</b>剪辑</a><a href="../../studio/finish/"><b>08</b>字幕混音导出</a><a href="../../studio/deliver/"><b>09</b>交付与归档</a></div>
@@ -277,6 +283,10 @@
 </ul>
 <blockquote class="v5-quote"><p>状态说明：四模型均于 2026-12-29 在本机加载并通过 10 秒 smoke；全量盲测与聚合数据随本轮本地工作写入，所有时长、响度、耗时与评分均以生成后的实测数据为准；本页不声称真人试听或母语人工审校。</p></blockquote>
 </article>
+<section class="pl-diff" id="diff-vs-mainline" data-diff-vs-mainline="P23">
+  <div class="pl-section-head"><div><p class="eyebrow">与主线差异 · VS MAINLINE B</p><h2>P0《渡口的灯》主线怎么走，本管线（P23）差在哪</h2><p>主线 B 是已实跑的 50 秒横屏样板；本管线只把真实元数据与样片状态拿来对照，没跑的镜头不补数字。</p></div></div>
+  <div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>对照项</th><th>主线 B ·《渡口的灯》（P0）</th><th>本管线 P23</th></tr></thead><tbody><tr><td><b>证据等级</b></td><td>L3 完整实跑（10 站 + 成片 + QC）</td><td>L2：已实跑片段/样片：完整成片待补</td></tr><tr><td><b>成片规格</b></td><td>《渡口的灯》50.000 秒 · 1920×1080 · 24fps · 10 镜 × 5 秒 · 5 句旁白 · 零对白</td><td>以本页「先看结论」与顶部样片状态为准；没有成片证据时不写成完整实跑</td></tr><tr><td><b>A 档主选</b></td><td>Qwen-Image 2512 首帧 + LTX-2.5（附条件，&lt;US$10M）+ Qwen3-TTS 0.6B + ACE-Step 1.5</td><td>ACE-Step 1.5 XL Turbo（MIT，零条件，可进免费素材）+ MiniMax Music 3（附条件）+ ACE Music V1 Flash（附条件）+ Stable Audio 3 Medium（附条件）四模型同 brief 盲测；综合最优用于 TVCN 自产样片，零条件分支用于 CC BY 4.0 免费素材。</td></tr><tr><td><b>零条件降级</b></td><td>Wan 2.2 5B I2V + Qwen-Image 2512 + Qwen3-TTS + ACE-Step 1.5，零附加条件</td><td>全程只用 ACE-Step 1.5 XL Turbo（MIT）：8 步 euler/simple、CFG 1、歌词位 [instrumental]，ComfyUI 本地生成；FFmpeg 做响度、裁切、淡入淡出与循环接缝处理。</td></tr><tr><td><b>B / C 档</b></td><td>12–16GB 用 Wan 2.2 5B 720p；无独显走 C 档云补位</td><td>B 档：单模型 ACE-Step 1.5 出 2–3 个 seed 后人工择一，只交付 48k/24-bit WAV 转 320k MP3；C 档：先用 ffmpeg 从已有合法 BGM 库裁剪循环，不做生成。</td></tr><tr><td><b>许可注意</b></td><td>LTX-2.5 属附条件免费商用（年营收 &lt;US$10M、不直接竞争、AI 披露，已登记）；零条件换 Wan 2.2 5B</td><td>四模型均为免费商用许可（ACE-Step 为 MIT 零条件；MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3 Medium 为附条件社区许可，须逐项满足营收阈值、署名/注册与 AI 披露）。附条件模型输出只用于 TVCN 自产样片与对比页，不进 CC BY 4.0 免费素材包；TVCN 不提供在线生成服务；不得模仿真人歌手或现有版权旋律。</td></tr><tr><td><b>硬件与耗时</b></td><td>24GB 参考机：10 站实跑 GPU 纯执行约 29.1 分钟，首次含装环境/人工约 6–10 小时</td><td>硬件档位：A/B/C</td></tr></tbody></table></div>
+</section>
 <nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/game-stream-vtuber/"><small>← 上一条管线 P22</small>游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22） →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/music-video/">MV / 音乐视觉：本地 AI 视频管线（P8） →</a> <a href="../../pipelines/audiobook-audio-drama/">有声书 / 广播剧 / 音频故事：本地 AI 视频管线（P21） →</a></div>
 <div class="v5-ai-foot" data-repro-pack>

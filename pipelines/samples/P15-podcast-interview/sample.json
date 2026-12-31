@@ -14,16 +14,16 @@
   "licenseNoteEn": "Qwen3-ASR, Qwen3, Qwen3-TTS, ACE-Step 1.5 and Qwen-Image 2512 are Apache-2.0 or MIT; guest portraits and recordings need written releases; synthetic branches are labelled and kept separate from real audio.",
   "durationSec": 67.53,
   "master": {
-    "path": "/pipelines/assets/P15-podcast-interview/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4",
     "bytes": 8619027
   },
   "masterEn": null,
   "poster": {
-    "path": "/pipelines/assets/P15-podcast-interview/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg",
     "bytes": 108781
   },
   "anchor": {
-    "path": "/pipelines/assets/P15-podcast-interview/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--anchor.png",
     "bytes": 982697
   },
   "branches": [

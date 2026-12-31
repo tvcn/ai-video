@@ -3,7 +3,7 @@
   "pipelineId": "P16",
   "slug": "repurpose-clips",
   "anchor": {
-    "still": "/pipelines/assets/P16-repurpose-clips/anchor.png",
+    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--anchor.png",
     "promptZh": "把一条自有 15 分钟长视频拆成 3 条保留上下文的 30 秒竖屏切片；待实跑。",
     "promptEn": "Split one owned 15-minute video into three context-preserving 30-second vertical clips; run pending."
   },

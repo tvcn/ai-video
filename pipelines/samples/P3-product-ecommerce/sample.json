@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); product and packaging are original concepts.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P3-product-ecommerce/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main.mp4",
     "bytes": 6626797
   },
   "masterEn": {
-    "path": "/pipelines/assets/P3-product-ecommerce/main-en.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main-en.mp4",
     "bytes": 6671679
   },
   "poster": {
-    "path": "/pipelines/assets/P3-product-ecommerce/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--poster.jpg",
     "bytes": 88371
   },
   "anchor": {
-    "path": "/pipelines/assets/P3-product-ecommerce/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--anchor.png",
     "bytes": 1138236
   },
   "branches": [

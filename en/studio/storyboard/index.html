@@ -20,11 +20,16 @@
 <meta property="og:description" content="Studio station 3: turn the script into a 10-row, 11-column shotlist.csv and the single-source timeline.json: shot ID, start, end, duration, shot size…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/storyboard/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 03 Storyboard: a 10-row, 11-column shot list before any generation","description":"Studio station 3: turn the script into a 10-row, 11-column shotlist.csv and the single-source timeline.json: shot ID, start, end, duration, shot size, camera move, beat, keyframe, video take quota, key visual and narration. Includes column rules, splitting rules, a copy-ready checklist prompt, the full The Ferry Lamp shot list with 24 first-round takes plus one S03 rerun, and a ready-to-use CSV template.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/storyboard/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/storyboard/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>shotlist.csv (10 rows × 11 columns), storyboard.md and timeline.json</b></div><div class="v5-ai-task-item"><span>time</span><b>20 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner</b></div><div class="v5-ai-task-item"><span>not_for</span><b>People who want to change the shot list while generating</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware: Any tier</span><span>Licence: no risk item</span><span>~8 min read</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: if it is not in the row, it will not be in the film</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable checking prompt</a></li><li><a href="#section-5">Worked example: The Ferry Lamp shot list</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">1. Station goal: if it is not in the row, it will not be in the film</a></li><li><a href="#section-2">2. Pre-flight check</a></li><li><a href="#section-3">3. Inputs &amp; downloads</a></li><li><a href="#section-4">4. Step-by-step: local route (main path)</a></li><li><a href="#section-5">5. Parameters &amp; prompts: Copyable checking prompt</a></li><li><a href="#section-6">Worked example: The Ferry Lamp shot list</a></li><li><a href="#section-7">6. Outputs &amp; file tree</a></li><li><a href="#section-8">7. Acceptance checklist</a></li><li><a href="#section-9">8. Common failures and fixes</a></li><li><a href="#section-10">9. Time &amp; resources</a></li><li><a href="#section-11">10. Next steps &amp; links: sources and next step</a></li><li><a href="#section-12">11. Version &amp; evidence</a></li><li><a href="#section-13">12. Download this station’s files</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">The short version: if it is not in the row, it will not be in the film</h2>
+<h2 id="section-1">1. Station goal: if it is not in the row, it will not be in the film</h2>
 <p>A storyboard for AI filmmaking is not a sketch; it is a production contract. Every row has to tell the keyframe artist, the video generator and the editor the same thing. For a 50-second film, use <strong>10 rows × 11 columns</strong> and one machine-readable timeline.</p>
 <p>The 11 columns: <code>shot_id, start_s, end_s, duration_s, scale, move, beat, keyframe, video_takes, key_visual, voice_over</code>.</p>
 <ul>
@@ -81,7 +86,7 @@
 <li><strong>Keyframe and voice-over columns point to files</strong>, not descriptions: the same IDs are used in stations 04, 05, 06 and 08.</li>
 </ul>
 <p><strong>Not for</strong>: people who want to improvise shots during generation. Changing a row later means regenerating keyframes and takes.</p>
-<h2 id="section-2">Inputs and pre-flight</h2>
+<h2 id="section-2">2. Pre-flight check</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
@@ -93,7 +98,14 @@
 <tr><td>Timeline template</td><td><a href="../../../en/studio/downloads/">Downloads</a></td><td>No single source of truth</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Local route (main path)</h2>
+<h2 id="section-3">3. Inputs &amp; downloads</h2>
+<p>Put these inputs in the project folder before starting; templates and the full pack live on <a href="../../../en/studio/downloads/">Downloads</a>. For free B-roll, plates and source keyframes, start from the <a href="https://res.tvcn.org/en/ai-assets/">CC BY 4.0 asset library</a>.</p>
+<ul>
+<li>Three scenes and narration table from 02_script/script.md</li>
+<li>03-storyboard templates (shotlist.csv and timeline.json)</li>
+<li>Film spec: 50 s / 10 shots / 24 fps</li>
+</ul>
+<h2 id="section-4">4. Step-by-step: local route (main path)</h2>
 <ol>
 <li><strong>Create the header row.</strong> Use exactly the 11 column names above; lowercase with underscores so scripts can read them.</li>
 <li><strong>Fill one row per beat.</strong> Time: start at 0, add 5 each row. Scale: wide, medium, close-up, over-shoulder, medium-close. Move: slow push-in, static with slight drift, static, slow truck, slow pull-back.</li>
@@ -102,9 +114,9 @@
 <li><strong>Check the arithmetic.</strong> Sum durations = 50; every VO starts and ends inside its own shot; every SFX start is inside its shot; no shot has two main actions.</li>
 <li><strong>Write <code>storyboard.md</code></strong>: three head jumps (S04→S05, S06→S07, S09→S10), risk shots and the take plan.</li>
 </ol>
-<h2 id="section-4">Copyable checking prompt</h2>
+<h2 id="section-5">5. Parameters &amp; prompts: Copyable checking prompt</h2>
 <pre class="v5-code"><code class="language-text">You are a continuity checker. Here is a 10-row shot list for a 50-second landscape film. Return a table listing only problems: (1) rows where start + duration ≠ end; (2) total duration ≠ 50.00 s; (3) narration that starts or ends outside its own shot; (4) shots with more than one main action; (5) missing take quota or missing keyframe file. Do not rewrite the story.</code></pre>
-<h2 id="section-5">Worked example: The Ferry Lamp shot list</h2>
+<h2 id="section-6">Worked example: The Ferry Lamp shot list</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Shot</th><th scope="col">Time</th><th scope="col">Scale / move</th><th scope="col">Beat</th><th scope="col">Keyframe</th><th scope="col">Takes</th><th scope="col">Key visual</th><th scope="col">Voice</th></tr>
@@ -127,7 +139,13 @@
 <img src="../../../assets/studio/diagrams/station-storyboard-en.svg" alt="Storyboard and timeline: ten shots of five seconds, ten cut points from 0 to 50 seconds, five narration cues and ten sound effects" width="960" height="420" loading="lazy" decoding="async">
 <figcaption>Figure 1 · Ten rows × five seconds: every later station reads the same cut grid <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-7">6. Outputs &amp; file tree</h2>
+<p>When this station is done, at least these files should exist in the project folder (same names as the Ferry Lamp project):</p>
+<ul>
+<li><code>03_storyboard/shotlist.csv</code>: 10 rows × 11 columns</li>
+<li><code>timeline.json</code>: 10-shot timing, narration, cut points</li>
+</ul>
+<h2 id="section-8">7. Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>CSV has 10 data rows and exactly the 11 named columns</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Duration sum = 50.00 s; cut points 0/5/10/15/20/25/30/35/40/45/50</span></label></li>
@@ -137,7 +155,7 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>timeline.json</code> matches the CSV row by row</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>storyboard.md</code> lists the three key jumps and risk shots</span></label></li>
 </ul>
-<h2 id="section-7">Common failures and fixes</h2>
+<h2 id="section-9">8. Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
@@ -150,7 +168,7 @@
 <tr><td>CSV and timeline diverge</td><td>Two hand-edited copies</td><td>Make <code>timeline.json</code> the only source</td><td>Regenerate tables from the JSON</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Cost and time</h2>
+<h2 id="section-10">9. Time &amp; resources</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
@@ -161,13 +179,60 @@
 <tr><td>First-round take budget</td><td>24 takes + 1 rerun = 25</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">Sources and next step</h2>
+<h2 id="section-11">10. Next steps &amp; links: sources and next step</h2>
 <ul>
 <li>Studio shotlist template: <a href="../../../en/studio/downloads/">Downloads</a></li>
 <li>JSON format reference: https://www.json.org/</li>
 <li>CSV format reference (RFC 4180): https://www.rfc-editor.org/rfc/rfc4180</li>
 </ul>
 <p>Next: <a href="../../../en/studio/keyframes/">Station 04 Keyframes</a> — turn 5 boards and 10 first frames into consistent characters.</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. Version &amp; evidence</h2>
+<ul>
+<li>Reference-machine run 2026-12-27: about 20 min; first quota 24 takes plus one S03 reroll.</li>
+<li>Templates and pack v2.2.0 (2026-12-27); this page is AI-assisted editing; reference machine RTX 5090 Laptop 24 GB / Windows.</li>
+<li>Evidence on this page comes only from mainline B (The Ferry Lamp) reference run on 2026-12-27 (L3). Mainlines A product spot (P3), C talking-head/UGC (P4) and D vertical drama (P5) have no full 10-station run yet; B’s numbers are never borrowed for them.</li>
+</ul>
+<h2 id="section-13">12. Download this station’s files</h2>
+<p>Download the templates, full pack or matching Ferry Lamp sample files for this station; hashes are noted next to each link.</p>
+<ul>
+<li><a href="../../../assets/studio/templates/en/03-shotlist.csv">03-shotlist.csv (station template)</a></li>
+<li><a href="../../../assets/studio/sample/timeline.json">timeline.json (10-shot timeline)</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip">ferry-lamp-sample-kit.zip (The Ferry Lamp sample kit)</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="storyboard">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">FREE ASSETS · START NOW</p><h2>101 CC BY 4.0 packs you can use at this station</h2><p>Mapped by shot role and duration across 116 published packs: video ZIPs hold MP4s only, source-keyframe PNGs ship separately for I2V first frames. Six are shown here; open the library for all.</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V05-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Insert</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/" style="color:inherit;text-decoration:none">Primates &amp; bears — Animals &amp; wildlife</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v05-03-primates-bears.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-03-primates-bears-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V06-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Insert</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/" style="color:inherit;text-decoration:none">Plant macro — Macro &amp; micro</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v06-02-plant-macro.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v06-02-plant-macro-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V07-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Mood overlay</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v07-04-natural-shadows/" style="color:inherit;text-decoration:none">Natural shadows &amp; reflections — Seasons, light &amp; nature moods</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v07-04-natural-shadows/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v07-04-natural-shadows.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-04-natural-shadows-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V08-06</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/" style="color:inherit;text-decoration:none">Aerial views — Cities &amp; settlements</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v08-06-aerial-views.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-06-aerial-views-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V10-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/" style="color:inherit;text-decoration:none">Roads &amp; bridges — Transport &amp; infrastructure</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v10-01-roads-bridges.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-01-roads-bridges-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V11-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/" style="color:inherit;text-decoration:none">Farm details — Agriculture &amp; countryside</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v11-03-farm-details.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-03-farm-details-stills.zip" download>Stills ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/en/ai-assets/">See all 101 matching packs →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/license/">CC BY 4.0 licence & attribution →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/script/"><small>← Previous · Station 02</small>Station 02 Script: turn ten beats into three shootable scenes, timecodes and subtitle cards →</a><a class="is-next" href="../../../en/studio/keyframes/"><small>Next · Station 04 →</small>Station 04 Keyframes: lock boards first, then render ten landscape first frames →</a></nav>
 

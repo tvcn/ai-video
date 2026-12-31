@@ -20,11 +20,16 @@
 <meta property="og:description" content="RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。">
 <meta property="og:url" content="https://ai.tvcn.org/studio/run/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"参考机实跑记录：《渡口的灯》50 秒横屏主样片从 00 到 09","description":"RTX 5090 Laptop 24GB 参考机按 10 个工位重做横屏主样片《渡口的灯》：16:9 / 1920×1080 / 24fps / 50 秒 / 10 镜 × 5 秒 / 5 句旁白。Qwen-Image 2512 跑 19 个横屏任务（首轮 15 + q2 重跑 4）出 5 张参考板与 10 张终稿首帧、Qwen3-TTS 15 条 take 选 5、ACE-Step 1.5 两条 50 秒配乐、自制 50 秒动态环境声 + 10 个音效、LTX-2.5 出 25 条 1280×704 take（24 条首轮 + S03 无人物重跑 1 条）、FFmpeg 混音两遍 loudnorm + 调色 + 开源字体片头/字幕 + QC 7 项。成片、字幕、关键帧、分轨、日志与样例包可下载。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/studio/run/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"实战片场 Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/studio/run/"}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -104,15 +109,15 @@
 <section class="studio-widget studio-run-page" data-studio-run aria-label="参考机实跑记录">
 <div class="studio-run-hero">
   <div class="studio-run-video">
-    <video controls preload="metadata" playsinline poster="../../assets/studio/sample/final-poster.jpg"><source src="../../assets/studio/sample/final.mp4" type="video/mp4">你的浏览器不支持 HTML5 视频，可直接下载下方成片。</video>
+    <video controls preload="metadata" playsinline poster="../../assets/studio/sample/final-poster.jpg"><source src="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4" type="video/mp4">你的浏览器不支持 HTML5 视频，可直接下载下方成片。</video>
     <p class="studio-run-disclaimer">参考机实跑主样片 · AI 生成画面/旁白/配乐/音效（音效为程序化自制）· 非真人拍摄、非真人配音、非人工盲评、非商业成片交付。</p>
   </div>
   <div class="studio-run-summary">
     <div class="studio-run-stats"><div class="studio-run-stat"><b>50.000 秒</b><span>1920×1080 / 24fps · 10 镜 · 5 句旁白</span></div><div class="studio-run-stat"><b>7 / 7</b><span>QC 检查通过 · -14.1 LUFS / -1.5 dBTP</span></div><div class="studio-run-stat"><b>约 29.1 分钟</b><span>GPU 推理合计（关键帧+BGM+LTX；不含排队 731.4 分钟）</span></div><div class="studio-run-stat"><b>23,936 MiB</b><span>GPU 显存峰值（整卡采样）</span></div><div class="studio-run-stat"><b>25 → 10</b><span>LTX-2.5 take 选片（英雄镜 3 条，其余 2 条）</span></div><div class="studio-run-stat"><b>106.25 MB</b><span>站点样片资产 + 样例包（成片 68.93 MB）</span></div></div>
-    <div class="studio-run-actions"><a class="studio-btn studio-btn-primary" href="../../assets/studio/sample/final.mp4" download>下载成片 MP4</a>
+    <div class="studio-run-actions"><a class="studio-btn studio-btn-primary" href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4" download>下载成片 MP4</a>
     <a class="studio-btn" href="../../assets/studio/sample/final.srt" download>字幕 final.srt</a>
     <a class="studio-btn" href="../../assets/studio/sample/qc.md">QC 报告</a>
-    <a class="studio-btn" href="../../assets/studio/downloads/ferry-lamp-sample-kit.zip" download>样片样例包 sample-kit</a>
+    <a class="studio-btn" href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip" download>样片样例包 sample-kit</a>
     <a class="studio-btn studio-btn-ghost" href="../../assets/studio/sample/run-2026-12-27.json">run.json</a></div>
     <p class="studio-widget-note studio-run-kitsha">样例包 <code>ferry-lamp-sample-kit.zip</code> · SHA-256 <code>220e297fb718ea272873e2ece0306cb54051404ed43acaff101a0e4843f39cbb</code></p>
     <p class="studio-widget-note">全部数字来自本机 2026-12-27 的原始日志（10_logs/ 与 sample/logs/）。本轮 01–03 由制作流程直接定稿，未调用 Ollama，已如实标注；LTX-2.5 原生 1280×704，经后期放大 1920×1080；未使用 SeedVR2。MiniMax H3 本片未使用（附条件免费条款排除美欧英韩发布、限年营收 &lt;US$20M 并须署名，本片面向全球、无对白）。</p>

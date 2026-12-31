@@ -20,11 +20,16 @@
 <meta property="og:description" content="Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/finish/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md","description":"Studio station 8: mix-audio.mjs places five narration lines, the score, dynamic ambience and ten effects from timeline.json into a 50-second 48 kHz/24-bit stereo mix; FFmpeg loudnorm runs twice to reach −14 LUFS and true peak ≤ −1 dBTP; final.mp4 is exported at 1920×1080 24 fps, H.264 High 10–14 Mbps, AAC 192k/48k with a cool-shadow warm-highlight grade, title card and five subtitles; qc-report.mjs runs all 7 checks. Includes measured numbers and an acceptance checklist.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/finish/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/finish/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>final.mp4 (1920×1080, 24 fps, 50 s, −14 LUFS), final.srt (five subtitles), qc.md and qc.json</b></div><div class="v5-ai-task-item"><span>time</span><b>About 25 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: copy FFmpeg/Node commands and read QC numbers</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone publishing without loudness correction or QC</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware: A/B/C all work; CPU can run whisper small and the export</span><span>Licence: check each item</span><span>~12 min read</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC signs off</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable subtitle template (final.srt)</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">1. Station goal: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC signs off</a></li><li><a href="#section-2">2. Pre-flight check</a></li><li><a href="#section-3">3. Inputs &amp; downloads</a></li><li><a href="#section-4">4. Step-by-step: local route (main path)</a></li><li><a href="#section-5">5. Parameters &amp; prompts: Copyable subtitle template (final.srt)</a></li><li><a href="#section-6">Worked example: The Ferry Lamp</a></li><li><a href="#section-7">6. Outputs &amp; file tree</a></li><li><a href="#section-8">7. Acceptance checklist</a></li><li><a href="#section-9">8. Common failures and fixes</a></li><li><a href="#section-10">9. Time &amp; resources</a></li><li><a href="#section-11">10. Next steps &amp; links: sources and next step</a></li><li><a href="#section-12">11. Version &amp; evidence</a></li><li><a href="#section-13">12. Download this station’s files</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">The short version: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC signs off</h2>
+<h2 id="section-1">1. Station goal: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC signs off</h2>
 <p>Station 08 turns the rough cut into a finished film in one pass: <strong>mix → two-pass loudnorm → grade + title + five subtitles → encode → poster frame → 7 QC checks</strong>. Every input comes from <code>timeline.json</code>; do not retype numbers by hand.</p>
 <ul>
 <li><strong>Five subtitles = five narration lines</strong>: in point matches VO; out point = VO out + 0.12 s. Use the open font <strong>LXGW WenKai Medium (OFL 1.1)</strong>, not a commercial system font.</li>
@@ -80,7 +85,7 @@
 <li><strong>qc-report.mjs</strong> checks 7 hard gates: resolution, frame rate, duration, video codec/bitrate, audio parameters, loudness/true peak, subtitle count and timecodes. Any failure blocks delivery.</li>
 </ul>
 <p><strong>Not for</strong>: skipping loudness correction, ignoring QC numbers, or asking the image model to “write subtitles” in the picture.</p>
-<h2 id="section-2">Inputs and pre-flight</h2>
+<h2 id="section-2">2. Pre-flight check</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
@@ -93,7 +98,14 @@
 <tr><td>Font and disk</td><td>LXGW WenKai Medium; ≥5GB free</td><td>Blank Chinese glyphs or disk full</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Local route (main path)</h2>
+<h2 id="section-3">3. Inputs &amp; downloads</h2>
+<p>Put these inputs in the project folder before starting; templates and the full pack live on <a href="../../../en/studio/downloads/">Downloads</a>. For free B-roll, plates and source keyframes, start from the <a href="https://res.tvcn.org/en/ai-assets/">CC BY 4.0 asset library</a>.</p>
+<ul>
+<li>07_edit/edit_v1.mp4 rough cut</li>
+<li>Four stems and 5 narration lines under 05_audio/</li>
+<li>final.srt subtitles and 08-qc-checklist.md</li>
+</ul>
+<h2 id="section-4">4. Step-by-step: local route (main path)</h2>
 <ol>
 <li><strong>Write <code>final.srt</code></strong> from <code>timeline.json</code>: 0.600→4.227, 5.800→9.337, 15.500→19.505, 30.600→33.888, 45.400→48.820 seconds; UTF-8 without BOM.</li>
 <li><strong>Mix five stem types</strong>: <code>mix-audio.mjs</code> reads <code>voice</code>, <code>sfx</code> and <code>beds</code>, mixes to a 50-second 48kHz stereo <code>mix.wav</code>: VO, ten effects, BGM +3.0 dB (fade in 1.5 s / out 2.0 s) and ambience −8.0 dB (fade in 0.6 s).</li>
@@ -110,7 +122,7 @@ node scripts/qc-report.mjs `
   --timeline timeline.json `
   --srt 08_finish/final.srt `
   --out 08_finish/qc.md</code></pre>
-<h2 id="section-4">Copyable subtitle template (<code>final.srt</code>)</h2>
+<h2 id="section-5">5. Parameters &amp; prompts: Copyable subtitle template (<code>final.srt</code>)</h2>
 <pre class="v5-code"><code class="language-text">1
 00:00:00,600 --&gt; 00:00:04,227
 明天大桥通车，这个渡口就要撤了。
@@ -134,7 +146,7 @@ node scripts/qc-report.mjs `
 <img src="../../../assets/studio/diagrams/station-finish-en.svg" alt="Station 8 export flow: rough cut plus multi-stem mix through two-pass loudnorm, grade, title and five subtitles, encode to 1920x1080 24fps H.264, seven QC checks, qc.md and poster frame" width="960" height="460" loading="lazy" decoding="async">
 <figcaption>Figure 1 · One pipeline: subtitles share VO timing, mix reads the timeline, loudness runs twice, QC checks 7 items <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<h2 id="section-6">Worked example: The Ferry Lamp</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Measured / recorded</th></tr>
@@ -154,7 +166,14 @@ node scripts/qc-report.mjs `
 </table></div>
 <p><strong>Fixes and known issues</strong>: FFmpeg <code>drawtext</code> rendered blank Chinese with <code>textfile=</code> on this machine; switching to inline <code>text=</code> and LXGW WenKai fixed it. Colloquial near-homophones in the Mandarin ASR transcript (for example, “reach the shore” heard as “find the dark”) are reported, not edited into the subtitles. The film has no human viewing test; QC is script checks plus frame inspection.</p>
 <figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/08-final-poster.jpg" alt="The Ferry Lamp poster frame at 32.4 seconds: stormy night ferry lit by a warm brass lamp, a small boat heading toward the light" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Frame at 32.4 s from the final film (downscaled from 1920×1080; grade and grain already applied). <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-7">6. Outputs &amp; file tree</h2>
+<p>When this station is done, at least these files should exist in the project folder (same names as the Ferry Lamp project):</p>
+<ul>
+<li><code>08_finish/final.mp4</code>: H.264 + AAC, 1920×1080, 24 fps, 50.000 s</li>
+<li><code>08_finish/final.srt, cover.png, final-poster.jpg</code></li>
+<li><code>08_finish/qc.md, qc.json</code>: 7 QC checks</li>
+</ul>
+<h2 id="section-8">7. Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>final.mp4</code> is 50.000 s ±1 s, 1920×1080, 24 fps CFR, H.264 High, 10–14 Mbps, AAC 192k/48k stereo</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Five subtitle cards, text identical to the five VO lines, timing error ≤ 0.11 s</span></label></li>
@@ -165,7 +184,7 @@ node scripts/qc-report.mjs `
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>ASR finds all five lines (homophones acceptable; missing words not)</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Font, music, effects and model licences logged; bytes and SHA-256 written to <code>manifest.json</code></span></label></li>
 </ul>
-<h2 id="section-7">Common failures and fixes</h2>
+<h2 id="section-9">8. Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
@@ -178,7 +197,7 @@ node scripts/qc-report.mjs `
 <tr><td>Frames show black or broken faces</td><td>Rough cut not inspected closely</td><td>Replace the take at Stations 07/06</td><td>Rerun the finish script; never patch the final file</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Cost and time</h2>
+<h2 id="section-10">9. Time &amp; resources</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
@@ -192,13 +211,62 @@ node scripts/qc-report.mjs `
 <tr><td>Money</td><td>0 CNY</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">Sources and next step</h2>
+<h2 id="section-11">10. Next steps &amp; links: sources and next step</h2>
 <ul>
 <li>FFmpeg loudnorm filter documentation: https://ffmpeg.org/ffmpeg-filters.html#loudnorm</li>
 <li>FFmpeg downloads and docs: https://ffmpeg.org/</li>
 <li>faster-whisper repository: https://github.com/SYSTRAN/faster-whisper</li>
 </ul>
 <p>Next: <a href="../../../en/studio/deliver/">Station 09 Delivery and archive</a> — pack the six deliverables, SHA-256 manifest and licence ledger.</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. Version &amp; evidence</h2>
+<ul>
+<li>Reference-machine run 2026-12-27: two-pass loudnorm + final encode 22.09 s + QC 2.01 s; measured −14.23 LUFS / TP −1.29 dBTP / LRA 6.40, QC 7/7.</li>
+<li>Templates and pack v2.2.0 (2026-12-27); this page is AI-assisted editing; reference machine RTX 5090 Laptop 24 GB / Windows.</li>
+<li>Evidence on this page comes only from mainline B (The Ferry Lamp) reference run on 2026-12-27 (L3). Mainlines A product spot (P3), C talking-head/UGC (P4) and D vertical drama (P5) have no full 10-station run yet; B’s numbers are never borrowed for them.</li>
+</ul>
+<h2 id="section-13">12. Download this station’s files</h2>
+<p>Download the templates, full pack or matching Ferry Lamp sample files for this station; hashes are noted next to each link.</p>
+<ul>
+<li><a href="../../../assets/studio/templates/en/08-qc-checklist.md">08-qc-checklist.md (station template)</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4">final.mp4 (50 s final film)</a></li>
+<li><a href="../../../assets/studio/sample/final.srt">final.srt (subtitles)</a></li>
+<li><a href="../../../assets/studio/sample/qc.md">qc.md (QC report)</a></li>
+<li><a href="../../../assets/studio/sample/final-poster.jpg">final-poster.jpg (final poster frame)</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="finish">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">FREE ASSETS · START NOW</p><h2>31 CC BY 4.0 packs you can use at this station</h2><p>Mapped by shot role and duration across 116 published packs: video ZIPs hold MP4s only, source-keyframe PNGs ship separately for I2V first frames. Six are shown here; open the library for all.</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V17-02</span><span class="v5-tag">6–6s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Mood overlay</span><span class="v5-tag">Transition / texture</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/" style="color:inherit;text-decoration:none">Fluid &amp; smoke — Abstract, FX &amp; transitions</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v17-02-fluid-smoke.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v17-02-fluid-smoke-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V02-05</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v02-05-caves-geology/" style="color:inherit;text-decoration:none">Caves &amp; geology — Mountains &amp; landforms</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v02-05-caves-geology/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v02-05-caves-geology.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-05-caves-geology-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V13-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Background plate</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/" style="color:inherit;text-decoration:none">Labs &amp; future materials — Tech, networks &amp; future</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v13-03-labs-materials.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V17-04</span><span class="v5-tag">6–6s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Mood overlay</span><span class="v5-tag">Transition / texture</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/" style="color:inherit;text-decoration:none">Transitions &amp; mattes — Abstract, FX &amp; transitions</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v17-04-transitions-mattes.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v17-04-transitions-mattes-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V07-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Mood overlay</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/" style="color:inherit;text-decoration:none">Four seasons — Seasons, light &amp; nature moods</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v07-01-four-seasons.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V15-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Insert</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/" style="color:inherit;text-decoration:none">Staples &amp; cooking — Food, drinks &amp; table</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v15-03-staples-cooking.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking-stills.zip" download>Stills ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/en/ai-assets/">See all 31 matching packs →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/license/">CC BY 4.0 licence & attribution →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/edit/"><small>← Previous · Station 07</small>Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script →</a><a class="is-next" href="../../../en/studio/deliver/"><small>Next · Station 09 →</small>Station 09 Delivery and archive: six deliverables, a SHA-256 manifest and the licence ledger →</a></nav>
 

@@ -20,11 +20,16 @@
 <meta property="og:description" content="Studio station 7: a command-line editing route. The single timeline source of truth, timeline.json, fixes ten 5-second shots and cut points 0/5/…/50…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/edit/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script","description":"Studio station 7: a command-line editing route. The single timeline source of truth, timeline.json, fixes ten 5-second shots and cut points 0/5/…/50. render-cut.mjs scales each good shot to fill 1920×1080, normalises to 24 fps, strips audio and hard-cuts a 50.000-second edit_v1.mp4, with a log. DaVinci Resolve / Kdenlive are optional for viewing only.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/edit/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/edit/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>A 50-second rough cut edit_v1.mp4, render-cut.log and edit-notes.md</b></div><div class="v5-ai-task-item"><span>time</span><b>About 15 minutes</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Beginner: copy a command, read the log</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone grading or adding effects during the rough cut</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware: A/B/C all work (1080p24 cutting needs little VRAM)</span><span>Licence: check each item</span><span>~10 min read</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: a rough cut only answers three questions</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable checking prompt</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">1. Station goal: a rough cut only answers three questions</a></li><li><a href="#section-2">2. Pre-flight check</a></li><li><a href="#section-3">3. Inputs &amp; downloads</a></li><li><a href="#section-4">4. Step-by-step: local route (main path)</a></li><li><a href="#section-5">5. Parameters &amp; prompts: Copyable checking prompt</a></li><li><a href="#section-6">Worked example: The Ferry Lamp</a></li><li><a href="#section-7">6. Outputs &amp; file tree</a></li><li><a href="#section-8">7. Acceptance checklist</a></li><li><a href="#section-9">8. Common failures and fixes</a></li><li><a href="#section-10">9. Time &amp; resources</a></li><li><a href="#section-11">10. Next steps &amp; links: sources and next step</a></li><li><a href="#section-12">11. Version &amp; evidence</a></li><li><a href="#section-13">12. Download this station’s files</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">The short version: a rough cut only answers three questions</h2>
+<h2 id="section-1">1. Station goal: a rough cut only answers three questions</h2>
 <p>Order, duration, rhythm. A rough cut is not a final cut, not a grade and not a subtitle pass. It simply puts the ten chosen shots on the timeline in order so you can judge whether 50 seconds works.</p>
 <ul>
 <li><strong>Single source of truth</strong>: <code>timeline.json</code> holds ten shots, five seconds each, cut points <code>0/5/10/15/20/25/30/35/40/45/50</code>, grade <code>1920×1080</code>, frame rate 24 fps.</li>
@@ -81,7 +86,7 @@
 <li><strong>Reference measurement</strong>: 14.4 s to render on the reference machine.</li>
 </ul>
 <p><strong>Not for</strong>: people who want to colour-grade, add transitions and burn subtitles while rough-cutting. Make the ten joins stand up first.</p>
-<h2 id="section-2">Inputs and pre-flight</h2>
+<h2 id="section-2">2. Pre-flight check</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
@@ -93,7 +98,14 @@
 <tr><td>Output folder</td><td><code>07_edit/</code></td><td>Versions and logs mix up</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Local route (main path)</h2>
+<h2 id="section-3">3. Inputs &amp; downloads</h2>
+<p>Put these inputs in the project folder before starting; templates and the full pack live on <a href="../../../en/studio/downloads/">Downloads</a>. For free B-roll, plates and source keyframes, start from the <a href="https://res.tvcn.org/en/ai-assets/">CC BY 4.0 asset library</a>.</p>
+<ul>
+<li>Ten good takes from 06_takes/good/S01–S10.mp4</li>
+<li>10 cut points from timeline.json</li>
+<li>07-edit-timeline.csv and render-cut.mjs</li>
+</ul>
+<h2 id="section-4">4. Step-by-step: local route (main path)</h2>
 <ol>
 <li><strong>Check <code>timeline.json</code></strong>: ten shots; cut points <code>[0,5,10,15,20,25,30,35,40,45,50]</code>; 1920×1080 at 24 fps; total 50.000 s.</li>
 <li><strong>Check good clips</strong>: <code>06_takes/good/</code> has <code>S01.mp4 … S10.mp4</code>, named exactly by shot ID.</li>
@@ -110,7 +122,7 @@
 
 # grab a single midpoint frame to check order
 ffmpeg -y -ss 2.5 -i 07_edit/edit_v1.mp4 -frames:v 1 07_edit/check_02.5s.png</code></pre>
-<h2 id="section-4">Copyable checking prompt</h2>
+<h2 id="section-5">5. Parameters &amp; prompts: Copyable checking prompt</h2>
 <pre class="v5-code"><code class="language-text">Here is a 50-second landscape shot list (10 rows, 5 seconds each). Check three things and return a table:
 1) do the ten durations sum to 50.00 s and do start and end times meet;
 2) do the five narration lines (in points 0.6/5.8/15.5/30.6/45.4 s) fall inside their shots;
@@ -120,7 +132,7 @@ Shot list: {paste shotlist.csv}</code></pre>
 <img src="../../../assets/studio/diagrams/station-edit-en.svg" alt="Editing timeline: video track with ten shots of five seconds for 50 seconds; narration track with five lines at 0.6, 5.8, 15.5, 30.6 and 45.4 seconds; music bed; ambience; ten effects; output edit_v1" width="960" height="460" loading="lazy" decoding="async">
 <figcaption>Figure 1 · Five tracks over 50 seconds: ten hard cuts, five VO lines and ten action effects <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<h2 id="section-6">Worked example: The Ferry Lamp</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Shot</th><th scope="col">Time</th><th scope="col">Source clip</th><th scope="col">Join / note</th></tr>
@@ -140,7 +152,13 @@ Shot list: {paste shotlist.csv}</code></pre>
 </table></div>
 <p>Output <code>edit_v1.mp4</code>: 1920×1080, 24 fps, 50.000 s, no audio track.</p>
 <figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/07-edit-timeline.jpg" alt="Contact sheet of ten frames at 2.5 seconds from each shot of the final film, S01 to S10 in order" width="1936" height="444" loading="lazy" decoding="async"><figcaption>Station 07 check: one midpoint frame from each of the ten shots (S01–S10) to verify order and joins. <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-7">6. Outputs &amp; file tree</h2>
+<p>When this station is done, at least these files should exist in the project folder (same names as the Ferry Lamp project):</p>
+<ul>
+<li><code>07_edit/edit_v1.mp4</code>: 50.000 s rough cut</li>
+<li><code>07_edit/render-cut.log, edit-notes.md</code></li>
+</ul>
+<h2 id="section-8">7. Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>timeline.json</code> has ten shots, ten cut points, 1920×1080, 24 fps matching the shot list</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Five VO lines and ten SFX fall inside their shots in <code>timeline.json</code></span></label></li>
@@ -150,7 +168,7 @@ Shot list: {paste shotlist.csv}</code></pre>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>render-cut.log</code> kept with command and timing</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>No shot duration changed or effects added during rough cut</span></label></li>
 </ul>
-<h2 id="section-7">Common failures and fixes</h2>
+<h2 id="section-9">8. Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
@@ -163,7 +181,7 @@ Shot list: {paste shotlist.csv}</code></pre>
 <tr><td>A shot is black or frozen</td><td>Corrupt or short source take</td><td>Check duration and frames with <code>ffprobe</code></td><td>Regenerate one take at Station 06</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Cost and time</h2>
+<h2 id="section-10">9. Time &amp; resources</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
@@ -174,7 +192,7 @@ Shot list: {paste shotlist.csv}</code></pre>
 <tr><td>Money</td><td>0 CNY</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">Sources and next step</h2>
+<h2 id="section-11">10. Next steps &amp; links: sources and next step</h2>
 <ul>
 <li>FFmpeg documentation: https://ffmpeg.org/</li>
 <li>ffprobe documentation: https://ffmpeg.org/ffprobe.html</li>
@@ -182,6 +200,54 @@ Shot list: {paste shotlist.csv}</code></pre>
 <li>Kdenlive (optional GUI): https://kdenlive.org/</li>
 </ul>
 <p>Next: <a href="../../../en/studio/finish/">Station 08 Finish</a> — turn the rough cut into <code>final.mp4</code>, <code>final.srt</code> and <code>qc.md</code>.</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. Version &amp; evidence</h2>
+<ul>
+<li>Reference-machine run 2026-12-27: Node + FFmpeg render-cut.mjs took 14.4 s; 10 hard-cut shots total 50.000 s.</li>
+<li>Templates and pack v2.2.0 (2026-12-27); this page is AI-assisted editing; reference machine RTX 5090 Laptop 24 GB / Windows.</li>
+<li>Evidence on this page comes only from mainline B (The Ferry Lamp) reference run on 2026-12-27 (L3). Mainlines A product spot (P3), C talking-head/UGC (P4) and D vertical drama (P5) have no full 10-station run yet; B’s numbers are never borrowed for them.</li>
+</ul>
+<h2 id="section-13">12. Download this station’s files</h2>
+<p>Download the templates, full pack or matching Ferry Lamp sample files for this station; hashes are noted next to each link.</p>
+<ul>
+<li><a href="../../../assets/studio/templates/en/07-edit-timeline.csv">07-edit-timeline.csv (station template)</a></li>
+<li><a href="../../../assets/studio/sample/timeline.json">timeline.json (10-shot timeline)</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/final.mp4">final.mp4 (50 s final film)</a></li>
+<li><a href="../../../assets/studio/downloads/local-ai-film-pack.zip">local-ai-film-pack.zip (pack v2.2.0)</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="edit">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">FREE ASSETS · START NOW</p><h2>116 CC BY 4.0 packs you can use at this station</h2><p>Mapped by shot role and duration across 116 published packs: video ZIPs hold MP4s only, source-keyframe PNGs ship separately for I2V first frames. Six are shown here; open the library for all.</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V12-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Insert</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/" style="color:inherit;text-decoration:none">Smart production — Industry, energy &amp; making</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v12-02-smart-production.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V14-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">Background plate</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v14-03-earth-orbit/" style="color:inherit;text-decoration:none">Earth from orbit — Space, planets &amp; cosmos</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v14-03-earth-orbit/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v14-03-earth-orbit.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v14-03-earth-orbit-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V16-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Background plate</span><span class="v5-tag">Transition / texture</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v16-03-paper-ink-books/" style="color:inherit;text-decoration:none">Paper, ink &amp; books — Objects, materials &amp; textures</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v16-03-paper-ink-books/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v16-03-paper-ink-books.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v16-03-paper-ink-books-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V18-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Insert</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v18-02-festivals-folk/" style="color:inherit;text-decoration:none">Festivals &amp; folk imagery — Everyday life, festivals &amp; culture</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v18-02-festivals-folk/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v18-02-festivals-folk.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-02-festivals-folk-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V20-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v20-02-heritage-ornament/" style="color:inherit;text-decoration:none">Heritage ornament — Heritage &amp; historical imagery</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v20-02-heritage-ornament/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v20-02-heritage-ornament.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-02-heritage-ornament-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">FA07</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Background plate</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/audiobook-ambience/" style="color:inherit;text-decoration:none">Audiobook &amp; storybook: rain on leaves and fireplace embers</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/audiobook-ambience/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--audiobook-ambience-stills.zip" download>Stills ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/en/ai-assets/">See all 116 matching packs →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/license/">CC BY 4.0 licence & attribution →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/video/"><small>← Previous · Station 06</small>Station 06 Shot generation: pass the licence gate first, then pick the best takes →</a><a class="is-next" href="../../../en/studio/finish/"><small>Next · Station 08 →</small>Station 08 Subtitles, mix and export: one pipeline to final.mp4, final.srt and qc.md →</a></nav>
 

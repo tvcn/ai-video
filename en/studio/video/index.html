@@ -20,11 +20,16 @@
 <meta property="og:description" content="Studio station 6: choose video models by the free-commercial gate first (log every condition) → quality and output → fit, reputation and fewer conditions…">
 <meta property="og:url" content="https://ai.tvcn.org/en/studio/video/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN Xiaoguang brand share cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Station 06 Shot generation: pass the licence gate first, then pick the best takes","description":"Studio station 6: choose video models by the free-commercial gate first (log every condition) → quality and output → fit, reputation and fewer conditions. The Ferry Lamp uses LTX-2.5 landscape image-to-video (1280×704, 121 frames, 24 fps; conditional free commercial under US$10M revenue, no direct competition, AI disclosure, logged). Wan 2.2 5B (Apache-2.0) is the zero-condition fallback; MiniMax H3 is not used in this film (only outside the US/EU/UK/Korea, under US$20M revenue, with “Powered by MiniMax H3” credit). 25 takes: 24 first round plus one S03 no-people rerun; 10 shots selected.","inLanguage":"en","url":"https://ai.tvcn.org/en/studio/video/","datePublished":"2026-12-27","dateModified":"2026-12-27","articleSection":"Studio","author":{"@type":"Organization","name":"TVCN Studio","url":"https://tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/en/studio/video/"}</script>
 <link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/studio.css?v=f870ad85">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../../assets/studio.css?v=23bd7ad2">
+<link rel="stylesheet" href="../../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/en/feed.xml">
@@ -70,9 +75,9 @@
   <div class="v5-ai-task"><div class="v5-ai-task-item"><span>output</span><b>Ten chosen clips, 25 candidate takes and shot-log.csv / takes-log.jsonl</b></div><div class="v5-ai-task-item"><span>time</span><b>60–90 minutes (about 26 min pure LTX compute for 25 takes plus selection)</b></div><div class="v5-ai-task-item"><span>cost</span><b>0 CNY (ignore local electricity)</b></div><div class="v5-ai-task-item"><span>difficulty</span><b>Intermediate: run the workflow, inspect frames, read logs</b></div><div class="v5-ai-task-item"><span>not_for</span><b>Anyone who expects one take per shot or refuses to compare takes</b></div></div>
   <div class="article-meta"><span>Studio</span><span>TVCN Studio</span><span>Updated 2026-12-27</span><span>Review due 2027-06-25</span><span>Hardware: Tier A 24GB runs LTX-2.5; tier B 12–16GB runs Wan 2.2 5B; tier C cloud top-up</span><span>Licence: check each item</span><span>~13 min read</span></div>
 </header>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">The short version: licence gate first, quality second</a></li><li><a href="#section-2">Inputs and pre-flight</a></li><li><a href="#section-3">Local route (main path)</a></li><li><a href="#section-4">Copyable prompts</a></li><li><a href="#section-5">Worked example: The Ferry Lamp</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Common failures and fixes</a></li><li><a href="#section-8">Cost and time</a></li><li><a href="#section-9">Sources and next step</a></li></ol></nav>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">1. Station goal: licence gate first, quality second</a></li><li><a href="#section-2">2. Pre-flight check</a></li><li><a href="#section-3">3. Inputs &amp; downloads</a></li><li><a href="#section-4">4. Step-by-step: local route (main path)</a></li><li><a href="#section-5">5. Parameters &amp; prompts: Copyable prompts</a></li><li><a href="#section-6">Worked example: The Ferry Lamp</a></li><li><a href="#section-7">6. Outputs &amp; file tree</a></li><li><a href="#section-8">7. Acceptance checklist</a></li><li><a href="#section-9">8. Common failures and fixes</a></li><li><a href="#section-10">9. Time &amp; resources</a></li><li><a href="#section-11">10. Next steps &amp; links: sources and next step</a></li><li><a href="#section-12">11. Version &amp; evidence</a></li><li><a href="#section-13">12. Download this station’s files</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">The short version: licence gate first, quality second</h2>
+<h2 id="section-1">1. Station goal: licence gate first, quality second</h2>
 <p>Video generation is the most expensive and most licence-sensitive step. The selection order cannot be reversed: <strong>first the free-commercial gate</strong> (conditions such as revenue caps, territory limits, credit or AI disclosure are allowed only when checked and logged), <strong>then quality and output within that pool</strong>, <strong>then pipeline fit, community reputation and fewer conditions at equal quality</strong>; Apache-2.0 / MIT models stay available as zero-condition fallbacks.</p>
 <ul>
 <li><strong>LTX-2.5</strong> ran <em>The Ferry Lamp</em>: landscape image-to-video at 1280×704, 121 frames, 24 fps, 5.04 s natively then hard-cut to 5.000 s. Its open model licence is conditional free commercial — under US$10M combined annual revenue, no direct competition, AI disclosure as required, no regional exclusion — and is logged in the ledger. It is <strong>not</strong> a zero-condition licence; if a condition fails or zero conditions are required, switch to Wan 2.2 5B at the same tier.</li>
@@ -80,7 +85,7 @@
 <li><strong>2–3 takes per shot</strong>: hero shots S01/S06/S07/S10 get 3 takes; the other six get 2. Inspect 3–5 frames per take and write down why each rejected take lost.</li>
 </ul>
 <p><strong>Not for</strong>: people who expect the first take to be final, or who skip the licence and publish outputs of a non-commercial model.</p>
-<h2 id="section-2">Inputs and pre-flight</h2>
+<h2 id="section-2">2. Pre-flight check</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Input</th><th scope="col">Where from</th><th scope="col">If missing</th></tr>
@@ -92,7 +97,14 @@
 <tr><td>Output folders</td><td><code>06_takes/raw</code>, <code>06_takes/good</code>, <code>10_logs</code></td><td>Candidates and finals mix up</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Local route (main path)</h2>
+<h2 id="section-3">3. Inputs &amp; downloads</h2>
+<p>Put these inputs in the project folder before starting; templates and the full pack live on <a href="../../../en/studio/downloads/">Downloads</a>. For free B-roll, plates and source keyframes, start from the <a href="https://res.tvcn.org/en/ai-assets/">CC BY 4.0 asset library</a>.</p>
+<ul>
+<li>04_keyframes/final/S01–S10.png and boards</li>
+<li>5 s per shot from 03_storyboard/timeline.json</li>
+<li>06-prompt-pack.md and the logged licence ledger</li>
+</ul>
+<h2 id="section-4">4. Step-by-step: local route (main path)</h2>
 <ol>
 <li><strong>Confirm workflow and model</strong>: <code>workflows/ltx25-i2v-1280x704-5s.json</code> (1280×704, 121 frames, 24 fps); check licence and VRAM (reference peak 23,936 MiB).</li>
 <li><strong>Run the first round of 24 takes</strong>: 3 each for S01/S06/S07/S10, 2 each for the other six. Log seed, <code>elapsed_s</code>, <code>queue_s</code> and <code>peak_vram_mib</code> for every take in <code>takes-log.jsonl</code>.</li>
@@ -106,7 +118,7 @@
   --image out/keyframes/v2_kf_s01_q1_00001_.png `
   --prompt &quot;首帧定稿；镜头极缓慢推近渡口与码头尽头的煤油灯，黄昏微风轻晃灯身，河面薄雾缓慢流动，老周背影抬手把灯挂稳后放下手，动作克制自然，镜头平稳，写实电影感，16:9。&quot; `
   --seed 20261535 --length 121 --prefix studio/v2_s01_take3 --out out/takes</code></pre>
-<h2 id="section-4">Copyable prompts</h2>
+<h2 id="section-5">5. Parameters &amp; prompts: Copyable prompts</h2>
 <pre class="v5-code"><code class="language-text">[Shot motion prompt template]
 Keep the first frame unchanged; {camera: static / very slow push-in / slow truck / slow pull-back}; {one main action};
 {environment motion: rain / wind / mist / lamp flame}; {constraints: only one lamp / no people / back view only};
@@ -119,7 +131,7 @@ person, human figure, face, old man, man, headscarf, shawl, hands, glasses, bear
 <img src="../../../assets/studio/diagrams/station-video-en.svg" alt="Station 6 video generation flow: ten first frames enter the LTX-2.5 landscape workflow, 2 to 3 takes per shot, ten selected by frame inspection; H3 not used in this film, Wan 2.2 zero-condition fallback" width="960" height="420" loading="lazy" decoding="async">
 <figcaption>Figure 1 · Licence first, multiple takes second: 25 raw takes yield 10 selected shots <span class="media-credit">Original TVCN diagram · CC BY-SA 4.0</span></figcaption>
 </figure>
-<h2 id="section-5">Worked example: The Ferry Lamp</h2>
+<h2 id="section-6">Worked example: The Ferry Lamp</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Measurement</th></tr>
@@ -152,7 +164,13 @@ person, human figure, face, old man, man, headscarf, shawl, hands, glasses, bear
 </table></div>
 <p><strong>Known fixes</strong>: shared GPU queue waits were listed separately from execution time. The two S03 failures and the one rerun are kept in the log, not deleted. Native 1280×704 is upscaled later, not called native 1080p.</p>
 <figure class="studio-figure"><img src="../../../assets/studio/sample/evidence/06-takes-mid.jpg" alt="Contact sheet of all 25 LTX-2.5 takes at 2.6 seconds, in shot and take order, including the S03 no-people rerun and failed takes" width="1940" height="1116" loading="lazy" decoding="async"><figcaption>Station 06 output: 25 LTX-2.5 takes at the 2.6 s midpoint, including rejected versions and the failed S03 takes. <span class="media-credit">AI-generated · reference-machine sample</span></figcaption></figure>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-7">6. Outputs &amp; file tree</h2>
+<p>When this station is done, at least these files should exist in the project folder (same names as the Ferry Lamp project):</p>
+<ul>
+<li><code>06_takes/raw/: 25 raw takes</code>: 24 first round + 1 S03 reroll</li>
+<li><code>06_takes/good/S01–S10.mp4: 10 chosen good takes after frame review</code></li>
+</ul>
+<h2 id="section-8">7. Acceptance checklist</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span><code>takes-log.jsonl</code> logs model, seed, elapsed, queue, peak VRAM and status for every take</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>First-round quota matches the shot list (3/2/2/2/2/3/3/2/2/3); S03 rerun has its own entry</span></label></li>
@@ -162,7 +180,7 @@ person, human figure, face, old man, man, headscarf, shawl, hands, glasses, bear
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All 25 raw takes kept for traceability</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Video model licence logged; no non-commercial or research model; H3 outputs not public</span></label></li>
 </ul>
-<h2 id="section-7">Common failures and fixes</h2>
+<h2 id="section-9">8. Common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">Fix first</th><th scope="col">Then</th></tr>
@@ -175,7 +193,7 @@ person, human figure, face, old man, man, headscarf, shawl, hands, glasses, bear
 <tr><td>A better-looking model is non-commercial</td><td>Looking only at quality</td><td>Read the model card and licence</td><td>Use Wan 2.2 or another in-gate model</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Cost and time</h2>
+<h2 id="section-10">9. Time &amp; resources</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Item</th><th scope="col">Reference</th></tr>
@@ -188,13 +206,60 @@ person, human figure, face, old man, man, headscarf, shawl, hands, glasses, bear
 <tr><td>Selection by hand</td><td>About 30–40 min (not separately timed)</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-9">Sources and next step</h2>
+<h2 id="section-11">10. Next steps &amp; links: sources and next step</h2>
 <ul>
 <li>Wan 2.2 (Apache-2.0 fallback): https://github.com/Wan-Video/Wan2.2</li>
 <li>ComfyUI documentation: https://docs.comfy.org/</li>
 <li>ComfyUI repository: https://github.com/comfyanonymous/ComfyUI</li>
 </ul>
 <p>Next: <a href="../../../en/studio/edit/">Station 07 Edit</a> — hard-cut the ten good shots into a 50-second rough cut.</p>
+<!-- station-template-v1 -->
+<h2 id="section-12">11. Version &amp; evidence</h2>
+<ul>
+<li>Reference-machine run 2026-12-27: 25 LTX-2.5 takes (conditional, logged), 1,566.1 s GPU execution, 23,936 MiB peak VRAM; Wan 2.2 5B zero-condition fallback not run.</li>
+<li>Templates and pack v2.2.0 (2026-12-27); this page is AI-assisted editing; reference machine RTX 5090 Laptop 24 GB / Windows.</li>
+<li>Evidence on this page comes only from mainline B (The Ferry Lamp) reference run on 2026-12-27 (L3). Mainlines A product spot (P3), C talking-head/UGC (P4) and D vertical drama (P5) have no full 10-station run yet; B’s numbers are never borrowed for them.</li>
+</ul>
+<h2 id="section-13">12. Download this station’s files</h2>
+<p>Download the templates, full pack or matching Ferry Lamp sample files for this station; hashes are noted next to each link.</p>
+<ul>
+<li><a href="../../../assets/studio/templates/en/06-prompt-pack.md">06-prompt-pack.md (station template)</a></li>
+<li><a href="https://github.com/tvcn/ai-video/releases/download/ai-assets-2026-12-27/ferry-lamp-sample-kit.zip">ferry-lamp-sample-kit.zip (The Ferry Lamp sample kit)</a></li>
+<li><a href="../../../assets/studio/downloads/local-ai-film-pack.zip">local-ai-film-pack.zip (pack v2.2.0)</a></li>
+</ul><section class="v5-section" id="station-assets" data-station-assets="video">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">FREE ASSETS · START NOW</p><h2>116 CC BY 4.0 packs you can use at this station</h2><p>Mapped by shot role and duration across 116 published packs: video ZIPs hold MP4s only, source-keyframe PNGs ship separately for I2V first frames. Six are shown here; open the library for all.</p></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V10-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/" style="color:inherit;text-decoration:none">Roads &amp; bridges — Transport &amp; infrastructure</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v10-01-roads-bridges.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-01-roads-bridges-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V11-03</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">B-roll</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/" style="color:inherit;text-decoration:none">Farm details — Agriculture &amp; countryside</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-library--vl-v11-03-farm-details.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-03-farm-details-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V13-01</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">B-roll</span><span class="v5-tag">Background plate</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v13-01-data-computing/" style="color:inherit;text-decoration:none">Data &amp; computing — Tech, networks &amp; future</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v13-01-data-computing/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v13-01-data-computing.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-01-data-computing-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V14-04</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Establishing</span><span class="v5-tag">Background plate</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v14-04-space-exploration/" style="color:inherit;text-decoration:none">Space exploration — Space, planets &amp; cosmos</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v14-04-space-exploration/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v14-04-space-exploration.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v14-04-space-exploration-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V16-02</span><span class="v5-tag">6–8s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Background plate</span><span class="v5-tag">Transition / texture</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/" style="color:inherit;text-decoration:none">Engineered materials — Objects, materials &amp; textures</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v16-02-engineered-materials.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v16-02-engineered-materials-stills.zip" download>Stills ZIP</a></div>
+    </article>
+<article class="v5-card" style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div class="v5-res-meta" style="flex-wrap:wrap;gap:6px"><span class="v5-tag">VL-V17-04</span><span class="v5-tag">6–6s</span><span class="v5-tag">I2V source still</span><span class="v5-tag">Mood overlay</span><span class="v5-tag">Transition / texture</span></div>
+      <h3 style="margin:0;font-size:17px"><a href="https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/" style="color:inherit;text-decoration:none">Transitions &amp; mattes — Abstract, FX &amp; transitions</a></h3>
+      <div class="v5-filter-bar" style="gap:6px;margin-top:auto"><a class="v5-btn v5-btn-sm" href="https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/">Pack page →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-library--vl-v17-04-transitions-mattes.zip" download>Video ZIP</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v17-04-transitions-mattes-stills.zip" download>Stills ZIP</a></div>
+    </article></div>
+  <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn" href="https://res.tvcn.org/en/ai-assets/">See all 116 matching packs →</a><a class="v5-btn v5-btn-ghost" href="https://res.tvcn.org/en/ai-assets/license/">CC BY 4.0 licence & attribution →</a></div>
+</section>
 </article>
 <nav class="studio-pager" aria-label="Previous and next station"><a class="is-prev" href="../../../en/studio/voice/"><small>← Previous · Station 05</small>Station 05 Voice and sound: narration, score, ambience and effects on four separate stems →</a><a class="is-next" href="../../../en/studio/edit/"><small>Next · Station 07 →</small>Station 07 Editing: cut ten shots into a 50-second rough cut with an FFmpeg script →</a></nav>
 

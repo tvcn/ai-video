@@ -3,7 +3,7 @@
   "pipelineId": "P15",
   "slug": "podcast-interview",
   "anchor": {
-    "still": "/pipelines/assets/P15-podcast-interview/anchor.png",
+    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--anchor.png",
     "promptZh": "三位虚构嘉宾围绕“第一次失败”的播客圆桌：真实录音逻辑 + 章节与竖屏切片；待实跑。",
     "promptEn": "A fictional three-guest podcast roundtable about first failures: real-recording logic with chapters and vertical clips; run pending."
   },

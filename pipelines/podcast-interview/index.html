@@ -20,11 +20,16 @@
 <meta property="og:description" content="把多人录音或访谈实拍做成可听的音频节目、可看的字幕视频和可传播的竖屏切片：先保住真实说话人的语气与上下文，再用本地转写、章节、配音与包装补全。">
 <meta property="og:url" content="https://ai.tvcn.org/pipelines/podcast-interview/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）","description":"把多人录音或访谈实拍做成可听的音频节目、可看的字幕视频和可传播的竖屏切片：先保住真实说话人的语气与上下文，再用本地转写、章节、配音与包装补全。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/podcast-interview/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/podcast-interview/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/pipelines.css?v=ad914118">
-<link rel="stylesheet" href="../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -76,6 +81,7 @@
   <p class="article-deck">把多人录音或访谈实拍做成可听的音频节目、可看的字幕视频和可传播的竖屏切片：先保住真实说话人的语气与上下文，再用本地转写、章节。</p>
   <div class="article-meta"><span class="pl-meta-id">P15</span><span class="pl-badge is-live">已实跑 · 有样片</span><span>10 个工位</span><span>硬件 A/B/C</span><span>许可：需逐项核对</span><span>编辑 2026-12-29</span><span>复核 2027-06-29</span><span>约 14 分钟</span></div>
 </header>
+<div class="v5-note" data-evidence-grade="L2" style="margin:10px 0 0"><b>L2</b> · 管线证据等级：L2 已实跑片段/样片：完整成片待补 <span class="v5-small v5-muted">（L3 才可称完整实跑；L2 已实跑片段/样片，完整成片待补；L1 路线说明，未实跑）</span></div>
 <nav class="pl-station-strip" aria-label="配套 Studio 10 工位教材">
   <span class="pl-station-strip-label">配套 Studio 通用教材</span>
   <div><a href="../../studio/brief/"><b>00</b>立项</a><a href="../../studio/story/"><b>01</b>故事</a><a href="../../studio/script/"><b>02</b>剧本</a><a href="../../studio/storyboard/"><b>03</b>分镜</a><a href="../../studio/keyframes/"><b>04</b>定妆与关键帧</a><a href="../../studio/voice/"><b>05</b>声音</a><a href="../../studio/video/"><b>06</b>镜头生成</a><a href="../../studio/edit/"><b>07</b>剪辑</a><a href="../../studio/finish/"><b>08</b>字幕混音导出</a><a href="../../studio/deliver/"><b>09</b>交付与归档</a></div>
@@ -94,7 +100,7 @@
     <span>全站许可登记 54 个模型 + 6 个工具</span>
   </div>
   <div class="pl-evidence-player">
-    <video controls playsinline preload="metadata" poster="../../pipelines/assets/P15-podcast-interview/poster.jpg" src="../../pipelines/assets/P15-podcast-interview/main.mp4">
+    <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4">
       你的浏览器不支持内嵌视频，请下载样片 MP4。
     </video>
     <div class="pl-evidence-caption">
@@ -109,18 +115,18 @@
   <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
       <div class="pl-branch-head"><b>《圆桌上的三句话》 · 主样片</b><span>Qwen-Image 2512 / Qwen3-TTS 0.6B / FFmpeg</span></div>
       <div class="pl-branch-media ">
-        <video controls playsinline preload="metadata" poster="../../pipelines/assets/P15-podcast-interview/poster.jpg" src="../../pipelines/assets/P15-podcast-interview/main.mp4"></video>
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4"></video>
       </div>
       <p>AI 合成虚构圆桌样片：3 个内置合成音色（Uncle_Fu / Serena / Dylan），无真人录音与真人嘉宾；封面与画面为 Qwen-Image 2512 原创图 + FFmpeg 2.5D 缓慢推拉，配乐为 ACE-Step 1.5 原创 BGM。用于验证音频优先管线的多音色、章节卡、字幕与竖屏切片结构，不冒充真实访谈。</p>
-      <p class="pl-small">16:9 · 1280×720 · 67.53s · <a href="../../pipelines/assets/P15-podcast-interview/main.mp4" download>下载 MP4</a></p>
+      <p class="pl-small">16:9 · 1280×720 · 67.53s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4" download>下载 MP4</a></p>
     </article>
 <article class="pl-branch-card" data-branch="branch-vertical">
       <div class="pl-branch-head"><b>竖屏切片</b><span>Qwen-Image 2512 / Qwen3-TTS 0.6B / FFmpeg</span></div>
       <div class="pl-branch-media ">
-        <video controls playsinline preload="metadata" poster="../../pipelines/assets/P15-podcast-interview/poster.jpg" src="../../pipelines/assets/P15-podcast-interview/branch-vertical.mp4"></video>
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--branch-vertical.mp4"></video>
       </div>
       <p>9:16 竖屏重构切片</p>
-      <p class="pl-small">9:16 · 720×1280 · 15s · <a href="../../pipelines/assets/P15-podcast-interview/branch-vertical.mp4" download>下载 MP4</a></p>
+      <p class="pl-small">9:16 · 720×1280 · 15s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--branch-vertical.mp4" download>下载 MP4</a></p>
     </article></div>
   
   <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
@@ -195,7 +201,7 @@
 <li>按章节剪出 60–90 秒访谈精剪与 3 条竖屏切片，生成封面与 AI 标识，检查断章取义和响度后交付音频、视频与切片清单。</li>
 </ol>
 <h2 id="section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</h2>
-<blockquote class="v5-quote"><p>读法：主选前提默认是发布主体年营收与分发市场满足该模型的附条件许可；不满足就直接走备选/降级，不要先出片再补授权。每个工位结束后，用最后一列写清“什么算过关”再进入下一站。</p></blockquote>
+<blockquote class="v5-quote"><p>读法（播客 / 访谈 / 圆桌）：主选前提默认是发布主体年营收与分发市场满足该模型的附条件许可；不满足就直接走备选/降级，不要先出片再补授权。做播客 / 访谈 / 圆桌时，每个工位结束后，用最后一列写清“什么算过关”再进入下一站。</p></blockquote>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">工位</th><th scope="col">候选短名单</th><th scope="col">本管线主选</th><th scope="col">备选 / 降级</th><th scope="col">理由与验收</th></tr>
@@ -237,15 +243,15 @@
 </ul>
 <h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）。</li>
-<li><strong>参考与素材</strong>：列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
+<li><strong>创意与脚本</strong>：做播客 / 访谈 / 圆桌时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）。</li>
+<li><strong>参考与素材</strong>：播客 / 访谈 / 圆桌要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（以上主选栈全部为可免费商用的 Apache-2.0/MIT 模型与工具，不依赖附条件视频模型；封面用 Qwen-Image 2512，图形用 SVG/FFmpeg。），主栈被许可或显存卡住时可直接切换。</li>
-<li><strong>硬件与工程</strong>：硬件档 A/B/C；先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
+<li><strong>硬件与工程</strong>：硬件档 A/B/C；播客 / 访谈 / 圆桌先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
 <li><strong>目录与版本</strong>：<code>podcast-interview/brief.md</code>、<code>podcast-interview/prompts.csv</code>、<code>podcast-interview/audio/</code>、<code>podcast-interview/out/</code>；每次改动用 v1/v2 版本号，不覆盖上一版。</li>
 </ul>
 <h2 id="section-8">路线分支树与选路</h2>
 <ul>
-<li>主样片分支与备选分支见本页上方样片区与管线分支中心。</li>
+<li>播客 / 访谈 / 圆桌的主样片分支与备选分支见本页上方样片区与管线分支中心。</li>
 </ul>
 <h2 id="section-9">模型与许可核对表</h2>
 <div class="table-scroll"><table class="data-table">
@@ -262,7 +268,7 @@
 <h2 id="section-10">模板与复现包：拿到就能跑</h2>
 <ul>
 <li>一键复现包（文本包）：<code>/repro/P15-podcast-interview-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>播客 / 访谈 / 圆桌复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P15-podcast-interview/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
 <h2 id="section-11">相关素材与下一步（含参考来源）</h2>
@@ -271,10 +277,14 @@
 <li>Qwen3-TTS 仓库：https://github.com/QwenLM/Qwen3-TTS</li>
 <li>faster-whisper 仓库：https://github.com/SYSTRAN/faster-whisper</li>
 <li>ACE-Step 仓库：https://github.com/ace-step/ACE-Step</li>
-<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">24 条管线与选型器</a></li>
+<li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">24 条管线与选型器</a>（播客 / 访谈 / 圆桌）</li>
 </ul>
 <blockquote class="v5-quote"><p>状态说明：本页已补一条本地实跑的 AI 合成多音色圆桌样片（67.5 秒横屏 + 29.8 秒竖屏切片 + 封面 + 双语字幕，2026-12-29），状态由规范稿升为 evidence；三位嘉宾均为内置合成音色的虚构角色，不是真人录音或真人访谈。真实多人录音到位后按同一工位流程替换即可。</p></blockquote>
 </article>
+<section class="pl-diff" id="diff-vs-mainline" data-diff-vs-mainline="P15">
+  <div class="pl-section-head"><div><p class="eyebrow">与主线差异 · VS MAINLINE B</p><h2>P0《渡口的灯》主线怎么走，本管线（P15）差在哪</h2><p>主线 B 是已实跑的 50 秒横屏样板；本管线只把真实元数据与样片状态拿来对照，没跑的镜头不补数字。</p></div></div>
+  <div class="pl-table-wrap"><table class="pl-flow-table"><thead><tr><th>对照项</th><th>主线 B ·《渡口的灯》（P0）</th><th>本管线 P15</th></tr></thead><tbody><tr><td><b>证据等级</b></td><td>L3 完整实跑（10 站 + 成片 + QC）</td><td>L2：已实跑片段/样片：完整成片待补</td></tr><tr><td><b>成片规格</b></td><td>《渡口的灯》50.000 秒 · 1920×1080 · 24fps · 10 镜 × 5 秒 · 5 句旁白 · 零对白</td><td>以本页「先看结论」与顶部样片状态为准；没有成片证据时不写成完整实跑</td></tr><tr><td><b>A 档主选</b></td><td>Qwen-Image 2512 首帧 + LTX-2.5（附条件，&lt;US$10M）+ Qwen3-TTS 0.6B + ACE-Step 1.5</td><td>Qwen3-ASR 0.6B + faster-whisper small 双路回核 + Qwen3 14B/8B 做章节与金句候选 + Qwen3-TTS 0.6B CustomVoice（仅用于明示的 AI 旁白/合成分支）+ ACE-Step 1.5 + FFmpeg。</td></tr><tr><td><b>零条件降级</b></td><td>Wan 2.2 5B I2V + Qwen-Image 2512 + Qwen3-TTS + ACE-Step 1.5，零附加条件</td><td>以上主选栈全部为可免费商用的 Apache-2.0/MIT 模型与工具，不依赖附条件视频模型；封面用 Qwen-Image 2512，图形用 SVG/FFmpeg。</td></tr><tr><td><b>B / C 档</b></td><td>12–16GB 用 Wan 2.2 5B 720p；无独显走 C 档云补位</td><td>B 档用 faster-whisper 单路转写 + 手动校对；C 档仅做音频剪辑和静态封面，不做视频合成。</td></tr><tr><td><b>许可注意</b></td><td>LTX-2.5 属附条件免费商用（年营收 &lt;US$10M、不直接竞争、AI 披露，已登记）；零条件换 Wan 2.2 5B</td><td>Qwen3-ASR、faster-whisper、Qwen3、Qwen3-TTS、ACE-Step 1.5、Qwen-Image 2512 均为宽松许可；嘉宾录音和肖像必须取得书面授权；不得用声音克隆冒充真人；如使用 H3 画面仅限允许市场路径，不进入全球默认页。</td></tr><tr><td><b>硬件与耗时</b></td><td>24GB 参考机：10 站实跑 GPU 纯执行约 29.1 分钟，首次含装环境/人工约 6–10 小时</td><td>硬件档位：A/B/C</td></tr></tbody></table></div>
+</section>
 <nav class="pl-pager" aria-label="上一条与下一条管线"><a class="is-prev" href="../../pipelines/public-service/"><small>← 上一条管线 P14</small>公益 / 安全 / 政策宣传：本地 AI 视频管线（P14） →</a><a class="is-next" href="../../pipelines/repurpose-clips/"><small>下一条管线 P16 →</small>长视频切条 / 直播切片：本地 AI 视频管线（P16） →</a></nav>
 <div class="related v5-ai-related" aria-label="相关阅读"><span class="sr-only">相关阅读: </span><a href="../../pipelines/public-service/">公益 / 安全 / 政策宣传：本地 AI 视频管线（P14） →</a> <a href="../../pipelines/repurpose-clips/">长视频切条 / 直播切片：本地 AI 视频管线（P16） →</a></div>
 <div class="v5-ai-foot" data-repro-pack>

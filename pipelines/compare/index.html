@@ -8,11 +8,11 @@
 <title>管线对照与分支中心：LTX-2.5 vs MiniMax H3 与图像模型同场景对照 · TVCN AI 做视频</title>
 <meta name="description" content="23 条管线的双旗舰视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../../../assets/favicon.ico" sizes="any">
-<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
-<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" href="../../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
 <link rel="canonical" href="https://ai.tvcn.org/pipelines/compare/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
@@ -20,11 +20,16 @@
 <meta property="og:description" content="23 条管线的双旗舰视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。">
 <meta property="og:url" content="https://ai.tvcn.org/pipelines/compare/">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TVCN 小光品牌分享封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai.tvcn.org/assets/og-cover-ai.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"管线对照与分支中心：LTX-2.5 vs MiniMax H3 与图像模型同场景对照 · TVCN AI 做视频","description":"23 条管线的双旗舰视频 A/B、图像模型分镜对照（真实样图/缺权重标注）与多分支样片。","url":"https://ai.tvcn.org/pipelines/compare/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"TVCN","url":"https://tvcn.org/"}}</script>
-<link rel="stylesheet" href="../../../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../../../assets/pipelines.css?v=ad914118">
-<link rel="stylesheet" href="../../../assets/v5.css?v=ba3cb684">
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/pipelines.css?v=ad914118">
+<link rel="stylesheet" href="../../assets/v5.css?v=3a9523c4">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -43,7 +48,7 @@
     <rect x="38" y="30.9" width="2.8" height="4.5" rx="1.4" fill="#FFFEFA"/>
     <path d="M27.7 41.2Q32 44.4 36.3 41.2" fill="none" stroke="#171A21" stroke-width="2.1" stroke-linecap="round"/><g fill="#D9694A" opacity=".5"><circle cx="21.8" cy="42.3" r="2.3"/><circle cx="42.2" cy="42.3" r="2.3"/></g><path class="v5-c" d="M51.5 9.3L52.81 13.19L56.7 14.5L52.81 15.81L51.5 19.7L50.19 15.81L46.3 14.5L50.19 13.19L51.5 9.3Z"/></symbol></svg>
   <div class="v5-header-inner">
-    <a class="v5-brand" href="../../../" aria-label="TVCN AI 做视频 首页">
+    <a class="v5-brand" href="../../" aria-label="TVCN AI 做视频 首页">
       <span class="v5-brand-badge" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#v5-sun-ai"/></svg></span>
       <span class="v5-brand-text">AI 做视频<small>TVCN · 把 AI 视频做成能交付的作品</small></span>
     </a>
@@ -57,7 +62,7 @@
 </header>
 <main id="main" tabindex="-1">
 <div class="v5-wrap v5-prose v5-ai-page v5-pipelines-page">
-  <div class="v5-lesson-bar"><a href="../../../pipelines/">← 视频管线</a><span class="v5-tag">对照与分支中心</span></div>
+  <div class="v5-lesson-bar"><a href="../../pipelines/">← 视频管线</a><span class="v5-tag">对照与分支中心</span></div>
   <header class="pl-hero"><p class="eyebrow">双旗舰 A/B · 图像模型对照 · 多分支</p>
   <h1>同一场景，不同模型：把差异摊开给你看</h1>
   <p class="article-deck">LTX-2.5 与 MiniMax H3 在各自擅长的工位主跑，并在同首帧、同 brief 下做 5 秒 A/B；未安装的权重如实标缺，不用替代品冒名。</p>
@@ -66,22 +71,22 @@
   <section class="pl-compare-block" id="P0-narrative-short">
       <div class="pl-compare-head">
         <div><span class="pl-id">P0</span> <h2>《渡口的灯》</h2><p class="pl-small">叙事短片 · 叙事与人文</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/narrative-short/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P0-narrative-short/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/narrative-short/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P0-narrative-short/poster.jpg" src="../../../pipelines/assets/P0-narrative-short/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P0-narrative-short/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P0-narrative-short/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P0-narrative-short/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -99,22 +104,22 @@
 <section class="pl-compare-block" id="P1-scenery-atmosphere">
       <div class="pl-compare-head">
         <div><span class="pl-id">P1</span> <h2>《潮汐表》</h2><p class="pl-small">风景 / 氛围 / 旅拍 · 视觉与品牌</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/scenery-atmosphere/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P1-scenery-atmosphere/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/scenery-atmosphere/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P1-scenery-atmosphere/poster.jpg" src="../../../pipelines/assets/P1-scenery-atmosphere/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P1-scenery-atmosphere/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P1-scenery-atmosphere/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P1-scenery-atmosphere/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P1-scenery-atmosphere--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -132,22 +137,22 @@
 <section class="pl-compare-block" id="P2-brand-corporate">
       <div class="pl-compare-head">
         <div><span class="pl-id">P2</span> <h2>《山岚茶事》</h2><p class="pl-small">企业 / 品牌形象 · 视觉与品牌</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/brand-corporate/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P2-brand-corporate/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/brand-corporate/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P2-brand-corporate/poster.jpg" src="../../../pipelines/assets/P2-brand-corporate/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P2-brand-corporate/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P2-brand-corporate/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P2-brand-corporate/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -165,22 +170,22 @@
 <section class="pl-compare-block" id="P3-product-ecommerce">
       <div class="pl-compare-head">
         <div><span class="pl-id">P3</span> <h2>《渡口冷萃茶》</h2><p class="pl-small">产品展示 / 电商 · 商业与产品</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/product-ecommerce/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P3-product-ecommerce/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/product-ecommerce/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P3-product-ecommerce/poster.jpg" src="../../../pipelines/assets/P3-product-ecommerce/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P3-product-ecommerce/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P3-product-ecommerce/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P3-product-ecommerce/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P3-product-ecommerce--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -198,22 +203,22 @@
 <section class="pl-compare-block" id="P4-talking-head-ugc">
       <div class="pl-compare-head">
         <div><span class="pl-id">P4</span> <h2>《小渡的工作台》</h2><p class="pl-small">口播 / 数字人 / UGC · 口播与短剧</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/talking-head-ugc/">看管线详情 →</a><span class="v5-small v5-muted">主样片已因 H3 地域排除下线</span></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/talking-head-ugc/">看管线详情 →</a><span class="v5-small v5-muted">主样片已因 H3 地域排除下线</span></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P4-talking-head-ugc/poster.jpg" src="../../../pipelines/assets/P4-talking-head-ugc/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P4-talking-head-ugc/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P4-talking-head-ugc/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P4-talking-head-ugc/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -231,22 +236,22 @@
 <section class="pl-compare-block" id="P5-vertical-drama">
       <div class="pl-compare-head">
         <div><span class="pl-id">P5</span> <h2>《回声邮局》第 1 集</h2><p class="pl-small">竖屏微短剧 / 连载 · 口播与短剧</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/vertical-drama/">看管线详情 →</a><span class="v5-small v5-muted">主样片已因 H3 地域排除下线</span></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/vertical-drama/">看管线详情 →</a><span class="v5-small v5-muted">主样片已因 H3 地域排除下线</span></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P5-vertical-drama/poster.jpg" src="../../../pipelines/assets/P5-vertical-drama/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P5-vertical-drama/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P5-vertical-drama/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P5-vertical-drama/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -264,22 +269,22 @@
 <section class="pl-compare-block" id="P6-kids-storybook">
       <div class="pl-compare-head">
         <div><span class="pl-id">P6</span> <h2>《小满的纸飞机》</h2><p class="pl-small">儿童 / 亲子 / 绘本 · 亲子与动画</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/kids-storybook/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P6-kids-storybook/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/kids-storybook/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P6-kids-storybook/poster.jpg" src="../../../pipelines/assets/P6-kids-storybook/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P6-kids-storybook/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P6-kids-storybook/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P6-kids-storybook/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -297,22 +302,22 @@
 <section class="pl-compare-block" id="P7-animation-comic">
       <div class="pl-compare-head">
         <div><span class="pl-id">P7</span> <h2>《纸船邮差》</h2><p class="pl-small">动画短片 / 动态漫画 · 亲子与动画</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/animation-comic/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P7-animation-comic/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/animation-comic/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P7-animation-comic/poster.jpg" src="../../../pipelines/assets/P7-animation-comic/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P7-animation-comic/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P7-animation-comic/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P7-animation-comic/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P7-animation-comic--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -330,22 +335,22 @@
 <section class="pl-compare-block" id="P8-music-video">
       <div class="pl-compare-head">
         <div><span class="pl-id">P8</span> <h2>《末班电车》</h2><p class="pl-small">MV / 音乐视觉 · 音乐与图形</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/music-video/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P8-music-video/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/music-video/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P8-music-video/poster.jpg" src="../../../pipelines/assets/P8-music-video/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P8-music-video/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P8-music-video/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P8-music-video/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P8-music-video--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -363,22 +368,22 @@
 <section class="pl-compare-block" id="P9-explainer-tutorial">
       <div class="pl-compare-head">
         <div><span class="pl-id">P9</span> <h2>《一条本地 AI 视频的诞生》</h2><p class="pl-small">知识讲解 / 教程 · 音乐与图形</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/explainer-tutorial/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P9-explainer-tutorial/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/explainer-tutorial/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P9-explainer-tutorial/poster.jpg" src="../../../pipelines/assets/P9-explainer-tutorial/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P9-explainer-tutorial/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P9-explainer-tutorial/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P9-explainer-tutorial/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -396,22 +401,22 @@
 <section class="pl-compare-block" id="P10-documentary-archive">
       <div class="pl-compare-head">
         <div><span class="pl-id">P10</span> <h2>《渡口旧物：一只煤油灯》</h2><p class="pl-small">人文纪录 / 历史档案 · 叙事与人文</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/documentary-archive/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P10-documentary-archive/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/documentary-archive/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P10-documentary-archive/poster.jpg" src="../../../pipelines/assets/P10-documentary-archive/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P10-documentary-archive/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P10-documentary-archive/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P10-documentary-archive/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P10-documentary-archive--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -429,22 +434,22 @@
 <section class="pl-compare-block" id="P11-photo-memoir">
       <div class="pl-compare-head">
         <div><span class="pl-id">P11</span> <h2>《外婆的夏天》</h2><p class="pl-small">照片叙事 / 纪念相册 · 叙事与人文</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/photo-memoir/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P11-photo-memoir/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/photo-memoir/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P11-photo-memoir/poster.jpg" src="../../../pipelines/assets/P11-photo-memoir/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P11-photo-memoir/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P11-photo-memoir/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P11-photo-memoir/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P11-photo-memoir--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -462,22 +467,22 @@
 <section class="pl-compare-block" id="P12-motion-graphics-loop">
       <div class="pl-compare-head">
         <div><span class="pl-id">P12</span> <h2>《潮汐信号》</h2><p class="pl-small">动态图形 / LOOP · 音乐与图形</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/motion-graphics-loop/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P12-motion-graphics-loop/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/motion-graphics-loop/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P12-motion-graphics-loop/poster.jpg" src="../../../pipelines/assets/P12-motion-graphics-loop/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P12-motion-graphics-loop/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P12-motion-graphics-loop/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P12-motion-graphics-loop/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -495,22 +500,22 @@
 <section class="pl-compare-block" id="P13-game-tech-trailer">
       <div class="pl-compare-head">
         <div><span class="pl-id">P13</span> <h2>《潮汐协议》</h2><p class="pl-small">游戏 / 科技概念预告 · 商业与产品</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/game-tech-trailer/">看管线详情 →</a><span class="v5-small v5-muted">主样片已因 H3 地域排除下线</span></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/game-tech-trailer/">看管线详情 →</a><span class="v5-small v5-muted">主样片已因 H3 地域排除下线</span></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P13-game-tech-trailer/poster.jpg" src="../../../pipelines/assets/P13-game-tech-trailer/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P13-game-tech-trailer/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P13-game-tech-trailer/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P13-game-tech-trailer/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -528,22 +533,22 @@
 <section class="pl-compare-block" id="P14-public-service">
       <div class="pl-compare-head">
         <div><span class="pl-id">P14</span> <h2>《高处不慌：高层火灾避险》</h2><p class="pl-small">公益 / 安全宣传 · 视觉与品牌</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/public-service/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P14-public-service/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/public-service/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
-        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="../../../pipelines/assets/P14-public-service/poster.jpg" src="../../../pipelines/assets/P14-public-service/compare/ltx.mp4"></video></figure>
+        <figure><figcaption><b>LTX-2.5</b> · 已就绪</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--compare--ltx.mp4"></video></figure>
         <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页</span></div></figure>
       </div>
       <p class="pl-small">同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、原生音频五个维度 A/B；样片不做整片翻倍重跑。</p>
       <div class="pl-img-grid">
         <figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P14-public-service/compare/qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--compare--qwen-image-2512.png" alt="Qwen-Image 2512" loading="lazy" width="640" height="360">
           <figcaption><b>Qwen-Image 2512</b> · 已跑<br><span class="pl-small">Apache-2.0；实跑栈主视觉/锚点模型。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P14-public-service/compare/z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--compare--z-image-turbo.png" alt="Z-Image Turbo" loading="lazy" width="640" height="360">
           <figcaption><b>Z-Image Turbo</b> · 已跑<br><span class="pl-small">Apache-2.0；8 步 Turbo，速度快，适合草图与风格探索。</span></figcaption>
         </figure><figure class="pl-img-compare ">
-          <img src="../../../pipelines/assets/P14-public-service/compare/moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
+          <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--compare--moss-image.png" alt="MOSS-Image" loading="lazy" width="640" height="360">
           <figcaption><b>MOSS-Image</b> · 已跑<br><span class="pl-small">Apache-2.0；质感与构图候选。</span></figcaption>
         </figure><figure class="pl-img-compare is-pending">
           <div class="pl-img-placeholder"><b>权重未就绪</b><span>不伪造样图</span></div>
@@ -561,7 +566,7 @@
 <section class="pl-compare-block" id="P15-podcast-interview">
       <div class="pl-compare-head">
         <div><span class="pl-id">P15</span> <h2>《圆桌上的三句话》</h2><p class="pl-small">播客 / 访谈 / 圆桌 · 口播与短剧</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/podcast-interview/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P15-podcast-interview/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/podcast-interview/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P15-podcast-interview--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -594,7 +599,7 @@
 <section class="pl-compare-block" id="P16-repurpose-clips">
       <div class="pl-compare-head">
         <div><span class="pl-id">P16</span> <h2>《一场自有片库的三条切片》</h2><p class="pl-small">长视频切条 / 直播切片 · 存量与活动</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/repurpose-clips/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P16-repurpose-clips/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/repurpose-clips/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P16-repurpose-clips--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -627,7 +632,7 @@
 <section class="pl-compare-block" id="P17-localization-dubbing">
       <div class="pl-compare-head">
         <div><span class="pl-id">P17</span> <h2>《渡口的灯》英语配音版</h2><p class="pl-small">多语言配音 / 出海本地化 · 存量与活动</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/localization-dubbing/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P17-localization-dubbing/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/localization-dubbing/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -660,7 +665,7 @@
 <section class="pl-compare-block" id="P18-event-highlight">
       <div class="pl-compare-head">
         <div><span class="pl-id">P18</span> <h2>《雨停之后》快剪结构演示</h2><p class="pl-small">活动 / 婚礼 / 演出快剪 · 存量与活动</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/event-highlight/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P18-event-highlight/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/event-highlight/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P18-event-highlight--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -693,7 +698,7 @@
 <section class="pl-compare-block" id="P19-local-life-food">
       <div class="pl-compare-head">
         <div><span class="pl-id">P19</span> <h2>《巷口晨光烘焙房》概念示意</h2><p class="pl-small">本地生活 / 美食 / 探店 · 本地生活与空间</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/local-life-food/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P19-local-life-food/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/local-life-food/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P19-local-life-food--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -726,7 +731,7 @@
 <section class="pl-compare-block" id="P20-property-interior">
       <div class="pl-compare-head">
         <div><span class="pl-id">P20</span> <h2>《68㎡ 的两居晨光》概念示意</h2><p class="pl-small">家装 / 房产 / 空间漫游 · 本地生活与空间</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/property-interior/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P20-property-interior/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/property-interior/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -759,7 +764,7 @@
 <section class="pl-compare-block" id="P21-audiobook-audio-drama">
       <div class="pl-compare-head">
         <div><span class="pl-id">P21</span> <h2>《灯塔看守人的信》第一章（原创多角色样章）</h2><p class="pl-small">有声书 / 广播剧 / 音频故事 · 音频与直播</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/audiobook-audio-drama/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P21-audiobook-audio-drama/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/audiobook-audio-drama/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P21-audiobook-audio-drama--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -792,7 +797,7 @@
 <section class="pl-compare-block" id="P22-game-stream-vtuber">
       <div class="pl-compare-head">
         <div><span class="pl-id">P22</span> <h2>《最后一局的三秒反转》虚拟主播口播段</h2><p class="pl-small">游戏实况 / 直播高光 / 虚拟主播 · 音频与直播</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/game-stream-vtuber/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../pipelines/assets/P22-game-stream-vtuber/main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/game-stream-vtuber/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P22-game-stream-vtuber--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -825,7 +830,7 @@
 <section class="pl-compare-block" id="P23-instrumental-score">
       <div class="pl-compare-head">
         <div><span class="pl-id">P23</span> <h2>四模型无人声配乐盲测：10 个 brief × 4 模型 × 3 seed</h2><p class="pl-small">纯器乐配乐 / BGM / LOOP · 音频与直播</p></div>
-        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../../pipelines/instrumental-score/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--main.mp4">下载主样片 ↓</a></div>
+        <div class="pl-row"><a class="v5-btn v5-btn-sm" href="../../pipelines/instrumental-score/">看管线详情 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://github.com/tvcn/ai-video/releases/download/ai-audio-2026-12-30/P23-instrumental-score--main.mp4">下载主样片 ↓</a></div>
       </div>
       <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 待补</figcaption><div class="pl-img-placeholder"><b>Pending</b></div></figure>
@@ -882,7 +887,7 @@
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
-<script src="../../../assets/v5.js?v=9ceaef15" defer></script>
+<script src="../../assets/v5.js?v=9ceaef15" defer></script>
 
 </body>
 </html>

@@ -3,7 +3,7 @@
   "pipelineId": "P20",
   "slug": "property-interior",
   "anchor": {
-    "still": "/pipelines/assets/P20-property-interior/anchor.png",
+    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P20-property-interior--anchor.png",
     "promptZh": "真实户型动线 + 实景漫游，AI 仅做标“概念示意”的改造风格图；待真实/授权房源素材。",
     "promptEn": "Real floor-plan circulation and a real-space tour, with AI used only for clearly labelled renovation concepts; run pending real/licensed listing footage."
   },

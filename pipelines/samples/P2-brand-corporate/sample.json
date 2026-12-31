@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); the brand is invented for this sample.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P2-brand-corporate/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--main.mp4",
     "bytes": 9423708
   },
   "masterEn": {
-    "path": "/pipelines/assets/P2-brand-corporate/main-en.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--main-en.mp4",
     "bytes": 9510517
   },
   "poster": {
-    "path": "/pipelines/assets/P2-brand-corporate/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--poster.jpg",
     "bytes": 108136
   },
   "anchor": {
-    "path": "/pipelines/assets/P2-brand-corporate/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P2-brand-corporate--anchor.png",
     "bytes": 1257169
   },
   "branches": [

@@ -14,19 +14,19 @@
   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); general safety illustration only, not a substitute for local fire guidance.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P14-public-service/main.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--main.mp4",
     "bytes": 6375584
   },
   "masterEn": {
-    "path": "/pipelines/assets/P14-public-service/main-en.mp4",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--main-en.mp4",
     "bytes": 6375637
   },
   "poster": {
-    "path": "/pipelines/assets/P14-public-service/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--poster.jpg",
     "bytes": 104611
   },
   "anchor": {
-    "path": "/pipelines/assets/P14-public-service/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P14-public-service--anchor.png",
     "bytes": 1038224
   },
   "branches": [

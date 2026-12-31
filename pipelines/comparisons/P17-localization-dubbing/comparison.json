@@ -3,7 +3,7 @@
   "pipelineId": "P17",
   "slug": "localization-dubbing",
   "anchor": {
-    "still": "/pipelines/assets/P17-localization-dubbing/anchor.png",
+    "still": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-29/P17-localization-dubbing--anchor.png",
     "promptZh": "把一条 45 秒自有短片做成英文字幕 + 已实测英文配音 + 第三语种测试样；待实跑。",
     "promptEn": "Turn an owned 45-second short into English subtitles, tested English dubbing and a third-language pilot; run pending."
   },

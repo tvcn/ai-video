@@ -22,11 +22,11 @@
     "bytes": 6030046
   },
   "poster": {
-    "path": "/pipelines/assets/P4-talking-head-ugc/poster.jpg",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--poster.jpg",
     "bytes": 87243
   },
   "anchor": {
-    "path": "/pipelines/assets/P4-talking-head-ugc/anchor.png",
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--anchor.png",
     "bytes": 1096539
   },
   "branches": [

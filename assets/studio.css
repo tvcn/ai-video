@@ -375,6 +375,8 @@
   background: var(--v5-paper);
   min-width: 640px;
 }
+.studio-table.studio-mistakes { min-width: 0; }
+.studio-table.studio-mistakes td:first-child { width: 34%; }
 .studio-table th, .studio-table td { padding: 8px 10px; border-bottom: 1px solid var(--v5-line); text-align: left; vertical-align: top; }
 .studio-table th { background: var(--v5-paper-2); font-weight: 800; font-size: 12.5px; white-space: nowrap; }
 .studio-table tr:last-child td { border-bottom: 0; }
