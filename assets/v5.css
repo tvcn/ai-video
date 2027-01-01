@@ -3377,4 +3377,87 @@ body.v5-page .toc-tools button[aria-pressed="true"] {
   font-weight: 800;
 }
 
+/* 2027-01-01 全站 UI 一致性收口：统一容器、阅读宽度、页脚域名与口号 */
+body.v5-page { overflow-wrap: anywhere; }
+.v5-row > * { max-width: 100%; }
+.v5-row > .v5-small { flex: 0 1 auto; min-width: 0; white-space: normal; }
+.v5-tag { max-width: 100%; }
+.v5-filter-bar > label { max-width: 100%; min-width: 0; }
+.v5-filter-bar select { min-width: 0 !important; max-width: 100%; }
+.pl-table-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; margin: 10px 0 18px; }
+.pl-flow-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pl-flow-table th, .pl-flow-table td { padding: 8px 10px; text-align: left; vertical-align: top; }
+.pl-flow-table th { white-space: nowrap; }
+.pl-flow-table code { overflow-wrap: anywhere; word-break: break-word; }
+.topic-page, .static-page .topic-page {
+  width: min(1180px, calc(100% - 36px));
+  max-width: 1180px;
+  margin-inline: auto;
+}
+.topic-page > p, .topic-page > ul, .topic-page > ol { max-width: 860px; }
+
+.v5-legal > p,
+.v5-legal > .v5-note,
+.v5-legal > .v5-eyebrow,
+.v5-legal > .v5-hero-deck,
+.v5-legal > .v5-small,
+.v5-legal > section > h2,
+.v5-legal > section > p,
+.v5-legal > section > ul,
+.v5-legal > section > ol,
+.v5-about > p,
+.v5-about > .v5-eyebrow,
+.v5-about > .v5-hero-deck,
+.v5-about > section > h2,
+.v5-about > section > p,
+.v5-about > section > ul,
+.v5-about > section > ol { max-width: 860px; }
+.v5-legal .table-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.v5-legal .data-table { width: 100%; min-width: 680px; }
+.v5-legal .data-table th, .v5-legal .data-table td { vertical-align: top; }
+
+.v5-about-sites .v5-card { padding: 18px; }
+.v5-about-sites .v5-card h3 { margin: 10px 0 6px; font-size: 19px; }
+.v5-about-sites .v5-card p { margin: 0; color: var(--v5-ink-2); font-size: 13.5px; line-height: 1.65; }
+.v5-about-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 4px; }
+
+.v5-footer-domain {
+  flex: 0 0 auto;
+  font-family: var(--v5-round-font);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--v5-sky-ink);
+  text-decoration: none;
+  letter-spacing: .01em;
+}
+.v5-footer-domain:hover { text-decoration: underline; }
+.v5-footer-slogan {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--v5-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+.v5-footer-link-short { display: none; }
+
+@media (max-width: 1020px) {
+  .v5-footer-slogan { font-size: 10.5px; }
+  .v5-footer-domain { font-size: 10.5px; }
+}
+@media (max-width: 900px) {
+  .v5-footer-slogan { display: none; }
+}
+@media (max-width: 760px) {
+  .topic-page, .static-page .topic-page { width: calc(100% - 24px); }
+}
+@media (max-width: 700px) {
+  .v5-footer-link-full, .v5-footer-label-full { display: none; }
+  .v5-footer-link-short { display: inline; }
+  .v5-footer-domain { font-size: 10px; }
+  .v5-footer-compact .v5-footer-brand { gap: 4px; }
+}
+
 
