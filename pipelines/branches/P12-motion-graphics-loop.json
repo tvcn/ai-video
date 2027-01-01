@@ -13,38 +13,38 @@
       "status": "ready",
       "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main.mp4",
       "durationSec": 16.8,
-      "notesZh": "按本管线主选栈制作的 16.8 秒实跑样片：Qwen-Image 2512 锚点 + 双旗舰 5 秒镜头 + 锚点静帧 + 原创配乐与旁白。",
-      "notesEn": "A 16.8-second real run on the primary stack: Qwen-Image 2512 anchor, two 5-second flagship shots, an anchor still, original music and narration."
+      "notesZh": "2027-01-01 重跑替换的 16.8 秒风格对照实跑样片：Qwen-Image 2512 锚点 + LTX-2.5 5 秒主镜头 + 零条件 Wan 2.2 5B 5 秒对照镜头 + 锚点静帧 + 原创配乐与旁白；生产主路仍为 FFmpeg + SVG 程序化，原 H3 镜头已下线归档。",
+      "notesEn": "16.8-second style-comparison run re-edited on 1 Jan 2027: Qwen-Image 2512 anchor, a 5-second LTX-2.5 lead shot, a 5-second zero-condition Wan 2.2 5B comparison shot, an anchor still, original music and narration; the production route remains procedural FFmpeg + SVG and the legacy H3 shots are archived."
     },
     {
       "id": "main-en",
       "labelZh": "English cut",
       "labelEn": "English cut",
-      "model": "FFmpeg + SVG",
+      "model": "LTX-2.5 + Wan 2.2 5B",
       "format": "16:9 · 1920×1080",
       "status": "ready",
       "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--main-en.mp4",
       "durationSec": 16.8,
-      "notesZh": "独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。",
-      "notesEn": "Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated shots."
+      "notesZh": "独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批 LTX-2.5 + 零条件 Wan 2.2 5B 真实生成镜头。",
+      "notesEn": "Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated LTX-2.5 + zero-condition Wan 2.2 5B shots."
     },
     {
       "id": "alt-model",
-      "labelZh": "双旗舰对照分支",
-      "labelEn": "Dual-flagship alternate cut",
-      "model": "MiniMax H3",
+      "labelZh": "LTX / Wan 路线对照分支",
+      "labelEn": "LTX / Wan route-comparison cut",
+      "model": "Wan 2.2 5B + LTX-2.5",
       "format": "16:9 · 1920×1080",
       "status": "ready",
-      "file": "/pipelines/assets/P12-motion-graphics-loop/branch-alt.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--branch-alt.mp4",
       "durationSec": 13.2,
-      "notesZh": "同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。",
-      "notesEn": "A 13.2-second alternate edit that swaps the two flagships under the same anchor and brief, making motion and texture differences easy to compare."
+      "notesZh": "同一锚点与同一 brief 下交换 LTX-2.5 与零条件 Wan 2.2 5B 主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异；原 H3 对照已下线归档。",
+      "notesEn": "A 13.2-second alternate edit that swaps the order of LTX-2.5 and zero-condition Wan 2.2 5B under the same anchor and brief, making motion and texture differences easy to compare; the legacy H3 comparison is retired and archived."
     },
     {
       "id": "vertical",
       "labelZh": "竖屏 9:16 分支",
       "labelEn": "Vertical 9:16 branch",
-      "model": "FFmpeg + SVG + FFmpeg 竖屏重构",
+      "model": "LTX-2.5 + Wan 2.2 5B + FFmpeg 竖屏重构",
       "format": "9:16 · 1080×1920",
       "status": "ready",
       "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P12-motion-graphics-loop--branch-vertical.mp4",
@@ -65,5 +65,5 @@
       "notesEn": "A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion."
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2027-01-01",
  "policy": "本地 AI 视频/图像/音频生产模型第一门槛是“可免费商用”：允许年营收、地域、署名、AI 标识、注册等附条件，但必须逐项登记并在成片前核对；在可免费商用范围内按画质/效果优先；同档画质再按具体管线适配度与社区口碑取舍，并公开候选、取舍与落选原因。完全无附加条件的 Apache-2.0/MIT/BSD/CC0 优先作零条件降级；非商用/研究许可禁用，许可不明或条款冲突暂缓入库。工具软件（FFmpeg、Blender、Inkscape 等）单列为工具桶，不按模型条款管理。",
  "counts": {
   "pipelines": 23,
@@ -46,8 +46,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg 为零条件或宽松许可。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg 为零条件或宽松许可。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive."
   },
   {
    "id": "P1",
@@ -59,7 +59,7 @@
    "titleZh": "《潮汐表》",
    "titleEn": "Tide Table",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/scenery-atmosphere/",
    "pathEn": "/en/pipelines/scenery-atmosphere/",
    "sampleReady": true,
@@ -77,8 +77,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；零条件降级 Wan 2.2 5B。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); zero-condition fallback Wan 2.2 5B."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照/降级）。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison/fallback)."
   },
   {
    "id": "P2",
@@ -90,7 +90,7 @@
    "titleZh": "《山岚茶事》",
    "titleEn": "Mountain Mist Tea",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/brand-corporate/",
    "pathEn": "/en/pipelines/brand-corporate/",
    "sampleReady": true,
@@ -108,8 +108,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；品牌名为本样片虚构，不对应真实商标。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); the brand is invented for this sample."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；品牌名为本样片虚构，不对应真实商标。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); the brand is invented for this sample."
   },
   {
    "id": "P3",
@@ -121,7 +121,7 @@
    "titleZh": "《渡口冷萃茶》",
    "titleEn": "Ferry Cold Brew Tea",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/product-ecommerce/",
    "pathEn": "/en/pipelines/product-ecommerce/",
    "sampleReady": true,
@@ -139,8 +139,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；产品与包装为原创概念，不冒充真实商品。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); product and packaging are original concepts."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；产品与包装为原创概念，不冒充真实商品。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); product and packaging are original concepts."
   },
   {
    "id": "P4",
@@ -152,11 +152,11 @@
    "titleZh": "《小渡的工作台》",
    "titleEn": "Xiaodu's Workbench",
    "status": "sample_ready",
-   "primaryVideo": "MiniMax H3",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/talking-head-ugc/",
    "pathEn": "/en/pipelines/talking-head-ugc/",
    "sampleReady": true,
-   "samplePath": "/pipelines/assets/P4-talking-head-ugc/main.mp4",
+   "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--main.mp4",
    "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P4-talking-head-ugc--poster.jpg",
    "branchesCount": 5,
    "comparisonVideoStatus": "ready",
@@ -170,8 +170,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "MiniMax H3（<US$20M；显著署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布、展示或许可使用——与是否收费无关，全球公开页面/免费素材库不使用其输出）；Qwen3-TTS 0.6B Apache-2.0。",
-   "licenseNoteEn": "MiniMax H3 (under US$20M; visible “Powered by MiniMax H3” credit; must not be published, displayed or licensed in the US, EU, UK or South Korea — regardless of whether access is free; excluded from global public pages and the free asset library); Qwen3-TTS 0.6B Apache-2.0."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件）+ Qwen3-TTS 0.6B（Apache-2.0）；MiniMax H3（<US$20M、显著署名、美欧英韩地域排除）仅作非公开限定发行候选，本页公开样片不使用其输出。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition) + Qwen3-TTS 0.6B (Apache-2.0); MiniMax H3 (under US$20M, visible credit, US/EU/UK/KR regional exclusion) is a non-public targeted-release candidate only and is not used in this page’s public sample."
   },
   {
    "id": "P5",
@@ -183,11 +183,11 @@
    "titleZh": "《回声邮局》第 1 集",
    "titleEn": "Echo Post Office, Ep. 1",
    "status": "sample_ready",
-   "primaryVideo": "MiniMax H3",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/vertical-drama/",
    "pathEn": "/en/pipelines/vertical-drama/",
    "sampleReady": true,
-   "samplePath": "/pipelines/assets/P5-vertical-drama/main.mp4",
+   "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--main.mp4",
    "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P5-vertical-drama--poster.jpg",
    "branchesCount": 5,
    "comparisonVideoStatus": "ready",
@@ -201,8 +201,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用——免费也不豁免，全球公开默认页与免费素材库不纳入其输出；历史样片列入阶段 0 复核与替换清单）；配音为 Qwen3-TTS 生成的虚构角色音。",
-   "licenseNoteEn": "MiniMax H3 (under US$20M; “Powered by MiniMax H3” credit; not to be published, displayed or licensed in the US, EU, UK or South Korea — free access does not exempt it; excluded from global public defaults and the free asset library; legacy sample enters stage-0 audit and replacement list); voice is Qwen3-TTS for a fictional character."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件）+ Qwen3-TTS（Apache-2.0，虚构角色音）；MiniMax H3（<US$20M、署名、美欧英韩地域排除）仅作非公开限定发行候选，本页公开样片不使用其输出。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition) + Qwen3-TTS (Apache-2.0, fictional character voice); MiniMax H3 (under US$20M, credit, US/EU/UK/KR regional exclusion) is a non-public targeted-release candidate only and is not used in this page’s public sample."
   },
   {
    "id": "P6",
@@ -214,7 +214,7 @@
    "titleZh": "《小满的纸飞机》",
    "titleEn": "Xiaoman's Paper Plane",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/kids-storybook/",
    "pathEn": "/en/pipelines/kids-storybook/",
    "sampleReady": true,
@@ -232,8 +232,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；插画与角色均为 AI 原创虚构。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); illustration and character are original AI fiction."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；插画与角色均为 AI 原创虚构。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); illustration and character are original AI fiction."
   },
   {
    "id": "P7",
@@ -245,7 +245,7 @@
    "titleZh": "《纸船邮差》",
    "titleEn": "The Paper Boat Postman",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/animation-comic/",
    "pathEn": "/en/pipelines/animation-comic/",
    "sampleReady": true,
@@ -263,8 +263,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；2D 画风与角色为原创虚构。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); 2D style and character are original fiction."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；2D 画风与角色为原创虚构。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); 2D style and character are original fiction."
   },
   {
    "id": "P8",
@@ -276,7 +276,7 @@
    "titleZh": "《末班电车》",
    "titleEn": "Last Tram",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/music-video/",
    "pathEn": "/en/pipelines/music-video/",
    "sampleReady": true,
@@ -294,8 +294,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "成片词曲、编曲、人声均由本地模型生成：ACE-Step 1.5 为 MIT（唯一可进 CC BY 4.0 免费素材包的模型）；HeartMuLa 3B 为 Apache-2.0，Qwen3-ForcedAligner/Qwen-Image/Qwen3-TTS 为 Apache-2.0；MiniMax Music 3 需 <US$20M 并显著显示 “MiniMax-Music3” 与 AI 标识；ACE Music V1 Flash 需 <US$500K、展示 ACE Music 并链接 https://acemusic.ai、不得做在线生成主服务；Stable Audio 3 Medium 仅做无人声纯器乐（<US$1M、注册并展示 Powered by Stability AI），不参与人声对比且不进免费素材包；H3 需 <US$20M、非美欧英韩、署名；LTX 需 <US$10M 与非竞争；公开站点成片优先用全球可用的 LTX-2.5 或零条件栈，逐项写入许可台账。",
-   "licenseNoteEn": "Lyrics, arrangement and vocals are generated locally: ACE-Step 1.5 is MIT (the only model eligible for CC BY 4.0 free packs); HeartMuLa 3B is Apache-2.0, Qwen3-ForcedAligner/Qwen-Image/Qwen3-TTS are Apache-2.0. MiniMax Music 3 requires under US$20M with a visible MiniMax-Music3 credit and AI label. ACE Music V1 Flash requires under US$500K, ACE Music credit linked to https://acemusic.ai and no generation-first online service. Stable Audio 3 Medium is instrumental-only (under US$1M, register and display Powered by Stability AI), not part of the vocal comparison and not allowed in free packs. H3 requires under US$20M outside the US, EU, UK and South Korea with credit. LTX requires under US$10M and non-competition. Public samples prefer globally usable LTX-2.5 or the zero-condition stack, all logged in the licence ledger."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）+ ACE-Step 1.5（MIT）+ Qwen-Image 2512 / Qwen3-TTS / Qwen3-ForcedAligner（Apache-2.0）；H3 不进入公开样片与完整成片。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison) + ACE-Step 1.5 (MIT) + Qwen-Image 2512 / Qwen3-TTS / Qwen3-ForcedAligner (Apache-2.0); H3 is not used in the public sample or full film."
   },
   {
    "id": "P9",
@@ -307,7 +307,7 @@
    "titleZh": "《一条本地 AI 视频的诞生》",
    "titleEn": "How a Local AI Video Is Made",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/explainer-tutorial/",
    "pathEn": "/en/pipelines/explainer-tutorial/",
    "sampleReady": true,
@@ -325,8 +325,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；MOSS-SoundEffect / Qwen3-TTS / FFmpeg 为 Apache-2.0 或工具许可。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); MOSS-SoundEffect / Qwen3-TTS / FFmpeg are Apache-2.0 or tool licences."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；MOSS-SoundEffect / Qwen3-TTS / FFmpeg 为 Apache-2.0 或工具许可。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); MOSS-SoundEffect / Qwen3-TTS / FFmpeg are Apache-2.0 or tool licences."
   },
   {
    "id": "P10",
@@ -338,7 +338,7 @@
    "titleZh": "《渡口旧物：一只煤油灯》",
    "titleEn": "Ferry Relic: A Kerosene Lamp",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/documentary-archive/",
    "pathEn": "/en/pipelines/documentary-archive/",
    "sampleReady": true,
@@ -356,8 +356,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；所有“档案”均为虚构情境，不冒充真实史料。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); the archive is an invented scenario, not real historical footage."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；所有“档案”均为虚构情境，不冒充真实史料。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); the archive is an invented scenario, not real historical footage."
   },
   {
    "id": "P11",
@@ -369,7 +369,7 @@
    "titleZh": "《外婆的夏天》",
    "titleEn": "Grandmother's Summer",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/photo-memoir/",
    "pathEn": "/en/pipelines/photo-memoir/",
    "sampleReady": true,
@@ -387,8 +387,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；人物与照片均为 AI 原创虚构，不使用真实家庭照片。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); people and photos are original AI fiction, with no real family photos."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；人物与照片均为 AI 原创虚构，不使用真实家庭照片。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); people and photos are original AI fiction, with no real family photos."
   },
   {
    "id": "P12",
@@ -418,8 +418,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "FFmpeg / Inkscape / Blender 为工具许可；无视频扩散模型依赖。",
-   "licenseNoteEn": "FFmpeg / Inkscape / Blender are tool licences; no video diffusion dependency."
+   "licenseNoteZh": "FFmpeg / Inkscape / Blender 为工具许可；生产主路不依赖视频扩散；16.8 秒 A/B 样片使用 LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件）。",
+   "licenseNoteEn": "FFmpeg / Inkscape / Blender are tool licences; the production route has no video-diffusion dependency; the 16.8-second A/B sample uses LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition)."
   },
   {
    "id": "P13",
@@ -431,11 +431,11 @@
    "titleZh": "《潮汐协议》",
    "titleEn": "Tidal Protocol",
    "status": "sample_ready",
-   "primaryVideo": "MiniMax H3",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/game-tech-trailer/",
    "pathEn": "/en/pipelines/game-tech-trailer/",
    "sampleReady": true,
-   "samplePath": "/pipelines/assets/P13-game-tech-trailer/main.mp4",
+   "samplePath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--main.mp4",
    "posterPath": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--poster.jpg",
    "branchesCount": 5,
    "comparisonVideoStatus": "ready",
@@ -449,8 +449,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用，全球公开默认页与免费素材库不纳入其输出，历史样片列入复核/替换清单）；LTX-2.5（<US$10M、非竞争、AI 披露）。",
-   "licenseNoteEn": "MiniMax H3 (under US$20M; credit; no publication, display or licensing in the US, EU, UK or South Korea; excluded from global public defaults and the free asset library; legacy sample enters audit/replacement list); LTX-2.5 (under US$10M, non-competing, AI disclosure)."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件）；MiniMax H3（<US$20M、署名、美欧英韩地域排除）仅作非公开限定发行候选，本页公开样片不使用其输出。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition); MiniMax H3 (under US$20M, credit, US/EU/UK/KR regional exclusion) is a non-public targeted-release candidate only and is not used in this page’s public sample."
   },
   {
    "id": "P14",
@@ -462,7 +462,7 @@
    "titleZh": "《高处不慌：高层火灾避险》",
    "titleEn": "High-Rise Fire Safety",
    "status": "sample_ready",
-   "primaryVideo": "LTX-2.5",
+   "primaryVideo": "LTX-2.5 + Wan 2.2 5B",
    "pathZh": "/pipelines/public-service/",
    "pathEn": "/en/pipelines/public-service/",
    "sampleReady": true,
@@ -480,8 +480,8 @@
     "FLUX 3 Klein",
     "Z-Image Base"
    ],
-   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；内容为一般安全示意，不替代当地消防指引。",
-   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); general safety illustration only, not a substitute for local fire guidance."
+   "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；内容为一般安全示意，不替代当地消防指引。",
+   "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); general safety illustration only, not a substitute for local fire guidance."
   },
   {
    "id": "P15",

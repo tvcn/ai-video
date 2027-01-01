@@ -7,23 +7,23 @@
   "titleEn": "Tidal Protocol",
   "loglineZh": "未来海上潮汐城市与发光机械灯塔；高能量、强音效的概念预告。",
   "loglineEn": "A future tidal city and a glowing mechanical lighthouse — a high-energy concept trailer.",
-  "primaryVideoModel": "MiniMax H3",
-  "compareNoteZh": "高能量概念预告以 H3 为主，利用原生音频与强运动；LTX-2.5 为同场景氛围对照。",
-  "compareNoteEn": "High-energy concept trailers lead with H3 for native audio and strong motion; LTX-2.5 is the same-scene atmosphere comparison.",
-  "licenseNoteZh": "MiniMax H3（<US$20M；署名 “Powered by MiniMax H3”；不得在美国、欧盟、英国、韩国发布/展示/许可使用，全球公开默认页与免费素材库不纳入其输出，历史样片列入复核/替换清单）；LTX-2.5（<US$10M、非竞争、AI 披露）。",
-  "licenseNoteEn": "MiniMax H3 (under US$20M; credit; no publication, display or licensing in the US, EU, UK or South Korea; excluded from global public defaults and the free asset library; legacy sample enters audit/replacement list); LTX-2.5 (under US$10M, non-competing, AI disclosure).",
+  "primaryVideoModel": "LTX-2.5 + Wan 2.2 5B",
+  "compareNoteZh": "公开概念预告样片为 LTX-2.5 主镜头 + 零条件 Wan 2.2 5B 对照镜头；H3 仅限非美欧英韩定向发行，公开页不展示其输出。",
+  "compareNoteEn": "The public concept-trailer sample pairs an LTX-2.5 lead shot with a zero-condition Wan 2.2 5B comparison shot; H3 is limited to non-US/EU/UK/KR targeted work and its output is not shown on public pages.",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件）；MiniMax H3（<US$20M、署名、美欧英韩地域排除）仅作非公开限定发行候选，本页公开样片不使用其输出。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition); MiniMax H3 (under US$20M, credit, US/EU/UK/KR regional exclusion) is a non-public targeted-release candidate only and is not used in this page’s public sample.",
   "durationSec": 16.8,
   "master": {
-    "path": "/pipelines/assets/P13-game-tech-trailer/main.mp4",
-    "bytes": 11455886
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--main.mp4",
+    "bytes": 12704267
   },
   "masterEn": {
-    "path": "/pipelines/assets/P13-game-tech-trailer/main-en.mp4",
-    "bytes": 11433678
+    "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--main-en.mp4",
+    "bytes": 12712380
   },
   "poster": {
     "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--poster.jpg",
-    "bytes": 116153
+    "bytes": 128698
   },
   "anchor": {
     "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P13-game-tech-trailer--anchor.png",
@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P13-game-tech-trailer/comparison.json",
-  "generatedAt": "2026-12-29",
-  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
-  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+  "generatedAt": "2027-01-01",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + LTX-2.5 5 秒主镜头 + 零条件 Wan 2.2 5B 5 秒对照镜头 + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成；2027-01-01 已完成重跑替换原 H3 镜头，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor + 5-second LTX-2.5 lead shot + 5-second zero-condition Wan 2.2 5B comparison shot + an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; the legacy H3 shots were re-run and replaced on 1 Jan 2027, and nothing unproduced is presented as a run."
 }

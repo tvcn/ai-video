@@ -89,11 +89,11 @@
 <section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P9">
   <div class="pl-section-head"><div><p class="eyebrow">实跑证据 · EVIDENCE</p><h2 id="pl-evidence-title-P9">先看样片与分支，再看每站为什么这样选</h2></div></div>
   <div class="pl-route-note" role="note">
-  <b>2026-12-29 许可口径更新</b>：
-  免费提供不等于豁免附条件许可：营收门槛看发布主体，地域排除约束发布、展示或许可使用的市场。带地域排除的模型（如 MiniMax H3、HunyuanVideo 1.5）不进入全球公开默认页与 CC BY 4.0 免费素材库；全球公开发行优先用 LTX-2.5（无地域排除，<US$10M、非直接竞争、AI 披露）或 Wan 2.2 5B 等零条件栈。现有 H3 历史样片已列入阶段 0 复核与替换清单。</div>
+  <b>2027-01-01 重跑完成</b>：
+  免费提供不等于豁免附条件许可：带地域排除的模型（如 MiniMax H3、HunyuanVideo 1.5）只用于符合条件的定向制作，不进入全球公开页与 CC BY 4.0 免费素材库。原先 15 条管线中含 H3 镜头的公开样片、分支与 A/B 已全部用 LTX-2.5（无地域排除，<US$10M、非直接竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0 零条件）重跑替换，旧 H3 原件已移出公开树并归档。</div>
   <div class="pl-evidence-meta">
     <span><span class="pl-badge is-live">实跑样片</span></span>
-    <span>LTX-2.5</span>
+    <span>LTX-2.5 + Wan 2.2 5B</span>
     <span>1920×1080 · 24fps</span>
     <span>16.8s</span>
     <span>10/10 工位选型已解构</span>
@@ -106,31 +106,39 @@
     </video>
     <div class="pl-evidence-caption">
       <p><b>《一条本地 AI 视频的诞生》</b> · 从选题到交付的十个工位，用桌面分镜与节点图讲清一条本地 AI 视频的路径。</p>
-      <p class="pl-small">AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。</p>
-      <p class="pl-small"><b>许可与署名</b>：LTX-2.5（&lt;US$10M、非竞争、AI 披露）；MOSS-SoundEffect / Qwen3-TTS / FFmpeg 为 Apache-2.0 或工具许可。</p>
+      <p class="pl-small">AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + LTX-2.5 5 秒主镜头 + 零条件 Wan 2.2 5B 5 秒对照镜头 + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成；2027-01-01 已完成重跑替换原 H3 镜头，不以未产出内容冒充实跑。</p>
+      <p class="pl-small"><b>许可与署名</b>：LTX-2.5（&lt;US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；MOSS-SoundEffect / Qwen3-TTS / FFmpeg 为 Apache-2.0 或工具许可。</p>
     </div>
   </div>
   <p class="pl-small">逐工位结构化数据：已解构 10/10 个工位；完整候选差异、主选与落选原因见本页下方 10 工位表与 <a href="../../pipelines/flows/P9-explainer-tutorial.json">flows JSON</a>。</p>
   <h3>同一项目的多分支版本</h3>
-  <p>同一条管线不只给一个答案：主样片之外还有 5 个真实分支（双旗舰切换、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
+  <p>同一条管线不只给一个答案：主样片之外还有 5 个真实分支（LTX-2.5 / Wan 2.2 5B 路线对照、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
   <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
-      <div class="pl-branch-head"><b>主样片（中文字幕/旁白）</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-head"><b>主样片（中文字幕/旁白）</b><span>LTX-2.5 + Wan 2.2 5B</span></div>
       <div class="pl-branch-media ">
         <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main.mp4"></video>
       </div>
-      <p>按本管线主选栈制作的 16.8 秒实跑样片：Qwen-Image 2512 锚点 + 双旗舰 5 秒镜头 + 锚点静帧 + 原创配乐与旁白。</p>
+      <p>2027-01-01 重跑替换的 16.8 秒实跑样片：Qwen-Image 2512 锚点 + LTX-2.5 5 秒主镜头 + 零条件 Wan 2.2 5B 5 秒对照镜头 + 锚点静帧 + 原创配乐与旁白；原 H3 镜头已下线归档。</p>
       <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main.mp4" download>下载 MP4</a></p>
     </article>
 <article class="pl-branch-card" data-branch="main-en">
-      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5 + Wan 2.2 5B</span></div>
       <div class="pl-branch-media ">
         <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main-en.mp4"></video>
       </div>
-      <p>独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。</p>
+      <p>独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批 LTX-2.5 + 零条件 Wan 2.2 5B 真实生成镜头。</p>
       <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main-en.mp4" download>下载 MP4</a></p>
     </article>
+<article class="pl-branch-card" data-branch="alt-model">
+      <div class="pl-branch-head"><b>LTX / Wan 路线对照分支</b><span>Wan 2.2 5B + LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--branch-alt.mp4"></video>
+      </div>
+      <p>同一锚点与同一 brief 下交换 LTX-2.5 与零条件 Wan 2.2 5B 主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异；原 H3 对照已下线归档。</p>
+      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--branch-alt.mp4" download>下载 MP4</a></p>
+    </article>
 <article class="pl-branch-card" data-branch="vertical">
-      <div class="pl-branch-head"><b>竖屏 9:16 分支</b><span>LTX-2.5 + FFmpeg 竖屏重构</span></div>
+      <div class="pl-branch-head"><b>竖屏 9:16 分支</b><span>LTX-2.5 + Wan 2.2 5B + FFmpeg 竖屏重构</span></div>
       <div class="pl-branch-media is-vertical">
         <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--branch-vertical.mp4"></video>
       </div>
@@ -145,12 +153,12 @@
       <p>不依赖任何附条件模型的 12 秒降级路线：Qwen-Image 锚点静帧 + FFmpeg 2.5D Ken Burns 动效 + ACE-Step 配乐 + Qwen3-TTS 旁白，无视频扩散模型。</p>
       <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--branch-zero.mp4" download>下载 MP4</a></p>
     </article></div>
-  <p class="pl-note">1 个历史分支含 MiniMax H3 镜头（双旗舰交换或 H3 主样片分支），已按地域排除口径从全球公开页下线，原件仅留作本地许可记录；待用无地域排除模型重跑后上架。</p>
-  <h3 id="compare">双旗舰视频 A/B 与图像模型分镜对照</h3>
+  
+  <h3 id="compare">LTX-2.5 vs Wan 2.2 5B 视频 A/B 与图像模型分镜对照</h3>
   <p>视频对照只做代表性锚点镜头（5 秒），不整片翻倍重跑；分支样片另按完整清单制作。图像对照已就绪的列出真实样图，缺权重的明确标注，不用替代模型冒名。</p>
   <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 5s AI 生成 · 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--ltx.mp4"></video></figure>
-        <figure><figcaption><b>MiniMax H3</b> · 已按许可口径下线</figcaption><div class="pl-img-placeholder"><b>已下线 · 待替换</b><span>H3 带美欧英韩地域排除，不进入全球公开页；待用无地域排除模型重跑同场景。</span></div></figure>
+        <figure><figcaption><b>Wan 2.2 5B</b> · 5s 同首帧/同 brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--wan-5b.mp4"></video></figure>
       </div>
   <div class="pl-img-grid"><figure class="pl-img-compare ">
       <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--compare--qwen-image-2512.png" alt="Qwen-Image 2512 同 brief 分镜对照" loading="lazy" width="640" height="360">
@@ -299,7 +307,7 @@
 <li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
 <li>模型许可总表：<a href="../../models/">本地模型与许可见证</a> · 管线总入口：<a href="../../pipelines/">24 条管线与选型器</a>（知识讲解 / 教程 / 科普）</li>
 </ul>
-<blockquote class="v5-quote"><p>状态说明：本页已附本地实跑记录与可公开样片/分支（H3 主片按地域条款隔离的管线以公开分支与说明为准；主样片默认 16.8 秒标准证据剪辑，另见同首帧 5 秒 A/B 与图像模型分镜对照，P8 另有原创歌曲）；页面不把证据样片写成完整成片或实拍，完整成片与待补边界见本页与成片库标注。</p></blockquote>
+<blockquote class="v5-quote"><p>状态说明：本页已附本地实跑记录与可公开样片/分支（主样片默认 16.8 秒标准证据剪辑，另见同首帧 5 秒 LTX-2.5 vs Wan 2.2 5B A/B 与图像模型分镜对照，P8 另有原创歌曲；2027-01-01 起公开样片不含 H3 镜头）；页面不把证据样片写成完整成片或实拍，完整成片与待补边界见本页与成片库标注。</p></blockquote>
 </article>
 <section class="pl-diff" id="diff-vs-mainline" data-diff-vs-mainline="P9">
   <div class="pl-section-head"><div><p class="eyebrow">与主线差异 · VS MAINLINE B</p><h2>P0《渡口的灯》主线怎么走，本管线（P9）差在哪</h2><p>主线 B 是已实跑的 50 秒横屏样板；本管线只把真实元数据与样片状态拿来对照，没跑的镜头不补数字。</p></div></div>

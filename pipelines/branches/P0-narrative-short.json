@@ -13,38 +13,38 @@
       "status": "ready",
       "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4",
       "durationSec": 50,
-      "notesZh": "沿用 Studio 已验收的 50 秒《渡口的灯》完整基线片（已入 Release 方案）。",
-      "notesEn": "Reuses the validated 50-second Ferry Lamp Studio baseline (Release-asset plan applies)."
+      "notesZh": "沿用 Studio 已验收的 50 秒《渡口的灯》完整基线片；无 H3 镜头。",
+      "notesEn": "Reuses the validated 50-second Ferry Lamp Studio baseline; no H3 shots."
     },
     {
       "id": "main-en",
       "labelZh": "English cut",
       "labelEn": "English cut",
-      "model": "LTX-2.5",
+      "model": "LTX-2.5 + Wan 2.2 5B",
       "format": "16:9 · 1920×1080",
       "status": "ready",
       "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4",
       "durationSec": 16.8,
-      "notesZh": "独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面复用同一批真实生成镜头。",
-      "notesEn": "Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated shots."
+      "notesZh": "独立英文字幕与英文旁白版（Qwen3-TTS 0.6B Aiden），画面为同一批证据镜头：LTX-2.5 5 秒主镜头 + 零条件 Wan 2.2 5B 5 秒对照镜头。",
+      "notesEn": "Independent English subtitles and narration (Qwen3-TTS 0.6B Aiden) over the same evidence shots: a 5-second LTX-2.5 lead shot and a 5-second zero-condition Wan 2.2 5B comparison shot."
     },
     {
       "id": "alt-model",
-      "labelZh": "双旗舰对照分支",
-      "labelEn": "Dual-flagship alternate cut",
-      "model": "MiniMax H3",
+      "labelZh": "LTX / Wan 路线对照分支",
+      "labelEn": "LTX / Wan route-comparison cut",
+      "model": "Wan 2.2 5B + LTX-2.5",
       "format": "16:9 · 1920×1080",
       "status": "ready",
-      "file": "/pipelines/assets/P0-narrative-short/branch-alt.mp4",
+      "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4",
       "durationSec": 13.2,
-      "notesZh": "同一锚点与同一 brief 下交换双旗舰主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异。",
-      "notesEn": "A 13.2-second alternate edit that swaps the two flagships under the same anchor and brief, making motion and texture differences easy to compare."
+      "notesZh": "同一锚点与同一 brief 下交换 LTX-2.5 与零条件 Wan 2.2 5B 主次顺序的 13.2 秒完整剪辑版本，便于直观看到两种模型的运动与质感差异；原 H3 对照已下线归档。",
+      "notesEn": "A 13.2-second alternate edit that swaps the order of LTX-2.5 and zero-condition Wan 2.2 5B under the same anchor and brief, making motion and texture differences easy to compare; the legacy H3 comparison is retired and archived."
     },
     {
       "id": "vertical",
       "labelZh": "竖屏 9:16 分支",
       "labelEn": "Vertical 9:16 branch",
-      "model": "LTX-2.5 + FFmpeg 竖屏重构",
+      "model": "LTX-2.5 + Wan 2.2 5B + FFmpeg 竖屏重构",
       "format": "9:16 · 1080×1920",
       "status": "ready",
       "file": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-vertical.mp4",
@@ -65,5 +65,5 @@
       "notesEn": "A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion."
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

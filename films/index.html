@@ -67,7 +67,7 @@
   <h1>六支完整成片：从 38 秒广告到 64 秒第二结局</h1>
   <p class="article-deck">6 支完整成片：产品广告、原创 MV、竖屏短剧两集与《渡口的灯》第二结局；每支附真实模型、生成记录、许可与双语字幕。</p>
   <div class="v5-note" style="margin-top:12px"><strong>字幕对齐实测：</strong>Qwen3-ForcedAligner 0.6B 已在本机安装并实跑：10 条旁白/对白 VO 的语音跨度已量测并用于旁白起点核对；P8 原创歌曲的演唱人声段实测退化（整首 48s 与分窗均出现全 0 或跨秒字符跨度），成片如实改用 5 段歌词块字幕，不冒充逐句同步。</div>
-  <div class="v5-note" style="margin-top:12px"><strong>2026-12-29 许可下线说明：</strong>P8《末班电车》48 秒完整版含 2 条 MiniMax H3 镜头（美欧英韩地域排除），已从全球公开页下线并不再提供视频/下载；页面保留其说明卡与本地记录，待用 LTX-2.5 或无地域排除模型重跑后补回。其余成片为 Studio 原片、LTX-2.5 与零条件栈，不含 H3 镜头。</div>
+  <div class="v5-note" style="margin-top:12px"><strong>2027-01-01 重跑补回说明：</strong>P8《末班电车》48 秒完整版原先含 2 条 MiniMax H3 镜头（美欧英韩地域排除），现已用 LTX-2.5 重跑 F4/F6 并重剪全片（8 条镜头全部为 LTX-2.5），旧 H3 原件与旧成片已移出公开树并归档。六支成片与全部管线公开样片均不含 H3 镜头。</div>
 </header>
 <section class="v5-section" id="films">
   <article class="v5-card" id="p3-zh" style="">
@@ -109,16 +109,22 @@
   <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/pipelines/product-ecommerce/">打开 P3 管线页 →</a><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/models/">模型与许可登记 →</a></div>
 </article>
 <article class="v5-card" id="p8-mv" style="">
-  <span class="v5-sticker" style="background:#FFD1D1">P8 · 已按许可口径下线 · 16:9 横屏 · 48s</span>
+  <span class="v5-sticker" style="background:#FFE08A">P8 · 完整成片 · 16:9 横屏 · 48s</span>
   <h2 style="margin:12px 0 8px;font-size:27px">末班电车 · 原创 MV</h2>
   <p class="v5-small v5-muted" style="margin:0 0 12px">48 秒原创歌曲完整 MV</p>
-  <div class="pl-evidence-pending"><b>本片含 MiniMax H3 镜头，已从全球公开页下线</b><p>MiniMax H3 带美欧英韩地域排除，全球公开站点不能播放、展示或提供下载。待用 LTX-2.5 或无地域排除模型重跑后补回；以下保留模型、许可与实测说明，不提供视频与下载链接。</p></div>
-  <p style="margin:12px 0;line-height:1.75">雨夜末班电车与城市霓虹：3.5 秒片头卡、8 条 5 秒镜头（6 条 LTX-2.5 + 2 条 MiniMax H3）、4.5 秒片尾卡。词曲、编曲与人声由 ACE-Step 1.5 XL 本地生成（48 秒、82 bpm、E minor、18 句歌词）；画面从新生成的车窗空镜、站台、车厢吊环与角色侧影锚点出发，保留 LTX/H3 双引擎在一支成片里的接续对照。</p>
+  <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.jpg" style="width:100%;max-width:100%;border-radius:14px;display:block;background:#000;margin:0 auto 8px" aria-label="末班电车 · 原创 MV">
+    <source src="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="zh" label="中文" src="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.zh.vtt" default>
+    <track kind="subtitles" srclang="en" label="English" src="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.en.vtt">
+    你的浏览器不支持 HTML5 视频，请下载 MP4 观看。
+  </video>
+  <p class="v5-small v5-muted" style="margin:0 0 12px;text-align:center">本地 MP4 · 1920×1080 · H.264 + AAC · <a href="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.mp4" download>下载 MP4</a> · <a href="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.zh.vtt">中文 VTT</a> · <a href="https://github.com/tvcn/ai-video/releases/download/ai-films-2026-12-29/films--P8-last-tram-mv.en.vtt">English VTT</a></p>
+  <p style="margin:0 0 12px;line-height:1.75">雨夜末班电车与城市霓虹：3.5 秒片头卡、8 条 5 秒镜头（全部为 LTX-2.5）、4.5 秒片尾卡。词曲、编曲与人声由 ACE-Step 1.5 XL 本地生成（48 秒、82 bpm、E minor、18 句歌词）；画面从新生成的车窗空镜、站台、车厢吊环与角色侧影锚点出发。2027-01-01 按地域排除口径完成全 LTX-2.5 重跑，原 2 条 H3 镜头与旧成片已下线归档。</p>
   <div class="v5-grid v5-grid-2" style="margin-top:6px">
-    <div><p class="v5-small v5-muted" style="margin:0 0 4px;font-weight:800">真实模型与生成链路</p><p style="margin:0;line-height:1.7;font-size:14.5px">ACE-Step 1.5 XL turbo（Apache-2.0 + MIT，48 秒完整歌曲）· Qwen-Image 2512 Lightning 4-step（Apache-2.0，3 个新锚点）· LTX-2.5 distilled nvfp4（6 条镜头）· MiniMax H3 4-step turbo（2 条镜头）· FFmpeg 合成</p></div>
-    <div><p class="v5-small v5-muted" style="margin:0 0 4px;font-weight:800">许可与条件</p><p style="margin:0;line-height:1.7;font-size:14.5px">ACE-Step 1.5 MIT（登记表另有 Apache-2.0 备注，以现有登记为准）；Qwen-Image 2512 为 Apache-2.0；MiniMax H3 为附条件免费商用（发布主体年营收 &lt; US$20M、美欧英韩地域排除、显著标注 Powered by MiniMax H3）；LTX-2.5 为附条件免费商用（&lt; US$10M、非竞争、AI 披露）。本页仅作条款披露，不构成授权结论。</p></div>
+    <div><p class="v5-small v5-muted" style="margin:0 0 4px;font-weight:800">真实模型与生成链路</p><p style="margin:0;line-height:1.7;font-size:14.5px">ACE-Step 1.5 XL turbo（Apache-2.0 + MIT，48 秒完整歌曲）· Qwen-Image 2512 Lightning 4-step（Apache-2.0，3 个新锚点）· LTX-2.5 distilled nvfp4（8 条镜头，其中 F4/F6 于 2027-01-01 重跑）· FFmpeg 合成</p></div>
+    <div><p class="v5-small v5-muted" style="margin:0 0 4px;font-weight:800">许可与条件</p><p style="margin:0;line-height:1.7;font-size:14.5px">ACE-Step 1.5 MIT（登记表另有 Apache-2.0 备注，以现有登记为准）；Qwen-Image 2512、Qwen3-TTS 为 Apache-2.0；LTX-2.5 为附条件免费商用（&lt; US$10M、非竞争、AI 披露）。本片不使用 MiniMax H3。本页仅作条款披露，不构成授权结论。</p></div>
   </div>
-  <p class="v5-small" style="margin:12px 0 0;line-height:1.7"><strong>生成记录：</strong>歌曲由 ACE-Step 1.5 XL 生成 48.0 秒 MP3（1,299 KB，seed 20261288）；8 条视频镜头含 2 条 H3 表演/氛围镜头，全部有生成日志；歌词对齐用 Qwen3-ForcedAligner 0.6B 实测（见下方说明）。</p>
+  <p class="v5-small" style="margin:12px 0 0;line-height:1.7"><strong>生成记录：</strong>歌曲由 ACE-Step 1.5 XL 生成 48.0 秒 MP3（1,299 KB，seed 20261288）；8 条视频镜头全部为 LTX-2.5（F4/F6 于 2027-01-01 用 LTX-2.5 重跑），全部有生成日志，原 H3 镜头已下线归档；歌词对齐用 Qwen3-ForcedAligner 0.6B 实测（见下方说明）。</p>
   <p class="v5-note" style="margin:12px 0 0;line-height:1.7"><strong>如实说明：</strong>歌词字幕为 5 个段落块（约 4.2–43.2 秒的 verse/verse/chorus/bridge/chorus），不是逐句同步。Qwen3-ForcedAligner 0.6B 对旁白语音实测正常，但对这 48 秒演唱人声退化（整首、20 秒截段与分窗测试均出现全 0 或单字跨 11 秒的异常），因此不冒充逐句对齐；VTT 只提供段落块。</p>
   <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/pipelines/music-video/">打开 P8 管线页 →</a><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/models/">模型与许可登记 →</a></div>
 </article>
@@ -188,8 +194,8 @@
   <ul style="margin:12px 0 0;padding-left:20px;line-height:1.9">
     <li>六支成片均为 MP4（H.264 + AAC 48 kHz），24fps，faststart；每支附 poster 与可下载 VTT 字幕。</li>
     <li>画面与声音全部由本机模型生成或沿用原 Studio 主片；没有使用外部歌曲、外部镜头或第三方成片。</li>
-    <li>AI 生成披露：片头/片尾卡或本页说明均标注 AI 生成；MiniMax H3 镜头按许可要求在页面披露 Powered by MiniMax H3，发布到允许市场时需保留显著署名。</li>
-    <li>许可条件逐项核对：LTX-2.5（< US$10M、非竞争、AI 披露）、MiniMax H3（< US$20M、排除美欧英韩、署名）、ACE-Step 1.5（MIT）、Qwen-Image/Qwen3-TTS/Qwen3-ForcedAligner（Apache-2.0）。完整登记见模型全景页。</li>
+    <li>AI 生成披露：片头/片尾卡与本页说明均标注 AI 生成、真实模型与生成链路；六支成片公开输出不含 H3 镜头。</li>
+    <li>许可条件逐项核对：LTX-2.5（< US$10M、非竞争、AI 披露）、ACE-Step 1.5（MIT）、Qwen-Image/Qwen3-TTS/Qwen3-ForcedAligner（Apache-2.0）；本页成片不使用 MiniMax H3。完整登记见模型全景页。</li>
   </ul>
   <div class="v5-row" style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="../pipelines/">24 条本地管线与选型器 →</a><a class="v5-btn v5-btn-sm" href="../studio/run/">《渡口的灯》原 50 秒 Studio 实跑 →</a><a class="v5-btn v5-btn-sm" href="../models/">模型全景与许可登记 →</a></div>
   </div>

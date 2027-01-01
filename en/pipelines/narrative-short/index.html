@@ -89,8 +89,8 @@
 <section class="pl-evidence" id="sample" aria-labelledby="pl-evidence-title-P0">
   <div class="pl-section-head"><div><p class="eyebrow">RUN EVIDENCE</p><h2 id="pl-evidence-title-P0">See the sample and branches, then why each station was chosen</h2></div></div>
   <div class="pl-route-note" role="note">
-  <b>29 Dec 2026 licence update</b>: 
-  Free access never waives conditional licences: revenue caps apply to the publishing entity and regional exclusions restrict where output may be published, displayed or licensed. Models with regional exclusions (such as MiniMax H3 and HunyuanVideo 1.5) stay out of global public defaults and the CC BY 4.0 free asset library; global public releases prefer LTX-2.5 (no regional exclusion, under US$10M, non-competing, AI disclosure) or the zero-condition Wan 2.2 5B stack. Legacy H3 sample shots are on the stage-0 review and replacement list.</div>
+  <b>1 Jan 2027 re-run complete</b>: 
+  Free access never waives conditional licences: models with regional exclusions (such as MiniMax H3 and HunyuanVideo 1.5) are limited to qualifying targeted work and stay out of global public pages and the CC BY 4.0 free asset library. Every public sample, branch and A/B across the 15 affected P0–P14 pipelines that previously contained H3 shots has been re-run on LTX-2.5 (no regional exclusion, under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition); legacy H3 originals are out of the public tree and archived.</div>
   <div class="pl-evidence-meta">
     <span><span class="pl-badge is-live">Sample run</span></span>
     <span>LTX-2.5</span>
@@ -106,31 +106,39 @@
     </video>
     <div class="pl-evidence-caption">
       <p><b>The Ferry Lamp</b> · At dusk, Lao Zhou hangs the last lamp on the ferry dock — a restrained 50-second story of letting go.</p>
-      <p class="pl-small">AI-generated sample: the main cut is the validated 50-second Ferry Lamp Studio baseline; the four branches and A/B stills are 16.8-second evidence cuts from the same pipeline (Qwen-Image anchor plus 5-second LTX-2.5/H3 shots). All people, brands, places and archives are original fiction, generated locally with registered models.</p>
-      <p class="pl-small"><b>Licence & credit</b>: LTX-2.5 (under US$10M, non-competing, AI disclosure); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive.</p>
+      <p class="pl-small">AI-generated sample: the main cut is the validated 50-second Ferry Lamp Studio baseline; the four branches and A/B stills are 16.8-second evidence cuts from the same pipeline (Qwen-Image 2512 anchor + 5-second LTX-2.5 lead shot + 5-second zero-condition Wan 2.2 5B comparison shot). All people, brands, places and archives are original fiction, generated locally with registered models; the H3 shots were re-run and replaced on 1 Jan 2027.</p>
+      <p class="pl-small"><b>Licence & credit</b>: LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); Qwen-Image 2512 / ACE-Step 1.5 / FFmpeg are permissive.</p>
     </div>
   </div>
   <p class="pl-small">Structured station data: 10/10 stations mapped; full candidate differences, picks and rejection reasons are in the ten-station table below and the <a href="../../../pipelines/flows/P0-narrative-short.json">flows JSON</a>.</p>
   <h3>Multiple branches of the same project</h3>
-  <p>Each pipeline gives more than one answer: 5 real branches beyond the main cut (dual-flagship switch, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
+  <p>Each pipeline gives more than one answer: 5 real branches beyond the main cut (LTX-2.5 / Wan 2.2 5B route comparison, vertical recomposition, zero-condition stack and English cut), so models and delivery formats can be compared directly.</p>
   <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
       <div class="pl-branch-head"><b>Main sample (Chinese subtitles/VO)</b><span>LTX-2.5</span></div>
       <div class="pl-branch-media ">
         <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4"></video>
       </div>
-      <p>Reuses the validated 50-second Ferry Lamp Studio baseline (Release-asset plan applies).</p>
+      <p>Reuses the validated 50-second Ferry Lamp Studio baseline; no H3 shots.</p>
       <p class="pl-small">16:9 · 1920×1080 · 50s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main.mp4" download>Download MP4</a></p>
     </article>
 <article class="pl-branch-card" data-branch="main-en">
-      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5</span></div>
+      <div class="pl-branch-head"><b>English cut</b><span>LTX-2.5 + Wan 2.2 5B</span></div>
       <div class="pl-branch-media ">
         <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4"></video>
       </div>
-      <p>Independent English subtitles and English narration (Qwen3-TTS 0.6B Aiden) over the same locally generated shots.</p>
+      <p>Independent English subtitles and narration (Qwen3-TTS 0.6B Aiden) over the same evidence shots: a 5-second LTX-2.5 lead shot and a 5-second zero-condition Wan 2.2 5B comparison shot.</p>
       <p class="pl-small">16:9 · 1920×1080 · 16.8s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--main-en.mp4" download>Download MP4</a></p>
     </article>
+<article class="pl-branch-card" data-branch="alt-model">
+      <div class="pl-branch-head"><b>LTX / Wan route-comparison cut</b><span>Wan 2.2 5B + LTX-2.5</span></div>
+      <div class="pl-branch-media ">
+        <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4"></video>
+      </div>
+      <p>A 13.2-second alternate edit that swaps the order of LTX-2.5 and zero-condition Wan 2.2 5B under the same anchor and brief, making motion and texture differences easy to compare; the legacy H3 comparison is retired and archived.</p>
+      <p class="pl-small">16:9 · 1920×1080 · 13.2s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-alt.mp4" download>Download MP4</a></p>
+    </article>
 <article class="pl-branch-card" data-branch="vertical">
-      <div class="pl-branch-head"><b>Vertical 9:16 branch</b><span>LTX-2.5 + FFmpeg vertical reframe</span></div>
+      <div class="pl-branch-head"><b>Vertical 9:16 branch</b><span>LTX-2.5 + Wan 2.2 5B + FFmpeg vertical reframe</span></div>
       <div class="pl-branch-media is-vertical">
         <video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-vertical.mp4"></video>
       </div>
@@ -145,12 +153,12 @@
       <p>A 12-second fallback with no conditional model: Qwen-Image anchor still, FFmpeg 2.5D Ken Burns motion, ACE-Step music and Qwen3-TTS narration — no video diffusion.</p>
       <p class="pl-small">16:9 · 1920×1080 · 12s · <a href="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--branch-zero.mp4" download>Download MP4</a></p>
     </article></div>
-  <p class="pl-note">1 legacy branch(es) contain MiniMax H3 shots (dual-flagship swap or H3-led main) and are withheld from global public pages under regional exclusions; originals stay for local licence records only and will return after a non-H3 rerun.</p>
-  <h3 id="compare">Dual-flagship video A/B and image-model storyboard comparison</h3>
+  
+  <h3 id="compare">LTX-2.5 vs Wan 2.2 5B video A/B and image-model storyboard comparison</h3>
   <p>Video comparison covers one representative 5-second anchor shot, not a doubled full film; branch samples are produced separately. Image comparisons show real outputs where run-ready, and label missing weights honestly.</p>
   <div class="pl-ab-grid">
         <figure><figcaption><b>LTX-2.5</b> · 5s AI-generated · same first frame & brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--ltx.mp4"></video></figure>
-        <figure><figcaption><b>MiniMax H3</b> · withheld for licence compliance</figcaption><div class="pl-img-placeholder"><b>Withheld · pending replacement</b><span>H3 carries US/EU/UK/South Korea exclusions and stays off global public pages; a non-H3 rerun is pending.</span></div></figure>
+        <figure><figcaption><b>Wan 2.2 5B</b> · 5s same first frame & brief</figcaption><video controls playsinline preload="metadata" poster="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--poster.jpg" src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--wan-5b.mp4"></video></figure>
       </div>
   <div class="pl-img-grid"><figure class="pl-img-compare ">
       <img src="https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P0-narrative-short--compare--qwen-image-2512.png" alt="Qwen-Image 2512 same-brief storyboard comparison" loading="lazy" width="640" height="360">

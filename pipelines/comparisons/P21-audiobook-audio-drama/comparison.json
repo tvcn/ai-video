@@ -9,12 +9,12 @@
   },
   "video": {
     "modelA": "LTX-2.5",
-    "modelB": "MiniMax H3",
+    "modelB": "Wan 2.2 5B",
     "status": "pending",
     "fileA": null,
     "fileB": null,
-    "noteZh": "本管线不依赖 LTX-2.5 / MiniMax H3 双旗舰视频对照；以自有素材、Qwen-Image 静帧、Qwen3-TTS 与 FFmpeg 组装真实样片，不伪造视频模型 A/B。",
-    "noteEn": "This pipeline does not rely on an LTX-2.5 / MiniMax H3 flagship video A/B; its real sample uses owned material, Qwen-Image stills, Qwen3-TTS and FFmpeg. No video-model A/B is fabricated."
+    "noteZh": "本管线不依赖 LTX-2.5 / Wan 2.2 5B 视频对照；以自有素材、Qwen-Image 静帧、Qwen3-TTS 与 FFmpeg 组装真实样片，不伪造视频模型 A/B。",
+    "noteEn": "This pipeline does not rely on an LTX-2.5 / Wan 2.2 5B video comparison; its real sample uses owned material, Qwen-Image stills, Qwen3-TTS and FFmpeg. No video-model A/B is fabricated."
   },
   "images": {
     "status": "partial",
@@ -63,5 +63,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

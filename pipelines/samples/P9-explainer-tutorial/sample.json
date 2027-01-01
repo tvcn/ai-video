@@ -7,23 +7,23 @@
   "titleEn": "How a Local AI Video Is Made",
   "loglineZh": "从选题到交付的十个工位，用桌面分镜与节点图讲清一条本地 AI 视频的路径。",
   "loglineEn": "From brief to delivery, ten stations explained through a desk of storyboard cards and a node graph.",
-  "primaryVideoModel": "LTX-2.5",
-  "compareNoteZh": "讲解片以静帧/录屏/图形为主，AI 镜头只做开场与转场；LTX/H3 仅作氛围镜头对照。",
-  "compareNoteEn": "Explainers rely on stills, screen capture and graphics; AI shots are only intros/transitions, with LTX/H3 as b-roll comparisons.",
-  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）；MOSS-SoundEffect / Qwen3-TTS / FFmpeg 为 Apache-2.0 或工具许可。",
-  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure); MOSS-SoundEffect / Qwen3-TTS / FFmpeg are Apache-2.0 or tool licences.",
+  "primaryVideoModel": "LTX-2.5 + Wan 2.2 5B",
+  "compareNoteZh": "讲解片以静帧/录屏/图形为主，AI 镜头只做开场与转场；同场景 5 秒对照为 LTX-2.5 vs 零条件 Wan 2.2 5B（原 H3 对照已下线归档）。",
+  "compareNoteEn": "Explainers rely on stills, screen capture and graphics; AI shots are only intros/transitions; the same-scene 5-second A/B compares LTX-2.5 with zero-condition Wan 2.2 5B (the legacy H3 comparison is retired and archived).",
+  "licenseNoteZh": "LTX-2.5（<US$10M、非竞争、AI 披露）+ Wan 2.2 5B（Apache-2.0，零条件对照）；MOSS-SoundEffect / Qwen3-TTS / FFmpeg 为 Apache-2.0 或工具许可。",
+  "licenseNoteEn": "LTX-2.5 (under US$10M, non-competing, AI disclosure) + Wan 2.2 5B (Apache-2.0, zero-condition comparison); MOSS-SoundEffect / Qwen3-TTS / FFmpeg are Apache-2.0 or tool licences.",
   "durationSec": 16.8,
   "master": {
     "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main.mp4",
-    "bytes": 10112625
+    "bytes": 9772821
   },
   "masterEn": {
     "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--main-en.mp4",
-    "bytes": 10156089
+    "bytes": 9832246
   },
   "poster": {
     "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--poster.jpg",
-    "bytes": 123295
+    "bytes": 123377
   },
   "anchor": {
     "path": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P9-explainer-tutorial--anchor.png",
@@ -38,7 +38,7 @@
   ],
   "branchesCount": 5,
   "comparisonPath": "/pipelines/comparisons/P9-explainer-tutorial/comparison.json",
-  "generatedAt": "2026-12-29",
-  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + 主选旗舰 5 秒 + 另一旗舰 5 秒 A/B + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成，不以未产出内容冒充实跑。",
-  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor, a 5-second lead flagship shot, a 5-second A/B shot from the other flagship, and an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; nothing unproduced is presented as a run."
+  "generatedAt": "2027-01-01",
+  "honestyZh": "AI 生成样片：16.8 秒真实证据剪辑（Qwen-Image 2512 锚点 + LTX-2.5 5 秒主镜头 + 零条件 Wan 2.2 5B 5 秒对照镜头 + 锚点静帧），配 Qwen3-TTS 中英旁白与 ACE-Step 原创配乐；人物、品牌、地点与档案均为原创虚构，全部在本机生成；2027-01-01 已完成重跑替换原 H3 镜头，不以未产出内容冒充实跑。",
+  "honestyEn": "AI-generated sample: a 16.8-second real evidence cut (Qwen-Image 2512 anchor + 5-second LTX-2.5 lead shot + 5-second zero-condition Wan 2.2 5B comparison shot + an anchor still) with Qwen3-TTS bilingual narration and original ACE-Step music. All people, brands, places and archives are original fiction, generated locally; the legacy H3 shots were re-run and replaced on 1 Jan 2027, and nothing unproduced is presented as a run."
 }
