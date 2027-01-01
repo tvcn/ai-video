@@ -2383,10 +2383,10 @@ h1, h2, h3, h4, .v5-hero h1, .v5-watch-hero h1, .v5-search-hero h1, .v5-prose h1
 .v5-home-topics-row a:hover { border-color: var(--v5-ink); background: var(--site-soft); color: var(--site-ink); transform: translateY(-1px); }
 .v5-home-topics-row a.v5-home-topics-more { margin-left: auto; border-color: transparent; background: transparent; color: var(--site-ink); font-weight: 800; }
 
-/* 6) 极简共享页脚 */
+/* 6) 极简共享页脚（第四轮：桌面到手机统一收成一行） */
 .v5-footer-compact {
   margin-top: 24px;
-  padding: 14px 0 16px;
+  padding: 11px 0 12px;
   border-top: 2px dashed color-mix(in srgb, var(--v5-ink) 34%, transparent);
   background: transparent;
 }
@@ -2394,25 +2394,39 @@ h1, h2, h3, h4, .v5-hero h1, .v5-watch-hero h1, .v5-search-hero h1, .v5-prose h1
   width: min(1180px, calc(100% - 36px));
   margin-inline: auto;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 6px 18px;
+  gap: 6px 12px;
+  white-space: nowrap;
 }
-.v5-footer-compact .v5-footer-brand { margin: 0; gap: 8px; font-family: var(--v5-round-font); font-size: 13px; font-weight: 800; color: var(--v5-ink); }
+.v5-footer-compact .v5-footer-brand { flex: 0 0 auto; margin: 0; gap: 7px; font-family: var(--v5-round-font); font-size: 13px; font-weight: 800; color: var(--v5-ink); }
 .v5-footer-compact .v5-footer-brand .v5-brand-badge { width: 24px !important; height: 24px !important; border-radius: 8px !important; box-shadow: 1.5px 1.5px 0 color-mix(in srgb, var(--v5-ink) 70%, transparent) !important; }
 .v5-footer-compact .v5-footer-brand .v5-brand-badge > svg { width: 17px !important; height: 17px !important; }
-.v5-footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; margin-left: auto; }
+.v5-footer-links { display: flex; flex: 0 0 auto; flex-wrap: nowrap; align-items: center; gap: 1px; margin-left: auto; }
 .v5-footer-links a {
-  padding: 3px 9px;
+  padding: 2px 7px;
   border-radius: 999px;
   color: var(--v5-ink-2);
   font-size: 12px;
   font-weight: 700;
   text-decoration: none;
+  white-space: nowrap;
   transition: background .15s ease, color .15s ease;
 }
 .v5-footer-links a:hover { background: var(--site-soft); color: var(--site-ink); text-decoration: none; }
-.v5-footer-copy { flex: 1 0 100%; margin: 0; color: var(--v5-muted); font-size: 11px; line-height: 1.5; }
+.v5-footer-copy {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding-left: 11px;
+  border-left: 1.5px solid color-mix(in srgb, var(--v5-ink) 18%, transparent);
+  color: var(--v5-muted);
+  font-size: 11px;
+  line-height: 1.5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.v5-footer-copy-short, .v5-footer-label-short { display: none; }
 
 /* 7) 文章页与工具页局部圆润化（保持正文阅读舒适） */
 body.v5-page .article-toc { border: 1.5px solid var(--v5-cute-outline); border-radius: 16px; background: color-mix(in srgb, var(--site-soft) 34%, var(--v5-paper)); box-shadow: 0 3px 0 var(--v5-cute-soft); }
@@ -2537,10 +2551,21 @@ body.v5-page .ai6-home-card { border-radius: 18px; }
     box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--site-ink) 42%, transparent);
   }
   .v5-tab[aria-current="page"] b, .v5-tab.is-active b { transform: translateY(-1px) scale(1.05); }
-  .v5-footer-compact { margin-top: 18px; padding: 12px 0 14px; }
-  .v5-footer-inner { width: calc(100% - 24px); gap: 4px 10px; }
-  .v5-footer-links { margin-left: 0; }
-  .v5-footer-copy { margin-top: 2px; }
+  .v5-footer-compact { margin-top: 18px; padding: 10px 0 11px; }
+  .v5-footer-inner { width: calc(100% - 24px); gap: 6px 8px; }
+  .v5-footer-compact .v5-footer-brand { font-size: 12px; gap: 5px; }
+  .v5-footer-compact .v5-footer-brand .v5-brand-badge { width: 22px !important; height: 22px !important; }
+  .v5-footer-links a { padding: 2px 5px; font-size: 11px; }
+  .v5-footer-copy { padding-left: 8px; font-size: 10px; }
+}
+@media (max-width: 700px) {
+  .v5-footer-inner { width: calc(100% - 20px); gap: 4px; }
+  .v5-footer-name { display: none; }
+  .v5-footer-links { gap: 0; }
+  .v5-footer-links a { padding: 2px 4px; font-size: 10.5px; }
+  .v5-footer-copy { padding-left: 6px; font-size: 9.5px; letter-spacing: -.01em; }
+  .v5-footer-copy-full, .v5-footer-label-full { display: none; }
+  .v5-footer-copy-short, .v5-footer-label-short { display: inline; }
 }
 @media (max-width: 560px) {
   .v5-home-search-strip { padding: 8px 0 2px; }
