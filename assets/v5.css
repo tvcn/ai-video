@@ -1848,3 +1848,114 @@ body.v5-page .article-body p { margin: .56em 0; }
   .v5-band-line .v5-band-more { margin-left: 0; }
 }
 
+/* ==========================================================================
+   TVCN V9 全站再收紧 + 主站首页去重（2027-01-01）
+   目标：页头/页脚/区块/卡片间距再压一档；首页顶部直播 12 个（6×2）、
+        三任务去支持链接与快捷行、看视频入口改单行条、影像史改四时代条、
+        删除重复的独立素材区（锚点移到精选素材列）。
+   ========================================================================== */
+.v5-header-inner { min-height: 52px; padding: 4px 0; }
+.v5-brand-badge { width: 30px; height: 30px; }
+.v5-brand-badge > svg { width: 23px; height: 23px; }
+.v5-brand-text { font-size: 16px; }
+.v5-nav-link { padding: 6px 8px; }
+.v5-pill-btn { min-height: 34px; padding: 5px 9px; }
+.v5-footer { margin-top: 28px; padding: 20px 0 14px; }
+.v5-footer-grid { gap: 16px 22px; }
+.v5-footer h3 { margin-bottom: 6px; }
+.v5-footer ul { gap: 3px; }
+.v5-footer a { font-size: 12.5px; line-height: 1.45; }
+.v5-footer-repos { margin-top: 12px; padding-top: 10px; gap: 4px 12px; font-size: 12px; }
+.v5-footer-note { margin-top: 8px; padding-top: 8px; font-size: 11.5px; line-height: 1.5; }
+.v5-section { padding: 16px 0; }
+.v5-section-head { gap: 8px; margin-bottom: 8px; }
+.v5-section-head h2 { font-size: clamp(18px, 2vw, 22px); }
+.v5-section-head p { margin-top: 2px; font-size: 12.5px; line-height: 1.45; }
+.v5-card, .v5-section-card, .v5-live-card, .v5-res-card { padding: 11px; }
+.v5-hero { padding: 14px 0 6px !important; }
+.v5-watch-hero, .v5-search-hero { padding: 16px 0 8px !important; }
+.v5-hero h1 { margin-bottom: 6px !important; }
+.v5-hero-deck, .v5-prose .v5-hero-deck, .pl-hero .article-deck, body.v5-page .article-deck { margin-bottom: 6px !important; font-size: 13.5px !important; line-height: 1.5 !important; }
+.v5-hero-actions { gap: 6px; margin-top: 8px; }
+.v5-stats { margin-top: 10px; }
+.v5-stat { padding: 7px 10px; }
+.v5-stat b { font-size: 17px; }
+.v5-prose { padding: 12px 0 22px; }
+.v5-prose h2 { margin-top: 16px; }
+.v5-watch-home { padding: 8px 0 2px; }
+.v5-watch-sec { padding: 12px 0 2px; }
+.v5-watch-sec-head { margin-bottom: 6px; }
+/* 首页顶部直播：12 个官方入口，桌面 6×2，每卡只留台名与箭头 */
+.v5-home-live { padding: 8px 0 2px; }
+.v5-home-live-head { align-items: center; margin-bottom: 6px; }
+.v5-home-live-head h2 { font-size: clamp(17px, 1.9vw, 21px); }
+.v5-home-live-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.v5-home-live-card { flex-direction: row; align-items: center; justify-content: space-between; gap: 5px; padding: 7px 9px; border-radius: 9px; }
+.v5-home-live-card b { font-size: 12.5px; }
+.v5-home-live-card::after { content: "→"; display: inline-block; flex: none; font-size: 11px; color: var(--v5-muted); transform: rotate(-45deg); }
+.v5-home-hero { padding-top: 10px !important; }
+.v5-home-hero .v5-home-hero-grid { align-items: center; }
+.v5-home-hero .v5-hero-deck { margin-bottom: 0 !important; max-width: 62ch; }
+.v5-home-hero .v5-home-search input, .v5-home-hero .v5-home-search .v5-btn { min-height: 40px; }
+.v5-home-hero .v5-task-grid { margin-top: 10px; }
+.v5-task-link { padding: 9px 12px 8px; gap: 2px; }
+.v5-task .v5-purpose-title { font-size: 17px; }
+.v5-task .v5-purpose-sub { font-size: 12px; line-height: 1.45; }
+.v5-task .v5-purpose-arrow { margin-top: 2px; font-size: 12px; }
+.v5-home-featured { padding-top: 14px; }
+.v5-home-featured .v5-section-head { margin-bottom: 7px; }
+.v5-home-featured-grid { gap: 8px; }
+.v5-home-feature-col { padding: 9px 11px; gap: 4px; border-radius: 11px; }
+.v5-home-feature-item { padding-top: 5px; gap: 1px; }
+.v5-home-feature-item strong { font-size: 13px; }
+.v5-home-feature-item > span:last-child { font-size: 11.5px; line-height: 1.4; }
+.v5-home-hub { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 18px; margin: 2px 0; padding: 8px 12px; border: 1px solid var(--v5-line); border-radius: 11px; background: var(--v5-paper); font-size: 12.5px; }
+.v5-home-hub-label { flex: none; color: var(--site-ink); font-size: 12.5px; font-weight: 800; }
+.v5-home-hub-link { display: inline-flex; align-items: baseline; gap: 5px; color: inherit; text-decoration: none; }
+.v5-home-hub-link b { font-weight: 700; }
+.v5-home-hub-link span { color: var(--v5-muted); font-size: 11.5px; }
+.v5-home-hub-link:hover b { text-decoration: underline; text-underline-offset: 2px; }
+.v5-home-hub-more { margin-left: auto; color: var(--site-ink); font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.v5-home-path-grid { gap: 7px; }
+.v5-home-path-card { padding: 9px 11px; gap: 3px; border-radius: 11px; }
+.v5-home-path-card strong { font-size: 13.5px; }
+.v5-home-path-card .v5-small { font-size: 11.5px; line-height: 1.4; }
+.v5-home-details { margin-top: 8px; padding: 8px 11px; }
+.v5-home-details > summary { font-size: 12.5px; }
+.v5-home-era-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+.v5-home-era-chip { display: flex; flex-direction: column; gap: 1px; padding: 8px 10px; border: 1px solid var(--v5-line); border-radius: 10px; background: var(--v5-paper); color: inherit; text-decoration: none; min-width: 0; }
+.v5-home-era-chip:hover { border-color: var(--site-ink); }
+.v5-home-era-chip strong { font-size: 12.5px; line-height: 1.35; }
+.v5-home-era-chip span { font-size: 10.5px; color: var(--v5-muted); line-height: 1.35; }
+.v5-home-ai-grid { gap: 6px; }
+.v5-home-format-card { padding: 7px 9px; gap: 2px; border-radius: 9px; }
+.v5-home-format-card strong { font-size: 12.5px; }
+.v5-home-format-card .v5-small { font-size: 11px; line-height: 1.35; }
+.v5-home-format-card .v5-sticker { font-size: 9.5px; padding: 1px 5px; }
+#ai-make .v5-row { margin-top: 9px !important; }
+.v5-home-band { padding: 10px 0 16px; gap: 3px; }
+.v5-band-line { font-size: 11.5px; line-height: 1.55; gap: 2px 10px; }
+@media (max-width: 1020px) {
+  .v5-home-live-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .v5-section { padding: 12px 0; }
+  .v5-hero { padding: 10px 0 4px !important; }
+  .v5-watch-hero, .v5-search-hero { padding: 12px 0 6px !important; }
+  .v5-footer { margin-top: 22px; padding: 16px 0 12px; }
+  .v5-footer-grid { gap: 12px 16px; }
+  .v5-footer ul { gap: 2px; }
+  .v5-home-live-card { padding: 7px 8px; }
+  .v5-home-live-card b { font-size: 12px; }
+  .v5-home-era-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v5-home-featured-grid { gap: 7px; }
+  .v5-home-band { padding: 8px 0 14px; }
+}
+@media (max-width: 560px) {
+  .v5-home-live-grid { display: flex; overflow-x: auto; gap: 6px; padding-bottom: 2px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+  .v5-home-live-card { flex: 0 0 126px; scroll-snap-align: start; }
+  .v5-home-hub { gap: 4px 12px; padding: 7px 10px; }
+  .v5-home-hub-more { margin-left: 0; }
+  .v5-home-hero .v5-home-search input, .v5-home-hero .v5-home-search .v5-btn { min-height: 44px; }
+}
+
