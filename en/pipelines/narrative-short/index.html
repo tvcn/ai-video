@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the narrative short film pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">narrative short film: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the narrative short film pipeline runs from brief to delivery</h2>
+<h2 id="section-1">narrative short film: how the pipeline runs from brief to delivery</h2>
 <p>A narrative short succeeds or fails on continuity, not on one flashy frame: the character must hold, the light must carry, the narration must leave room, and cuts must land on action. This pipeline uses the reference-machine run of The Ferry Lamp (50 s, 1920x1080, 24 fps, ten shots) as its baseline.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: LTX-2.5 (tier A, under US$10M) + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5 (MIT) + FFmpeg.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Baseline case: The Ferry Lamp ran all ten stations on a 24 GB laptop GPU. Keyframes took 19 jobs and 157.8 s at a 23,678 MiB peak; LTX-2.5 rendered 25 takes in 1,566.1 s at a 23,936 MiB peak. The final film measured 50.000 s at -14.23 LUFS with 7/7 QC passed. When an early frame for S03 made the ferryman look too young, it was regenerated instead of pushed into video.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Final looks dark or turns noisy after upload</td><td>Single-pass loudness or an unchecked high-bitrate master</td><td>Mix to a -14 LUFS reference with two-pass loudnorm</td><td>Run black-frame, frozen-frame and loudness QC before export</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Ten shots total exactly 50.000 seconds</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Character, wardrobe and props stay consistent across all ten shots</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Licence ledger records LTX-2.5 conditions, AI disclosure and a fallback path</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Delivery pack includes final.mp4, SRT, cover, QC report, ledger and project files</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Narrative Short Film, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Narrative Short Film: Local AI Video Pipeline (P0 Baseline).</li>
+<li><strong>Idea and script</strong>: for Narrative Short Film, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Narrative Short Film: Local AI Video Pipeline (P0 Baseline).</li>
 <li><strong>References and source assets</strong>: for Narrative Short Film, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 5B + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5 + FFmpeg; zero extra licence conditions end to end.) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Narrative Short Film, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: The baseline logs LTX-2.5 conditional terms (combined annual revenue under US$10M, no direct competition, AI disclosure as required); Qwen-Image, Qwen3-TTS, ACE-Step 1.5 (MIT) and faster-whisper carry no extra conditions. MiniMax H3 is the same-scene A/B and native-ambience alternate rather than the lead, because this film is visual narration with no lip-sync dialogue.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P0-narrative-short-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Narrative Short Film: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P0-narrative-short-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Narrative Short Film: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P0-narrative-short/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>LTX-2.5 licence: https://ltx.io/model/license</li>
 <li>Wan 2.2 repository: https://github.com/Wan-Video/Wan2.2</li>

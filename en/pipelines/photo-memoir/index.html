@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the photo memoir &amp; family album pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">photo memoir &amp; family album: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the photo memoir &amp; family album pipeline runs from brief to delivery</h2>
+<h2 id="section-1">photo memoir &amp; family album: how the pipeline runs from brief to delivery</h2>
 <p>A family memoir has two non-negotiables: people must look like themselves, and the family should feel moved rather than manipulated. The photos are already the stars; generating faces pushes real memory into the uncanny valley. Keep people as original pixels, use FFmpeg/Ken Burns 2.5D moves and light restoration, and let Wan or LTX animate only backgrounds and non-human details.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: Original photos + light SeedVR2 restoration + SeedVR2 upscale + BiRefNet cut-outs + FFmpeg 2.5D moves + Qwen3-TTS 0.6B gentle narration + custom ACE-Step 1.5 score.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a four-minute family album spanning 30 years, opening on a 1988 black-and-white group photo and passing through graduation, a wedding, a birth and a move before returning to today’s family portrait. Eighteen photos average four seconds each. Six old prints are denoised, de-scratched and upscaled 2x; a daughter records nine narration lines; ACE-Step 1.5 writes one piano cue with gentle fades. Deliver 18 originals, six restored copies and the final MP4.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>The music manipulates or has unclear rights</td><td>Using a random tear-jerking track from the internet</td><td>Replace it with original ACE-Step 1.5 or cleared music</td><td>Lower it 3-6 dB and let the photos carry the emotion</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Originals backed up read-only and never overwritten</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All faces preserved from source pixels with no AI redraw or face swap</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Music and voice rights clear and narration avoids forced sentimentality</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Deliver originals, restored copies, film and photo consent log</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Photo Memoir &amp; Family Album, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Photo Memoir &amp; Family Album: Local AI Video Pipeline (P11).</li>
+<li><strong>Idea and script</strong>: for Photo Memoir &amp; Family Album, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Photo Memoir &amp; Family Album: Local AI Video Pipeline (P11).</li>
 <li><strong>References and source assets</strong>: for Photo Memoir &amp; Family Album, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (FFmpeg 2.5D moves + SeedVR2 + BiRefNet + Qwen3-TTS 0.6B + ACE-Step 1.5; Wan 2.2 5B only animates curtains, leaves or dust motes in backgroun) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Photo Memoir &amp; Family Album, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: SeedVR2 (Apache-2.0), SeedVR2 (BSD-3), BiRefNet (MIT) and ACE-Step 1.5 (MIT) are commercially usable. Music must be original or licensed; TTS uses an approved voice or the subject’s recorded consent. If LTX is used for backgrounds, it needs under US$10M and AI disclosure.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P11-photo-memoir-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Photo Memoir &amp; Family Album: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P11-photo-memoir-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Photo Memoir &amp; Family Album: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P11-photo-memoir/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>SeedVR2 project: https://github.com/ByteDance-Seed/SeedVR</li>
 <li>SeedVR2 repository: https://github.com/xinntao/SeedVR2</li>

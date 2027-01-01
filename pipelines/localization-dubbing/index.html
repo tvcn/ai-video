@@ -91,9 +91,10 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：多语言配音 / 出海本地化怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">多语言配音 / 出海本地化：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：多语言配音 / 出海本地化怎么从立项走到交付</h2>
+<h2 id="section-1">多语言配音 / 出海本地化：从立项到交片的实做顺序</h2>
 <p>本地化不是把字幕丢进翻译器。先确认原片与配音/声音授权，再按字幕、配音、口型三层做：字幕可直译但术语统一，配音要按画面时轴重写，口型版需要额外授权和实测，不能宣称“支持所有语种”。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：Qwen3 14B/8B 翻译与术语约束 + Qwen3-ForcedAligner 0.6B 时轴对齐 + Qwen3-TTS 0.6B/1.7B（已就绪音色）+ CosyVoice 3/VoxCPM2 备选 + faster-whisper/Qwen3-ASR 回核 + FFmpeg。</li>
@@ -129,9 +130,9 @@
 <tr><td>09 交付</td><td>语种对照表；许可台账；SHA-256</td><td>源片/译稿/配音/字幕版本、QC、未测语种清单</td><td>持续更新术语表</td><td>所有交付附带 AI 合成标识与审校状态；不夸大语种覆盖</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>假设一条 45 秒自有人物专访，先做英文字幕（母语审校 1 轮），再用已就绪的 Qwen3-TTS 英文音色配旁白版（不替换原嘉宾声，另出一条标注“AI 英文旁白”的版本）；如客户要求口型版，先做 5 秒测试并核对模型就绪与地区许可，不通过就只交字幕+配音版。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>口型版嘴部抽动或音色中途变了</td><td>口型模型未实测、分句温度/音色不稳</td><td>先做 5–10 秒小样，锁定音色参数</td><td>不通过就撤掉口型，只交付字幕/配音并标注</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>源片/字幕/配音/肖像授权与目标语种清单齐全</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>字幕由母语或人工审校，数字/专名/免责声明零错</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>只交付已实测语种；未测语种有明确待验证标记</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>输出多语 SRT/VTT、音轨/成片、术语表、对照表与许可台账</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做多语言配音 / 出海本地化时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：多语言配音 / 出海本地化：本地 AI 视频管线（P17）。</li>
+<li><strong>创意与脚本</strong>：做多语言配音 / 出海本地化时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：多语言配音 / 出海本地化：本地 AI 视频管线（P17）。</li>
 <li><strong>参考与素材</strong>：多语言配音 / 出海本地化要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（上述全部为 Apache-2.0/MIT 或可商用工具；口型版仅在必要且合规时使用已授权的零条件/附条件方案，未就绪则不交付口型。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；多语言配音 / 出海本地化先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -175,13 +176,13 @@
 </tbody>
 </table></div>
 <p><strong>本管线许可登记原文</strong>：原片、字幕文本、出镜人与声音必须有本地化与再分发授权；合成配音不得模仿真人声线；MiniMax H3 等有地域排除模型若用于口型，只在允许市场发布并结清许可，不进入全球素材库；只标注已实测语种。</p>
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P17-localization-dubbing-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>多语言配音 / 出海本地化复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P17-localization-dubbing-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>多语言配音 / 出海本地化复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P17-localization-dubbing/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>Qwen3 仓库：https://github.com/QwenLM/Qwen3</li>
 <li>Qwen3-TTS 仓库：https://github.com/QwenLM/Qwen3-TTS</li>

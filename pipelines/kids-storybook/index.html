@@ -91,9 +91,10 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：儿童 / 亲子 / 绘本故事怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">儿童 / 亲子 / 绘本故事：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：儿童 / 亲子 / 绘本故事怎么从立项走到交付</h2>
+<h2 id="section-1">儿童 / 亲子 / 绘本故事：从立项到交片的实做顺序</h2>
 <p>儿童内容的第一原则是“不吓人、不失控、不抄袭”。画风统一、动作小、镜头慢比任何炫技都重要；Wan 2.2 5B 的低运动图生视频最稳且 Apache-2.0 零条件，LTX 只用来补光影氛围。角色要圆润、表情温和、同一件衣服从片头穿到片尾。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：Wan 2.2 5B 低运动 I2V（Apache-2.0）+ Qwen-Image 2512 角色锚点 + Qwen3-TTS 0.6B 温柔旁白 + ACE-Step 1.5 轻配乐；可选 LTX-2.5（&lt;US$10M）补光影空镜。</li>
@@ -129,9 +130,9 @@
 <tr><td>09 交付</td><td>归档脚本；儿童安全清单；家长审看表；许可台账；decision-log</td><td>六件套 + 故事文本 + 角色板 + 家长审看单 + 版权清单</td><td>英文/多语言版</td><td>价值导向/安全审核留痕；无未授权 IP/音乐；不收集儿童隐私；平台儿童模式标注</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>比如 2 分钟绘本《小刺猬借雨伞》：4 个角色、3 个场景、22 镜（平均 5.5 秒），旁白 26 句，每句不超过 15 字。Qwen-Image 2512 先出 6 张锚点；Wan 2.2 5B 只做呼吸与眨眼微动；Qwen3-TTS 0.6B 温柔音色；配乐 −24 LUFS 给旁白让位；家长审看表确认无闪烁、无吓人音效、字幕每屏不超过 12 字后发布。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>配乐/音效吓到孩子</td><td>低频冲击、突然大声或尖啸音效</td><td>换轻配乐并整体降 6 dB</td><td>家长戴耳机完整看一遍再定稿</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>适龄与安全边界明确，无暴力/恐怖/闪烁/消费诱导</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>角色造型、配色、服装全片一致</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>响度温和、无突发吓人音效</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>家长/老师审看表已签字，隐私信息已移除</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做儿童 / 亲子 / 绘本故事时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：儿童 / 亲子 / 绘本故事：本地 AI 视频管线（P6）。</li>
+<li><strong>创意与脚本</strong>：做儿童 / 亲子 / 绘本故事时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：儿童 / 亲子 / 绘本故事：本地 AI 视频管线（P6）。</li>
 <li><strong>参考与素材</strong>：儿童 / 亲子 / 绘本故事要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（Wan 2.2 5B + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5 + faster-whisper，全程 Apache-2.0/MIT 零附加条件。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；儿童 / 亲子 / 绘本故事先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -175,13 +176,13 @@
 </tbody>
 </table></div>
 <p><strong>本管线许可登记原文</strong>：Wan 2.2、Qwen-Image、Qwen3-TTS、ACE-Step 1.5（MIT）、MOSS-SoundEffect 均为零条件；LTX 需 &lt;US$10M 与 AI 披露；Hunyuan 排除 EU/UK/韩国；不使用任何未授权卡通角色、儿歌或配音。</p>
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P6-kids-storybook-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>儿童 / 亲子 / 绘本故事复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P6-kids-storybook-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>儿童 / 亲子 / 绘本故事复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P6-kids-storybook/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>Wan 2.2 官方仓库：https://github.com/Wan-Video/Wan2.2</li>
 <li>Qwen-Image 官方仓库：https://github.com/QwenLM/Qwen-Image</li>

@@ -91,9 +91,10 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：风景 / 氛围 / 旅拍怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">风景 / 氛围 / 旅拍：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：风景 / 氛围 / 旅拍怎么从立项走到交付</h2>
+<h2 id="section-1">风景 / 氛围 / 旅拍：从立项到交片的实做顺序</h2>
 <p>风景片没有“主角说台词”来兜底，任何光线跳变、天气冲突或地平线歪斜都会让观众立刻出戏。核心做法是先锁地点与时段，再用少量长镜与呼吸感建立空间，声音承担一半叙事。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：LTX-2.5（A 档，&lt;US$10M）+ Qwen-Image 2512 场景锚点 + MOSS-SoundEffect/自制环境声 + ACE-Step 1.5（可选）。</li>
@@ -129,9 +130,9 @@
 <tr><td>09 交付</td><td>归档脚本；许可台账；decision-log；SHA-256</td><td>六件套 + 场景锚点/提示词包 + 环境声分层表</td><td>横竖双版</td><td>记录 LTX/Hunyuan/Stable 条件；实拍/生成素材分别标注；可复用模板生成系列集</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>比如做一条 45 秒的“山谷入夜”：3 个地点锚点、4 类镜头共 9 镜，平均 5 秒；环境声分底噪（溪流 50 秒）、近景（风穿树叶 8 处）、点声（3 次鸟鸣）。A 档主选 LTX-2.5 做 4K 光影；B 档用 Wan 2.2 5B 720p，每镜 2 条 take；成片混音控制在 −16 LUFS，音乐只在第 30 秒后轻入。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>音乐一起，风景变成旅游广告</td><td>配乐太满或节奏太快，盖住环境声</td><td>先混环境声定基调，音乐降 6–10 dB</td><td>删掉旁白，让画面与风声自己说话</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每个地点都有锚点板，色温与天气前后一致</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>相邻镜头运动方向不重复、不眩晕</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>实拍/生成素材逐镜标注，真实地标已标概念</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>输出横竖双版并记录许可条件</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做风景 / 氛围 / 旅拍时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：风景 / 氛围 / 旅拍：本地 AI 视频管线（P1）。</li>
+<li><strong>创意与脚本</strong>：做风景 / 氛围 / 旅拍时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：风景 / 氛围 / 旅拍：本地 AI 视频管线（P1）。</li>
 <li><strong>参考与素材</strong>：风景 / 氛围 / 旅拍要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（Wan 2.2 5B + Qwen-Image 2512 + MOSS-SoundEffect/自制环境声 + ACE-Step 1.5，全程零附加条件。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；风景 / 氛围 / 旅拍先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -175,13 +176,13 @@
 </tbody>
 </table></div>
 <p><strong>本管线许可登记原文</strong>：LTX 需 &lt;US$10M 并做 AI 披露；HunyuanVideo 1.5 排除 EU/UK/韩国且禁止用输出训练其他模型；Stable Audio 3 仅 &lt;US$1M 且需注册；MOSS-SoundEffect 与 ACE-Step 1.5 为零条件首选。</p>
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P1-scenery-atmosphere-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>风景 / 氛围 / 旅拍复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P1-scenery-atmosphere-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>风景 / 氛围 / 旅拍复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P1-scenery-atmosphere/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>LTX-2.5 许可说明：https://ltx.io/model/license</li>
 <li>Wan 2.2 官方仓库：https://github.com/Wan-Video/Wan2.2</li>

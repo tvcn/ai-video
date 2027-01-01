@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the product &amp; e-commerce ad pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">product &amp; e-commerce ad: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the product &amp; e-commerce ad pipeline runs from brief to delivery</h2>
+<h2 id="section-1">product &amp; e-commerce ad: how the pipeline runs from brief to delivery</h2>
 <p>In product advertising the bottle must remain the same bottle and every label character must survive. Local AI belongs in backgrounds, lighting and tightly controlled micro-motion, not in redrawing packaging. One action per shot; if generation distorts the product, fall back to live plates or stills with camera moves.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: LTX-2.5 (tier A, under US$10M) for hero and macro micro-motion + real product plates with Qwen-Image-Edit 2511 scene compositing + Qwen3-TTS 0.6B voiceover + ACE-Step 1.5 score.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a 15-second serum ad with a three-second dropper macro, a four-second bottle hero, four seconds of texture on skin, two seconds of ingredient proof and a two-second price/CTA card, eight shots in total. The bottle comes from a real plate with Qwen-Image-Edit 2511 changing only the background; LTX generates the droplet and light caustics. Deliver both 9:16 and 1:1 after a character-by-character subtitle check.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Ad gets flagged for exaggerated claims</td><td>Script uses absolute or medical-sounding promises</td><td>Edit every line against ad rules and the test report</td><td>Show the evidence as an on-screen proof card and keep sign-off on file</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Shape, label, colour and volume match the physical product</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Price, promotion rules and claims have zero typos and written approval</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Subtitles clear platform UI and loudness meets -14 LUFS or platform spec</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Delivery pack maps real product plates to generated sources</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Product &amp; E-commerce Ad, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Product &amp; E-commerce Ad: Local AI Video Pipeline (P3).</li>
+<li><strong>Idea and script</strong>: for Product &amp; E-commerce Ad, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Product &amp; E-commerce Ad: Local AI Video Pipeline (P3).</li>
 <li><strong>References and source assets</strong>: for Product &amp; E-commerce Ad, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 5B I2V for micro-motion + Qwen-Image 2512/Edit 2511 + Qwen3-TTS 0.6B + ACE-Step 1.5; zero extra conditions.) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Product &amp; E-commerce Ad, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: FLUX 3 Klein needs company plus affiliates under US$5M, content moderation or human review, and AI disclosure. H3-Image excludes the US, EU, UK and South Korea and caps revenue at US$20M. MiniMax Music 3 requires under US$20M with a MiniMax-Music3 credit; Stable Audio 3 requires under US$1M and registration.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P3-product-ecommerce-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Product &amp; E-commerce Ad: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P3-product-ecommerce-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Product &amp; E-commerce Ad: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P3-product-ecommerce/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>LTX-2.5 licence: https://ltx.io/model/license</li>
 <li>FLUX 3 Klein announcement: https://bfl.ai/blog/flux-3-image-klein/</li>

@@ -91,9 +91,10 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：播客 / 访谈 / 圆桌怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">播客 / 访谈 / 圆桌：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：播客 / 访谈 / 圆桌怎么从立项走到交付</h2>
+<h2 id="section-1">播客 / 访谈 / 圆桌：从立项到交片的实做顺序</h2>
 <p>访谈和圆桌的核心不是画面花哨，而是谁说了什么、有没有断章取义。统一流程是：先锁嘉宾授权和说话人表，再分离/降噪/转写，人工校对专名和数字，最后按章节与钩子输出音频、字幕视频和切片。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：Qwen3-ASR 0.6B + faster-whisper small 双路回核 + Qwen3 14B/8B 做章节与金句候选 + Qwen3-TTS 0.6B CustomVoice（仅用于明示的 AI 旁白/合成分支）+ ACE-Step 1.5 + FFmpeg。</li>
@@ -129,9 +130,9 @@
 <tr><td>09 交付</td><td>归档脚本；许可台账；SHA-256；章节文件</td><td>分轨音频、最终混音、视频、字幕、切片、封面、许可与 QC</td><td>播客托管用章节 Markdown</td><td>嘉宾授权与模型清单入包；标注 AI 合成片段与真实录音边界</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>假设做一期 24 分钟双人访谈：2 位嘉宾均签授权；先出 16 kHz 单声道母带与无损备份，再双路 ASR 校对 12 个专名；剪出 75 秒对话精剪和 3 条 30 秒竖屏切片，分别对应“起步预算”“第一次失败”“给新人的建议”，每条都保留前后句。合成旁白只用于片头 5 秒并在画面标注“AI 合成旁白”。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>合成旁白被当成嘉宾原声</td><td>合成分支与真实录音混在同一条音轨</td><td>分开导出并在片头/说明标 AI 合成</td><td>发布前按轨核对；真实嘉宾轨绝不替换</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>嘉宾肖像、声音与内容授权已归档</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>逐字转写经人工核对，专名/数字/说话人零错</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>音频与视频响度分别达标，无削波</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>输出音频、字幕视频、3 条切片、封面、章节与许可台账</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做播客 / 访谈 / 圆桌时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）。</li>
+<li><strong>创意与脚本</strong>：做播客 / 访谈 / 圆桌时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：播客 / 访谈 / 圆桌：本地 AI 视频管线（P15）。</li>
 <li><strong>参考与素材</strong>：播客 / 访谈 / 圆桌要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（以上主选栈全部为可免费商用的 Apache-2.0/MIT 模型与工具，不依赖附条件视频模型；封面用 Qwen-Image 2512，图形用 SVG/FFmpeg。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；播客 / 访谈 / 圆桌先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -175,13 +176,13 @@
 </tbody>
 </table></div>
 <p><strong>本管线许可登记原文</strong>：Qwen3-ASR、faster-whisper、Qwen3、Qwen3-TTS、ACE-Step 1.5、Qwen-Image 2512 均为宽松许可；嘉宾录音和肖像必须取得书面授权；不得用声音克隆冒充真人；如使用 H3 画面仅限允许市场路径，不进入全球默认页。</p>
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P15-podcast-interview-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>播客 / 访谈 / 圆桌复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P15-podcast-interview-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>播客 / 访谈 / 圆桌复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P15-podcast-interview/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>Qwen3-ASR 仓库：https://github.com/QwenLM/Qwen3-ASR</li>
 <li>Qwen3-TTS 仓库：https://github.com/QwenLM/Qwen3-TTS</li>

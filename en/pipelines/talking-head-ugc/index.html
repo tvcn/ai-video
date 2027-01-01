@@ -91,9 +91,16 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the talking head, avatar &amp; ugc pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+<section class="pl-editorial" aria-labelledby="pl-editorial-title">
+  <p class="eyebrow">EDITOR’S NOTE</p>
+  <h2 id="pl-editorial-title">An editor’s trade-off: protect the voice before the face</h2>
+  <p>In talking-head and digital-presenter videos, viewers notice lip-sync errors and unnatural pauses before they notice how polished a face is. This pipeline runs the voice through Qwen3-TTS first — tone, pauses, duration — and makes the picture match a finished audio track. Building the face first usually means forcing the mouth around audio afterwards.</p>
+  <p>The public sample avoids H3 output and uses LTX-2.5 for principal shots with Wan 2.2 5B as comparison, for the same reason as P8: every frame on a public page must survive item-by-item commercial licence checks. If a client needs the speaker to be a specific real person, do not force a generated face — shoot the person or label the synthetic stand-in clearly. That boundary matters more than any model setting.</p>
+  <p>The usual failure is one camera angle, one speaking speed and one mouth loop for the whole take; after ten seconds it sounds like a loudspeaker. Lock script, pauses, B-roll and captions across the ten stations first, and generate only the lines that truly need lip-sync. The full run record and film are linked under the L3 dossier — compare them before you start.</p>
+</section>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">talking head, avatar &amp; ugc: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the talking head, avatar &amp; ugc pipeline runs from brief to delivery</h2>
+<h2 id="section-1">talking head, avatar &amp; ugc: how the pipeline runs from brief to delivery</h2>
 <p>Talking-head content turns on trust, not on whether a model can move a mouth. Never clone a real face or voice without written permission. Even with permission, lock the voice before the visuals, time the script at four to five Chinese characters or about 2.5 English words per second, and put the hook in the first three seconds.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: MiniMax H3 primary for talking-head shots (US/EU/UK/KR regional exclusions apply: limited release outside those markets only; never on global public pages; under US$20M; visible “Powered by MiniMax H3” credit) + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5; zero-condition fallback Wan 2.2 S2V-14B/5B.</li>
@@ -131,7 +138,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a 45-second kitchen-appliance talk with a three-second hook, seven seconds of presenter trust, three benefits each backed by five seconds of B-roll, then a demo and CTA. The creator signs a voice release and records three Qwen3-TTS 0.6B takes. On the limited non-US/EU/UK/KR route (never on global public pages) with revenue under US$20M, H3 can handle lip sync with a visible credit; for US/EU/UK/KR-targeted releases use Wan 2.2 S2V on filmed presenter footage.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +149,7 @@
 <tr><td>Viewers scroll past the first three seconds</td><td>Opening is a greeting with no tension or benefit</td><td>Move the sharpest contrast or result to the opening</td><td>Add a bold caption hook and shorten the setup</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Portrait, voice and appearance releases signed with scope and expiry</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Hook appears within three seconds and visuals change every 3-5 seconds</span></label></li>
@@ -151,9 +158,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Avatar or synthetic voice labelled as platforms require</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Takedown path, source audio and release copies archived</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Talking Head, Avatar &amp; UGC, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Talking Head, Avatar &amp; UGC: Local AI Video Pipeline (P4).</li>
+<li><strong>Idea and script</strong>: for Talking Head, Avatar &amp; UGC, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Talking Head, Avatar &amp; UGC: Local AI Video Pipeline (P4).</li>
 <li><strong>References and source assets</strong>: for Talking Head, Avatar &amp; UGC, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 S2V-14B/5B (Apache-2.0, licensed presenter or original synthetic avatar) + Qwen3-TTS 0.6B + ACE-Step 1.5; no regional or revenue con) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Talking Head, Avatar &amp; UGC, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +184,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: H3 is permitted only for a limited release outside the US, EU, UK and South Korea (never on global public pages), under US$20M and with a visible Powered by MiniMax H3 credit. IndexTTS2 needs registration and written commercial authorisation. Voice cloning is limited to people who signed a release; Qwen3-TTS, Wan S2V and Kandinsky 6.0 are zero-condition options.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P4-talking-head-ugc-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Talking Head, Avatar &amp; UGC: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P4-talking-head-ugc-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Talking Head, Avatar &amp; UGC: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P4-talking-head-ugc/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>MiniMax H3 announcement: https://www.minimaxi.com/news/minimax-h3-open-source</li>
 <li>Wan 2.2 S2V model card: https://huggingface.co/Wan-AI/Wan2.2-S2V-14B</li>

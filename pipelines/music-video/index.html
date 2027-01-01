@@ -91,9 +91,16 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：MV / 音乐视觉怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+<section class="pl-editorial" aria-labelledby="pl-editorial-title">
+  <p class="eyebrow">编辑判断 · EDITOR’S NOTE</p>
+  <h2 id="pl-editorial-title">编辑的取舍：先有拍点，再谈画面</h2>
+  <p>MV 最容易做砸的地方，是把歌词逐句翻译成画面：每句都配一个漂亮镜头，连起来却没有节拍。这条管线的顺序反过来——先定曲、剪出拍点表，再按拍点决定镜头要长还是要切。ACE-Step 1.5 先把音乐结构跑通，视频生成只负责几个能踩在拍点上的画面，不追求把每一句歌词都演出来。</p>
+  <p>公开成片采用 LTX-2.5 做主要镜头、Wan 2.2 5B 做零条件对照，是为了让“可商用”和“效果”同时成立。H3 不再进入公开样片和完整成片：不是它画不出来，而是它的地域与署名条件会让一支公开分发的 MV 多出无法替观众核对的限制。</p>
+  <p>第一版常见失败是来回重生成角色直到“看起来像”，结果镜头之间光线和服装全变。先把 10 个工位里的音乐、分镜、关键帧和剪辑定住，只重生成动作最假的那一两个镜头；48 秒《末班电车》的完整成片与 QC 7/7 记录就在下方证据区，先看成片再决定要不要走同一条路。</p>
+</section>
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">MV / 音乐视觉：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：MV / 音乐视觉怎么从立项走到交付</h2>
+<h2 id="section-1">MV / 音乐视觉：从立项到交片的实做顺序</h2>
 <p>MV 不是给歌随便配空镜，而是自己写歌、自己生成画面，用画面重述歌曲结构：主歌铺陈、预副歌蓄力、副歌给记忆点。先拆 BPM 与段落，再决定视觉母题；从歌词、曲风、编曲、演唱到镜头、剪辑、字幕、混音全链路本地完成，不接入现成 MV，也不使用来路不明的外部音轨。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：氛围/概念向（公开成片首选）：ACE-Step 1.5 XL（MIT 原创歌曲）+ Qwen3-ForcedAligner + Qwen-Image 2512/Edit 2511 + LTX-2.5（A 档，&lt;US$10M，全球无地域排除）+ FFmpeg 卡点；<strong>有人声歌曲先按 ① ACE-Step 1.5 XL Turbo / ② MiniMax Music 3 / ③ ACE Music V1 Flash 三模型同词曲对比选曲</strong>（见 <code>/models/audio/</code>），纯器乐分支导流 P23 四模型（含 Stable Audio 3 Medium）；表演/对口型路线见工位 06 的市场分流。</li>
@@ -129,9 +136,9 @@
 <tr><td>09 交付</td><td>归档脚本；生成记录/分轨/提示词/种子；许可台账；decision-log</td><td>六件套 + 原创歌曲分轨 + 生成记录 + 歌词时间码 + 主视觉/角色板 + 中英多版本</td><td>多语言字幕版</td><td><strong>不使用/不处理外部现成 MV</strong>；按本表逐工位回填“实选/落选/原因/实测”，归档歌曲与画面的生成记录、许可条件和 AI 披露</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>本管线已实跑原创 dream-pop 样例《末班电车》：ACE-Step 1.5 XL 用本地原创词曲（雨夜末班电车与城市微光）生成 34 秒整首歌（MIT），Qwen-Image 2512 生成 1280×720 雨夜车窗锚点；LTX-2.5（雨夜氛围主选）与零条件 Wan 2.2 5B 在同一锚点与同一 brief 下各出 5 秒镜头（2027-01-01 重跑替换原 MiniMax H3 对照）。当前上线的标准样片为 16.8 秒证据剪辑（标题 2.4s + 两条 4.8s 镜头 + 锚点静帧 2.6s + 片尾 2.2s，中英旁白/字幕与原创歌曲节选），另有 English cut、路线对照、竖屏 9:16 与零条件栈四个分支；48 秒完整版 MV《末班电车》为 3.5 秒片头卡 + 8 条 5 秒镜头（全部 LTX-2.5，F4/F6 于 2027-01-01 重跑）+ 4.5 秒片尾卡，ACE-Step 1.5 XL 48 秒原创歌曲（82 bpm、E minor、18 句歌词）。Qwen3-ForcedAligner 0.6B 已安装本机并实测：旁白/对白有效（10 条 VO 语音跨度已量用），48 秒演唱人声退化（整首/分窗出现全 0 或单字跨 11 秒），成片歌词按 5 个段落块如实标注，不冒充逐句同步。全部音乐、画面与字幕均为本地生成，不使用现成 MV、外部歌曲或第三方影像素材。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +149,7 @@
 <tr><td>副歌不如主歌有记忆点</td><td>视觉母题没有随歌曲结构升级</td><td>给副歌单独设计更强主视觉、光影与运镜</td><td>重新分配镜头密度与色板对比</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>词曲/编曲/人声均由本地模型生成并留存提示词、种子、分轨与生成记录</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>歌词零错字；旁白字幕误差 ≤0.3 秒，若为段落块已明确标注</span></label></li>
@@ -151,9 +158,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>音乐与混音完整清晰，无外部未授权音轨/采样</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>输出横屏、9:16 与中英歌词版并标注 AI 生成</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做MV / 音乐视觉时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：MV / 音乐视觉：本地 AI 视频管线（P8）。</li>
+<li><strong>创意与脚本</strong>：做MV / 音乐视觉时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：MV / 音乐视觉：本地 AI 视频管线（P8）。</li>
 <li><strong>参考与素材</strong>：MV / 音乐视觉要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（Wan 2.2 5B + Kandinsky 6.0（MIT 音画/口型）+ Qwen-Image 2512 + ACE-Step 1.5/XL + Qwen3-ForcedAligner，零地域与营收条件。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；MV / 音乐视觉先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -184,13 +191,13 @@
 <li><strong>许可边界</strong>：只有 ACE-Step 1.5（MIT）输出可进 CC BY 4.0 免费素材包；MiniMax Music 3、ACE Music V1 Flash 两套附条件模型输出仅用于 TVCN 自产样片与对比页，0 次进入免费素材包；不得模仿真人歌手或现有版权旋律。</li>
 </ul>
 <!-- /VOCAL-BENCH-RESULTS -->
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P8-music-video-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>MV / 音乐视觉复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P8-music-video-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>MV / 音乐视觉复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P8-music-video/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>ACE-Step 官方仓库：https://github.com/ace-step/ACE-Step</li>
 <li>HeartMuLa / heartlib 官方仓库：https://github.com/HeartMuLa/heartlib</li>

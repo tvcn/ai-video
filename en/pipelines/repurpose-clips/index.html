@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the long-video &amp; livestream recuts pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">long-video &amp; livestream recuts: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the long-video &amp; livestream recuts pipeline runs from brief to delivery</h2>
+<h2 id="section-1">long-video &amp; livestream recuts: how the pipeline runs from brief to delivery</h2>
 <p>Clipping is not cutting an arbitrary 30 seconds. The valuable workflow is: confirm you own or are licensed to recut the source, find highlights by complete semantic units rather than keywords, preserve context, track the subject without cutting faces, then unify subtitles, covers and title rules.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: faster-whisper small / Qwen3-ASR 0.6B + Qwen3 14B/8B highlight and hook proposals + FFmpeg/OpenCV vertical tracking and cropping + Qwen-Image 2512 covers + rule-based title templates.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>For an 18-minute replay with four chapters: generate 30 candidate windows of 20-45 seconds, score for standalone clarity, conclusion and context, keep eight, then human-select five. Export 1080x1920 vertical and 16:9 source framing, keep captions clear of the bottom 12% platform UI, use one cover template and deliver a title-to-transcript comparison sheet.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Batch export has wrong characters and drifting timing</td><td>Unproofed ASR or mismatched frame rates</td><td>Proof a section table before batch export</td><td>Unify 25/30 fps and loudness; inspect beginning, middle and end</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Source copyright, portrait and music rights plus platform rules confirmed</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every clip keeps complete context; titles match the transcript without exaggeration</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Batch delivers landscape/vertical, SRT, covers and source-timecode sheet</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All hero clips or at least three sampled clips pass cut and text checks</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Long-Video &amp; Livestream Recuts, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16).</li>
+<li><strong>Idea and script</strong>: for Long-Video &amp; Livestream Recuts, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Long-Video &amp; Livestream Recuts: Local AI Video Pipeline (P16).</li>
 <li><strong>References and source assets</strong>: for Long-Video &amp; Livestream Recuts, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (The entire stack uses permissive tools and models with no video diffusion; covers can be pure SVG/FFmpeg.) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Long-Video &amp; Livestream Recuts, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: Own the source or hold explicit recut/adaptation rights; on-camera releases and background music must also be cleared. OpenCV and FFmpeg follow their licences; models are Apache-2.0/MIT. Never commercially redistribute unauthorised third-party streams or films.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P16-repurpose-clips-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Long-Video &amp; Livestream Recuts: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P16-repurpose-clips-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Long-Video &amp; Livestream Recuts: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P16-repurpose-clips/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>faster-whisper repository: https://github.com/SYSTRAN/faster-whisper</li>
 <li>Qwen3-ASR repository: https://github.com/QwenLM/Qwen3-ASR</li>

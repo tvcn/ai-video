@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the corporate &amp; brand film pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">corporate &amp; brand film: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the corporate &amp; brand film pipeline runs from brief to delivery</h2>
+<h2 id="section-1">corporate &amp; brand film: how the pipeline runs from brief to delivery</h2>
 <p>The moment a corporate film uses AI to fake employees, customers or factories, trust goes negative. The right split is simple: interviews, credentials, data and real teams come from filming or licensed footage; local AI only supplies unfilmable B-roll, transitions and atmosphere, with every shot tagged in the storyboard.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: LTX-2.5 (tier A, under US$10M) for cinematic B-roll + real interviews or licensed footage + Qwen3-TTS 0.6B narration + ACE-Step 1.5 score.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a 60-second manufacturing brand film with two customer interviews and one plant-manager interview shot live. AI supplies only four B-roll shots (mist over the campus, a robotic-arm macro, night-shift lights, a distant harbour), four seconds each. Charts are built in SVG. The 30-second cut drops the manager and keeps customer proof, while 30/60/120-second versions ship with every AI shot tagged as atmosphere.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Charts or logo turn into garbled AI text</td><td>Asking an image model to render layout and typography</td><td>Rebuild all text, logo and charts as vector overlays in post</td><td>Check colour, spacing and safe zones against brand guidelines</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every fact, number and credential traces to approved copy or evidence</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All on-camera interviewees signed portrait and voice releases</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>30/60/120-second and landscape/vertical cuts pass brand and legal review</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Delivery pack includes fact-check sheet and footage permission log</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Corporate &amp; Brand Film, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Corporate &amp; Brand Film: Local AI Video Pipeline (P2).</li>
+<li><strong>Idea and script</strong>: for Corporate &amp; Brand Film, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Corporate &amp; Brand Film: Local AI Video Pipeline (P2).</li>
 <li><strong>References and source assets</strong>: for Corporate &amp; Brand Film, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 5B for B-roll + real interviews or licensed footage + Qwen3-TTS 0.6B + ACE-Step 1.5; zero extra conditions.) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Corporate &amp; Brand Film, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: Interviews need portrait and voice releases. Use ACE-Step 1.5 (MIT) for score and only approved synthetic voices for narration. LTX needs a non-competition record and AI disclosure; Stable Audio 3 needs under US$1M plus registration.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P2-brand-corporate-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Corporate &amp; Brand Film: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P2-brand-corporate-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Corporate &amp; Brand Film: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P2-brand-corporate/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>LTX-2.5 licence: https://ltx.io/model/license</li>
 <li>Wan 2.2 repository: https://github.com/Wan-Video/Wan2.2</li>

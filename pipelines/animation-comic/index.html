@@ -91,9 +91,10 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：动画短片 / 动态漫画怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">动画短片 / 动态漫画：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：动画短片 / 动态漫画怎么从立项走到交付</h2>
+<h2 id="section-1">动画短片 / 动态漫画：从立项到交片的实做顺序</h2>
 <p>动画短片最怕两件事：线条一直沸腾、角色转身就融脸。最稳的本地路线不是让视频模型硬演全身动作，而是用有限动画思维：角色分层、表情换板、局部动效和 Blender 视差；只在氛围镜头和关键动作上借力 AI。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：Qwen-Image 2512/Edit 2511 角色板 + Qwen-Image-Layered 分层 + Blender 2.5D 合成 + Wan 2.2 5B 局部动效 + Qwen3-TTS + ACE-Step 1.5。</li>
@@ -129,9 +130,9 @@
 <tr><td>09 交付</td><td>归档脚本；风格圣经；分层源文件；许可台账；decision-log</td><td>六件套 + 角色板/分层文件/动作说明 + 工程文件</td><td>多语言/竖屏版</td><td>源文件（PSD/分层 PNG/Blender 工程）随交付；记录 AI 动画范围；不抄未授权画风/IP</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>比如 2 分 30 秒动态漫画《最后一班车》：3 个角色、5 个场景、36 格/镜。Qwen-Image 2512 出角色锚点 8 张，Qwen-Image-Edit 2511 统一 6 种表情，Qwen-Image-Layered 拆出前景/角色/背景三层；Blender 做 8–12 层视差，Wan 2.2 5B 只做 6 个氛围镜头；线条沸腾镜全部退回静态分层，不让模型硬修脸。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>全片画风像三部片子拼起来</td><td>混用写实与卡通模型、缺少固定色板</td><td>锁定一个基础模型 + 同一 LoRA + 同一色板</td><td>重做锚点板并逐镜替换漂移镜头</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>画风圣经固定：同一模型、LoRA、色板与描线</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>无持续线条沸腾、融脸、多指</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>镜头节奏服务动作，不靠频繁转场</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>角色/音乐/画风授权明确，不抄现有 IP</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做动画短片 / 动态漫画时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：动画短片 / 动态漫画：本地 AI 视频管线（P7）。</li>
+<li><strong>创意与脚本</strong>：做动画短片 / 动态漫画时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：动画短片 / 动态漫画：本地 AI 视频管线（P7）。</li>
 <li><strong>参考与素材</strong>：动画短片 / 动态漫画要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（Qwen-Image 2512/Edit/Layered + Z-Image Base + Blender + FFmpeg + Wan 2.2 5B + Qwen3-TTS + ACE-Step 1.5，全程零附加条件。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；动画短片 / 动态漫画先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -175,13 +176,13 @@
 </tbody>
 </table></div>
 <p><strong>本管线许可登记原文</strong>：Qwen-Image 系列、Z-Image、Wan 2.2 5B、ACE-Step 1.5（MIT）均为零条件；FLUX 3 Klein 需 &lt;US$5M 与 AI 披露；LTX 需 &lt;US$10M。角色音色需授权，配乐/音效不得使用未授权动画原声。</p>
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P7-animation-comic-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>动画短片 / 动态漫画复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P7-animation-comic-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>动画短片 / 动态漫画复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P7-animation-comic/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>Qwen-Image 官方仓库：https://github.com/QwenLM/Qwen-Image</li>
 <li>Wan 2.2 官方仓库：https://github.com/Wan-Video/Wan2.2</li>

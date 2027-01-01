@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the explainer, tutorial &amp; science pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">explainer, tutorial &amp; science: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the explainer, tutorial &amp; science pipeline runs from brief to delivery</h2>
+<h2 id="section-1">explainer, tutorial &amp; science: how the pipeline runs from brief to delivery</h2>
 <p>In an explainer the information is the star, not generated imagery. If a model draws formulas, code, numbers or UI, errors scale fast. Build the skeleton from screen recordings and SVG/Inkscape graphics, then use Qwen-Image or Z-Image only for metaphor illustrations and release compute where it matters.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: Real screen capture + Inkscape SVG diagrams + Qwen-Image 2512 concept illustrations + Qwen3-TTS 0.6B narration (CosyVoice 3 for English) + light ACE-Step 1.5 score.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a six-minute Excel pivot-table lesson with 70 percent real screen capture, 15 percent SVG diagrams, 10 percent Qwen-Image 2512 concept art and five percent Wan 2.2 5B transition B-roll. It has seven steps, one knowledge map and one common-mistakes table. Qwen3-TTS 0.6B narrates at about 220 Chinese characters per minute; subtitles include a glossary and the exact Excel version, and the pack ships the script and SVG sources.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Terms are mispronounced and subtitles are full of typos</td><td>Trusting default TTS pronunciation or raw ASR captions</td><td>Build a pronunciation sheet and listen through every subtitle line</td><td>Add proper nouns and abbreviations to TTS prompts or pick a corrected take</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Learning goal, audience level and version date are explicit</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Formulas, code, numbers and UI come from live capture or vectors, never AI-drawn</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Music stays under narration and each step holds long enough to read</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Pack includes script, SVG/chart sources and reference list; regulated topics reviewed</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Explainer, Tutorial &amp; Science, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Explainer, Tutorial &amp; Science: Local AI Video Pipeline (P9).</li>
+<li><strong>Idea and script</strong>: for Explainer, Tutorial &amp; Science, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Explainer, Tutorial &amp; Science: Local AI Video Pipeline (P9).</li>
 <li><strong>References and source assets</strong>: for Explainer, Tutorial &amp; Science, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Screen capture/SVG/Blender + Qwen-Image 2512 or Z-Image Turbo illustrations + Qwen3-TTS 0.6B + ACE-Step 1.5; zero extra conditions.) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Explainer, Tutorial &amp; Science, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: Qwen-Image, Z-Image, Qwen3-TTS, ACE-Step 1.5 (MIT) and MOSS-SoundEffect are zero-condition. Stable Audio 3 requires under US$1M plus registration. Screenshots, charts and paper figures need rights and attribution checks.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P9-explainer-tutorial-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Explainer, Tutorial &amp; Science: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P9-explainer-tutorial-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Explainer, Tutorial &amp; Science: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P9-explainer-tutorial/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>Qwen-Image repository: https://github.com/QwenLM/Qwen-Image</li>
 <li>Qwen3-TTS repository: https://github.com/QwenLM/Qwen3-TTS</li>

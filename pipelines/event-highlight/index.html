@@ -91,9 +91,10 @@
     <li><b><a href="../../studio/finish/">过交付检查，再导出母版</a></b><span>导出前核对帧率、响度、字幕安全区与素材许可；需要对照本管线的差异，直接下跳到「与主线差异」表。</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">先看结论（含适用与不适用）：活动 / 婚礼 / 演出快剪怎么从立项走到交付</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">真实样例与案例复盘：怎样判断这条管线做对了</a></li><li><a href="#section-5">失败修复手册：常见失败、错误与修复</a></li><li><a href="#section-6">验收清单</a></li><li><a href="#section-7">输入准备清单：开工前必须凑齐的 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：拿到就能跑</a></li><li><a href="#section-11">相关素材与下一步（含参考来源）</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="本文目录"><div class="v5-toc-title">本文目录</div><ol><li><a href="#section-1">活动 / 婚礼 / 演出快剪：从立项到交片的实做顺序</a></li><li><a href="#section-2">开工顺序：5 步走到第一条可审片</a></li><li><a href="#section-3">10 个工位逐站选型（候选 → 主选 → 备选 → 理由与验收）</a></li><li><a href="#section-4">看一条真样片：怎样算做对</a></li><li><a href="#section-5">翻车了怎么修：常见失败与补救</a></li><li><a href="#section-6">交片前逐项核对</a></li><li><a href="#section-7">开工前先备齐这 5 类材料</a></li><li><a href="#section-8">路线分支树与选路</a></li><li><a href="#section-9">模型与许可核对表</a></li><li><a href="#section-10">模板与复现包：下载后先跑 5 秒</a></li><li><a href="#section-11">接下来读什么、用哪些素材（含来源）</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">先看结论（含适用与不适用）：活动 / 婚礼 / 演出快剪怎么从立项走到交付</h2>
+<h2 id="section-1">活动 / 婚礼 / 演出快剪：从立项到交片的实做顺序</h2>
 <p>活动快剪的底线是“现场真实”。流程不是生成画面，而是把机位之间的时间码、音频和情绪线对齐：先锁 3–5 个必保瞬间，再按音乐节拍与现场声呼吸剪出起伏，最后统一肤色、响度和字幕。</p>
 <ul>
 <li><strong>A 档主选（满足条件）</strong>：FFmpeg 多机位同步/剪辑 + 人工选片 + Qwen3-ASR 字幕与采访转写 + Qwen-Image 2512 标题卡 + ACE-Step 1.5 原创配乐 + FFmpeg loudnorm。</li>
@@ -129,9 +130,9 @@
 <tr><td>09 交付</td><td>素材清单；许可台账；SHA-256；QC 表</td><td>成片、竖版、字幕、封面、音源许可、宾客肖像清单</td><td>花絮素材包</td><td>涉未成年人/隐私镜头发布前复核；记录音乐与模型许可</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-4">真实样例与案例复盘：怎样判断这条管线做对了</h2>
+<h2 id="section-4">看一条真样片：怎样算做对</h2>
 <p>假设一场 3 小时婚礼，2 台机位 + 1 支无线麦：拍手同步后锁 5 个必保瞬间（进场、誓言、交换戒指、拥抱、亲友掌声），先剪 75 秒现场声版，再用 ACE-Step 1.5 做 90 BPM 原创配乐；竖屏版按人物位置重构，致辞字幕用 Qwen3-ASR 转写后人工校对姓名与称谓，宾客正面近景如未授权则用背影或虚化替代。</p>
-<h2 id="section-5">失败修复手册：常见失败、错误与修复</h2>
+<h2 id="section-5">翻车了怎么修：常见失败与补救</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">症状</th><th scope="col">原因</th><th scope="col">先改什么</th><th scope="col">再改什么</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>用了热门歌上传后被下架</td><td>未清权直接套用商业音乐</td><td>改用 ACE-Step 1.5 原创或已授权曲库</td><td>发布前留存音乐许可与生成记录</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">验收清单</h2>
+<h2 id="section-6">交片前逐项核对</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>活动/场地/宾客/未成年人肖像与演出授权齐全</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>多机位音画同步误差经全片抽检</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>成片 45–90 秒、现场声/音乐平衡、字幕姓名无误</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>横竖双版/单机位标注、QC 表、许可台账与素材清单齐全</span></label></li>
 </ul>
-<h2 id="section-7">输入准备清单：开工前必须凑齐的 5 类材料</h2>
+<h2 id="section-7">开工前先备齐这 5 类材料</h2>
 <ul>
-<li><strong>创意与脚本</strong>：做活动 / 婚礼 / 演出快剪时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“验收清单”的指标先抄进 brief。本页样例定位：活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18）。</li>
+<li><strong>创意与脚本</strong>：做活动 / 婚礼 / 演出快剪时，先用一页 brief 写清成片目标、时长、画幅与必须出现/禁止出现的内容；把下方“交片核对表”的指标先抄进 brief。本页样例定位：活动 / 婚礼 / 演出快剪：本地 AI 视频管线（P18）。</li>
 <li><strong>参考与素材</strong>：活动 / 婚礼 / 演出快剪要列出参考片、角色/场景参考图、授权实拍或图库；没有授权的素材一律不用，来源与许可写进交付清单。</li>
 <li><strong>模型与权重</strong>：按下方“模型与许可核对表”确认本地权重已下载并校验 SHA-256；先准备零条件降级栈（不依赖视频生成模型；剪辑、同步、调色、字幕和音乐全为本地工具与宽松许可模型。），主栈被许可或显存卡住时可直接切换。</li>
 <li><strong>硬件与工程</strong>：硬件档 A/B/C；活动 / 婚礼 / 演出快剪先用 5 秒 smoke 验证显存、编码与音频输出，再跑完整分镜/曲目，不要直接全量。</li>
@@ -175,13 +176,13 @@
 </tbody>
 </table></div>
 <p><strong>本管线许可登记原文</strong>：现场素材、宾客/未成年人肖像、演出者与主办方授权必须齐全；音乐优先 ACE-Step 1.5 原创或已购商用授权；不使用未授权热门歌曲；AI 仅做字幕/包装/原创配乐，不能假造现场或替宾客发言。</p>
-<h2 id="section-10">模板与复现包：拿到就能跑</h2>
+<h2 id="section-10">模板与复现包：下载后先跑 5 秒</h2>
 <ul>
-<li>一键复现包（文本包）：<code>/repro/P18-event-highlight-repro-pack.zip</code>，包含 brief、提示词表、验收清单、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
-<li>活动 / 婚礼 / 演出快剪复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“验收清单”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
+<li>一键复现包（文本包）：<code>/repro/P18-event-highlight-repro-pack.zip</code>，包含 brief、提示词表、交片核对表、模板与校验和；音频/视频大文件按 Release 清单单独托管，不进 Git。</li>
+<li>活动 / 婚礼 / 演出快剪复现顺序：解压 → 读 README → 先跑 5 秒 smoke → 对照“交片核对表”逐项打勾 → 再按自己的 brief 替换变量，不要改管线骨架。</li>
 <li>本页对应的样片与分支真实文件位于 <code>/pipelines/assets/P18-event-highlight/</code>（按计划托管在 Release / 静态资源，不进入 Git 仓库）。</li>
 </ul>
-<h2 id="section-11">相关素材与下一步（含参考来源）</h2>
+<h2 id="section-11">接下来读什么、用哪些素材（含来源）</h2>
 <ul>
 <li>FFmpeg 官网：https://ffmpeg.org/</li>
 <li>ACE-Step 仓库：https://github.com/ace-step/ACE-Step</li>

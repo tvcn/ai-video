@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the vertical micro-drama series pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">vertical micro-drama series: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the vertical micro-drama series pipeline runs from brief to delivery</h2>
+<h2 id="section-1">vertical micro-drama series: how the pipeline runs from brief to delivery</h2>
 <p>A serial lives or dies on two questions: do viewers recognise the same character next episode, and do they want to tap the next one? Lock the season arc and a small reusable cast and location set first, then write each 90-second episode in five beats. Lip sync is the main fork: distribution market and revenue decide whether a native dialogue model is available.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: MiniMax H3 primary for dialogue and performance shots (US/EU/UK/KR regional exclusions apply: limited release outside those markets only; never on global public pages; under US$20M; “Powered by MiniMax H3” credit) + Qwen-Image 2512 character bible + Qwen3-TTS 0.6B fictional voices + ACE-Step 1.5; fallback Wan 2.2 S2V-14B/5B.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a 12-episode, 90-second vertical mystery with three leads and four standing sets, 16 shots per episode. Eight character-bible plates freeze hair and jacket with Qwen-Image-Edit 2511; dialogue runs about 280 Chinese characters per episode with three Qwen3-TTS 0.6B voices. For limited non-US/EU/UK/KR route (never on global public pages) under US$20M, H3 handles ten dialogue shots with a visible credit while establishing shots use LTX-2.5 or Wan 2.2 5B.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Dialogue runs too long and lips collapse</td><td>Picture generated before final audio; lines exceed a five-second mouth shot</td><td>Lock audio first and split shots by sentence</td><td>Cut to reaction and over-shoulder shots so only short lines need lip sync</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Character bibles, wardrobe IDs and location IDs hold across the episode</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Conflict lands within three seconds and the cliffhanger feels earned</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Subtitle names, titles and episode numbers are error-free; each episode stands alone</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Continuity ledger and per-episode delivery pack are complete</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Vertical Micro-Drama Series, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Vertical Micro-Drama Series: Local AI Video Pipeline (P5).</li>
+<li><strong>Idea and script</strong>: for Vertical Micro-Drama Series, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Vertical Micro-Drama Series: Local AI Video Pipeline (P5).</li>
 <li><strong>References and source assets</strong>: for Vertical Micro-Drama Series, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 S2V-14B/5B (Apache-2.0) + Qwen-Image 2512 + Qwen3-TTS 0.6B + ACE-Step 1.5; use this route (or LTX-2.5) for US/EU/UK/KR-targeted rele) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Vertical Micro-Drama Series, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: H3 and H3-Image are permitted only for a limited release outside the US, EU, UK and South Korea (never on global public pages), under US$20M and with a visible Powered by MiniMax H3 credit. MiniMax Music 3 requires under US$20M and a MiniMax-Music3 credit. IndexTTS2 needs written commercial authorisation. Defaults are Qwen-Image, Qwen3-TTS, ACE-Step 1.5 (MIT) and Kandinsky 6.0.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P5-vertical-drama-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Vertical Micro-Drama Series: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P5-vertical-drama-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Vertical Micro-Drama Series: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P5-vertical-drama/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>MiniMax H3 announcement: https://www.minimaxi.com/news/minimax-h3-open-source</li>
 <li>Kandinsky repository: https://github.com/kandinskylab/kandinsky-5</li>

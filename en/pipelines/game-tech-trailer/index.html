@@ -91,9 +91,10 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the game, app &amp; tech concept trailer pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">game, app &amp; tech concept trailer: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the game, app &amp; tech concept trailer pipeline runs from brief to delivery</h2>
+<h2 id="section-1">game, app &amp; tech concept trailer: how the pipeline runs from brief to delivery</h2>
 <p>Game and tech trailers fail hardest when concept footage is cut to look like gameplay. The safe method is to tag four shot classes separately: real capture, real UI, concept footage and data graphics. Concept shots carry a persistent concept-demo label, while store buttons, prices, versions and dates are overlaid in post.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: MiniMax H3 primary for concept shots (US/EU/UK/KR regional exclusions apply: limited release outside those markets only; never on global public pages; under US$20M; credit) + LTX-2.5 atmosphere A/B (under US$10M) + Qwen-Image 2512 concept boards + Qwen3-TTS 0.6B narration + ACE-Step 1.5 trailer music.</li>
@@ -131,7 +132,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>Example: a 45-second indie game trailer with a five-second night-island world shot labelled concept demo, 30 seconds of real gameplay and boss footage, a seven-second hero concept beat and a three-second release date plus wishlist card, 18 shots in total. Concept shots come from LTX-2.5 or Wan 2.2 5B; both 16:9 and 9:16 are exported, with all buttons and dates overlaid as vectors and legal sign-off confirming no fake gameplay.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +143,7 @@
 <tr><td>Cut is frantic and nobody remembers the selling point</td><td>A new shot every two seconds with no information hierarchy</td><td>One new message every 10-15 seconds; cut repeated shots</td><td>Hold the strongest gameplay demo for five seconds or more</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Every concept shot keeps a persistent concept-demo label</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>A shot list separates real capture, UI, concept and data graphics</span></label></li>
@@ -151,9 +152,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>UI actions and button prompts are real with no fake interaction</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Product and legal sign-off recorded; multi-ratio versions complete</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Game, App &amp; Tech Concept Trailer, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Game, App &amp; Tech Concept Trailer: Local AI Video Pipeline (P13).</li>
+<li><strong>Idea and script</strong>: for Game, App &amp; Tech Concept Trailer, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Game, App &amp; Tech Concept Trailer: Local AI Video Pipeline (P13).</li>
 <li><strong>References and source assets</strong>: for Game, App &amp; Tech Concept Trailer, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 5B for concept shots + real capture and UI + Qwen-Image 2512 concept boards + Qwen3-TTS 0.6B + ACE-Step 1.5; zero extra conditions.) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Game, App &amp; Tech Concept Trailer, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -177,11 +178,11 @@
 <p><strong>Licence registry text for this pipeline</strong>: LTX requires under US$10M, non-competition and AI disclosure. FLUX 3 Klein requires under US$5M plus moderation and AI disclosure. Never reuse unauthorised game CG, engine assets or soundtracks; use ACE-Step 1.5 (MIT) and procedural effects.</p>
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P13-game-tech-trailer-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Game, App &amp; Tech Concept Trailer: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P13-game-tech-trailer-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Game, App &amp; Tech Concept Trailer: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P13-game-tech-trailer/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>LTX-2.5 licence: https://ltx.io/model/license</li>
 <li>Wan 2.2 repository: https://github.com/Wan-Video/Wan2.2</li>

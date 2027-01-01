@@ -91,9 +91,16 @@
     <li><b><a href="../../../en/studio/finish/">Pass the finish checks, then export one master</a></b><span>Before export, check frame rate, loudness, caption safe areas and licences; jump to the mainline comparison table for this pipeline’s differences.</span></li>
   </ol>
 </section>
-<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">Start with the answer (fit and anti-fit): how the music video &amp; music visuals pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">Failure repair handbook: what goes wrong and how to fix it</a></li><li><a href="#section-6">Acceptance checklist</a></li><li><a href="#section-7">Input checklist: five things to gather before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">Related assets and next step (sources included)</a></li></ol></nav>
+<section class="pl-editorial" aria-labelledby="pl-editorial-title">
+  <p class="eyebrow">EDITOR’S NOTE</p>
+  <h2 id="pl-editorial-title">An editor’s trade-off: land the beat before the image</h2>
+  <p>Music videos usually fail when every lyric line is translated into one pretty shot: the pictures look fine and the rhythm disappears. This pipeline runs the other way — lock the track, cut a beat sheet, then decide which shots hold and which cut. ACE-Step 1.5 settles the musical structure first; video generation only has to deliver a few images that land on the beat, not illustrate every line.</p>
+  <p>The public film uses LTX-2.5 for principal shots and Wan 2.2 5B as the zero-condition comparison so that commercial usability and look are tested together. H3 is no longer used in the public sample or full film: not because it cannot render, but because its regional and credit terms would add conditions a viewer of a publicly distributed music video cannot check.</p>
+  <p>The first version usually fails by regenerating a character until it “looks right”, after which light and wardrobe change from shot to shot. Lock music, boards, keyframes and edit across the ten stations first, and regenerate only the one or two shots with the weakest motion. The 48-second Last Tram film and its 7/7 QC record sit in the evidence section below — watch the film before committing to the same route.</p>
+</section>
+<nav class="v5-toc" aria-label="On this page"><div class="v5-toc-title">On this page</div><ol><li><a href="#section-1">music video &amp; music visuals: how the pipeline runs from brief to delivery</a></li><li><a href="#section-2">Five steps to a reviewable first cut</a></li><li><a href="#section-3">Station-by-station selection (candidates, primary, fallback, reason and acceptance)</a></li><li><a href="#section-4">Worked example and case review: what good looks like</a></li><li><a href="#section-5">When it breaks: common failures and fixes</a></li><li><a href="#section-6">Check before you hand off</a></li><li><a href="#section-7">Gather these five things before you start</a></li><li><a href="#section-8">Route branch tree: which branch to take</a></li><li><a href="#section-9">Model and licence check table</a></li><li><a href="#section-10">Template and repro pack: run it straight away</a></li><li><a href="#section-11">What to use next (sources included)</a></li></ol></nav>
 <article class="article-body v5-ai-body">
-<h2 id="section-1">Start with the answer (fit and anti-fit): how the music video &amp; music visuals pipeline runs from brief to delivery</h2>
+<h2 id="section-1">music video &amp; music visuals: how the pipeline runs from brief to delivery</h2>
 <p>A music video is not B-roll laid over someone else’s song: we write and generate the song ourselves, then retell its structure in pictures. Map BPM and sections before choosing the visual motif. From lyrics, composition and vocals to shots, edit, bilingual subtitles and mix, the whole chain runs locally; no ready-made MV or unverified outside track is used.</p>
 <ul>
 <li><strong>Tier A primary (when conditions fit)</strong>: Atmosphere/concept route (preferred for public samples): ACE-Step 1.5 XL (MIT original song) + Qwen3-ForcedAligner + Qwen-Image 2512/Edit 2511 + LTX-2.5 (tier A, under US$10M, no regional exclusion) + FFmpeg beat edit; <strong>for sung songs first compare ① ACE-Step 1.5 XL Turbo / ② MiniMax Music 3 / ③ ACE Music V1 Flash on the same original lyrics</strong> (see <code>/en/models/audio/</code>), and route instrumental work to P23 four-model comparison including Stable Audio 3 Medium; performance/lip-sync routing is split by market at Station 06.</li>
@@ -131,7 +138,7 @@
 </table></div>
 <h2 id="section-4">Worked example and case review: what good looks like</h2>
 <p>The sample run for this pipeline is the original dream-pop piece Last Tram: ACE-Step 1.5 XL writes and renders a 34-second song (MIT) from original lyrics about a rainy-night tram and city glimmers, and Qwen-Image 2512 produces the 1280×720 rain-streaked tram-window anchor. LTX-2.5 (primary for rainy-night atmosphere) and zero-condition Wan 2.2 5B each render a 5-second shot from the same anchor and brief (re-run on 1 Jan 2027 to replace the legacy MiniMax H3 comparison). The standard cut now live is a 16.8-second evidence edit (2.4 s title + two 4.8 s shots + 2.6 s anchor still + 2.2 s end card) with bilingual narration/subtitles and an excerpt of the original song, plus four branches: English cut, route comparison, vertical 9:16 and zero-condition stack. The full 48-second cut of Last Tram uses a 3.5s title card + eight 5s shots (all LTX-2.5, with F4/F6 re-run on 1 Jan 2027) + 4.5s end card, with a 48-second ACE-Step 1.5 XL original song (82 bpm, E minor, 18 lyric lines). Qwen3-ForcedAligner 0.6B is installed and tested: it works on spoken VO (10 lines measured), but degenerated on the 48s sung vocal (all-zero or an 11s span for one character), so the film uses five section-block lyric subtitles and explicitly says they are not line-synced. All music, images and subtitles are generated locally; no ready-made MV, outside song or third-party footage is used.</p>
-<h2 id="section-5">Failure repair handbook: what goes wrong and how to fix it</h2>
+<h2 id="section-5">When it breaks: common failures and fixes</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr><th scope="col">Symptom</th><th scope="col">Cause</th><th scope="col">First fix</th><th scope="col">Then</th></tr>
@@ -142,7 +149,7 @@
 <tr><td>The chorus has less impact than the verse</td><td>Visual motif never escalates with the song structure</td><td>Design a stronger chorus key visual, light and camera move</td><td>Redistribute shot density and palette contrast</td></tr>
 </tbody>
 </table></div>
-<h2 id="section-6">Acceptance checklist</h2>
+<h2 id="section-6">Check before you hand off</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Lyrics, arrangement and vocals generated locally with prompts, seeds, stems and run records archived</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Zero lyric typos; spoken subtitle cues within 0.3 seconds; sung lyrics use labelled blocks or manual timing.</span></label></li>
@@ -151,9 +158,9 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Music and mix are complete and clear with no unlicensed outside track or sample</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Landscape, 9:16 and bilingual lyric versions exported and labelled AI-generated</span></label></li>
 </ul>
-<h2 id="section-7">Input checklist: five things to gather before you start</h2>
+<h2 id="section-7">Gather these five things before you start</h2>
 <ul>
-<li><strong>Idea and script</strong>: for Music Video &amp; Music Visuals, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the Acceptance checklist metrics into the brief first. Sample focus of this page: Music Video &amp; Music Visuals: Local AI Video Pipeline (P8).</li>
+<li><strong>Idea and script</strong>: for Music Video &amp; Music Visuals, write a one-page brief with the goal, duration, aspect ratio and must-have / forbidden elements; copy the delivery check list metrics into the brief first. Sample focus of this page: Music Video &amp; Music Visuals: Local AI Video Pipeline (P8).</li>
 <li><strong>References and source assets</strong>: for Music Video &amp; Music Visuals, list reference films, character/scene reference images, licensed footage or stock; never use unlicensed material, and record source and licence in the delivery sheet.</li>
 <li><strong>Models and weights</strong>: confirm local weights are downloaded and SHA-256 checked using the Model and licence check table below; prepare the zero-condition fallback stack (Wan 2.2 5B + Kandinsky 6.0 (MIT audio-video/lip sync) + Qwen-Image 2512 + ACE-Step 1.5/XL + Qwen3-ForcedAligner; no region or revenue condit) so you can switch if the primary stack fails licence or VRAM.</li>
 <li><strong>Hardware and engineering</strong>: for Music Video &amp; Music Visuals, hardware tier A/B/C; run a 5-second smoke first to verify VRAM, encoding and audio output before a full shot list or cue set.</li>
@@ -186,11 +193,11 @@
 <!-- /VOCAL-BENCH-RESULTS -->
 <h2 id="section-10">Template and repro pack: run it straight away</h2>
 <ul>
-<li>One-click repro pack (text): <code>/repro/P8-music-video-repro-pack.zip</code> with brief, prompt sheet, acceptance checklist, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
-<li>Order for Music Video &amp; Music Visuals: unzip → read README → 5-second smoke → tick the Acceptance checklist → replace variables for your own brief without changing the pipeline skeleton.</li>
+<li>One-click repro pack (text): <code>/repro/P8-music-video-repro-pack.zip</code> with brief, prompt sheet, delivery check list, templates and checksums; large audio/video files are hosted separately per the Release manifest and never enter Git.</li>
+<li>Order for Music Video &amp; Music Visuals: unzip → read README → 5-second smoke → tick the delivery check list → replace variables for your own brief without changing the pipeline skeleton.</li>
 <li>Real sample and branch files for this page live under <code>/pipelines/assets/P8-music-video/</code> (hosted on Release / static assets per plan, not in Git).</li>
 </ul>
-<h2 id="section-11">Related assets and next step (sources included)</h2>
+<h2 id="section-11">What to use next (sources included)</h2>
 <ul>
 <li>ACE-Step repository: https://github.com/ace-step/ACE-Step</li>
 <li>HeartMuLa / heartlib repository: https://github.com/HeartMuLa/heartlib</li>
