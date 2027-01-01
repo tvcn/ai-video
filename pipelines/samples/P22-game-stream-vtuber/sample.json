@@ -31,7 +31,7 @@
   ],
   "branchesCount": 1,
   "comparisonPath": "/pipelines/comparisons/P22-game-stream-vtuber/comparison.json",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2027-01-01",
   "honestyZh": "虚拟主播口播段样片（约 30 秒）：形象“米拉”为 Qwen-Image 2512 本次生成的原创虚构角色（不指向任何既有作品/真人），声音为 Qwen3-TTS 0.6B 内置 Vivian；内容只演示口播、字幕与包装流程，明确声明不含实机画面、不编造战绩。按计划不生成假游戏录屏，45 秒实况高光片段待自有录屏后补跑，因此本样片为 evidence 级部分样片。",
   "honestyEn": "Virtual presenter sample (about 30 seconds): the avatar Mira is an original fictional character generated for this run with Qwen-Image 2512 (not based on any existing work or real person); voice is built-in Qwen3-TTS 0.6B Vivian. It demonstrates presenting, captions and packaging only, explicitly stating there is no gameplay footage and no fabricated game records. Per plan we do not generate fake gameplay; the 45-second highlight half awaits owned capture, so this is an evidence-level partial sample."
 }

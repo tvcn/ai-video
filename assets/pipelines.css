@@ -434,3 +434,12 @@
 @media (prefers-reduced-motion: reduce) {
   .pl-selector, .pl-selector * { scroll-behavior: auto; }
 }
+
+/* 2027-01-01：管线页读者上手卡（先照着做一遍，再看证据） */
+.pl-quickstart { margin: 16px 0 22px; padding: 18px 20px; border: 1.5px solid var(--v5-line, #d9e6e2); border-radius: 20px; background: var(--v5-paper-2, #f4fbf8); }
+.pl-quickstart .eyebrow { margin: 0 0 4px; }
+.pl-quickstart h2 { margin: 0 0 10px; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.3; }
+.pl-quickstart ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.pl-quickstart li span { display: block; margin-top: 2px; line-height: 1.7; color: var(--v5-ink-2, #485772); font-size: 14.5px; }
+.pl-quickstart li b a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 720px) { .pl-quickstart { padding: 14px 15px; border-radius: 16px; } }

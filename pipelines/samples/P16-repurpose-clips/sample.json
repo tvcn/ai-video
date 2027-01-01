@@ -34,7 +34,7 @@
   ],
   "branchesCount": 4,
   "comparisonPath": "/pipelines/comparisons/P16-repurpose-clips/comparison.json",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2027-01-01",
   "honestyZh": "竖屏切条工具演示：源片为 TVCN 自有 AI 原创短片《渡口的灯》第二结局与《回声邮局》第 1/2 集（非 15 分钟直播回放），用 FFmpeg 做竖屏重构、钩子标题与结尾卡；未调用 ASR 自动转写，字幕以钩子/题卡为主，不冒充直播切片或自动高光检测结果。",
   "honestyEn": "Vertical recut tool demo: source clips are TVCN’s own AI-generated short films (The Ferry Lamp alternate ending and Echo Post Office episodes 1–2), not a 15-minute livestream. FFmpeg performs vertical recomposition, hook titles and end cards; no ASR auto-transcription is claimed, and captions are hook cards only."
 }

@@ -31,7 +31,7 @@
   ],
   "branchesCount": 1,
   "comparisonPath": "/pipelines/comparisons/P17-localization-dubbing/comparison.json",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2027-01-01",
   "honestyZh": "多语言本地化演示：以 TVCN 自有 64 秒 AI 短片《渡口的灯》第二结局为源片，英文旁白由 Qwen3-TTS 0.6B（Aiden）合成，英文 SRT/VTT 与 ASS 字幕由 FFmpeg 烧录；不承诺口型同步（未做人脸口型改驱动），仅交付已实测的英文一门外语，其他语种不宣称支持。",
   "honestyEn": "Localisation demo: TVCN’s own 64-second AI short The Ferry Lamp (alternate ending) is the source. English narration is synthesised with Qwen3-TTS 0.6B (Aiden); English SRT/VTT/ASS captions are burned in via FFmpeg. No lip-sync is claimed (no face re-driving was run); only English is tested — other languages are not claimed."
 }

@@ -13,8 +13,8 @@
     "status": "ready",
     "fileA": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--compare--ltx.mp4",
     "fileB": "https://github.com/tvcn/ai-video/releases/download/ai-pipelines-2026-12-28/P6-kids-storybook--compare--wan-5b.mp4",
-    "noteZh": "同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、质感五个维度做 LTX-2.5 vs 零条件 Wan 2.2 5B A/B；2027-01-01 重跑替换原 H3 对照，样片不做整片翻倍重跑。",
-    "noteEn": "Same first frame, same brief, 5-second golden test clip; A/B between LTX-2.5 and zero-condition Wan 2.2 5B on theme, composition, motion, face/text stability and texture; re-run on 1 Jan 2027 to replace the legacy H3 comparison, without doubling the full film."
+    "noteZh": "同一首帧、同一 brief、5 秒黄金测试段；按主题、构图、运动、文字/人脸稳定、质感五个维度做 LTX-2.5 vs 零条件 Wan 2.2 5B A/B；样片不做整片翻倍重跑。",
+    "noteEn": "Same first frame, same brief, 5-second golden test clip; A/B between LTX-2.5 and zero-condition Wan 2.2 5B on theme, composition, motion, face/text stability and texture; samples do not double-run the entire film."
   },
   "images": {
     "status": "partial",

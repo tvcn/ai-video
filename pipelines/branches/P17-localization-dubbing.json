@@ -17,5 +17,5 @@
       "notesEn": "Localisation demo: TVCN’s own 64-second AI short The Ferry Lamp (alternate ending) is the source. English narration is synthesised with Qwen3-TTS 0.6B (Aiden); English SRT/VTT/ASS captions are burned in via FFmpeg. No lip-sync is claimed (no face re-driving was run); only English is tested — other languages are not claimed."
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

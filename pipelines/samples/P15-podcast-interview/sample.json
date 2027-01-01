@@ -32,7 +32,7 @@
   ],
   "branchesCount": 2,
   "comparisonPath": "/pipelines/comparisons/P15-podcast-interview/comparison.json",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2027-01-01",
   "honestyZh": "AI 合成虚构圆桌样片：3 个内置合成音色（Uncle_Fu / Serena / Dylan），无真人录音与真人嘉宾；封面与画面为 Qwen-Image 2512 原创图 + FFmpeg 2.5D 缓慢推拉，配乐为 ACE-Step 1.5 原创 BGM。用于验证音频优先管线的多音色、章节卡、字幕与竖屏切片结构，不冒充真实访谈。",
   "honestyEn": "Synthetic fictional roundtable: three built-in voices (Uncle_Fu, Serena, Dylan), no real recording or human guests; artwork is original Qwen-Image 2512 stills with FFmpeg 2.5D slow push and original ACE-Step 1.5 BGM. Demonstrates multi-voice, chapter cards, captions and vertical slicing for the audio-first pipeline; not a real interview."
 }

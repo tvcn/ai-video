@@ -1,20 +1,21 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "totals": {
-    "pipelines": 23,
-    "samplesReady": 23,
+    "pipelines": 24,
+    "samplesReady": 24,
     "specsPending": 0,
-    "branchesReady": 89,
+    "branchesReady": 90,
     "videoComparisonsReady": 15,
     "flows": 23,
     "imagesReady": 53,
-    "modelsTotal": 54,
+    "modelsTotal": 49,
+    "registryEntries": 55,
     "allowed": 33,
-    "conditional": 9,
+    "conditional": 10,
     "banned": 6,
     "tools": 6,
-    "commercialCandidates": 42
+    "commercialCandidates": 43
   },
   "stations": {
     "expected": 150,
