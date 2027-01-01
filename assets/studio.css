@@ -741,3 +741,94 @@
 @media (prefers-reduced-motion: reduce) {
   .studio-btn, .studio-station-card, .studio-progress-bar span { transition: none !important; }
 }
+
+/* ---------- V11 云朵便当：实战片场控件去墨边，统一软胶囊与粉彩浅底 ---------- */
+.v5-studio-page .studio-widget {
+  border: 1px solid var(--v5-cute-outline);
+  border-radius: 20px;
+  background: var(--v5-paper);
+  box-shadow: var(--v5-shadow-sm);
+}
+.v5-studio-page .studio-widget h3 { font-family: var(--v5-round-font); color: var(--v5-ink); }
+.v5-studio-page .studio-progress-list { gap: 6px; }
+.v5-studio-page .studio-progress-list li {
+  border: 1px solid var(--v5-cute-outline);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--v5-paper) 86%, var(--v5-bg));
+}
+.v5-studio-page .studio-progress-list li[data-active="doing"] {
+  border-color: color-mix(in srgb, var(--v5-yellow) 46%, var(--v5-line));
+  background: color-mix(in srgb, var(--v5-yellow) 16%, var(--v5-paper));
+}
+.v5-studio-page .studio-progress-list li[data-active="done"] {
+  border-color: color-mix(in srgb, var(--v5-mint) 48%, var(--v5-line));
+  background: color-mix(in srgb, var(--v5-mint) 16%, var(--v5-paper));
+}
+.v5-studio-page .studio-progress-list a { font-weight: 800; }
+.v5-studio-page .studio-tri { gap: 4px; }
+.v5-studio-page .studio-tri button {
+  padding: 3px 9px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--v5-paper-2) 72%, transparent);
+  color: var(--v5-muted);
+  box-shadow: none;
+  font-weight: 700;
+}
+.v5-studio-page .studio-tri button:hover {
+  border-color: var(--v5-line);
+  background: var(--v5-paper);
+  color: var(--v5-ink-2);
+}
+.v5-studio-page .studio-tri button[aria-pressed="true"] { border-color: transparent; box-shadow: none; }
+.v5-studio-page .studio-tri button[data-state="todo"][aria-pressed="true"] {
+  border-color: var(--v5-line);
+  background: var(--v5-paper);
+  color: var(--v5-ink);
+}
+.v5-studio-page .studio-tri button[data-state="doing"][aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--v5-yellow) 58%, var(--v5-line));
+  background: color-mix(in srgb, var(--v5-yellow) 34%, var(--v5-paper));
+  color: var(--v5-ink);
+}
+.v5-studio-page .studio-tri button[data-state="done"][aria-pressed="true"] {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--v5-mint) 30%, var(--v5-paper));
+  color: var(--v5-ink);
+}
+.v5-studio-page .studio-progress-bar { height: 8px; border: 0; background: var(--v5-paper-2); box-shadow: inset 0 0 0 1px var(--v5-cute-outline); }
+.v5-studio-page .studio-progress-bar span { background: linear-gradient(90deg, #FFD15C, #FF9D4D); }
+.v5-studio-page .studio-btn {
+  border: 1px solid var(--v5-line);
+  border-radius: 999px;
+  background: var(--v5-paper);
+  color: var(--v5-ink-2);
+  font-weight: 700;
+  box-shadow: none;
+}
+.v5-studio-page .studio-btn:hover, .v5-studio-page .studio-btn:active {
+  border-color: color-mix(in srgb, var(--v5-sky) 42%, var(--v5-line));
+  background: var(--v5-sky-soft);
+  color: var(--v5-sky-ink);
+  transform: none;
+  box-shadow: none;
+}
+.v5-studio-page .studio-btn-primary {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--site, var(--v5-grape)) 34%, var(--v5-paper));
+  color: var(--site-ink, var(--v5-ink));
+}
+[data-theme="dark"] .v5-studio-page .studio-btn-primary { color: var(--site-ink, var(--v5-ink)); }
+.v5-studio-page .studio-pager a,
+.v5-studio-page .studio-station-card,
+.v5-studio-page .studio-choose fieldset,
+.v5-studio-page .studio-result,
+.v5-studio-page .studio-result-cell {
+  border-color: var(--v5-cute-outline);
+  border-radius: 16px;
+  box-shadow: none;
+}
+.v5-studio-page .studio-crumb a { border-radius: 999px; }
+.v5-studio-page .studio-opt span { border-radius: 999px; }
+.v5-studio-page .studio-run-time,
+.v5-studio-page .studio-run-badge { border-radius: 999px; }

@@ -13,7 +13,7 @@
   };
   var toggles = [].slice.call(document.querySelectorAll('[data-theme-toggle]'));
   var themeMetas = document.querySelectorAll('meta[name="theme-color"]');
-  var THEME_COLORS = { light: '#F6F3EB', dark: '#0F1014' };
+  var THEME_COLORS = { light: '#F7F9F4', dark: '#0E0F1C' };
 
   function readCookieTheme() {
     var m = document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);

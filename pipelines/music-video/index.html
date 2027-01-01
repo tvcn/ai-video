@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F6F3EB" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0F1014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F9F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0F1C" media="(prefers-color-scheme: dark)">
 <title>MV / 音乐视觉：本地 AI 视频管线（P8） · TVCN AI 做视频</title>
 <meta name="description" content="音乐与画面全部本地自生成：演唱歌曲用 ① ACE-Step 1.5 XL Turbo、② MiniMax Music 3、③ ACE Music V1 Flash 三模型同词曲各生成候选供对比（P8 有人声三模型；Stable Audio 3 Medium 仅做无人声，不参与人声）；随后用 Qwen3-ForcedAligner 0.6B（已装本机实测：旁白/念白有效，48 秒演唱人声退化，成片回退 5 段歌词块并如实标注）、Qwen-Image 2512/Edit 2511 定视觉、LTX-2.5 或零条件栈按拍点生成镜头，FFmpeg 完成卡点剪辑与中英字幕；不依赖现成 MV 或外部授权歌曲。">
 <meta name="color-scheme" content="light dark">
@@ -29,8 +29,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"MV / 音乐视觉：本地 AI 视频管线（P8）","description":"音乐与画面全部本地自生成：演唱歌曲用 ① ACE-Step 1.5 XL Turbo、② MiniMax Music 3、③ ACE Music V1 Flash 三模型同词曲各生成候选供对比（P8 有人声三模型；Stable Audio 3 Medium 仅做无人声，不参与人声）；随后用 Qwen3-ForcedAligner 0.6B（已装本机实测：旁白/念白有效，48 秒演唱人声退化，成片回退 5 段歌词块并如实标注）、Qwen-Image 2512/Edit 2511 定视觉、LTX-2.5 或零条件栈按拍点生成镜头，FFmpeg 完成卡点剪辑与中英字幕；不依赖现成 MV 或外部授权歌曲。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/music-video/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/music-video/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/pipelines.css?v=ad914118">
-<link rel="stylesheet" href="../../assets/v5.css?v=3d173fce">
-<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0F1014':'#F6F3EB');}catch(e){}})();</script>
+<link rel="stylesheet" href="../../assets/v5.css?v=1f4379f4">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://ai.tvcn.org/atom.xml">
@@ -372,7 +372,7 @@
   </div>
 </footer>
 <nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></b><span>学视频</span></a><a class="v5-tab is-active" href="https://ai.tvcn.org/" aria-current="page" aria-label="AI做视频"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></b><span>素材库</span></a></nav>
-<script src="../../assets/v5.js?v=9ceaef15" defer></script>
+<script src="../../assets/v5.js?v=2a7a2b54" defer></script>
 <script src="../../assets/pipelines.js?v=706e743b" defer></script>
 </body>
 </html>
