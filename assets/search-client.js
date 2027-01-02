@@ -104,6 +104,21 @@
       history.replaceState(null, '', u.pathname + (u.search ? u.search : '') + u.hash);
     } catch (e) {}
   }
+  var FACET_BY_SITE = {
+    main: FACETS,
+    learn: ['kind', 'type', 'fmt', 'stg', 'diff'],
+    watch: ['kind', 'type'],
+    ai: ['kind', 'type', 'fmt', 'stg', 'diff'],
+    his: ['kind', 'type', 'era', 'diff'],
+    res: ['kind', 'type']
+  };
+  function facetVisible(key) {
+    var list = FACET_BY_SITE[state.site] || FACETS;
+    return list.indexOf(key) !== -1;
+  }
+  function normalizeFacets() {
+    for (var k = 0; k < FACETS.length; k++) if (!facetVisible(FACETS[k])) state[FACETS[k]] = 'all';
+  }
   function syncButtons() {
     for (var i = 0; i < siteBtns.length; i++) {
       var on = siteBtns[i].getAttribute('data-site-filter') === state.site;
@@ -112,6 +127,8 @@
     }
     for (var j = 0; j < facetSels.length; j++) {
       var key = facetSels[j].getAttribute('data-facet-filter');
+      var lab = facetSels[j].closest('label');
+      if (lab) lab.style.display = (key && facetVisible(key)) ? '' : 'none';
       if (key && state[key] !== undefined) facetSels[j].value = state[key];
     }
   }
@@ -214,13 +231,22 @@
       var tips = (L.suggestions || []).map(function (s) {
         return '<button type="button" class="v5-chip" data-search-suggest="' + esc(s) + '">' + esc(s) + '</button>';
       }).join(' ');
-      var links = (cfg.emptyLinks || []).map(function (l) {
+      var scopeBtn = state.site !== 'all'
+        ? '<div class="v5-search-exit"><strong>' + esc(L.exitScope || '') + '</strong><div class="v5-filter-bar" style="margin-top:6px"><button type="button" class="v5-chip" data-search-reset-site>' + esc(L.resetSite || '') + '</button></div></div>'
+        : '';
+      var words = tips ? '<div class="v5-search-exit"><strong>' + esc(L.exitWords || '') + '</strong><div class="v5-filter-bar" style="margin-top:6px">' + tips + '</div></div>' : '';
+      var links = (cfg.emptyLinks || []).slice(0, 4).map(function (l) {
         return '<a class="v5-btn v5-btn-sm" href="' + esc(l.href) + '">' + esc(l.label) + '</a>';
       }).join('');
-      results.innerHTML = '<div class="v5-note v5-search-empty"><strong>' + esc(L.noResultsTitle || '') + '</strong> ' + esc(L.noResultsHint || '') + (tips ? '<div class="v5-filter-bar" style="margin-top:10px">' + tips + '</div>' : '') + (links ? '<div class="v5-row" style="margin-top:12px;flex-wrap:wrap">' + links + '</div>' : '') + '</div>';
+      var go = links ? '<div class="v5-search-exit"><strong>' + esc(L.exitGo || '') + '</strong><div class="v5-row" style="margin-top:6px;flex-wrap:wrap">' + links + '</div></div>' : '';
+      results.innerHTML = '<div class="v5-note v5-search-empty"><strong>' + esc(L.noResultsTitle || '') + '</strong> ' + esc(L.noResultsHint || '') + scopeBtn + words + go + '</div>';
       status.textContent = (L.zero || '').replace('{q}', state.q.trim());
       if (moreWrap) moreWrap.hidden = true;
       bindSuggest();
+      var resetBtn = results.querySelector('[data-search-reset-site]');
+      if (resetBtn) resetBtn.addEventListener('click', function () {
+        state.site = 'all'; state.page = 1; normalizeFacets(); syncButtons(); run();
+      });
       return;
     }
     results.innerHTML = slice.map(function (x) { return card(x.it, tokens); }).join('');
@@ -276,6 +302,8 @@
     siteBtns[i].addEventListener('click', function () {
       state.site = this.getAttribute('data-site-filter') || 'all';
       state.page = 1;
+      normalizeFacets();
+      syncButtons();
       run();
     });
   }
@@ -294,6 +322,7 @@
     state.q = p.get('q') || '';
     state.site = p.get('site') || 'all';
     for (var f = 0; f < FACETS.length; f++) state[FACETS[f]] = p.get(FACETS[f]) || 'all';
+    normalizeFacets();
     state.page = Math.max(1, parseInt(p.get('page') || '1', 10) || 1);
     if (input) input.value = state.q;
     syncButtons();
@@ -303,6 +332,7 @@
   state.q = params.get('q') || '';
   state.site = params.get('site') || 'all';
   for (var fi = 0; fi < FACETS.length; fi++) state[FACETS[fi]] = params.get(FACETS[fi]) || 'all';
+  normalizeFacets();
   state.page = Math.max(1, parseInt(params.get('page') || '1', 10) || 1);
   if (input && state.q) input.value = state.q;
   syncButtons();
