@@ -3567,3 +3567,6 @@ body.v5-page .article-body [id], body.v5-page .article-toc a { scroll-margin-top
   .v5-hero-res { padding-top: 6px !important; padding-bottom: 2px !important; }
   .v5-hero-res .v5-hero-deck { margin-bottom: 6px !important; }
 }
+
+/* 10) 2027-01-02 WebKit 对比度修正：section-head 的普通段落规则不再压过 eyebrow 的站点色（浅色底 4.26 → ≥4.5） */
+.v5-section-head p.v5-eyebrow { color: var(--site-ink); }

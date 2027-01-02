@@ -29,7 +29,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"游戏实况 / 直播高光 / 虚拟主播：本地 AI 视频管线（P22）","description":"以自有或授权录屏/直播回放为主，剪 30–90 秒高光或口播段：本地 ASR 字幕、事件/高光辅助选片、竖屏追踪裁切与虚拟形象包装；绝不伪造实机、战绩或真实主播。","inLanguage":"zh-CN","url":"https://ai.tvcn.org/pipelines/game-stream-vtuber/","datePublished":"2026-12-28","dateModified":"2026-12-29","articleSection":"视频管线","author":{"@type":"Organization","name":"TVCN AI","url":"https://ai.tvcn.org/about/"},"publisher":{"@type":"Organization","name":"TVCN"},"mainEntityOfPage":"https://ai.tvcn.org/pipelines/game-stream-vtuber/","about":{"@type":"Thing","name":"本地 AI 视频生产"}}</script>
 <link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
 <link rel="stylesheet" href="../../assets/pipelines.css?v=efcb0eed">
-<link rel="stylesheet" href="../../assets/v5.css?v=215b3e3f">
+<link rel="stylesheet" href="../../assets/v5.css?v=178f4051">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
 
 <link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://ai.tvcn.org/feed.xml">
@@ -220,9 +220,10 @@
       <p class="pl-small"><b>许可与署名</b>：游戏录屏/音乐/直播/虚拟形象须自有或授权并遵守厂商政策；AI 仅做字幕、标题、封面、原创配乐与授权形象口播；不冒充真人或官方合作。</p>
     </div>
   </div>
+  
   <p class="pl-small">逐工位结构化数据：已解构 10/10 个工位；完整候选差异、主选与落选原因见本页下方 10 工位表与 <a href="../../pipelines/flows/P22-game-stream-vtuber.json">flows JSON</a>。</p>
   <h3>同一项目的多分支版本</h3>
-  <p>同一条管线不只给一个答案：主样片之外还有 1 个真实分支（LTX-2.5 / Wan 2.2 5B 路线对照、竖屏重构、零条件栈与 English cut），方便直接比较模型与交付形态。</p>
+  <p>同一条管线不只给一个答案：下方 1 个版本包含主样片、English cut、LTX-2.5 / Wan 2.2 5B 路线对照、竖屏重构与零条件栈，方便直接比较模型与交付形态。</p>
   <div class="pl-branch-grid"><article class="pl-branch-card" data-branch="main">
       <div class="pl-branch-head"><b>《最后一局的三秒反转》虚拟主播口播段 · 主样片</b><span>Qwen-Image 2512 (original avatar) / Qwen3-TTS 0.6B Vivian / FFmpeg</span></div>
       <div class="pl-branch-media ">
